@@ -1,17 +1,17 @@
 # Estado de la investigación — 2026-11-27
 
-**Fase:** cierre de investigación documental y evaluación acotada de soluciones existentes. Deep Research terminado y revisión complementaria selectiva registrada. Autonomous Scientific Research permanece pausado por decisión del usuario.
+**Fase:** investigación documental y síntesis operativa cerradas para diseño (alcance selectivo, sin validación experimental). Autonomous Scientific Research permanece pausado por decisión del usuario.
 
-**Próxima actividad:** examinar DiscoveryRSI y DFM-Bench únicamente respecto de su aplicabilidad metodológica: rúbricas, representación del estado/registro longitudinal, licencias, requisitos, costos, posibilidad de reutilización y limitaciones. Comparar con FIRE-Bench, Autonomous Science Bench y DiscoveryWorld según el fenómeno a medir. No instalar ni desarrollar infraestructura en esta fase. Cerrar con una síntesis operativa para entregar al diseñador de investigaciones. No se ha elegido un banco ni arquitectura.
+**Próxima actividad:** transferir [DESIGN-BRIEF.md](DESIGN-BRIEF.md) al agente diseñador de investigaciones para formular y presentar un diseño experimental comparativo. Examinar críticamente su propuesta antes de aprobarla. No se ha seleccionado un banco ni arquitectura; no ejecutar experimentos todavía.
 
 ## Hoja de ruta
 
 - [x] Plantear problema, discutir hipótesis iniciales y decidir prioridad metodológica.
 - [x] Formular encargo y ejecutar Deep Research (finalización confirmada por el usuario).
 - [x] Incorporar el informe completo (archivo original verificado byte a byte en GitHub).
-- [ ] Revisión crítica: síntesis de lectura y observaciones iniciales registradas; revisión selectiva de fuentes registrada; pendiente evaluación acotada de soluciones reutilizables y cierre de la síntesis.
-- [ ] Síntesis operativa: conocimiento consolidado, hipótesis experimentales, problemas abiertos y enfoques descartados/despriorizados con fundamento. Identificar núcleos emergentes y dependencias; priorizar sin imponer las categorías preliminares.
-- [ ] Transferir al agente diseñador: problema, informe íntegro, síntesis, hipótesis, restricciones y criterios de éxito. Pedir propuesta de investigación antes de ejecutar; no pedir que implemente directamente las soluciones.
+- [x] Revisión crítica selectiva y evaluación documental acotada de soluciones existentes: [informe](research/tool-assessment-2026-11-27.md). No se ejecutaron herramientas.
+- [x] [Síntesis operativa](research/methodological-synthesis.md): hipótesis, núcleos revisables, dependencias y criterios de validación.
+- [ ] Transferir al agente diseñador: [encargo preparado](DESIGN-BRIEF.md); pendiente enviarlo y recibir la propuesta.
 - [ ] Aprobar diseño experimental, preservar línea base, definir presupuestos y criterios de cierre.
 - [ ] Validar, comparar y evaluar independientemente; incorporar al diseñador/auditor solo mejoras suficientemente respaldadas.
 - [ ] Reevaluar la reanudación de Autonomous Scientific Research cuando corresponda.

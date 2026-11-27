@@ -15,6 +15,9 @@ El resultado buscado es conocimiento metodológico reutilizable y, posteriorment
 - [Deep Research original](research/deep-research-report%20%282%29.md): archivo aportado, conservado byte a byte.
 - [Síntesis y revisión crítica del informe](research/critical-review.md).
 - [Revisión complementaria de antecedentes y herramientas](research/related-work-2026-11-27.md).
+- [Evaluación focalizada de herramientas](research/tool-assessment-2026-11-27.md).
+- [Síntesis metodológica operativa](research/methodological-synthesis.md).
+- [Encargo al agente diseñador](DESIGN-BRIEF.md).
 - [Hipótesis iniciales](hypotheses/HYPOTHESES.md).
 - [Decisiones y registro de evolución](decisions/DECISIONS.md).
 
