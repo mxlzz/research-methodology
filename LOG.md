@@ -24,3 +24,7 @@
 ## M0-T02-2026-11-27
 - T02 completada como selección conceptual: [comparación y familias](evidence/M0/T02-environment-selection.md). Reutilizadas T0.8–T0.10 de ASR sin nuevas pruebas. DiscoveryWorld y ASB reservados para contingencia/transferencia; FIRE no adoptado.
 - Banco textual sintético mínimo, F1 identificación causal y F2 asignación adaptativa; no implementado, no instancias reservadas. Capacidad discriminante y factibilidad pendientes T05/T06. Sin gasto ni corridas; revisión no independiente. Próxima T03.
+
+## M0-T03-2026-11-27
+- T03 completada documentalmente: [condiciones v0.1](evidence/M0/T03-conditions-v0.1.md). Mandato B, único delta C1 exacto, C2 diseñador/ejecutor con sesiones por unidad y autoevaluación por hito; misma interfaz y presupuesto agregado. Aprobación procedural sin feedback; adaptaciones explícitas, no réplica histórica. No exponer documento completo a sujetos.
+- Costos de preparación/configuración/diseño/operación/control/evaluación separados. Modelo, aislamiento, interfaz efectiva y límites pendientes T04–T07. Sin corridas ni gasto, autoverificación. Próxima T04.

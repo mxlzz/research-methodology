@@ -14,15 +14,16 @@
     "required_before": "T08"
   },
   "current_task": {
-    "id": "T03",
+    "id": "T04",
     "status": "pending",
-    "title": "Congelar borrador de condiciones C0/C1/C2",
-    "acceptance": "Mandato común, deltas exactos, versiones, diseño/ejecución/auditoría y costos; C0/C1 sólo difieren en regla mínima; C2 paquete prescrito; confusores documentados."
+    "title": "Instrumentación pasiva y custodia",
+    "acceptance": "Registro comparable de eventos, costos y trazas; aislamiento de sujetos/evaluador y custodia no pública cuando corresponda; sin coaching ni dependencia de auto-reportes."
   },
-  "next_action": "Especificar prompts y procedimiento C0/C1/C2 usando referencia T01 y familias T02, sin exponer datos reservados, fijar reglas comunes pasivas y contabilizar costos internos.",
+  "next_action": "Definir registro pasivo mínimo, interfaz y frontera de confianza para C0/C1/C2; verificar opción real de custodia privada y recuperación antes de crear instancias reservadas. Especificar contadores y límites; bloquear si no hay medio seguro.",
   "completed_tasks": [
     "T01",
-    "T02"
+    "T02",
+    "T03"
   ],
   "experiments": {
     "started": 0,
@@ -37,7 +38,7 @@
     "external_evaluation_cap": null
   },
   "open_uncertainties": [
-    "C2: aproximación normativa congelada; prompts, entorno y costo reproducibles por verificar T03/T06, no réplica conductual",
+    "C2: borrador normativo v0.1 congelado, materialización y equivalencia por verificar T06; no réplica conductual",
     "Entorno sintético mínimo y dos familias seleccionados conceptualmente; instancias y capacidad discriminante por verificar T05/T06",
     "Aislamiento de sujetos",
     "Modelo y ejecución gratuita comparable",
@@ -63,16 +64,17 @@
     },
     "evidence": [
       "evidence/M0/T01-baseline.md",
-      "evidence/M0/T02-environment-selection.md"
+      "evidence/M0/T02-environment-selection.md",
+      "evidence/M0/T03-conditions-v0.1.md"
     ],
     "audits": [
       "audits/design-review-2026-11-27.md"
     ]
   },
   "last_transaction": {
-    "id": "M0-T02-2026-11-27",
-    "parent_commit": "62566ea6a9c4477d00132462b2e2d0b5c4da292a",
-    "record": "LOG.md#m0-t02-2026-11-27",
+    "id": "M0-T03-2026-11-27",
+    "parent_commit": "c2607eae15800fd004e924cdfe66e842e932a940",
+    "record": "LOG.md#m0-t03-2026-11-27",
     "verification": "Verify published commit and evidence, log, decisions and state."
   }
 }
