@@ -41,3 +41,8 @@
 ## M0-T06-PREFLIGHT-2026-11-27
 - [T06 preflight parcial y bloqueo](evidence/M0/T06-execution-preflight.md): runtime actual 4GiB/4CPU sin backend/pesos en rutas comprobadas; HEAD público de registro falló, no instalación. GitHub Models retirado. Groq Free/local candidatos sin acceso/configuración/cupo/versión verificados. Drive canary privado recuperado intacto en nuevo turno, no prueba de puente ni aislamiento.
 - STOP a más implementación, generación de reservado y E01 hasta ruta gratuita privada concreta. Usuario debe habilitar acceso seguro/entorno. T05/T06 parciales, puerta M0 pendiente. Sin gasto, modelos ni experimentos. No reanudar ASR.
+
+
+## M0-T06-GROQ-PROBE-01-2026-11-27
+- [Preflight Groq 01](evidence/M0/T06-groq-probe-01.md): usuario autoriza Groq Free y repo privado con gasto cero. Acceso/visibilidad privada comprobados. Workflow acotado y un job real fallido, sin pasos registrados; logs BlobNotFound; una annotation inaccesible al conector. Registro privado verificado. No inferencia ni consumo confirmados, no E01.
+- Bloqueo ahora diagnóstico del runner, no acceso al repositorio. No repetir sin causa; solicitar texto/captura de annotation. T05/T06 parciales, puerta M0 pendiente.
