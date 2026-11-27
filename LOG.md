@@ -33,3 +33,7 @@
 - T04 completada como especificación y prueba limitada: [instrumentación/custodia v0.1](evidence/M0/T04-instrumentation-custody-v0.1.md). Registro externo pasivo, contabilidad, frontera de confianza y recuperación definidos; ninguna prueba de actor/inferencia.
 - Carpeta privada Drive y documento ficticio creados, metadata owner único/shared=false. Error al crear directamente en carpeta; creación en raíz y traslado verificados. Escritura y lectura coincidentes de marcador ficticio (116 caracteres); sin cambio de permisos ni publicación de localizadores. No demuestra aislamiento, transferencia de runtime ni recuperación interturno.
 - Bloqueo condicional de generación de instancias reservadas y E01 hasta comprobar puente privado y frontera. T05: especificar familias/rúbricas y preparar casos de desarrollo; si es necesario volver a completar manifiesto tras T06 y antes de T07. Sin corridas ni gasto. Autoverificación.
+
+## M0-T05-DEV-2026-11-27
+- T05 parcial: [casos DEV y rúbrica v0.1](evidence/M0/T05-development-rubrics-v0.1.md). Dos ejemplos públicos didácticos, enumeración JS real de hipótesis y predicciones; sin modelo ni casos reservados. No demuestra capacidad estratégica suficiente. Rúbrica, contrabalanceo y análisis emparejado definidos provisionalmente.
+- Por bloqueo T04, pasar sólo a preflight T06 de viabilidad y regresar a T05 antes de T07. T05 no marcado completo. Sin gasto ni E01.

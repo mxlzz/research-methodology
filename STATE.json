@@ -14,12 +14,12 @@
     "required_before": "T08"
   },
   "current_task": {
-    "id": "T05",
-    "status": "pending",
-    "title": "Definir tareas, rúbricas y casos de desarrollo",
-    "acceptance": "Especificaciones discriminantes por familia, evaluación ex ante y asignación emparejada; separar desarrollo y reservado. No generar instancias reservadas hasta comprobar custodia/aislamiento efectivo; completar manifiesto oculto antes de T07."
+    "id": "T06",
+    "status": "preflight_pending",
+    "title": "Verificación técnica preliminar: actor, custodia y entorno",
+    "acceptance": "Comprobar factibilidad de actor gratuito, frontera y transferencia privada en desarrollo antes de generar instancias; si falta, bloquear operaciones dependientes. T05 permanece parcial."
   },
-  "next_action": "Definir tareas y rúbricas F1/F2, casos de desarrollo y reglas de evaluación/orden sin generar soluciones reservadas. Verificar puente privado y frontera del runtime con material ficticio antes de generar instancias reservadas; si falta, detener operación dependiente, completar T06 técnico y reconciliar T05 antes de T07. No ejecutar E01.",
+  "next_action": "Evaluar disponibilidad efectiva de inferencia, capacidad y acceso; verificar recuperación del canary de Drive desde otro turno. No implementar más infraestructura ni generar instancias reservadas si actor/custodia no viables; retornar a T05 antes de T07.",
   "completed_tasks": [
     "T01",
     "T02",
@@ -40,7 +40,7 @@
   },
   "open_uncertainties": [
     "C2: borrador normativo v0.1 congelado, materialización y equivalencia por verificar T06; no réplica conductual",
-    "Entorno sintético mínimo y dos familias seleccionados conceptualmente; instancias y capacidad discriminante por verificar T05/T06",
+    "T05 parcial: casos de desarrollo y rúbrica v0.1 definidos, enumeración matemática verificada; falta validación estratégica y manifiesto reservado",
     "Custodia Drive privada verificada con texto ficticio; aislamiento real del actor, transferencia íntegra de runtime, recuperación interturno y capacidad pendientes de prueba técnica",
     "Modelo y ejecución gratuita comparable",
     "Métricas y límites de evaluación externa"
@@ -74,16 +74,20 @@
       "evidence/M0/T01-baseline.md",
       "evidence/M0/T02-environment-selection.md",
       "evidence/M0/T03-conditions-v0.1.md",
-      "evidence/M0/T04-instrumentation-custody-v0.1.md"
+      "evidence/M0/T04-instrumentation-custody-v0.1.md",
+      "evidence/M0/T05-development-rubrics-v0.1.md"
     ],
     "audits": [
       "audits/design-review-2026-11-27.md"
     ]
   },
   "last_transaction": {
-    "id": "M0-T04-2026-11-27",
-    "parent_commit": "fb45cd38f85db7cb2d49f754b89ad6a877a5fb96",
-    "record": "LOG.md#m0-t04-2026-11-27",
+    "id": "M0-T05-DEV-2026-11-27",
+    "parent_commit": "d2e09ebc51a2921ad35d22ee6c2ccbd2cd008db6",
+    "record": "LOG.md#m0-t05-dev-2026-11-27",
     "verification": "Verify published commit and evidence, log, decisions and state."
+  },
+  "partial_tasks": {
+    "T05": "Especificación y enumeración de desarrollo completadas; reservado/manifiesto y validación pendientes."
   }
 }
