@@ -1,6 +1,6 @@
 # Encargo al agente diseñador de investigaciones
 
-Estado: preparado para transferir; pendiente de ejecución por el diseñador y aprobación humana. Repositorio independiente: https://github.com/mxlzz/research-methodology.
+Estado histórico: encargo transferido y diseño aprobado el 27/11/2026. Ver [diseño aprobado](EXPERIMENTAL-DESIGN.md) y [estado operativo](STATE.json). Repositorio independiente: https://github.com/mxlzz/research-methodology.
 
 ## Tarea
 

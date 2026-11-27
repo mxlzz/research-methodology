@@ -10,7 +10,10 @@ El resultado buscado es conocimiento metodológico reutilizable y, posteriorment
 
 ## Navegación
 
-- [STATE.md](STATE.md): estado, hoja de ruta y próximo paso.
+- [STATE.md](STATE.md): punto de entrada y acceso al estado operativo único [STATE.json](STATE.json).
+- [Diseño experimental aprobado](EXPERIMENTAL-DESIGN.md), [plan](PLAN.md) y [protocolo experimental](AGENTS.md).
+- [Instrucciones para ChatGPT](PROJECT_INSTRUCTIONS.md) y [bitácora](LOG.md).
+- [Línea base metodológica congelada](baselines/designer-2026-11-27.md).
 - [Problema y encargo documental](research/brief.md).
 - [Deep Research original](research/deep-research-report%20%282%29.md): archivo aportado, conservado byte a byte.
 - [Deep Research complementario: alineación científica](research/deep-research-report%281%29.md): original intacto.
@@ -28,4 +31,4 @@ El resultado buscado es conocimiento metodológico reutilizable y, posteriorment
 - Este repositorio es la fuente canónica de antecedentes, hipótesis, protocolos y evidencias técnicas; Notion conserva dirección estratégica y coordinación. No publicar enlaces privados ni datos personales.
 - Diferenciar decisiones confirmadas, hallazgos documentales, analogías, hipótesis, propuestas y resultados experimentales.
 - Consultar STATE.md y los antecedentes antes de iniciar una línea. Evitar repetir búsquedas o profundizar en componentes que no afectan decisiones relevantes.
-- No considerar el diseño experimental aprobado ni asumir una arquitectura definitiva. No existe todavía código ni resultados experimentales propios.
+- Diseño experimental aprobado el 27/11/2026; no asumir arquitectura definitiva ni resultados validados. Consultar STATE.json para el progreso actual.
