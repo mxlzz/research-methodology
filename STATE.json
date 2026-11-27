@@ -14,14 +14,15 @@
     "required_before": "T08"
   },
   "current_task": {
-    "id": "T02",
+    "id": "T03",
     "status": "pending",
-    "title": "Seleccionar familias y entorno",
-    "acceptance": "Dos familias justificadas y discriminantes; variantes y verdad oculta, factibilidad, horizonte, contingencia y límites; distinguir distractores nativos/añadidos/sintéticos."
+    "title": "Congelar borrador de condiciones C0/C1/C2",
+    "acceptance": "Mandato común, deltas exactos, versiones, diseño/ejecución/auditoría y costos; C0/C1 sólo difieren en regla mínima; C2 paquete prescrito; confusores documentados."
   },
-  "next_action": "Reutilizar antecedentes DiscoveryWorld de ASR T0.8–T0.10 sin repetir preflight; comprobar si permite decisiones estratégicas, ramas de valor tardío y distractores; contrastar alternativa mínima si necesario. Aplicar techo provisional T01.",
+  "next_action": "Especificar prompts y procedimiento C0/C1/C2 usando referencia T01 y familias T02, sin exponer datos reservados, fijar reglas comunes pasivas y contabilizar costos internos.",
   "completed_tasks": [
-    "T01"
+    "T01",
+    "T02"
   ],
   "experiments": {
     "started": 0,
@@ -37,7 +38,7 @@
   },
   "open_uncertainties": [
     "C2: aproximación normativa congelada; prompts, entorno y costo reproducibles por verificar T03/T06, no réplica conductual",
-    "Entorno y dos familias",
+    "Entorno sintético mínimo y dos familias seleccionados conceptualmente; instancias y capacidad discriminante por verificar T05/T06",
     "Aislamiento de sujetos",
     "Modelo y ejecución gratuita comparable",
     "Métricas y límites de evaluación externa"
@@ -61,16 +62,17 @@
       "blob": "70ee93c714a085b57687a1895198915dd3ad0001"
     },
     "evidence": [
-      "evidence/M0/T01-baseline.md"
+      "evidence/M0/T01-baseline.md",
+      "evidence/M0/T02-environment-selection.md"
     ],
     "audits": [
       "audits/design-review-2026-11-27.md"
     ]
   },
   "last_transaction": {
-    "id": "M0-T01-2026-11-27",
-    "parent_commit": "a99ed2c2407ede91fdd176981bb053ff0c36b8b2",
-    "record": "LOG.md#m0-t01-2026-11-27",
+    "id": "M0-T02-2026-11-27",
+    "parent_commit": "62566ea6a9c4477d00132462b2e2d0b5c4da292a",
+    "record": "LOG.md#m0-t02-2026-11-27",
     "verification": "Verify published commit and evidence, log, decisions and state."
   }
 }

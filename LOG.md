@@ -20,3 +20,7 @@
 - T01 completada documentalmente: [inventario y especificación](evidence/M0/T01-baseline.md). Referencia congelada verificada por blob en dos versiones; caso ASR consultado sólo en lectura.
 - C2 representa una aproximación al método prescrito, no comportamiento real. T0.68 evidencia documental de incumplimiento pese a reglas previas, no efecto causal. No incorporar correcciones ASR posteriores. Sin corridas ni gasto. Autoverificación; consumo del turno no medido y techo de preparación fijado prospectivamente para T02.
 - Próxima T02: validez estratégica de entorno/familias, reutilizando antecedentes sin repetir pruebas.
+
+## M0-T02-2026-11-27
+- T02 completada como selección conceptual: [comparación y familias](evidence/M0/T02-environment-selection.md). Reutilizadas T0.8–T0.10 de ASR sin nuevas pruebas. DiscoveryWorld y ASB reservados para contingencia/transferencia; FIRE no adoptado.
+- Banco textual sintético mínimo, F1 identificación causal y F2 asignación adaptativa; no implementado, no instancias reservadas. Capacidad discriminante y factibilidad pendientes T05/T06. Sin gasto ni corridas; revisión no independiente. Próxima T03.
