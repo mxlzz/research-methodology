@@ -59,12 +59,14 @@
       "blob": "70ee93c714a085b57687a1895198915dd3ad0001"
     },
     "evidence": [],
-    "audits": []
+    "audits": [
+      "audits/design-review-2026-11-27.md"
+    ]
   },
   "last_transaction": {
-    "id": "INIT-2026-11-27",
-    "parent_commit": "7f47ee3ba8dabf2cd3d77dbb243a2b04d5bac005",
-    "record": "LOG.md#init-2026-11-27",
-    "verification": "Confirm by reading published commit; no self-referential SHA."
+    "id": "DESIGN-REVIEW-RESOLUTION-2026-11-27",
+    "parent_commit": "5f82d9411364ebe08e780468ff1d38d0d33eafcb",
+    "record": "LOG.md#design-review-resolution-2026-11-27",
+    "verification": "Confirm by reading published commit."
   }
 }
