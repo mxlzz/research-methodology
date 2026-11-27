@@ -1,0 +1,25 @@
+# Decisiones y evolución
+
+## Decisiones confirmadas y fundamento
+
+- **Autonomous Scientific Research está pausado.** El usuario observó que la metodología utilizada daba libertad para concentrarse en detalles improductivos. Es una observación de experiencia, no un resultado experimental controlado. Repositorio de referencia: [autonomous-scientific-research](https://github.com/mxlzz/autonomous-scientific-research).
+- La prioridad es investigar y refinar la metodología antes de retomar ese proyecto.
+- Se definió y ejecutó una investigación profunda de antecedentes como primera etapa. El usuario confirmó su finalización el 26/11/2026.
+- La exploración inicial de antecedentes debe informar la identificación de núcleos de investigación, en lugar de fijarlos exclusivamente por intuición. Lo discutido previamente sirve como hipótesis y preguntas, no reemplaza la revisión documental.
+- El usuario solicitó centralizar este trabajo en Notion.
+
+**Recomendaciones de trabajo aún no validadas:** mantener el diseñador actual como línea base sin modificarlo hasta evaluar el informe; separar revisión conceptual, diseño del proyecto experimental, ejecución y evaluación; no asumir superioridad de auditor independiente, arquitectura multiagente, grafos ni otras soluciones. La decisión de construir o adaptar componentes queda pendiente.
+
+## Material relacionado
+
+- Investigación asistida por IA: alineación con el objetivo científico — traducción al español: antecedente previo, distinto del nuevo Deep Research; no se ha analizado su archivo en esta sesión.
+- NeuroLab — mente mínima de Nilo inspirada en Creatures (1996) y Mundo autónomo — investigación física y estado experimental: posibles casos retrospectivos, sujetos a revisión de sus registros. WorldLab y BodyLab también fueron mencionados como posibles casos, no como fuentes ya analizadas.
+- Agent Operating Guide: guía de coordinación y memoria compartida.
+
+## Registro de cambios y próximos pasos
+
+- 2026-11-26: registro inicial a partir de la conversación de diseño y auditoría de investigaciones autónomas. Decisión del usuario: pausa de Autonomous Scientific Research y prioridad metodológica; Deep Research confirmado como terminado. Hipótesis y hoja de ruta documentadas como propuestas, no resultados. En ese momento estaba pendiente incorporar informe y realizar revisión crítica. No se modificaron repositorios, agentes ni proyectos anteriores.
+- 2026-11-26: el usuario entregó el informe y pidió mantener actualizado este proyecto. Se incorporó copia textual completa, síntesis, contraste H1–H4, mapa provisional de siete núcleos y observaciones críticas iniciales. Pendiente verificación bibliográfica y revisión crítica focalizada. No se aprobó ninguna arquitectura ni se inició implementación.
+
+- 2026-11-27: revisión documental complementaria y detección de DFM-Bench/DiscoveryRSI como antecedentes prioritarios. No se ha elegido un banco de pruebas ni arquitectura.
+- 2026-11-27: el usuario creó el repositorio independiente research-methodology y solicitó migrar el material acumulado, preservando el Markdown original de Deep Research como archivo, no reescribiéndolo. GitHub será el registro técnico y Notion el registro estratégico. Se omiten enlaces internos privados de Notion en este repositorio público. No se modifica ningún repositorio relacionado ni el diseñador de investigaciones.
