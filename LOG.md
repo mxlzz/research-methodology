@@ -15,3 +15,8 @@
 - Dictamen: favorable a continuar M0; no se justifica reformular objetivo, comparadores, etapas, tamaño provisional ni metodología vigente. Las observaciones mayormente refuerzan controles existentes. Se precisan criterios dentro de T01/T02/T03/T05/T06/T07 y M1, sin añadir tareas, y se referencia la evaluación desde STATE.json.
 - Verificación documental adicional: [README de agentes DiscoveryWorld](https://github.com/allenai/discoveryworld/blob/main/agents/README.md), máximos oficiales 100 pasos Easy/Unit Tests y 1000 Normal/Challenge; no equivalen necesariamente a acciones del protocolo y no son costos reales medidos. README raíz distingue licencia Apache-2.0 del código y licencia de recursos gráficos. No se ejecutaron pruebas.
 - Incertidumbres: reproducibilidad de C2, validez estratégica del entorno, calibración de límites y viabilidad gratuita; resolver en tareas existentes. T01 pendiente, ninguna corrida iniciada; sin cambio de autorización.
+
+## M0-T01-2026-11-27
+- T01 completada documentalmente: [inventario y especificación](evidence/M0/T01-baseline.md). Referencia congelada verificada por blob en dos versiones; caso ASR consultado sólo en lectura.
+- C2 representa una aproximación al método prescrito, no comportamiento real. T0.68 evidencia documental de incumplimiento pese a reglas previas, no efecto causal. No incorporar correcciones ASR posteriores. Sin corridas ni gasto. Autoverificación; consumo del turno no medido y techo de preparación fijado prospectivamente para T02.
+- Próxima T02: validez estratégica de entorno/familias, reutilizando antecedentes sin repetir pruebas.

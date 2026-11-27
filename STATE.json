@@ -14,13 +14,15 @@
     "required_before": "T08"
   },
   "current_task": {
-    "id": "T01",
+    "id": "T02",
     "status": "pending",
-    "title": "Consolidar línea base metodológica",
-    "acceptance": "Inventario trazable de mecanismos prescritos, configuración efectiva conocida y desconocidos; especificación reproducible o bloqueo explícito; no contaminar sujetos."
+    "title": "Seleccionar familias y entorno",
+    "acceptance": "Dos familias justificadas y discriminantes; variantes y verdad oculta, factibilidad, horizonte, contingencia y límites; distinguir distractores nativos/añadidos/sintéticos."
   },
-  "next_action": "Leer referencia congelada y síntesis; identificar mecanismos del diseñador/ejecutor, procedencia y configuración efectiva; registrar evidencia T01 y sus límites.",
-  "completed_tasks": [],
+  "next_action": "Reutilizar antecedentes DiscoveryWorld de ASR T0.8–T0.10 sin repetir preflight; comprobar si permite decisiones estratégicas, ramas de valor tardío y distractores; contrastar alternativa mínima si necesario. Aplicar techo provisional T01.",
+  "completed_tasks": [
+    "T01"
+  ],
   "experiments": {
     "started": 0,
     "completed": 0,
@@ -34,7 +36,7 @@
     "external_evaluation_cap": null
   },
   "open_uncertainties": [
-    "Reproducción efectiva de C2",
+    "C2: aproximación normativa congelada; prompts, entorno y costo reproducibles por verificar T03/T06, no réplica conductual",
     "Entorno y dos familias",
     "Aislamiento de sujetos",
     "Modelo y ejecución gratuita comparable",
@@ -58,15 +60,17 @@
       "commit": "7f47ee3ba8dabf2cd3d77dbb243a2b04d5bac005",
       "blob": "70ee93c714a085b57687a1895198915dd3ad0001"
     },
-    "evidence": [],
+    "evidence": [
+      "evidence/M0/T01-baseline.md"
+    ],
     "audits": [
       "audits/design-review-2026-11-27.md"
     ]
   },
   "last_transaction": {
-    "id": "DESIGN-REVIEW-RESOLUTION-2026-11-27",
-    "parent_commit": "5f82d9411364ebe08e780468ff1d38d0d33eafcb",
-    "record": "LOG.md#design-review-resolution-2026-11-27",
-    "verification": "Confirm by reading published commit."
+    "id": "M0-T01-2026-11-27",
+    "parent_commit": "a99ed2c2407ede91fdd176981bb053ff0c36b8b2",
+    "record": "LOG.md#m0-t01-2026-11-27",
+    "verification": "Verify published commit and evidence, log, decisions and state."
   }
 }
