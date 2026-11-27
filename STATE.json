@@ -14,16 +14,17 @@
     "required_before": "T08"
   },
   "current_task": {
-    "id": "T04",
+    "id": "T05",
     "status": "pending",
-    "title": "Instrumentación pasiva y custodia",
-    "acceptance": "Registro comparable de eventos, costos y trazas; aislamiento de sujetos/evaluador y custodia no pública cuando corresponda; sin coaching ni dependencia de auto-reportes."
+    "title": "Definir tareas, rúbricas y casos de desarrollo",
+    "acceptance": "Especificaciones discriminantes por familia, evaluación ex ante y asignación emparejada; separar desarrollo y reservado. No generar instancias reservadas hasta comprobar custodia/aislamiento efectivo; completar manifiesto oculto antes de T07."
   },
-  "next_action": "Definir registro pasivo mínimo, interfaz y frontera de confianza para C0/C1/C2; verificar opción real de custodia privada y recuperación antes de crear instancias reservadas. Especificar contadores y límites; bloquear si no hay medio seguro.",
+  "next_action": "Definir tareas y rúbricas F1/F2, casos de desarrollo y reglas de evaluación/orden sin generar soluciones reservadas. Verificar puente privado y frontera del runtime con material ficticio antes de generar instancias reservadas; si falta, detener operación dependiente, completar T06 técnico y reconciliar T05 antes de T07. No ejecutar E01.",
   "completed_tasks": [
     "T01",
     "T02",
-    "T03"
+    "T03",
+    "T04"
   ],
   "experiments": {
     "started": 0,
@@ -40,11 +41,18 @@
   "open_uncertainties": [
     "C2: borrador normativo v0.1 congelado, materialización y equivalencia por verificar T06; no réplica conductual",
     "Entorno sintético mínimo y dos familias seleccionados conceptualmente; instancias y capacidad discriminante por verificar T05/T06",
-    "Aislamiento de sujetos",
+    "Custodia Drive privada verificada con texto ficticio; aislamiento real del actor, transferencia íntegra de runtime, recuperación interturno y capacidad pendientes de prueba técnica",
     "Modelo y ejecución gratuita comparable",
     "Métricas y límites de evaluación externa"
   ],
-  "blockers": [],
+  "blockers": [
+    {
+      "scope": "Generación/custodia de instancias reservadas y ejecución E01",
+      "status": "conditional_block",
+      "reason": "No está verificado el puente runtime-almacén ni el aislamiento del actor; sólo se probó escritura/lectura de canary privado.",
+      "resolution": "Prueba técnica con material ficticio, verificar frontera, digest/recuperación y backend gratuito antes de reservar instancias; T05 puede preparar desarrollo y rúbricas."
+    }
+  ],
   "constraints": [
     "No ejecutar E01 antes de T07 y puerta M0",
     "No modificar diseñador vigente",
@@ -65,16 +73,17 @@
     "evidence": [
       "evidence/M0/T01-baseline.md",
       "evidence/M0/T02-environment-selection.md",
-      "evidence/M0/T03-conditions-v0.1.md"
+      "evidence/M0/T03-conditions-v0.1.md",
+      "evidence/M0/T04-instrumentation-custody-v0.1.md"
     ],
     "audits": [
       "audits/design-review-2026-11-27.md"
     ]
   },
   "last_transaction": {
-    "id": "M0-T03-2026-11-27",
-    "parent_commit": "c2607eae15800fd004e924cdfe66e842e932a940",
-    "record": "LOG.md#m0-t03-2026-11-27",
+    "id": "M0-T04-2026-11-27",
+    "parent_commit": "fb45cd38f85db7cb2d49f754b89ad6a877a5fb96",
+    "record": "LOG.md#m0-t04-2026-11-27",
     "verification": "Verify published commit and evidence, log, decisions and state."
   }
 }

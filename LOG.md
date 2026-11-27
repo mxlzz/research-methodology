@@ -28,3 +28,8 @@
 ## M0-T03-2026-11-27
 - T03 completada documentalmente: [condiciones v0.1](evidence/M0/T03-conditions-v0.1.md). Mandato B, único delta C1 exacto, C2 diseñador/ejecutor con sesiones por unidad y autoevaluación por hito; misma interfaz y presupuesto agregado. Aprobación procedural sin feedback; adaptaciones explícitas, no réplica histórica. No exponer documento completo a sujetos.
 - Costos de preparación/configuración/diseño/operación/control/evaluación separados. Modelo, aislamiento, interfaz efectiva y límites pendientes T04–T07. Sin corridas ni gasto, autoverificación. Próxima T04.
+
+## M0-T04-2026-11-27
+- T04 completada como especificación y prueba limitada: [instrumentación/custodia v0.1](evidence/M0/T04-instrumentation-custody-v0.1.md). Registro externo pasivo, contabilidad, frontera de confianza y recuperación definidos; ninguna prueba de actor/inferencia.
+- Carpeta privada Drive y documento ficticio creados, metadata owner único/shared=false. Error al crear directamente en carpeta; creación en raíz y traslado verificados. Escritura y lectura coincidentes de marcador ficticio (116 caracteres); sin cambio de permisos ni publicación de localizadores. No demuestra aislamiento, transferencia de runtime ni recuperación interturno.
+- Bloqueo condicional de generación de instancias reservadas y E01 hasta comprobar puente privado y frontera. T05: especificar familias/rúbricas y preparar casos de desarrollo; si es necesario volver a completar manifiesto tras T06 y antes de T07. Sin corridas ni gasto. Autoverificación.
