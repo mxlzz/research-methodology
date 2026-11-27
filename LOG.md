@@ -37,3 +37,7 @@
 ## M0-T05-DEV-2026-11-27
 - T05 parcial: [casos DEV y rúbrica v0.1](evidence/M0/T05-development-rubrics-v0.1.md). Dos ejemplos públicos didácticos, enumeración JS real de hipótesis y predicciones; sin modelo ni casos reservados. No demuestra capacidad estratégica suficiente. Rúbrica, contrabalanceo y análisis emparejado definidos provisionalmente.
 - Por bloqueo T04, pasar sólo a preflight T06 de viabilidad y regresar a T05 antes de T07. T05 no marcado completo. Sin gasto ni E01.
+
+## M0-T06-PREFLIGHT-2026-11-27
+- [T06 preflight parcial y bloqueo](evidence/M0/T06-execution-preflight.md): runtime actual 4GiB/4CPU sin backend/pesos en rutas comprobadas; HEAD público de registro falló, no instalación. GitHub Models retirado. Groq Free/local candidatos sin acceso/configuración/cupo/versión verificados. Drive canary privado recuperado intacto en nuevo turno, no prueba de puente ni aislamiento.
+- STOP a más implementación, generación de reservado y E01 hasta ruta gratuita privada concreta. Usuario debe habilitar acceso seguro/entorno. T05/T06 parciales, puerta M0 pendiente. Sin gasto, modelos ni experimentos. No reanudar ASR.

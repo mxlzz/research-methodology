@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "project": "research-methodology",
-  "status": "ready_for_preparation",
+  "status": "blocked_waiting_for_execution_environment",
   "design_approval": {
     "date": "2026-11-27",
     "confirmed": true,
@@ -15,11 +15,11 @@
   },
   "current_task": {
     "id": "T06",
-    "status": "preflight_pending",
-    "title": "Verificación técnica preliminar: actor, custodia y entorno",
-    "acceptance": "Comprobar factibilidad de actor gratuito, frontera y transferencia privada en desarrollo antes de generar instancias; si falta, bloquear operaciones dependientes. T05 permanece parcial."
+    "status": "blocked",
+    "title": "Verificar ejecución comparable gratuita y custodia",
+    "acceptance": "Actor capaz y versión verificable, presupuesto cero, frontera real, medición, recuperación y transferencia privada probadas en desarrollo; T05 reservado pendiente."
   },
-  "next_action": "Evaluar disponibilidad efectiva de inferencia, capacidad y acceso; verificar recuperación del canary de Drive desde otro turno. No implementar más infraestructura ni generar instancias reservadas si actor/custodia no viables; retornar a T05 antes de T07.",
+  "next_action": "Esperar habilitación de ruta concreta: repositorio privado con acceso autorizado, secreto Groq Free y cuota/bloqueo de gasto comprobados, o ejecución local autorizada y modelo versionado. Preflight ficticio acotado; no implementar más ni generar instancias reservadas hasta verificar viabilidad. Retornar a T05 antes de T07.",
   "completed_tasks": [
     "T01",
     "T02",
@@ -41,16 +41,16 @@
   "open_uncertainties": [
     "C2: borrador normativo v0.1 congelado, materialización y equivalencia por verificar T06; no réplica conductual",
     "T05 parcial: casos de desarrollo y rúbrica v0.1 definidos, enumeración matemática verificada; falta validación estratégica y manifiesto reservado",
-    "Custodia Drive privada verificada con texto ficticio; aislamiento real del actor, transferencia íntegra de runtime, recuperación interturno y capacidad pendientes de prueba técnica",
-    "Modelo y ejecución gratuita comparable",
+    "Drive: recuperación de canary interturno verificada; transferencia de runtime, frontera de actor y recuperación de corrida pendientes",
+    "No actor gratuito capaz/versionable accesible verificado: runtime 4GiB sin backend/pesos detectados, GitHub Models retirado, Groq/local requieren habilitación y prueba",
     "Métricas y límites de evaluación externa"
   ],
   "blockers": [
     {
-      "scope": "Generación/custodia de instancias reservadas y ejecución E01",
-      "status": "conditional_block",
-      "reason": "No está verificado el puente runtime-almacén ni el aislamiento del actor; sólo se probó escritura/lectura de canary privado.",
-      "resolution": "Prueba técnica con material ficticio, verificar frontera, digest/recuperación y backend gratuito antes de reservar instancias; T05 puede preparar desarrollo y rúbricas."
+      "scope": "T06, generación/custodia de instancias reservadas y E01",
+      "status": "blocked_waiting_for_user_execution_environment",
+      "reason": "Sin actor disponible y frontera/transferencia privada verificadas. Drive canary recuperable no basta; GitHub Models retirado; local actual sin backend/pesos detectados; proveedor remoto no autorizado/configurado.",
+      "resolution": "Usuario habilita ruta privada gratuita con credencial segura y límites de costo comprobables, o entorno local con modelo versionable. Ejecutar preflight ficticio acotado; verificar actor/custodia/medición; completar T05 y T07."
     }
   ],
   "constraints": [
@@ -75,19 +75,21 @@
       "evidence/M0/T02-environment-selection.md",
       "evidence/M0/T03-conditions-v0.1.md",
       "evidence/M0/T04-instrumentation-custody-v0.1.md",
-      "evidence/M0/T05-development-rubrics-v0.1.md"
+      "evidence/M0/T05-development-rubrics-v0.1.md",
+      "evidence/M0/T06-execution-preflight.md"
     ],
     "audits": [
       "audits/design-review-2026-11-27.md"
     ]
   },
   "last_transaction": {
-    "id": "M0-T05-DEV-2026-11-27",
-    "parent_commit": "d2e09ebc51a2921ad35d22ee6c2ccbd2cd008db6",
-    "record": "LOG.md#m0-t05-dev-2026-11-27",
+    "id": "M0-T06-PREFLIGHT-2026-11-27",
+    "parent_commit": "5037140a6df78d687a77076a2a9e8e5113ee2cbc",
+    "record": "LOG.md#m0-t06-preflight-2026-11-27",
     "verification": "Verify published commit and evidence, log, decisions and state."
   },
   "partial_tasks": {
-    "T05": "Especificación y enumeración de desarrollo completadas; reservado/manifiesto y validación pendientes."
+    "T05": "Especificación y enumeración de desarrollo completadas; reservado/manifiesto y validación pendientes.",
+    "T06": "Preflight de disponibilidad y recuperación Drive realizado; actor, frontera, entorno, medición y transferencia aún no probados."
   }
 }
