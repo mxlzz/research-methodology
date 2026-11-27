@@ -4,6 +4,8 @@
 
 **Próxima actividad:** transferir [DESIGN-BRIEF.md](DESIGN-BRIEF.md) al agente diseñador de investigaciones para formular y presentar un diseño experimental comparativo. Examinar críticamente su propuesta antes de aprobarla. No se ha seleccionado un banco ni arquitectura; no ejecutar experimentos todavía.
 
+Se incorporó un segundo informe sobre alineación científica, preservado íntegro; [adenda](research/alignment-addendum-2026-11-27.md). El encargo actualizado pide comparar explícitamente controles mínimos frente a mecanismos complejos, medir erosión de restricciones y proteger exploración. No se reabre la revisión general.
+
 ## Hoja de ruta
 
 - [x] Plantear problema, discutir hipótesis iniciales y decidir prioridad metodológica.

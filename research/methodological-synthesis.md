@@ -45,3 +45,7 @@ Separar calidad de propuestas, progreso de trayectoria y resultados. DFM/OEB ins
 ## Criterio de cierre de esta etapa
 
 El mandato, antecedentes, hipótesis refutables, alternativas reutilizables, incertidumbres y criterios generales de evaluación están documentados. La selección de benchmark, diseño factorial, presupuestos exactos y criterios cuantitativos pertenecen al diseño experimental. No iniciar infraestructura o experimentos hasta aprobar ese diseño. No hace falta continuar la revisión bibliográfica general; búsquedas adicionales sólo si cambian decisiones concretas del diseño. Ver [evaluación de soluciones](tool-assessment-2026-11-27.md) y [encargo al diseñador](../DESIGN-BRIEF.md).
+
+## Adenda: alineación científica y control mínimo — 2026-11-27
+
+El [informe complementario](deep-research-report%281%29.md) propone un protocolo de control ligero y, crucialmente, una alternativa aún más simple como comparador de falsación. Ver [análisis de aportes](alignment-addendum-2026-11-27.md). Incorporar P6: un control mínimo de relevancia/parada puede conseguir resultados comparables a protocolos más complejos a menor costo; evaluar beneficio incremental antes de escalar. Separar deriva de objetivo, esfuerzo, evidencia y restricciones; evaluar señales con información disponible en el momento de decidir y no sólo por éxito retrospectivo. Probar distractores y preservar exploración de valor incierto. Esta hipótesis no altera el mapa de núcleos ni constituye metodología aprobada. No se verificaron independientemente las nuevas referencias.
