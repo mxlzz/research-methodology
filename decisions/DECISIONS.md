@@ -55,3 +55,5 @@
 - 2026-11-30 (M0-T06-GROQ-PROBE-04-2026-11-30): [cuarto intento fallido](../evidence/M0/T06-groq-probe-04.md). Espera vespertina no resuelve bloqueo. Comprobar facturación/renovación efectiva antes de reintentar, valorar alternativa gratuita si persiste. Presupuesto cero, comparadores y objetivo intactos.
 
 - 2026-11-30 (M0-T06-BILLING-COMPARISON-2026-11-30): [contraste público/privado](../evidence/M0/T06-billing-comparison.md). El éxito de Actions públicos no refuta diagnóstico de admisión privada; no hay llamada Groq verificada. Revisar cuota/estado de cuenta, no reintentar a ciegas ni publicar reservado; alternativa local si persiste.
+
+- 2026-11-30 (M0-T06-QUOTA-CONFIRMED-2026-11-30): [cuota privada agotada](../evidence/M0/T06-quota-confirmed.md). Se recomienda preservar custodia privada y esperar renovación; no se cambia visibilidad ni presupuesto. Alternativas sólo si bloqueo recurrente o persistente.

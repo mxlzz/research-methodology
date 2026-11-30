@@ -19,7 +19,7 @@
     "title": "Verificar ejecución comparable gratuita y custodia",
     "acceptance": "Actor capaz y versión verificable, presupuesto cero, frontera real, medición, recuperación y transferencia privada probadas en desarrollo; T05 reservado pendiente."
   },
-  "next_action": "Revisar Billing & plans: cuota de cómputo incluida, almacenamiento acumulado, pagos y fecha de renovación efectiva. Éxito verificado en repos públicos no contradice bloqueo de runner privado. Reintentar sólo con evidencia de admisión; si persiste, evaluar runner self-hosted o ejecución local autorizada sin gasto. No generar reservados ni E01.",
+  "next_action": "Esperar renovación de cuota privada, confirmada agotada por usuario. Consultar ciclo efectivo en Billing; un único preflight Groq tras renovar, sin gasto. Mantener custodia privada; si insuficiencia recurrente, evaluar ejecución local/self-hosted. T05 reservado y T07 pendientes.",
   "completed_tasks": [
     "T01",
     "T02",
@@ -42,15 +42,15 @@
     "C2: borrador normativo v0.1 congelado, materialización y equivalencia por verificar T06; no réplica conductual",
     "T05 parcial: casos de desarrollo y rúbrica v0.1 definidos, enumeración matemática verificada; falta validación estratégica y manifiesto reservado",
     "Drive: recuperación de canary interturno verificada; transferencia de runtime, frontera de actor y recuperación de corrida pendientes",
-    "Contraste verificado: repos públicos WorldLab/BodyLab ejecutan con éxito; privado falla antes de pasos. Facturación diferenciada documentada, subcausa específica de cuenta y salud de Groq aún no verificadas.",
+    "Cuota privada agotada según usuario; renovación efectiva, salud de Groq, actor/modelo, medición, aislamiento y custodia pendientes.",
     "Métricas y límites de evaluación externa"
   ],
   "blockers": [
     {
       "scope": "T06, generación/custodia de instancias reservadas y E01",
       "status": "blocked_waiting_for_billing_admission",
-      "reason": "Rechazo de admisión de runner privado (anotación intento 2) y patrón de cuatro fallos; repos públicos ejecutan normalmente, con facturación distinta. No hay prueba de API Groq.",
-      "resolution": "Comprobar cuota privada/estado de facturación y ciclo efectivo; no aumentar gasto. Si no se desbloquea, evaluar ejecución local o self-hosted autorizada. Prueba de Groq independiente no sustituye admisión ni aislamiento."
+      "reason": "Usuario confirma cuota privada agotada este mes; consistente con rechazo de admisión y contraste público/privado. Fecha efectiva de renovación pendiente de comprobar.",
+      "resolution": "Confirmar cuota renovada antes de reintentar. No aumentar gasto ni cambiar visibilidad. Si restricción recurrente, evaluar ejecución local/self-hosted."
     }
   ],
   "constraints": [
@@ -82,16 +82,17 @@
       "evidence/M0/T06-billing-diagnostic.md",
       "evidence/M0/T06-groq-probe-03.md",
       "evidence/M0/T06-groq-probe-04.md",
-      "evidence/M0/T06-billing-comparison.md"
+      "evidence/M0/T06-billing-comparison.md",
+      "evidence/M0/T06-quota-confirmed.md"
     ],
     "audits": [
       "audits/design-review-2026-11-27.md"
     ]
   },
   "last_transaction": {
-    "id": "M0-T06-BILLING-COMPARISON-2026-11-30",
-    "parent_commit": "cbbf4b4cc3ce79023c7d4836b54c4aafe16e7f65",
-    "record": "LOG.md#m0-t06-billing-comparison-2026-11-30",
+    "id": "M0-T06-QUOTA-CONFIRMED-2026-11-30",
+    "parent_commit": "ad733d02b464785d6098a1f5c4c1624d47d027ea",
+    "record": "LOG.md#m0-t06-quota-confirmed-2026-11-30",
     "verification": "Verify published commit and evidence, log, decisions and state."
   },
   "partial_tasks": {

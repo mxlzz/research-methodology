@@ -65,3 +65,6 @@
 ## M0-T06-BILLING-COMPARISON-2026-11-30
 - [Contraste de facturación](evidence/M0/T06-billing-comparison.md): WorldLab y BodyLab públicos con ejecuciones exitosas, privado bloqueado. WorldLab éxito un minuto después de intento 4; documentación oficial confirma cuotas diferenciadas. No es evidencia de fallo Groq; API key/modelo no probados. Subcausa de cuenta no comprobada. Sin nuevos jobs.
 - Mantener cero gasto, revisar facturación privada y fecha efectiva de ciclo; alternativa local/self-hosted sólo con acceso autorizado y validación. M0 pendiente.
+
+## M0-T06-QUOTA-CONFIRMED-2026-11-30
+- [Confirmación de cuota](evidence/M0/T06-quota-confirmed.md): usuario confirma cuota privada agotada este mes. Recomendar esperar renovación, sin cambio de visibilidad ni gasto. No se reintenta. Próximo T06 tras confirmar cuota renovada.
