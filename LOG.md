@@ -46,3 +46,7 @@
 ## M0-T06-GROQ-PROBE-01-2026-11-27
 - [Preflight Groq 01](evidence/M0/T06-groq-probe-01.md): usuario autoriza Groq Free y repo privado con gasto cero. Acceso/visibilidad privada comprobados. Workflow acotado y un job real fallido, sin pasos registrados; logs BlobNotFound; una annotation inaccesible al conector. Registro privado verificado. No inferencia ni consumo confirmados, no E01.
 - Bloqueo ahora diagnóstico del runner, no acceso al repositorio. No repetir sin causa; solicitar texto/captura de annotation. T05/T06 parciales, puerta M0 pendiente.
+
+## M0-T06-GROQ-PROBE-02-2026-11-30
+- [Preflight Groq 02](evidence/M0/T06-groq-probe-02.md): un reintento explícitamente solicitado tras liberar espacio; mismo workflow. Failure en 6 s, sin pasos, logs BlobNotFound, una annotation sin texto accesible. Registro privado verificado. No inferencia ni gasto efectivo verificables; presupuesto autorizado cero.
+- Bloqueo persiste. No más repeticiones sin evidencia diagnóstica nueva; T05/T06 parciales, M0 pendiente.

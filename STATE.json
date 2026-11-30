@@ -19,7 +19,7 @@
     "title": "Verificar ejecución comparable gratuita y custodia",
     "acceptance": "Actor capaz y versión verificable, presupuesto cero, frontera real, medición, recuperación y transferencia privada probadas en desarrollo; T05 reservado pendiente."
   },
-  "next_action": "Usuario consulta annotation de ejecución privada fallida y comparte mensaje exacto sin credenciales. No repetir ni cambiar presupuesto antes de diagnóstico; si error corregible gratuitamente, preflight acotado. T05 reservado y T07 pendientes.",
+  "next_action": "Obtener texto/captura de annotation del segundo intento fallido (2026-11-30). No repetir a ciegas ni modificar presupuesto. Corregir causa demostrada o evaluar alternativa gratuita; mantener T05 reservado y T07 pendientes.",
   "completed_tasks": [
     "T01",
     "T02",
@@ -42,14 +42,14 @@
     "C2: borrador normativo v0.1 congelado, materialización y equivalencia por verificar T06; no réplica conductual",
     "T05 parcial: casos de desarrollo y rúbrica v0.1 definidos, enumeración matemática verificada; falta validación estratégica y manifiesto reservado",
     "Drive: recuperación de canary interturno verificada; transferencia de runtime, frontera de actor y recuperación de corrida pendientes",
-    "Groq Free autorizado y repositorio privado accesible; job falló sin pasos ni logs, una annotation no accesible al conector. Actor/modelo, uso, fingerprint, frontera, custodia y límites todavía no verificados.",
+    "Groq Free autorizado y repo privado accesible; dos intentos fallidos sin pasos/logs, incluso después de liberar espacio según usuario. Actor, fingerprint, uso, frontera y custodia no probados.",
     "Métricas y límites de evaluación externa"
   ],
   "blockers": [
     {
       "scope": "T06, generación/custodia de instancias reservadas y E01",
       "status": "blocked_waiting_for_runner_diagnostic",
-      "reason": "Ejecución privada falla sin pasos registrados; descarga de logs BlobNotFound y endpoint de annotation no permitido. No se confirma llamada Groq.",
+      "reason": "Dos intentos del mismo workflow fallaron sin pasos; segundo tras liberación de almacenamiento informada. Logs BlobNotFound; annotation no accesible. Causa desconocida, ninguna inferencia verificada.",
       "resolution": "Obtener annotation visible en UI de GitHub Actions; corregir causa sólo con presupuesto cero, verificar inferencia y custodia; completar T05 y T07."
     }
   ],
@@ -77,20 +77,21 @@
       "evidence/M0/T04-instrumentation-custody-v0.1.md",
       "evidence/M0/T05-development-rubrics-v0.1.md",
       "evidence/M0/T06-execution-preflight.md",
-      "evidence/M0/T06-groq-probe-01.md"
+      "evidence/M0/T06-groq-probe-01.md",
+      "evidence/M0/T06-groq-probe-02.md"
     ],
     "audits": [
       "audits/design-review-2026-11-27.md"
     ]
   },
   "last_transaction": {
-    "id": "M0-T06-GROQ-PROBE-01-2026-11-27",
-    "parent_commit": "469c332e0881632177b2873c4412c74d2951b3b6",
-    "record": "LOG.md#m0-t06-groq-probe-01-2026-11-27",
+    "id": "M0-T06-GROQ-PROBE-02-2026-11-30",
+    "parent_commit": "386f006cda454c3e06cfd0c84cf114fd1aa60cc1",
+    "record": "LOG.md#m0-t06-groq-probe-02-2026-11-30",
     "verification": "Verify published commit and evidence, log, decisions and state."
   },
   "partial_tasks": {
     "T05": "Especificación y enumeración de desarrollo completadas; reservado/manifiesto y validación pendientes.",
-    "T06": "Autorización humana y acceso privado verificados; primer job fallido sin pasos ni logs. Diagnóstico pendiente. Actor/medición/aislamiento sin probar."
+    "T06": "Acceso privado verificado; dos intentos fallidos sin pasos ni logs. Reintento solicitado tras liberar espacio no resolvió fallo. Diagnóstico y validación pendientes."
   }
 }

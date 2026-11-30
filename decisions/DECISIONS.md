@@ -45,3 +45,5 @@
 - 2026-11-27 (M0-T06-PREFLIGHT-2026-11-27): [bloqueo de ejecución T06](../evidence/M0/T06-execution-preflight.md). No invertir más en pruebas instrumentales sin actor admisible. Priorizar preflight Groq Free en entorno privado con acceso autorizado, cuota/cero sobreconsumo y versión verificables; alternativa local autorizada. No usar GitHub Models retirado ni publicar datos reservados. Mantener T05 parcial y M0 pendiente, sin cambiar objetivo ni metodología vigente.
 
 - 2026-11-27 (M0-T06-GROQ-PROBE-01-2026-11-27): [prueba Groq privada fallida](../evidence/M0/T06-groq-probe-01.md). Acceso autorizado resuelto; falta diagnóstico de ejecución antes de inferencia verificable. Mantener límites y detener reintentos hasta identificar causa, sin modificar permisos, gasto, diseñador ni objetivo. Registro privado no publicado.
+
+- 2026-11-30 (M0-T06-GROQ-PROBE-02-2026-11-30): [segundo intento fallido](../evidence/M0/T06-groq-probe-02.md). No repetir sin diagnóstico, pues liberar espacio informado no resolvió el fallo; mantener presupuesto cero y comparadores. No atribuir causa sin evidencia.
