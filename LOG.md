@@ -57,3 +57,7 @@
 ## M0-T06-GROQ-PROBE-03-2026-11-30
 - [Preflight Groq 03](evidence/M0/T06-groq-probe-03.md): nuevo intento solicitado antes de la espera recomendada, mismo workflow. Failure en 6 s, sin pasos/logs, annotation sin texto accesible. Patrón compatible con bloqueo previo de facturación/límite, no se verifica subcausa ni inferencia. Registro privado verificado.
 - Suspender reintentos hasta actualización de cuota o desbloqueo concreto. T05/T06 parciales, M0 pendiente, presupuesto cero.
+
+## M0-T06-GROQ-PROBE-04-2026-11-30
+- [Preflight Groq 04](evidence/M0/T06-groq-probe-04.md): reintento vespertino a pedido del usuario, mismo workflow, failure en 6 s, sin pasos/logs. Espera no resuelve el patrón observado. Registro privado verificado. No inferencia confirmada.
+- Mantener suspensión hasta comprobar estado de facturación/renovación real; no aumentar gasto ni repetir a ciegas. T05/T06 parciales, M0 pendiente.

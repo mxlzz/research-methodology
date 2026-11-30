@@ -51,3 +51,5 @@
 - 2026-11-30 (M0-T06-BILLING-DIAGNOSTIC-2026-11-30): [diagnóstico de admisión](../evidence/M0/T06-billing-diagnostic.md). Mantener presupuesto cero; nueva prueba acotada tras actualización de almacenamiento o desbloqueo verificable. No interpretar el fallo como fallo Groq.
 
 - 2026-11-30 (M0-T06-GROQ-PROBE-03-2026-11-30): [tercer intento fallido](../evidence/M0/T06-groq-probe-03.md). Mantener suspensión hasta actualización de cuota/desbloqueo verificable; si persiste, valorar ruta gratuita alternativa. No cambiar gasto ni objetivo.
+
+- 2026-11-30 (M0-T06-GROQ-PROBE-04-2026-11-30): [cuarto intento fallido](../evidence/M0/T06-groq-probe-04.md). Espera vespertina no resuelve bloqueo. Comprobar facturación/renovación efectiva antes de reintentar, valorar alternativa gratuita si persiste. Presupuesto cero, comparadores y objetivo intactos.

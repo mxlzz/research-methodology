@@ -19,7 +19,7 @@
     "title": "Verificar ejecución comparable gratuita y custodia",
     "acceptance": "Actor capaz y versión verificable, presupuesto cero, frontera real, medición, recuperación y transferencia privada probadas en desarrollo; T05 reservado pendiente."
   },
-  "next_action": "Esperar actualización de cuota (intervalo de 6–12 h desde liberación informada) o desbloqueo verificable. Tras ello, una prueba acotada de gasto cero; si persiste, comprobar facturación/cupo y evaluar alternativa gratuita. No repetir a ciegas. T05 reservado y T07 pendientes.",
+  "next_action": "Comprobar estado real en Billing & plans y fecha efectiva de renovación de cuota. Un reintento acotado a partir del 01/12 sólo si hay nueva evidencia de disponibilidad; no aumentar gasto ni repetir a ciegas. Si persiste bloqueo, evaluar alternativa gratuita. T05 reservado y T07 pendientes.",
   "completed_tasks": [
     "T01",
     "T02",
@@ -42,15 +42,15 @@
     "C2: borrador normativo v0.1 congelado, materialización y equivalencia por verificar T06; no réplica conductual",
     "T05 parcial: casos de desarrollo y rúbrica v0.1 definidos, enumeración matemática verificada; falta validación estratégica y manifiesto reservado",
     "Drive: recuperación de canary interturno verificada; transferencia de runtime, frontera de actor y recuperación de corrida pendientes",
-    "Tres intentos fallidos sin pasos/logs. Segundo con diagnóstico de admisión por facturación/límite aportado por usuario; tercero mismo patrón, annotation no leída. Actor, uso, versión, frontera y custodia sin probar.",
+    "Cuatro intentos fallidos sin pasos/logs, incluido el de las 18:02 tras la espera. Diagnóstico de admisión por facturación/límite en segundo intento aportado por usuario; subcausa y disponibilidad aún no verificadas. Actor, uso, versión, frontera y custodia sin probar.",
     "Métricas y límites de evaluación externa"
   ],
   "blockers": [
     {
       "scope": "T06, generación/custodia de instancias reservadas y E01",
       "status": "blocked_waiting_for_billing_admission",
-      "reason": "Tercer intento vuelve a fallar antes de pasos registrados. Segundo con anotación de facturación/límite transcrita por usuario; tercer texto no disponible. Desbloqueo no verificado.",
-      "resolution": "Esperar actualización de cuota o comprobar bloqueo de facturación; mantener gasto cero. Una prueba acotada tras nueva evidencia de disponibilidad."
+      "reason": "Cuarto intento vuelve a fallar antes de registrar pasos, incluso tras espera vespertina. Diagnóstico del segundo: pagos fallidos o límite de gasto; estado real de facturación y fecha de renovación no comprobados.",
+      "resolution": "Verificar facturación y renovación de cuota o desbloqueo real sin aumentar gasto; si persiste, evaluar alternativa gratuita. No repetir sin nueva evidencia."
     }
   ],
   "constraints": [
@@ -80,20 +80,21 @@
       "evidence/M0/T06-groq-probe-01.md",
       "evidence/M0/T06-groq-probe-02.md",
       "evidence/M0/T06-billing-diagnostic.md",
-      "evidence/M0/T06-groq-probe-03.md"
+      "evidence/M0/T06-groq-probe-03.md",
+      "evidence/M0/T06-groq-probe-04.md"
     ],
     "audits": [
       "audits/design-review-2026-11-27.md"
     ]
   },
   "last_transaction": {
-    "id": "M0-T06-GROQ-PROBE-03-2026-11-30",
-    "parent_commit": "6d6996e659528f8111133286798d3d523ba27614",
-    "record": "LOG.md#m0-t06-groq-probe-03-2026-11-30",
+    "id": "M0-T06-GROQ-PROBE-04-2026-11-30",
+    "parent_commit": "8a26955fedc226f39da3e8749f82a7d43da8be2e",
+    "record": "LOG.md#m0-t06-groq-probe-04-2026-11-30",
     "verification": "Verify published commit and evidence, log, decisions and state."
   },
   "partial_tasks": {
     "T05": "Especificación y enumeración de desarrollo completadas; reservado/manifiesto y validación pendientes.",
-    "T06": "Acceso privado verificado; tres intentos fallidos sin pasos ni logs, segundo con diagnóstico de admisión GitHub por facturación/límite aportado por usuario. Pendiente desbloqueo y validación técnica."
+    "T06": "Acceso privado verificado; cuatro intentos fallidos sin pasos/logs, último tras espera vespertina. Diagnóstico de admisión previo aportado por usuario. Desbloqueo y validación técnica pendientes."
   }
 }
