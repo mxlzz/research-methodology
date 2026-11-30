@@ -61,3 +61,7 @@
 ## M0-T06-GROQ-PROBE-04-2026-11-30
 - [Preflight Groq 04](evidence/M0/T06-groq-probe-04.md): reintento vespertino a pedido del usuario, mismo workflow, failure en 6 s, sin pasos/logs. Espera no resuelve el patrón observado. Registro privado verificado. No inferencia confirmada.
 - Mantener suspensión hasta comprobar estado de facturación/renovación real; no aumentar gasto ni repetir a ciegas. T05/T06 parciales, M0 pendiente.
+
+## M0-T06-BILLING-COMPARISON-2026-11-30
+- [Contraste de facturación](evidence/M0/T06-billing-comparison.md): WorldLab y BodyLab públicos con ejecuciones exitosas, privado bloqueado. WorldLab éxito un minuto después de intento 4; documentación oficial confirma cuotas diferenciadas. No es evidencia de fallo Groq; API key/modelo no probados. Subcausa de cuenta no comprobada. Sin nuevos jobs.
+- Mantener cero gasto, revisar facturación privada y fecha efectiva de ciclo; alternativa local/self-hosted sólo con acceso autorizado y validación. M0 pendiente.
