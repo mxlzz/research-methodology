@@ -47,3 +47,5 @@
 - 2026-11-27 (M0-T06-GROQ-PROBE-01-2026-11-27): [prueba Groq privada fallida](../evidence/M0/T06-groq-probe-01.md). Acceso autorizado resuelto; falta diagnóstico de ejecución antes de inferencia verificable. Mantener límites y detener reintentos hasta identificar causa, sin modificar permisos, gasto, diseñador ni objetivo. Registro privado no publicado.
 
 - 2026-11-30 (M0-T06-GROQ-PROBE-02-2026-11-30): [segundo intento fallido](../evidence/M0/T06-groq-probe-02.md). No repetir sin diagnóstico, pues liberar espacio informado no resolvió el fallo; mantener presupuesto cero y comparadores. No atribuir causa sin evidencia.
+
+- 2026-11-30 (M0-T06-BILLING-DIAGNOSTIC-2026-11-30): [diagnóstico de admisión](../evidence/M0/T06-billing-diagnostic.md). Mantener presupuesto cero; nueva prueba acotada tras actualización de almacenamiento o desbloqueo verificable. No interpretar el fallo como fallo Groq.

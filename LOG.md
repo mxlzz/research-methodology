@@ -50,3 +50,6 @@
 ## M0-T06-GROQ-PROBE-02-2026-11-30
 - [Preflight Groq 02](evidence/M0/T06-groq-probe-02.md): un reintento explícitamente solicitado tras liberar espacio; mismo workflow. Failure en 6 s, sin pasos, logs BlobNotFound, una annotation sin texto accesible. Registro privado verificado. No inferencia ni gasto efectivo verificables; presupuesto autorizado cero.
 - Bloqueo persiste. No más repeticiones sin evidencia diagnóstica nueva; T05/T06 parciales, M0 pendiente.
+
+## M0-T06-BILLING-DIAGNOSTIC-2026-11-30
+- [Diagnóstico](evidence/M0/T06-billing-diagnostic.md): anotación aportada por usuario confirma job no iniciado por pagos fallidos o límite de gasto. Subcausa sin verificar. Esperar actualización de almacenamiento o comprobar desbloqueo, sin ampliar gasto. No se ejecuta otro job.

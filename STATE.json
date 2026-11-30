@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "project": "research-methodology",
-  "status": "blocked_waiting_for_runner_diagnostic",
+  "status": "blocked_waiting_for_billing_admission",
   "design_approval": {
     "date": "2026-11-27",
     "confirmed": true,
@@ -19,7 +19,7 @@
     "title": "Verificar ejecución comparable gratuita y custodia",
     "acceptance": "Actor capaz y versión verificable, presupuesto cero, frontera real, medición, recuperación y transferencia privada probadas en desarrollo; T05 reservado pendiente."
   },
-  "next_action": "Obtener texto/captura de annotation del segundo intento fallido (2026-11-30). No repetir a ciegas ni modificar presupuesto. Corregir causa demostrada o evaluar alternativa gratuita; mantener T05 reservado y T07 pendientes.",
+  "next_action": "Usuario retoma tras actualización de almacenamiento (6–12 h desde eliminación) o confirmación de desbloqueo. Repetir una sola prueba acotada con gasto cero; si persiste, revisar estado de facturación/cupo sin aumentar gasto ni reintentar indefinidamente. T05 reservado y T07 pendientes.",
   "completed_tasks": [
     "T01",
     "T02",
@@ -42,15 +42,15 @@
     "C2: borrador normativo v0.1 congelado, materialización y equivalencia por verificar T06; no réplica conductual",
     "T05 parcial: casos de desarrollo y rúbrica v0.1 definidos, enumeración matemática verificada; falta validación estratégica y manifiesto reservado",
     "Drive: recuperación de canary interturno verificada; transferencia de runtime, frontera de actor y recuperación de corrida pendientes",
-    "Groq Free autorizado y repo privado accesible; dos intentos fallidos sin pasos/logs, incluso después de liberar espacio según usuario. Actor, fingerprint, uso, frontera y custodia no probados.",
+    "Groq autorizado y repo privado accesible; anotación de segundo intento aportada por usuario confirma rechazo de admisión GitHub por facturación/límite, subcausa no determinada. Actor y medición aún no probados.",
     "Métricas y límites de evaluación externa"
   ],
   "blockers": [
     {
       "scope": "T06, generación/custodia de instancias reservadas y E01",
-      "status": "blocked_waiting_for_runner_diagnostic",
-      "reason": "Dos intentos del mismo workflow fallaron sin pasos; segundo tras liberación de almacenamiento informada. Logs BlobNotFound; annotation no accesible. Causa desconocida, ninguna inferencia verificada.",
-      "resolution": "Obtener annotation visible en UI de GitHub Actions; corregir causa sólo con presupuesto cero, verificar inferencia y custodia; completar T05 y T07."
+      "status": "blocked_waiting_for_billing_admission",
+      "reason": "Anotación transcrita por usuario: GitHub no inicia job por pagos fallidos o límite de gasto. Subcausa y desbloqueo no verificados; no es fallo observado de Groq.",
+      "resolution": "Esperar actualización de cuota o comprobar bloqueo de facturación; mantener gasto cero. Una prueba acotada tras nueva evidencia de disponibilidad."
     }
   ],
   "constraints": [
@@ -78,20 +78,21 @@
       "evidence/M0/T05-development-rubrics-v0.1.md",
       "evidence/M0/T06-execution-preflight.md",
       "evidence/M0/T06-groq-probe-01.md",
-      "evidence/M0/T06-groq-probe-02.md"
+      "evidence/M0/T06-groq-probe-02.md",
+      "evidence/M0/T06-billing-diagnostic.md"
     ],
     "audits": [
       "audits/design-review-2026-11-27.md"
     ]
   },
   "last_transaction": {
-    "id": "M0-T06-GROQ-PROBE-02-2026-11-30",
-    "parent_commit": "386f006cda454c3e06cfd0c84cf114fd1aa60cc1",
-    "record": "LOG.md#m0-t06-groq-probe-02-2026-11-30",
+    "id": "M0-T06-BILLING-DIAGNOSTIC-2026-11-30",
+    "parent_commit": "973dbca86ec86b5a313fa703db196d958e3f5d30",
+    "record": "LOG.md#m0-t06-billing-diagnostic-2026-11-30",
     "verification": "Verify published commit and evidence, log, decisions and state."
   },
   "partial_tasks": {
     "T05": "Especificación y enumeración de desarrollo completadas; reservado/manifiesto y validación pendientes.",
-    "T06": "Acceso privado verificado; dos intentos fallidos sin pasos ni logs. Reintento solicitado tras liberar espacio no resolvió fallo. Diagnóstico y validación pendientes."
+    "T06": "Dos intentos fallidos; anotación del segundo transcrita por usuario confirma bloqueo de admisión de GitHub por facturación/límite. Pendiente desbloqueo sin gasto y prueba técnica."
   }
 }
