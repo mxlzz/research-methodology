@@ -53,3 +53,7 @@
 
 ## M0-T06-BILLING-DIAGNOSTIC-2026-11-30
 - [Diagnóstico](evidence/M0/T06-billing-diagnostic.md): anotación aportada por usuario confirma job no iniciado por pagos fallidos o límite de gasto. Subcausa sin verificar. Esperar actualización de almacenamiento o comprobar desbloqueo, sin ampliar gasto. No se ejecuta otro job.
+
+## M0-T06-GROQ-PROBE-03-2026-11-30
+- [Preflight Groq 03](evidence/M0/T06-groq-probe-03.md): nuevo intento solicitado antes de la espera recomendada, mismo workflow. Failure en 6 s, sin pasos/logs, annotation sin texto accesible. Patrón compatible con bloqueo previo de facturación/límite, no se verifica subcausa ni inferencia. Registro privado verificado.
+- Suspender reintentos hasta actualización de cuota o desbloqueo concreto. T05/T06 parciales, M0 pendiente, presupuesto cero.
