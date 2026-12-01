@@ -59,3 +59,5 @@
 - 2026-11-30 (M0-T06-QUOTA-CONFIRMED-2026-11-30): [cuota privada agotada](../evidence/M0/T06-quota-confirmed.md). Se recomienda preservar custodia privada y esperar renovación; no se cambia visibilidad ni presupuesto. Alternativas sólo si bloqueo recurrente o persistente.
 
 - 2026-12-01 (M0-T06-GROQ-PROBE-05-2026-12-01): [preflight 05](../evidence/M0/T06-groq-probe-05.md). Nuevo bloqueo HTTP 403, no repetir idéntico sin diagnóstico. Mantener privacidad y presupuesto cero; no modificar comparadores ni diseñador.
+
+- 2026-12-01 (M0-T06-GROQ-ACCESS-DIAGNOSTIC-2026-12-01): [diagnóstico de acceso](../evidence/M0/T06-groq-access-diagnostic.md). Adoptar cliente curl documentado para compatibilidad; confirmar restricción de proyecto y solicitar habilitación limitada del modelo. Mantener Free, privacidad, comparadores y diseñador; no evadir permiso.

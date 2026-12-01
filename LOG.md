@@ -72,3 +72,7 @@
 ## M0-T06-GROQ-PROBE-05-2026-12-01
 - [Preflight 05](evidence/M0/T06-groq-probe-05.md): runner privado inicia correctamente, solicitud HTTP devuelve 403. Logs recuperados y registro privado verificado. No se demuestra inferencia, origen/causa del 403 ni facturación efectiva.
 - Bloqueo de admisión no reproducido; próximo diagnóstico sanitizado de acceso API. Sin E01, gasto autorizado cero, M0 pendiente.
+
+## M0-T06-GROQ-ACCESS-DIAGNOSTIC-2026-12-01
+- [Diagnóstico Groq](evidence/M0/T06-groq-access-diagnostic.md): probe 06 HTTP 403/Cloudflare 1010; probe 07 cliente curl documentado, mismo payload, 403 JSON model_permission_blocked_project. Registros privados verificados. Runner funciona, inferencia no confirmada.
+- Bloqueo específico de permiso de modelo; usuario debe habilitarlo en proyecto sin gasto. No repetir ni sustituir modelo hasta resolver. M0 pendiente.
