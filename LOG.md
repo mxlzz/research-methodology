@@ -86,3 +86,6 @@
 
 ## M0-T06-AMENDMENT-A-2026-12-01
 - Usuario aprueba [enmienda E01-A v1](decisions/amendments/E01-backend-variation-v1.md) exclusivamente para piloto exploratorio con backend variable registrado. Comparadores y gasto cero intactos. T06 reanudada; M0 pendiente. No E01.
+
+## M0-T06-RECOVERY-2026-12-01
+- [Recuperación transaccional](evidence/M0/T06-transactional-recovery.md): job privado exitoso; cuatro interrupciones reales de proceso, rollback/dedup/aislamiento y cierre conservador de intención externa ficticia. Sin inferencias ni E01. Próxima calibración de contexto y casos DEV; integrar mecanismo en controlador.

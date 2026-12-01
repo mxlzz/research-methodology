@@ -19,7 +19,7 @@
     "title": "Verificar ejecución comparable gratuita y custodia",
     "acceptance": "Actor disponible bajo enmienda E01-A, parámetros y fingerprints observados, presupuesto cero, frontera real, medición, recuperación y transferencia privada probadas en desarrollo; T05 reservado pendiente."
   },
-  "next_action": "Verificar recuperación transaccional tras interrupción y dedup con identidad de corrida/payload; luego calibrar contexto/cupo, casos DEV y evaluación. No generar reservados ni E01 hasta cumplir prerrequisitos.",
+  "next_action": "Implementar y ensayar interfaz común sobre DEV, estimador de contexto contrastado con usage, límites y costos de C0/C1/C2; integrar transacción y custodia. Si censura por TPM compromete comparación, revisar proporcionalmente antes de T05/T07.",
   "completed_tasks": [
     "T01",
     "T02",
@@ -41,7 +41,7 @@
   "open_uncertainties": [
     "C2: borrador normativo v0.1 congelado, materialización y equivalencia por verificar T06; no réplica conductual",
     "T05 parcial: casos de desarrollo y rúbrica v0.1 definidos, enumeración matemática verificada; falta validación estratégica y manifiesto reservado",
-    "Fixture técnico: frontera de catálogo, recuperación ordenada entre procesos y traslado privado de JSON comprobados; recuperación abrupta, idempotencia con identidad de payload y custodia automática/capacidad de campaña no probadas.",
+    "Frontera y transferencia privada probadas; SQLite recupera cuatro interrupciones reales locales de fixture, identidad de acción comprobada. Integración en controlador científico, pérdida de runner y durabilidad remota todavía pendientes.",
     "Variación de fingerprint permitida sólo para E01 exploratorio por aprobación expresa; registrar por llamada. Comparabilidad efectiva de contexto/cupo y TPD pendientes.",
     "Métricas y límites de evaluación externa"
   ],
@@ -87,7 +87,8 @@
       "evidence/M0/T06-groq-probe-05.md",
       "evidence/M0/T06-groq-access-diagnostic.md",
       "evidence/M0/T06-groq-connected.md",
-      "evidence/M0/T06-boundary-fingerprint.md"
+      "evidence/M0/T06-boundary-fingerprint.md",
+      "evidence/M0/T06-transactional-recovery.md"
     ],
     "audits": [
       "audits/design-review-2026-11-27.md"
@@ -97,13 +98,13 @@
     ]
   },
   "last_transaction": {
-    "id": "M0-T06-AMENDMENT-A-2026-12-01",
-    "parent_commit": "a06f68d59edcbadb2696afccb885f747fa679c63",
-    "record": "LOG.md#m0-t06-amendment-a-2026-12-01",
-    "verification": "Verify published commit and amendment, log, decisions and state."
+    "id": "M0-T06-RECOVERY-2026-12-01",
+    "parent_commit": "cf224e93cd33a426c37e40b9685b6a7ab966cf89",
+    "record": "LOG.md#m0-t06-recovery-2026-12-01",
+    "verification": "Verify published commit and evidence, log, decisions and state."
   },
   "partial_tasks": {
     "T05": "Especificación y enumeración de desarrollo completadas; reservado/manifiesto y validación pendientes.",
-    "T06": "Conectividad, contabilidad, frontera de catálogo, recuperación ordenada y transferencia privada ficticia verificadas. Reproducibilidad backend, recuperación abrupta, calibración y evaluación pendientes."
+    "T06": "Conectividad, contabilidad, frontera, transferencia ficticia y recuperación transaccional local probadas; enmienda E01-A aprobada. Falta integración científica, calibración y evaluación."
   }
 }
