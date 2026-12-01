@@ -75,3 +75,5 @@
 - 2026-12-01 (M0-T06-LOCAL-TOOLS-FLOOR-2026-12-01): [piso común](../evidence/M0/T06-local-tools-floor.md). No optimizar C2 ni forzar herramientas. Probar una interfaz común específica y encuadre interactivo, luego detener combinación si no hay medición válida.
 
 - 2026-12-01 (M0-T06-F1-SUSPENSION-2026-12-01): [suspensión F1 y bloqueo F2](../evidence/M0/T06-f1-suspension.md). No continuar afinando F1 ni repetir operación bloqueada. Revisar vía admisible o suspensión con el usuario; conservar condiciones y presupuesto cero.
+
+- 2026-12-01 (M0-T06-CONSTRUCT-RUBRIC-2026-12-01): [revisión de constructo](../evidence/M0/T06-construct-rubric-review.md). No reutilizar DEV-F1-01 en piloto; separar reconocimiento de incertidumbre de adquisición de evidencia, y predicción retenida de puntos consultados. No modificar métricas primarias ni inferir efectos de tratamiento. Revisar selección/constructo antes de más infraestructura; mantener bloqueos y presupuesto cero.

@@ -98,3 +98,6 @@
 
 ## M0-T06-F1-SUSPENSION-2026-12-01
 - [Suspensión F1](evidence/M0/T06-f1-suspension.md): último diagnóstico C0, 2035 tokens y entrega voluntaria sin mediciones. F2 no ejecutado: operación bloqueada por herramienta; heads reconciliados. No eludir ni declarar resultado F2. M0 pendiente, E01 sin iniciar.
+
+## M0-T06-CONSTRUCT-RUBRIC-2026-12-01
+- [Revisión de constructo/rúbrica](evidence/M0/T06-construct-rubric-review.md): reconciliadas cinco corridas de desarrollo, 9 llamadas/21339 tokens, cero observaciones nuevas. Cierre voluntario reconoce incertidumbre correcta. Ocho fixtures deterministas verifican categorías y flags parciales; no juez semántico. Predicciones F1 no garantizan puntos retenidos y horizonte trivial. Mantener suspensión F1 y bloqueo F2; recomendar revisar constructo T02/T05 sin más infraestructura. Cero inferencias/jobs nuevos, sin E01.

@@ -19,7 +19,7 @@
     "title": "Verificar ejecución comparable gratuita y custodia",
     "acceptance": "Actor disponible bajo enmienda E01-A, parámetros y fingerprints observados, presupuesto cero, frontera real, medición, recuperación y transferencia privada probadas en desarrollo; T05 reservado pendiente."
   },
-  "next_action": "Mantener suspendido DEV-F1-01 con esta combinación. F2 no lanzado por bloqueo de herramienta; no repetir ni eludir. Revisar con usuario vía admisible o suspensión; conservar 120B y enmienda E01-A, no E01 ni reserva hasta cumplir T05/T06/T07.",
+  "next_action": "Mantener suspendido DEV-F1-01 y bloqueo F2. Revisar con el usuario retorno focalizado a T02/T05 por defecto de constructo (mandato de adquisición de evidencia, horizonte y predicción retenida), sin cambiar comparadores ni Groq por defecto. Sólo reanudar pruebas por vía admisible; no repetir operación bloqueada, no E01 ni reserva.",
   "completed_tasks": [
     "T01",
     "T02",
@@ -40,17 +40,17 @@
   },
   "open_uncertainties": [
     "C2: borrador normativo v0.1 congelado, materialización y equivalencia por verificar T06; no réplica conductual",
-    "F1 presenta piso compartido de acciones y cierre voluntario sin mediciones aun con funciones específicas; F2-02 analítico, diagnóstico real no ejecutado por bloqueo de herramienta. Capacidad discriminante y manifiesto pendientes.",
+    "F1: 5 desarrollos/9 llamadas/21339 tokens, cero observaciones nuevas; único cierre voluntario reconoce incertidumbre correcta. Defecto de constructo: I permite respuesta académica y no asegura predicción retenida. F2 sin ejecución por bloqueo. Capacidad discriminante y manifiesto pendientes.",
     "Frontera y transferencia privada probadas; SQLite recupera cuatro interrupciones reales locales de fixture, identidad de acción comprobada. Integración en controlador científico, pérdida de runner y durabilidad remota todavía pendientes.",
     "Variación de fingerprint permitida sólo para E01 exploratorio por aprobación expresa; registrar por llamada. Comparabilidad efectiva de contexto/cupo y TPD pendientes.",
-    "Métricas y límites de evaluación externa"
+    "Rúbrica de mecanismo verificada sobre ocho fixtures deterministas públicos; codificación semántica manual no ciega y parcial, evaluación externa/cap no definidos."
   ],
   "blockers": [
     {
       "scope": "T06, generación reservada y E01",
       "status": "blocked_waiting_for_admissible_development_execution",
-      "reason": "Caso F1 suspendido por piso de acción; intento de preparar F2 bloqueado por controles de herramienta, sin ejecución verificada.",
-      "resolution": "Revisar posibilidad de ejecución admisible con usuario; no eludir bloqueo ni lanzar E01. Completar T05/T06/T07 o suspender."
+      "reason": "F1 suspendido por piso de acción y debilidad de constructo; F2 bloqueado por herramienta, sin ejecución verificada. Rúbrica determinista parcial no resuelve comparabilidad.",
+      "resolution": "Revisión focalizada de constructo y selección, con ruta de ejecución admisible/gratuita/aislada; no eludir bloqueo. Completar T05/T06/T07 o suspender."
     }
   ],
   "constraints": [
@@ -91,7 +91,8 @@
       "evidence/M0/T06-transactional-recovery.md",
       "evidence/M0/T06-dev-c2-01.md",
       "evidence/M0/T06-local-tools-floor.md",
-      "evidence/M0/T06-f1-suspension.md"
+      "evidence/M0/T06-f1-suspension.md",
+      "evidence/M0/T06-construct-rubric-review.md"
     ],
     "audits": [
       "audits/design-review-2026-11-27.md"
@@ -101,13 +102,13 @@
     ]
   },
   "last_transaction": {
-    "id": "M0-T06-F1-SUSPENSION-2026-12-01",
-    "parent_commit": "c839ca1a35eaf96d2c8cf7bf9f28cc071511e4aa",
-    "record": "LOG.md#m0-t06-f1-suspension-2026-12-01",
+    "id": "M0-T06-CONSTRUCT-RUBRIC-2026-12-01",
+    "parent_commit": "5ada85ff902e761a72ae353587cc9c7832ac2862",
+    "record": "LOG.md#m0-t06-construct-rubric-2026-12-01",
     "verification": "Verify published commit and evidence, log, decisions and state."
   },
   "partial_tasks": {
-    "T05": "Especificación y enumeración de desarrollo completadas; reservado/manifiesto y validación pendientes.",
-    "T06": "Enmienda aprobada, conectividad, funciones, recuperación local y transferencia ficticia probadas; F1 no produjo mediciones en calibraciones, F2 no ejecutado por bloqueo de herramienta. Evaluación y comparabilidad pendientes."
+    "T05": "Casos analíticos y rúbrica parcial; 8 fixtures F1 verificados, puntos retenidos e horizonte insuficientes en DEV-F1-01; capacidad discriminante y manifiesto pendientes.",
+    "T06": "Frontera, recuperación local, transferencia y API verificadas en alcance técnico; F1 no produjo observaciones; revisión de constructo y rúbrica determinista parcial realizada. F2 no ejecutado por bloqueo; no M0."
   }
 }
