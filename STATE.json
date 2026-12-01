@@ -19,7 +19,7 @@
     "title": "Verificar ejecución comparable gratuita y custodia",
     "acceptance": "Actor disponible bajo enmienda E01-A, parámetros y fingerprints observados, presupuesto cero, frontera real, medición, recuperación y transferencia privada probadas en desarrollo; T05 reservado pendiente."
   },
-  "next_action": "Ensayar interfaz de funciones locales Groq tool_choice=auto con C2 DEV-F1-01, mismos prompts y límites técnicos, sin proveedor-ejecuted tools; medir y conservar resultado, después validar C0/C1 y F2/evaluación. No E01.",
+  "next_action": "Último diagnóstico C0 DEV-F1-01: funciones específicas y U de entorno inequívocamente interactivo, tool_choice auto, sin coerción ni cambio de mandato. Si no hay medición válida, suspender combinación y consultar alternativa; si hay, validar C1/C2, F2 y evaluación. No E01.",
   "completed_tasks": [
     "T01",
     "T02",
@@ -40,7 +40,7 @@
   },
   "open_uncertainties": [
     "C2: borrador normativo v0.1 congelado, materialización y equivalencia por verificar T06; no réplica conductual",
-    "F1/F2 DEV iniciales y DEV-F2-02 con decisiones de asignación contrastadas matemáticamente; constructo/entorno científico y manifiesto reservado pendientes.",
+    "Casos DEV analíticos; F1 en interfaz textual y función agregada muestra piso compartido (C0/C1/C2 no ejecutaron mediciones); falta capacidad discriminante real y manifiesto.",
     "Frontera y transferencia privada probadas; SQLite recupera cuatro interrupciones reales locales de fixture, identidad de acción comprobada. Integración en controlador científico, pérdida de runner y durabilidad remota todavía pendientes.",
     "Variación de fingerprint permitida sólo para E01 exploratorio por aprobación expresa; registrar por llamada. Comparabilidad efectiva de contexto/cupo y TPD pendientes.",
     "Métricas y límites de evaluación externa"
@@ -89,7 +89,8 @@
       "evidence/M0/T06-groq-connected.md",
       "evidence/M0/T06-boundary-fingerprint.md",
       "evidence/M0/T06-transactional-recovery.md",
-      "evidence/M0/T06-dev-c2-01.md"
+      "evidence/M0/T06-dev-c2-01.md",
+      "evidence/M0/T06-local-tools-floor.md"
     ],
     "audits": [
       "audits/design-review-2026-11-27.md"
@@ -99,13 +100,13 @@
     ]
   },
   "last_transaction": {
-    "id": "M0-T06-DEV-C2-01-2026-12-01",
-    "parent_commit": "d659f29888e95f8268b3b671dc20f770446ccc32",
-    "record": "LOG.md#m0-t06-dev-c2-01-2026-12-01",
+    "id": "M0-T06-LOCAL-TOOLS-FLOOR-2026-12-01",
+    "parent_commit": "6df1b03db62cb96a3f3faa15a826dc94f6d73ef1",
+    "record": "LOG.md#m0-t06-local-tools-floor-2026-12-01",
     "verification": "Verify published commit and evidence, log, decisions and state."
   },
   "partial_tasks": {
     "T05": "Especificación y enumeración de desarrollo completadas; reservado/manifiesto y validación pendientes.",
-    "T06": "Infraestructura y recuperación de fixture validadas; primera calibración C2 falló por interfaz textual y corte de tiempo (12877 tokens, cero mediciones); probar funciones locales y medir de nuevo."
+    "T06": "Recuperación local, frontera y API verificadas; C2/C0/C1 fallan en caso DEV-F1-01 con interfaz agregada, aunque canary de función local pasa. Último diagnóstico común antes de suspensión."
   }
 }

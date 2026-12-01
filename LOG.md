@@ -92,3 +92,6 @@
 
 ## M0-T06-DEV-C2-01-2026-12-01
 - [Calibración C2 negativa](evidence/M0/T06-dev-c2-01.md): 5 llamadas/12877 tokens, cuatro acciones inválidas, ningún archivo/experimento, corte de tiempo por pacing. No atribuir fallo a tratamiento sin validar interfaz. Se propone función local documentada y ajuste de espera; F2-02 contraste analítico de políticas, no agente ni reservado.
+
+## M0-T06-LOCAL-TOOLS-FLOOR-2026-12-01
+- [Piso común](evidence/M0/T06-local-tools-floor.md): C2, C0 y C1 con funciones locales agregadas no ejecutan mediciones y truncan salida; canary local auto sí pasa. 6867 tokens medidos. Evidencias privadas preservadas; no efecto de tratamiento inferible. Detectado defecto latente en parser C0/C1, sin ejecución. Último diagnóstico común específico antes de suspensión.

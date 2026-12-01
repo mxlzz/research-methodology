@@ -71,3 +71,5 @@
 - 2026-12-01 (M0-T06-RECOVERY-2026-12-01): [recuperación](../evidence/M0/T06-transactional-recovery.md). Preferir SQLite transaccional, identidad corrida/acción/payload; llamada externa ambigua se cierra sin repetición y uso desconocido. No extrapolar a pérdida de runner ni E01.
 
 - 2026-12-01 (M0-T06-DEV-C2-01-2026-12-01): [calibración negativa](../evidence/M0/T06-dev-c2-01.md). Cambiar interfaz textual a tool calling local auto, mantener comparadores y acceso idéntico, evitar reintentos por calidad o coerción. Conservar resultado negativo; no declarar científico.
+
+- 2026-12-01 (M0-T06-LOCAL-TOOLS-FLOOR-2026-12-01): [piso común](../evidence/M0/T06-local-tools-floor.md). No optimizar C2 ni forzar herramientas. Probar una interfaz común específica y encuadre interactivo, luego detener combinación si no hay medición válida.
