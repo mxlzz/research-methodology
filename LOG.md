@@ -76,3 +76,6 @@
 ## M0-T06-GROQ-ACCESS-DIAGNOSTIC-2026-12-01
 - [Diagnóstico Groq](evidence/M0/T06-groq-access-diagnostic.md): probe 06 HTTP 403/Cloudflare 1010; probe 07 cliente curl documentado, mismo payload, 403 JSON model_permission_blocked_project. Registros privados verificados. Runner funciona, inferencia no confirmada.
 - Bloqueo específico de permiso de modelo; usuario debe habilitarlo en proyecto sin gasto. No repetir ni sustituir modelo hasta resolver. M0 pendiente.
+
+## M0-T06-GROQ-CONNECTED-2026-12-01
+- [Conectividad Groq](evidence/M0/T06-groq-connected.md): se reconcilia prueba privada exitosa anterior, HTTP 200, 100 tokens, fingerprint observado. Bloqueo de permiso eliminado; validación T06 pendiente. No se repite inferencia ni se inicia E01.

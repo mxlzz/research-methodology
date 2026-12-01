@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "project": "research-methodology",
-  "status": "blocked_waiting_for_groq_project_model_permission",
+  "status": "ready_for_technical_validation",
   "design_approval": {
     "date": "2026-11-27",
     "confirmed": true,
@@ -15,11 +15,11 @@
   },
   "current_task": {
     "id": "T06",
-    "status": "blocked",
+    "status": "in_progress",
     "title": "Verificar ejecución comparable gratuita y custodia",
     "acceptance": "Actor capaz y versión verificable, presupuesto cero, frontera real, medición, recuperación y transferencia privada probadas en desarrollo; T05 reservado pendiente."
   },
-  "next_action": "Usuario habilita openai/gpt-oss-120b en el proyecto Groq de la clave sin cambiar plan Free ni gasto; tras confirmación, una prueba acotada curl. Si no disponible gratis, evaluar candidato permitido. Después validar modelo/contabilidad/aislamiento y completar T05/T07.",
+  "next_action": "Validar controlador mínimo y frontera con datos ficticios, journal/recuperación y custodia privada, verificar contabilidad y fingerprint; luego calibrar casos DEV y límite de contexto/cupo antes de T05/T07. No E01.",
   "completed_tasks": [
     "T01",
     "T02",
@@ -42,15 +42,15 @@
     "C2: borrador normativo v0.1 congelado, materialización y equivalencia por verificar T06; no réplica conductual",
     "T05 parcial: casos de desarrollo y rúbrica v0.1 definidos, enumeración matemática verificada; falta validación estratégica y manifiesto reservado",
     "Drive: recuperación de canary interturno verificada; transferencia de runtime, frontera de actor y recuperación de corrida pendientes",
-    "Runner privado operativo; 403 Cloudflare 1010 con urllib identificado y no reproducido con curl documentado; 403 JSON model_permission_blocked_project confirma restricción del modelo en proyecto. Inferencia, usage, fingerprint y cuota efectiva sin verificar.",
+    "GPT-OSS-120B disponible; 100 tokens medidos, fingerprint observado fp_f640395b96; cuota 8K TPM y 1000 RPD. Versionado inmutable, TPD efectivo y comparabilidad de contexto pendientes.",
     "Métricas y límites de evaluación externa"
   ],
   "blockers": [
     {
-      "scope": "T06, generación/custodia de instancias reservadas y E01",
-      "status": "blocked_waiting_for_groq_project_model_permission",
-      "reason": "API devuelve model_permission_blocked_project para openai/gpt-oss-120b. Permiso del proyecto requiere acción de usuario.",
-      "resolution": "Habilitar sólo el modelo en proyecto de la clave con Free y gasto cero; verificar prueba curl. No evadir permisos ni pagar."
+      "scope": "Generación reservada y E01",
+      "status": "conditional_block",
+      "reason": "Conectividad probada; frontera, custodia runtime, recuperación, capacidad discriminante, versión y cuotas comparables no probadas.",
+      "resolution": "Validar T06 y volver a T05 para manifiesto antes de T07."
     }
   ],
   "constraints": [
@@ -85,20 +85,21 @@
       "evidence/M0/T06-billing-comparison.md",
       "evidence/M0/T06-quota-confirmed.md",
       "evidence/M0/T06-groq-probe-05.md",
-      "evidence/M0/T06-groq-access-diagnostic.md"
+      "evidence/M0/T06-groq-access-diagnostic.md",
+      "evidence/M0/T06-groq-connected.md"
     ],
     "audits": [
       "audits/design-review-2026-11-27.md"
     ]
   },
   "last_transaction": {
-    "id": "M0-T06-GROQ-ACCESS-DIAGNOSTIC-2026-12-01",
-    "parent_commit": "029801319e686395006ce094d6c35bf90c284e80",
-    "record": "LOG.md#m0-t06-groq-access-diagnostic-2026-12-01",
+    "id": "M0-T06-GROQ-CONNECTED-2026-12-01",
+    "parent_commit": "c040898790f1c5b451a8e51d768aa5d7f9e8b7ab",
+    "record": "LOG.md#m0-t06-groq-connected-2026-12-01",
     "verification": "Verify published commit and evidence, log, decisions and state."
   },
   "partial_tasks": {
     "T05": "Especificación y enumeración de desarrollo completadas; reservado/manifiesto y validación pendientes.",
-    "T06": "Admisión privada probada; diagnóstico de cliente Cloudflare 1010 y permiso de proyecto Groq confirmado. Pendiente habilitación y validación técnica."
+    "T06": "Conectividad HTTP 200 e inferencia mínima verificadas; resta validación técnica, comparabilidad y evaluación."
   }
 }
