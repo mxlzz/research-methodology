@@ -68,3 +68,7 @@
 
 ## M0-T06-QUOTA-CONFIRMED-2026-11-30
 - [Confirmación de cuota](evidence/M0/T06-quota-confirmed.md): usuario confirma cuota privada agotada este mes. Recomendar esperar renovación, sin cambio de visibilidad ni gasto. No se reintenta. Próximo T06 tras confirmar cuota renovada.
+
+## M0-T06-GROQ-PROBE-05-2026-12-01
+- [Preflight 05](evidence/M0/T06-groq-probe-05.md): runner privado inicia correctamente, solicitud HTTP devuelve 403. Logs recuperados y registro privado verificado. No se demuestra inferencia, origen/causa del 403 ni facturación efectiva.
+- Bloqueo de admisión no reproducido; próximo diagnóstico sanitizado de acceso API. Sin E01, gasto autorizado cero, M0 pendiente.

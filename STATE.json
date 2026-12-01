@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "project": "research-methodology",
-  "status": "blocked_waiting_for_billing_admission",
+  "status": "blocked_waiting_for_groq_access_diagnostic",
   "design_approval": {
     "date": "2026-11-27",
     "confirmed": true,
@@ -19,7 +19,7 @@
     "title": "Verificar ejecución comparable gratuita y custodia",
     "acceptance": "Actor capaz y versión verificable, presupuesto cero, frontera real, medición, recuperación y transferencia privada probadas en desarrollo; T05 reservado pendiente."
   },
-  "next_action": "Esperar renovación de cuota privada, confirmada agotada por usuario. Consultar ciclo efectivo en Billing; un único preflight Groq tras renovar, sin gasto. Mantener custodia privada; si insuficiencia recurrente, evaluar ejecución local/self-hosted. T05 reservado y T07 pendientes.",
+  "next_action": "Diagnosticar HTTP 403 con respuesta sanitizada (tipo/código/origen, sin cuerpo arbitrario ni secretos); máximo una nueva llamada técnica bajo gasto cero. No repetir el mismo probe a ciegas. Tras resolver, verificar actor/medición/aislamiento y completar T05/T07.",
   "completed_tasks": [
     "T01",
     "T02",
@@ -42,15 +42,15 @@
     "C2: borrador normativo v0.1 congelado, materialización y equivalencia por verificar T06; no réplica conductual",
     "T05 parcial: casos de desarrollo y rúbrica v0.1 definidos, enumeración matemática verificada; falta validación estratégica y manifiesto reservado",
     "Drive: recuperación de canary interturno verificada; transferencia de runtime, frontera de actor y recuperación de corrida pendientes",
-    "Cuota privada agotada según usuario; renovación efectiva, salud de Groq, actor/modelo, medición, aislamiento y custodia pendientes.",
+    "Admisión de runner privado observada el 01/12; HTTP 403 en solicitud a endpoint Groq, origen/causa no verificados. Sin inferencia exitosa, usage ni fingerprint.",
     "Métricas y límites de evaluación externa"
   ],
   "blockers": [
     {
       "scope": "T06, generación/custodia de instancias reservadas y E01",
-      "status": "blocked_waiting_for_billing_admission",
-      "reason": "Usuario confirma cuota privada agotada este mes; consistente con rechazo de admisión y contraste público/privado. Fecha efectiva de renovación pendiente de comprobar.",
-      "resolution": "Confirmar cuota renovada antes de reintentar. No aumentar gasto ni cambiar visibilidad. Si restricción recurrente, evaluar ejecución local/self-hosted."
+      "status": "blocked_waiting_for_groq_access_diagnostic",
+      "reason": "Runner privado inicia; solicitud HTTP recibe 403. Cuerpo no capturado por diseño; causa y origen desconocidos.",
+      "resolution": "Diagnóstico sanitizado de acceso, sin gasto, sin cambiar permisos o visibilidad; luego verificar inferencia y resto de T06."
     }
   ],
   "constraints": [
@@ -83,20 +83,21 @@
       "evidence/M0/T06-groq-probe-03.md",
       "evidence/M0/T06-groq-probe-04.md",
       "evidence/M0/T06-billing-comparison.md",
-      "evidence/M0/T06-quota-confirmed.md"
+      "evidence/M0/T06-quota-confirmed.md",
+      "evidence/M0/T06-groq-probe-05.md"
     ],
     "audits": [
       "audits/design-review-2026-11-27.md"
     ]
   },
   "last_transaction": {
-    "id": "M0-T06-QUOTA-CONFIRMED-2026-11-30",
-    "parent_commit": "ad733d02b464785d6098a1f5c4c1624d47d027ea",
-    "record": "LOG.md#m0-t06-quota-confirmed-2026-11-30",
+    "id": "M0-T06-GROQ-PROBE-05-2026-12-01",
+    "parent_commit": "29e38ebc404e7b7bc8c9748d7052f396bd9f16d6",
+    "record": "LOG.md#m0-t06-groq-probe-05-2026-12-01",
     "verification": "Verify published commit and evidence, log, decisions and state."
   },
   "partial_tasks": {
     "T05": "Especificación y enumeración de desarrollo completadas; reservado/manifiesto y validación pendientes.",
-    "T06": "Acceso privado verificado; cuatro intentos fallidos sin pasos/logs, último tras espera vespertina. Diagnóstico de admisión previo aportado por usuario. Desbloqueo y validación técnica pendientes."
+    "T06": "Cuatro rechazos de admisión preservados; intento 5 ejecuta runner y recibe HTTP 403. Acceso API, medición y frontera pendientes."
   }
 }

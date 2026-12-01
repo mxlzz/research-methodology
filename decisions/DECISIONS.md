@@ -57,3 +57,5 @@
 - 2026-11-30 (M0-T06-BILLING-COMPARISON-2026-11-30): [contraste público/privado](../evidence/M0/T06-billing-comparison.md). El éxito de Actions públicos no refuta diagnóstico de admisión privada; no hay llamada Groq verificada. Revisar cuota/estado de cuenta, no reintentar a ciegas ni publicar reservado; alternativa local si persiste.
 
 - 2026-11-30 (M0-T06-QUOTA-CONFIRMED-2026-11-30): [cuota privada agotada](../evidence/M0/T06-quota-confirmed.md). Se recomienda preservar custodia privada y esperar renovación; no se cambia visibilidad ni presupuesto. Alternativas sólo si bloqueo recurrente o persistente.
+
+- 2026-12-01 (M0-T06-GROQ-PROBE-05-2026-12-01): [preflight 05](../evidence/M0/T06-groq-probe-05.md). Nuevo bloqueo HTTP 403, no repetir idéntico sin diagnóstico. Mantener privacidad y presupuesto cero; no modificar comparadores ni diseñador.
