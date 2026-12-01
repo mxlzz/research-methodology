@@ -73,3 +73,5 @@
 - 2026-12-01 (M0-T06-DEV-C2-01-2026-12-01): [calibración negativa](../evidence/M0/T06-dev-c2-01.md). Cambiar interfaz textual a tool calling local auto, mantener comparadores y acceso idéntico, evitar reintentos por calidad o coerción. Conservar resultado negativo; no declarar científico.
 
 - 2026-12-01 (M0-T06-LOCAL-TOOLS-FLOOR-2026-12-01): [piso común](../evidence/M0/T06-local-tools-floor.md). No optimizar C2 ni forzar herramientas. Probar una interfaz común específica y encuadre interactivo, luego detener combinación si no hay medición válida.
+
+- 2026-12-01 (M0-T06-F1-SUSPENSION-2026-12-01): [suspensión F1 y bloqueo F2](../evidence/M0/T06-f1-suspension.md). No continuar afinando F1 ni repetir operación bloqueada. Revisar vía admisible o suspensión con el usuario; conservar condiciones y presupuesto cero.

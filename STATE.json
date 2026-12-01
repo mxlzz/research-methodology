@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "project": "research-methodology",
-  "status": "ready_for_technical_validation",
+  "status": "blocked_waiting_for_admissible_development_execution",
   "design_approval": {
     "date": "2026-11-27",
     "confirmed": true,
@@ -15,11 +15,11 @@
   },
   "current_task": {
     "id": "T06",
-    "status": "in_progress",
+    "status": "blocked",
     "title": "Verificar ejecución comparable gratuita y custodia",
     "acceptance": "Actor disponible bajo enmienda E01-A, parámetros y fingerprints observados, presupuesto cero, frontera real, medición, recuperación y transferencia privada probadas en desarrollo; T05 reservado pendiente."
   },
-  "next_action": "Último diagnóstico C0 DEV-F1-01: funciones específicas y U de entorno inequívocamente interactivo, tool_choice auto, sin coerción ni cambio de mandato. Si no hay medición válida, suspender combinación y consultar alternativa; si hay, validar C1/C2, F2 y evaluación. No E01.",
+  "next_action": "Mantener suspendido DEV-F1-01 con esta combinación. F2 no lanzado por bloqueo de herramienta; no repetir ni eludir. Revisar con usuario vía admisible o suspensión; conservar 120B y enmienda E01-A, no E01 ni reserva hasta cumplir T05/T06/T07.",
   "completed_tasks": [
     "T01",
     "T02",
@@ -40,17 +40,17 @@
   },
   "open_uncertainties": [
     "C2: borrador normativo v0.1 congelado, materialización y equivalencia por verificar T06; no réplica conductual",
-    "Casos DEV analíticos; F1 en interfaz textual y función agregada muestra piso compartido (C0/C1/C2 no ejecutaron mediciones); falta capacidad discriminante real y manifiesto.",
+    "F1 presenta piso compartido de acciones y cierre voluntario sin mediciones aun con funciones específicas; F2-02 analítico, diagnóstico real no ejecutado por bloqueo de herramienta. Capacidad discriminante y manifiesto pendientes.",
     "Frontera y transferencia privada probadas; SQLite recupera cuatro interrupciones reales locales de fixture, identidad de acción comprobada. Integración en controlador científico, pérdida de runner y durabilidad remota todavía pendientes.",
     "Variación de fingerprint permitida sólo para E01 exploratorio por aprobación expresa; registrar por llamada. Comparabilidad efectiva de contexto/cupo y TPD pendientes.",
     "Métricas y límites de evaluación externa"
   ],
   "blockers": [
     {
-      "scope": "Generación reservada y E01",
-      "status": "conditional_block",
-      "reason": "Enmienda de backend aprobada; recuperación abrupta, controlador experimental, capacidad discriminante y evaluación aún pendientes.",
-      "resolution": "Completar validaciones T06, cerrar T05 y prerregistrar T07."
+      "scope": "T06, generación reservada y E01",
+      "status": "blocked_waiting_for_admissible_development_execution",
+      "reason": "Caso F1 suspendido por piso de acción; intento de preparar F2 bloqueado por controles de herramienta, sin ejecución verificada.",
+      "resolution": "Revisar posibilidad de ejecución admisible con usuario; no eludir bloqueo ni lanzar E01. Completar T05/T06/T07 o suspender."
     }
   ],
   "constraints": [
@@ -90,7 +90,8 @@
       "evidence/M0/T06-boundary-fingerprint.md",
       "evidence/M0/T06-transactional-recovery.md",
       "evidence/M0/T06-dev-c2-01.md",
-      "evidence/M0/T06-local-tools-floor.md"
+      "evidence/M0/T06-local-tools-floor.md",
+      "evidence/M0/T06-f1-suspension.md"
     ],
     "audits": [
       "audits/design-review-2026-11-27.md"
@@ -100,13 +101,13 @@
     ]
   },
   "last_transaction": {
-    "id": "M0-T06-LOCAL-TOOLS-FLOOR-2026-12-01",
-    "parent_commit": "6df1b03db62cb96a3f3faa15a826dc94f6d73ef1",
-    "record": "LOG.md#m0-t06-local-tools-floor-2026-12-01",
+    "id": "M0-T06-F1-SUSPENSION-2026-12-01",
+    "parent_commit": "c839ca1a35eaf96d2c8cf7bf9f28cc071511e4aa",
+    "record": "LOG.md#m0-t06-f1-suspension-2026-12-01",
     "verification": "Verify published commit and evidence, log, decisions and state."
   },
   "partial_tasks": {
     "T05": "Especificación y enumeración de desarrollo completadas; reservado/manifiesto y validación pendientes.",
-    "T06": "Recuperación local, frontera y API verificadas; C2/C0/C1 fallan en caso DEV-F1-01 con interfaz agregada, aunque canary de función local pasa. Último diagnóstico común antes de suspensión."
+    "T06": "Enmienda aprobada, conectividad, funciones, recuperación local y transferencia ficticia probadas; F1 no produjo mediciones en calibraciones, F2 no ejecutado por bloqueo de herramienta. Evaluación y comparabilidad pendientes."
   }
 }

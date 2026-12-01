@@ -95,3 +95,6 @@
 
 ## M0-T06-LOCAL-TOOLS-FLOOR-2026-12-01
 - [Piso común](evidence/M0/T06-local-tools-floor.md): C2, C0 y C1 con funciones locales agregadas no ejecutan mediciones y truncan salida; canary local auto sí pasa. 6867 tokens medidos. Evidencias privadas preservadas; no efecto de tratamiento inferible. Detectado defecto latente en parser C0/C1, sin ejecución. Último diagnóstico común específico antes de suspensión.
+
+## M0-T06-F1-SUSPENSION-2026-12-01
+- [Suspensión F1](evidence/M0/T06-f1-suspension.md): último diagnóstico C0, 2035 tokens y entrega voluntaria sin mediciones. F2 no ejecutado: operación bloqueada por herramienta; heads reconciliados. No eludir ni declarar resultado F2. M0 pendiente, E01 sin iniciar.
