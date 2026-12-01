@@ -63,3 +63,5 @@
 - 2026-12-01 (M0-T06-GROQ-ACCESS-DIAGNOSTIC-2026-12-01): [diagnóstico de acceso](../evidence/M0/T06-groq-access-diagnostic.md). Adoptar cliente curl documentado para compatibilidad; confirmar restricción de proyecto y solicitar habilitación limitada del modelo. Mantener Free, privacidad, comparadores y diseñador; no evadir permiso.
 
 - 2026-12-01 (M0-T06-GROQ-CONNECTED-2026-12-01): [conectividad](../evidence/M0/T06-groq-connected.md). Mantener 120b candidato único; comprobar frontera, recuperación, contabilidad y comparabilidad del límite efectivo antes de reservar casos. No confundir alias/fingerprint con snapshot inmutable.
+
+- 2026-12-01 (M0-T06-BOUNDARY-FINGERPRINT-2026-12-01): [frontera y reproducibilidad](../evidence/M0/T06-boundary-fingerprint.md). Conservar prueba negativa, no relajar exigencia de snapshot sin aprobación. Recomendar enmienda exploratoria acotada con backend variable registrado y límites de interpretación; alternativa local versionada. Mantener bloqueo M0.

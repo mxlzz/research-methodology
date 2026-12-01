@@ -79,3 +79,7 @@
 
 ## M0-T06-GROQ-CONNECTED-2026-12-01
 - [Conectividad Groq](evidence/M0/T06-groq-connected.md): se reconcilia prueba privada exitosa anterior, HTTP 200, 100 tokens, fingerprint observado. Bloqueo de permiso eliminado; validación T06 pendiente. No se repite inferencia ni se inicia E01.
+
+## M0-T06-BOUNDARY-FINGERPRINT-2026-12-01
+- [Frontera y reproducibilidad](evidence/M0/T06-boundary-fingerprint.md): primer fixture falló en criterio de rechazo invalid/denied, segundo pasó; 3 llamadas reales/494 tokens, 9 acciones, 6 sondas rechazadas, recuperación ordenada y readback privado de 3891 bytes con SHA256 coincidente. No crash ni evaluación científica.
+- Tres fingerprints distintos; T03 exige versión/configuración exacta. Solicitar decisión humana para enmienda exploratoria o backend versionado. Sin E01 ni datos reservados; presupuesto cero autorizado.

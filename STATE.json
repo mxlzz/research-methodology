@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "project": "research-methodology",
-  "status": "ready_for_technical_validation",
+  "status": "blocked_waiting_for_backend_reproducibility_decision",
   "design_approval": {
     "date": "2026-11-27",
     "confirmed": true,
@@ -15,11 +15,11 @@
   },
   "current_task": {
     "id": "T06",
-    "status": "in_progress",
+    "status": "blocked",
     "title": "Verificar ejecución comparable gratuita y custodia",
     "acceptance": "Actor capaz y versión verificable, presupuesto cero, frontera real, medición, recuperación y transferencia privada probadas en desarrollo; T05 reservado pendiente."
   },
-  "next_action": "Validar controlador mínimo y frontera con datos ficticios, journal/recuperación y custodia privada, verificar contabilidad y fingerprint; luego calibrar casos DEV y límite de contexto/cupo antes de T05/T07. No E01.",
+  "next_action": "Solicitar decisión humana: permitir enmienda acotada del requisito de snapshot para E01 exploratorio con Groq (modelo/params fijos, fingerprints variables registrados, contrabalanceo y límites interpretativos), o mantener versión estricta y evaluar backend local pinned. Tras autorización, resolver recuperación/identidad de acción, calibrar contexto/presupuesto/casos y evaluación antes de volver a T05 y T07. No E01.",
   "completed_tasks": [
     "T01",
     "T02",
@@ -41,16 +41,16 @@
   "open_uncertainties": [
     "C2: borrador normativo v0.1 congelado, materialización y equivalencia por verificar T06; no réplica conductual",
     "T05 parcial: casos de desarrollo y rúbrica v0.1 definidos, enumeración matemática verificada; falta validación estratégica y manifiesto reservado",
-    "Drive: recuperación de canary interturno verificada; transferencia de runtime, frontera de actor y recuperación de corrida pendientes",
-    "GPT-OSS-120B disponible; 100 tokens medidos, fingerprint observado fp_f640395b96; cuota 8K TPM y 1000 RPD. Versionado inmutable, TPD efectivo y comparabilidad de contexto pendientes.",
+    "Fixture técnico: frontera de catálogo, recuperación ordenada entre procesos y traslado privado de JSON comprobados; recuperación abrupta, idempotencia con identidad de payload y custodia automática/capacidad de campaña no probadas.",
+    "120B conectado y uso medido; 3 fingerprints distintos en 3 llamadas de fixture, más otro previo. No snapshot/configuración interna fija verificada; 8K TPM limita contexto efectivo, TPD/censura pendientes.",
     "Métricas y límites de evaluación externa"
   ],
   "blockers": [
     {
-      "scope": "Generación reservada y E01",
-      "status": "conditional_block",
-      "reason": "Conectividad probada; frontera, custodia runtime, recuperación, capacidad discriminante, versión y cuotas comparables no probadas.",
-      "resolution": "Validar T06 y volver a T05 para manifiesto antes de T07."
+      "scope": "T06, generación reservada y E01",
+      "status": "blocked_waiting_for_backend_reproducibility_decision",
+      "reason": "El servicio Groq devuelve configuraciones backend distintas bajo el mismo modelo/parametrización solicitados; T03 exige snapshot/digest exacto y no hay pinning verificado.",
+      "resolution": "Autorización explícita de enmienda exploratoria o selección y prueba de backend versionado estricto; completar demás requisitos T06/T05/T07."
     }
   ],
   "constraints": [
@@ -86,20 +86,21 @@
       "evidence/M0/T06-quota-confirmed.md",
       "evidence/M0/T06-groq-probe-05.md",
       "evidence/M0/T06-groq-access-diagnostic.md",
-      "evidence/M0/T06-groq-connected.md"
+      "evidence/M0/T06-groq-connected.md",
+      "evidence/M0/T06-boundary-fingerprint.md"
     ],
     "audits": [
       "audits/design-review-2026-11-27.md"
     ]
   },
   "last_transaction": {
-    "id": "M0-T06-GROQ-CONNECTED-2026-12-01",
-    "parent_commit": "c040898790f1c5b451a8e51d768aa5d7f9e8b7ab",
-    "record": "LOG.md#m0-t06-groq-connected-2026-12-01",
+    "id": "M0-T06-BOUNDARY-FINGERPRINT-2026-12-01",
+    "parent_commit": "7a6889904a0439a351940a0367d1930d82459bf4",
+    "record": "LOG.md#m0-t06-boundary-fingerprint-2026-12-01",
     "verification": "Verify published commit and evidence, log, decisions and state."
   },
   "partial_tasks": {
     "T05": "Especificación y enumeración de desarrollo completadas; reservado/manifiesto y validación pendientes.",
-    "T06": "Conectividad HTTP 200 e inferencia mínima verificadas; resta validación técnica, comparabilidad y evaluación."
+    "T06": "Conectividad, contabilidad, frontera de catálogo, recuperación ordenada y transferencia privada ficticia verificadas. Reproducibilidad backend, recuperación abrupta, calibración y evaluación pendientes."
   }
 }
