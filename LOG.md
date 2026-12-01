@@ -89,3 +89,6 @@
 
 ## M0-T06-RECOVERY-2026-12-01
 - [Recuperación transaccional](evidence/M0/T06-transactional-recovery.md): job privado exitoso; cuatro interrupciones reales de proceso, rollback/dedup/aislamiento y cierre conservador de intención externa ficticia. Sin inferencias ni E01. Próxima calibración de contexto y casos DEV; integrar mecanismo en controlador.
+
+## M0-T06-DEV-C2-01-2026-12-01
+- [Calibración C2 negativa](evidence/M0/T06-dev-c2-01.md): 5 llamadas/12877 tokens, cuatro acciones inválidas, ningún archivo/experimento, corte de tiempo por pacing. No atribuir fallo a tratamiento sin validar interfaz. Se propone función local documentada y ajuste de espera; F2-02 contraste analítico de políticas, no agente ni reservado.
