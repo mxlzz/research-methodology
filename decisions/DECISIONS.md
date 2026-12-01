@@ -65,3 +65,5 @@
 - 2026-12-01 (M0-T06-GROQ-CONNECTED-2026-12-01): [conectividad](../evidence/M0/T06-groq-connected.md). Mantener 120b candidato único; comprobar frontera, recuperación, contabilidad y comparabilidad del límite efectivo antes de reservar casos. No confundir alias/fingerprint con snapshot inmutable.
 
 - 2026-12-01 (M0-T06-BOUNDARY-FINGERPRINT-2026-12-01): [frontera y reproducibilidad](../evidence/M0/T06-boundary-fingerprint.md). Conservar prueba negativa, no relajar exigencia de snapshot sin aprobación. Recomendar enmienda exploratoria acotada con backend variable registrado y límites de interpretación; alternativa local versionada. Mantener bloqueo M0.
+
+- 2026-12-01 (M0-T06-AMENDMENT-A-2026-12-01): aprobación humana de [enmienda E01-A v1](amendments/E01-backend-variation-v1.md). No exigir snapshot inmutable en E01; registrar fingerprint, contrabalancear y limitar inferencias. Mantener criterio estricto fuera del alcance de la enmienda.

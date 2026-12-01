@@ -83,3 +83,6 @@
 ## M0-T06-BOUNDARY-FINGERPRINT-2026-12-01
 - [Frontera y reproducibilidad](evidence/M0/T06-boundary-fingerprint.md): primer fixture falló en criterio de rechazo invalid/denied, segundo pasó; 3 llamadas reales/494 tokens, 9 acciones, 6 sondas rechazadas, recuperación ordenada y readback privado de 3891 bytes con SHA256 coincidente. No crash ni evaluación científica.
 - Tres fingerprints distintos; T03 exige versión/configuración exacta. Solicitar decisión humana para enmienda exploratoria o backend versionado. Sin E01 ni datos reservados; presupuesto cero autorizado.
+
+## M0-T06-AMENDMENT-A-2026-12-01
+- Usuario aprueba [enmienda E01-A v1](decisions/amendments/E01-backend-variation-v1.md) exclusivamente para piloto exploratorio con backend variable registrado. Comparadores y gasto cero intactos. T06 reanudada; M0 pendiente. No E01.

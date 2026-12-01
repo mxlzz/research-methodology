@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "project": "research-methodology",
-  "status": "blocked_waiting_for_backend_reproducibility_decision",
+  "status": "ready_for_technical_validation",
   "design_approval": {
     "date": "2026-11-27",
     "confirmed": true,
@@ -15,11 +15,11 @@
   },
   "current_task": {
     "id": "T06",
-    "status": "blocked",
+    "status": "in_progress",
     "title": "Verificar ejecución comparable gratuita y custodia",
-    "acceptance": "Actor capaz y versión verificable, presupuesto cero, frontera real, medición, recuperación y transferencia privada probadas en desarrollo; T05 reservado pendiente."
+    "acceptance": "Actor disponible bajo enmienda E01-A, parámetros y fingerprints observados, presupuesto cero, frontera real, medición, recuperación y transferencia privada probadas en desarrollo; T05 reservado pendiente."
   },
-  "next_action": "Solicitar decisión humana: permitir enmienda acotada del requisito de snapshot para E01 exploratorio con Groq (modelo/params fijos, fingerprints variables registrados, contrabalanceo y límites interpretativos), o mantener versión estricta y evaluar backend local pinned. Tras autorización, resolver recuperación/identidad de acción, calibrar contexto/presupuesto/casos y evaluación antes de volver a T05 y T07. No E01.",
+  "next_action": "Verificar recuperación transaccional tras interrupción y dedup con identidad de corrida/payload; luego calibrar contexto/cupo, casos DEV y evaluación. No generar reservados ni E01 hasta cumplir prerrequisitos.",
   "completed_tasks": [
     "T01",
     "T02",
@@ -42,15 +42,15 @@
     "C2: borrador normativo v0.1 congelado, materialización y equivalencia por verificar T06; no réplica conductual",
     "T05 parcial: casos de desarrollo y rúbrica v0.1 definidos, enumeración matemática verificada; falta validación estratégica y manifiesto reservado",
     "Fixture técnico: frontera de catálogo, recuperación ordenada entre procesos y traslado privado de JSON comprobados; recuperación abrupta, idempotencia con identidad de payload y custodia automática/capacidad de campaña no probadas.",
-    "120B conectado y uso medido; 3 fingerprints distintos en 3 llamadas de fixture, más otro previo. No snapshot/configuración interna fija verificada; 8K TPM limita contexto efectivo, TPD/censura pendientes.",
+    "Variación de fingerprint permitida sólo para E01 exploratorio por aprobación expresa; registrar por llamada. Comparabilidad efectiva de contexto/cupo y TPD pendientes.",
     "Métricas y límites de evaluación externa"
   ],
   "blockers": [
     {
-      "scope": "T06, generación reservada y E01",
-      "status": "blocked_waiting_for_backend_reproducibility_decision",
-      "reason": "El servicio Groq devuelve configuraciones backend distintas bajo el mismo modelo/parametrización solicitados; T03 exige snapshot/digest exacto y no hay pinning verificado.",
-      "resolution": "Autorización explícita de enmienda exploratoria o selección y prueba de backend versionado estricto; completar demás requisitos T06/T05/T07."
+      "scope": "Generación reservada y E01",
+      "status": "conditional_block",
+      "reason": "Enmienda de backend aprobada; recuperación abrupta, controlador experimental, capacidad discriminante y evaluación aún pendientes.",
+      "resolution": "Completar validaciones T06, cerrar T05 y prerregistrar T07."
     }
   ],
   "constraints": [
@@ -91,13 +91,16 @@
     ],
     "audits": [
       "audits/design-review-2026-11-27.md"
+    ],
+    "amendments": [
+      "decisions/amendments/E01-backend-variation-v1.md"
     ]
   },
   "last_transaction": {
-    "id": "M0-T06-BOUNDARY-FINGERPRINT-2026-12-01",
-    "parent_commit": "7a6889904a0439a351940a0367d1930d82459bf4",
-    "record": "LOG.md#m0-t06-boundary-fingerprint-2026-12-01",
-    "verification": "Verify published commit and evidence, log, decisions and state."
+    "id": "M0-T06-AMENDMENT-A-2026-12-01",
+    "parent_commit": "a06f68d59edcbadb2696afccb885f747fa679c63",
+    "record": "LOG.md#m0-t06-amendment-a-2026-12-01",
+    "verification": "Verify published commit and amendment, log, decisions and state."
   },
   "partial_tasks": {
     "T05": "Especificación y enumeración de desarrollo completadas; reservado/manifiesto y validación pendientes.",
