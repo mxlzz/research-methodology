@@ -104,3 +104,6 @@
 
 ## M0-T02-REVIEW-2026-12-02
 - Usuario aprueba retornar a T02. [Revisión v0.2](evidence/M0/T02-environment-reselection-v0.2.md): fuente fijada de DiscoveryWorld confirma UI con feedback de éxito y observación que consume mensaje; Plant Nutrients candidato F1, Reactor Lab F2 no demostrado. ASB tiene separación de laboratorio/verificador y predicción retenida, pero lotes/etapas obligatorios por defecto en campañas revisadas. No elegir dos plataformas automáticamente. Runtime local carece de dependencias; no jobs/inferencias nuevos ni operación F2 repetida. Selección provisional, T02 reabierta y bloqueada hasta preflight admisible, M0 pendiente.
+
+## M0-T02-DW-CONTRACT-2026-12-02
+- [Contrato DiscoveryWorld](evidence/M0/T02-discoveryworld-contract-01.md): trabajo privado sin secretos/IA, 31 s; Plant Nutrients Normal seed público 0, 4/4 acciones y ticks, script 1.56 s. Proyección elimina taskProgress/vision, scorecard aparte. Registro privado releído exacto. PASS técnico limitado, no adquisición científica ni constructo F2. T02 reanudada, siguiente validar medición y oportunidad científica. Sin E01.

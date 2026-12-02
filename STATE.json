@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "project": "research-methodology",
-  "status": "blocked_waiting_for_admissible_environment_preflight",
+  "status": "ready_for_environment_construct_validation",
   "design_approval": {
     "date": "2026-11-27",
     "confirmed": true,
@@ -15,11 +15,11 @@
   },
   "current_task": {
     "id": "T02",
-    "status": "blocked",
+    "status": "in_progress",
     "title": "Revisión de selección y viabilidad de entorno existente",
     "acceptance": "Dos familias discriminantes, entorno gratuito admisible con adquisición de evidencia, cierre voluntario, verdad/observables separados y costo proporcionado; selección provisional DiscoveryWorld F1, F2 no resuelta."
   },
-  "next_action": "Confirmar vía de ejecución admitida y gratuita para un preflight NUEVO de DiscoveryWorld (Plant Nutrients Normal, caso público, sin LLM, <=20 transiciones, separación de observación/evaluación). No repetir ni eludir F2 bloqueado; si no viable suspender. Validar segunda familia antes de cerrar T02 y retornar a T05/T06/T07.",
+  "next_action": "Validar constructo científico de DiscoveryWorld Plant Nutrients Normal: revisar fuente fijada y realizar recorrido público acotado sin IA para obtener observación instrumental real y evaluar latencia, decisiones y separación de evaluación. Comprobar segunda familia y predicción retenida antes de cerrar T02; F2 anterior sigue bloqueado, no repetir. No E01.",
   "completed_tasks": [
     "T01",
     "T03",
@@ -39,17 +39,17 @@
   },
   "open_uncertainties": [
     "C2: borrador normativo v0.1 congelado, materialización y equivalencia por verificar T06; no réplica conductual",
-    "Banco F1-01 suspendido; revisión fuente DiscoveryWorld muestra experimentos/crecimiento pero feedback de éxito y consumo de observación requieren control; F2 ASB tiene lotes/etapas por defecto. Dos familias y predicción retenida no verificadas.",
-    "Pruebas previas de frontera y recuperación conservadas; no se transfieren automáticamente al nuevo entorno. Runtime local sin discoveryworld/pygame/asb_lab/tiktoken; no preflight actual ni ruta nueva admitida comprobada.",
+    "DiscoveryWorld Plant Nutrients Normal inicializa y ejecuta 4/4 transiciones de rotación/movimiento; adquisición instrumental, crecimiento, horizonte, predicciones retenidas y segunda familia aún no probados.",
+    "Runner privado ejecuta nuevo motor sin credenciales; proyección de observación excluye campos taskProgress/vision y scorecard separada en fixture. Frontera anidada, actor, recuperación y costos de campaña no probados.",
     "Variación de fingerprint permitida sólo para E01 exploratorio por aprobación expresa; registrar por llamada. Comparabilidad efectiva de contexto/cupo y TPD pendientes.",
     "Rúbrica de mecanismo verificada sobre ocho fixtures deterministas públicos; codificación semántica manual no ciega y parcial, evaluación externa/cap no definidos."
   ],
   "blockers": [
     {
-      "scope": "T02 selección operativa, T05/T06/T07 y E01",
-      "status": "blocked_waiting_for_admissible_environment_preflight",
-      "reason": "Revisión de selección documentada; falta ruta admitida para nuevo preflight y demostrar dos familias comparables. Operación F2 anterior sigue bloqueada, runtime local sin dependencias.",
-      "resolution": "Confirmar viabilidad de ejecución admisible del candidato nuevo, sin repetir/eludir F2; realizar prueba técnica acotada sin modelo sólo si procede, luego validar constructo y costos. Si no viable, suspender."
+      "scope": "T02 selección, T05/T06/T07 y E01",
+      "status": "conditional_block",
+      "reason": "Motor disponible en preflight sin IA; falta adquisición científica efectiva, validez de dos familias, evaluación, aislamiento y comparabilidad. F2 anterior sigue bloqueado.",
+      "resolution": "Validar constructo con desarrollo público acotado; no repetir F2 ni iniciar E01. Suspender si no hay evidencia proporcional."
     }
   ],
   "constraints": [
@@ -92,7 +92,8 @@
       "evidence/M0/T06-local-tools-floor.md",
       "evidence/M0/T06-f1-suspension.md",
       "evidence/M0/T06-construct-rubric-review.md",
-      "evidence/M0/T02-environment-reselection-v0.2.md"
+      "evidence/M0/T02-environment-reselection-v0.2.md",
+      "evidence/M0/T02-discoveryworld-contract-01.md"
     ],
     "audits": [
       "audits/design-review-2026-11-27.md"
@@ -102,14 +103,14 @@
     ]
   },
   "last_transaction": {
-    "id": "M0-T02-REVIEW-2026-12-02",
-    "parent_commit": "d2a666c5826bc69cc364239db1cd98e027ecc54c",
-    "record": "LOG.md#m0-t02-review-2026-12-02",
+    "id": "M0-T02-DW-CONTRACT-2026-12-02",
+    "parent_commit": "b5982113ce8d013d8bead1b70b42476bc3db3b80",
+    "record": "LOG.md#m0-t02-dw-contract-2026-12-02",
     "verification": "Verify published commit and evidence, log, decisions and state."
   },
   "partial_tasks": {
     "T05": "Casos analíticos y rúbrica parcial; 8 fixtures F1 verificados, puntos retenidos e horizonte insuficientes en DEV-F1-01; capacidad discriminante y manifiesto pendientes.",
     "T06": "Frontera, recuperación local, transferencia y API verificadas en alcance técnico; F1 no produjo observaciones; revisión de constructo y rúbrica determinista parcial realizada. F2 no ejecutado por bloqueo; no M0.",
-    "T02": "Revisión v0.2 aprobada, evidencia de fuente fijada: DiscoveryWorld prioritario F1; ASB candidato F2 con restricción de etapas, segunda familia pendiente. Preflight real requiere vía admisible."
+    "T02": "Revisión v0.2; preflight nuevo DiscoveryWorld PASS limitado a instalación, inicialización, 4 transiciones y separación de campos de progreso. Constructo científico y segunda familia pendientes."
   }
 }
