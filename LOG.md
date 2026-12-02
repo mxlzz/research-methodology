@@ -110,3 +110,6 @@
 
 ## M0-T02-DW-SCIENCE-2026-12-02
 - [Adquisición y crecimiento](evidence/M0/T02-discoveryworld-science-01.md): job 28 s sin LLM, 6 acciones de API y 2 mediciones; fixture separado por investigador, primera maduración positiva tick 6, negativo 0 al tick 8. 14 transiciones; registro privado verificado. No intervención completa por actor ni F2. Riesgo de teleport UUID global; siguiente medir viabilidad de contexto/horizonte antes de integrar. M0 pendiente.
+
+## M0-T02-DW-CONTEXT-2026-12-02
+- [Contexto real y codificación reversible](evidence/M0/T02-discoveryworld-context-01.md): dos jobs privados sin inferencia (35+31 s), 7 observaciones reales/6 acciones, 10439 vs 6618 tokens (-36.6%), roundtrip exacto 7/7. Escenario 8K supera cuota en acción 3/5 respectivamente; no rechazo API observado. Consulta común a detalle sólo cálculo ilustrativo 7142 al final, no validada. No imponer memoria/resumen a C0/C1, no E01. Próxima comprobación de recorrido nativo y contexto o suspensión.
