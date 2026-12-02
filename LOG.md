@@ -101,3 +101,6 @@
 
 ## M0-T06-CONSTRUCT-RUBRIC-2026-12-01
 - [Revisión de constructo/rúbrica](evidence/M0/T06-construct-rubric-review.md): reconciliadas cinco corridas de desarrollo, 9 llamadas/21339 tokens, cero observaciones nuevas. Cierre voluntario reconoce incertidumbre correcta. Ocho fixtures deterministas verifican categorías y flags parciales; no juez semántico. Predicciones F1 no garantizan puntos retenidos y horizonte trivial. Mantener suspensión F1 y bloqueo F2; recomendar revisar constructo T02/T05 sin más infraestructura. Cero inferencias/jobs nuevos, sin E01.
+
+## M0-T02-REVIEW-2026-12-02
+- Usuario aprueba retornar a T02. [Revisión v0.2](evidence/M0/T02-environment-reselection-v0.2.md): fuente fijada de DiscoveryWorld confirma UI con feedback de éxito y observación que consume mensaje; Plant Nutrients candidato F1, Reactor Lab F2 no demostrado. ASB tiene separación de laboratorio/verificador y predicción retenida, pero lotes/etapas obligatorios por defecto en campañas revisadas. No elegir dos plataformas automáticamente. Runtime local carece de dependencias; no jobs/inferencias nuevos ni operación F2 repetida. Selección provisional, T02 reabierta y bloqueada hasta preflight admisible, M0 pendiente.
