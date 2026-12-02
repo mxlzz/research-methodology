@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "project": "research-methodology",
-  "status": "ready_for_environment_construct_validation",
+  "status": "blocked_waiting_for_backend_viability_decision",
   "design_approval": {
     "date": "2026-11-27",
     "confirmed": true,
@@ -15,11 +15,11 @@
   },
   "current_task": {
     "id": "T02",
-    "status": "in_progress",
+    "status": "blocked",
     "title": "Revisión de selección y viabilidad de entorno existente",
     "acceptance": "Dos familias discriminantes, entorno gratuito admisible con adquisición de evidencia, cierre voluntario, verdad/observables separados y costo proporcionado; selección provisional DiscoveryWorld F1, F2 no resuelta."
   },
-  "next_action": "Evaluar acceso común a detalle bajo demanda y recorrido mínimo de intervención nativa Plant Nutrients, sin reinicios/resumen de C0/C1, sin nueva inferencia inicialmente y sin asumir caché. Comprobar horizonte con presupuesto y oportunidades suficientes o suspender combinación DiscoveryWorld+Groq Free y revisar alternativa. No repetir F2 anterior; no E01.",
+  "next_action": "Solicitar autorización acotada para evaluar backend alternativo gratuito de contexto suficiente y custodia verificable, preservando C0/C1/C2; preferir mismo modelo si viable, no sustituir backend/modelo E01-A sin aprobación. Si no hay alternativa admisible, suspender. DiscoveryWorld+Groq Free suspendido como candidato de piloto por viabilidad no demostrada; no más compresión por inercia, no F2 bloqueado ni E01.",
   "completed_tasks": [
     "T01",
     "T03",
@@ -39,17 +39,17 @@
   },
   "open_uncertainties": [
     "C2: borrador normativo v0.1 congelado, materialización y equivalencia por verificar T06; no réplica conductual",
-    "Plant Nutrients: medición real y demora de crecimiento de fixture verificadas; recorrido completo por API, horizonte científicamente discriminante, predicción retenida y segunda familia pendientes.",
-    "Proyección básica sin taskProgress/vision, medición y codificación reversible de observaciones verificadas; consulta común a detalle, frontera anidada, actor, recuperación y campaña pendientes.",
-    "7 observaciones reales: 10439 tokens texto original, 6618 reversible (-36.6%). Escenario con reserva supera 8K TPM en acción 3/5; admisión API larga y caché no probadas. Acceso a demanda sólo estimación 7142 en recorrido de seis acciones; contexto comparable no verificado. E01-A vigente.",
+    "Plant Nutrients: recorrido nativo favorable guiado 21/21 acciones, cuatro consultas, maduración +6 ticks. Falta identificación autónoma, contraste negativo nativo, predicción retenida, variantes y segunda familia.",
+    "Snapshot actual a demanda y UUID observados comprobados en recorrido técnico; frontera completa, actor, recuperación del mundo y campaña pendientes.",
+    "Interfaz a demanda: 11076 tokens reales de texto observable, estimación con reserva 14726 cruza referencia 8K antes de configurar suelo. No rechazo API largo medido ni garantía de caché; GPT-OSS-20B comparte cuota nominal. Alternativa gratuita y custodia por verificar; E01-A no alterada.",
     "Rúbrica de mecanismo verificada sobre ocho fixtures deterministas públicos; codificación semántica manual no ciega y parcial, evaluación externa/cap no definidos."
   ],
   "blockers": [
     {
-      "scope": "T02 selección, T05/T06/T07 y E01",
-      "status": "conditional_block",
-      "reason": "Observaciones reales generan cuello de botella de contexto bajo cuota Groq Free; compresión reversible reduce 36.6% sin garantizar horizonte. Intervención nativa completa, dos familias, aislamiento y evaluación pendientes. F2 anterior bloqueado.",
-      "resolution": "Una comprobación proporcional de acceso a detalle bajo demanda y recorrido mínimo nativo sin favorecer reinicios; si no viable suspender/revisar. No repetir F2 anterior ni iniciar E01."
+      "scope": "T02, T05/T06/T07 y E01",
+      "status": "blocked_waiting_for_backend_viability_decision",
+      "reason": "Recorrido nativo favorable mínimo acumula 11076 tokens observables y estimación 14726 con reserva; no se demuestra horizonte comparable sin depender de caché. Segunda familia pendiente; F2 anterior bloqueado.",
+      "resolution": "Autorización para evaluar alternativa gratuita de backend con contexto/custodia suficiente; no cambio efectivo sin aprobación, no más compresión por inercia, no repetir F2 ni E01. Si no viable, suspender."
     }
   ],
   "constraints": [
@@ -95,7 +95,8 @@
       "evidence/M0/T02-environment-reselection-v0.2.md",
       "evidence/M0/T02-discoveryworld-contract-01.md",
       "evidence/M0/T02-discoveryworld-science-01.md",
-      "evidence/M0/T02-discoveryworld-context-01.md"
+      "evidence/M0/T02-discoveryworld-context-01.md",
+      "evidence/M0/T02-discoveryworld-native-01.md"
     ],
     "audits": [
       "audits/design-review-2026-11-27.md"
@@ -105,14 +106,14 @@
     ]
   },
   "last_transaction": {
-    "id": "M0-T02-DW-CONTEXT-2026-12-02",
-    "parent_commit": "92145d1d481b69fcff3225f47dfea87df4c0429c",
-    "record": "LOG.md#m0-t02-dw-context-2026-12-02",
+    "id": "M0-T02-DW-NATIVE-2026-12-02",
+    "parent_commit": "93dc27cc4a2e7ce5cf86f347912ea37852b231cf",
+    "record": "LOG.md#m0-t02-dw-native-2026-12-02",
     "verification": "Verify published commit and evidence, log, decisions and state."
   },
   "partial_tasks": {
     "T05": "Casos analíticos y rúbrica parcial; 8 fixtures F1 verificados, puntos retenidos e horizonte insuficientes en DEV-F1-01; capacidad discriminante y manifiesto pendientes.",
     "T06": "Frontera, recuperación local, transferencia y API verificadas en alcance técnico; F1 no produjo observaciones; revisión de constructo y rúbrica determinista parcial realizada. F2 no ejecutado por bloqueo; no M0.",
-    "T02": "DiscoveryWorld disponible, dos mediciones instrumentales y crecimiento demorado en fixture; contexto real medido, compresión exacta 7/7 insuficiente en escenario 8K. Evaluar consulta común y recorrido científico nativo; segunda familia pendiente."
+    "T02": "DiscoveryWorld disponible, mediciones instrumentales, crecimiento demorado y recorrido nativo favorable validados; acceso a demanda no garantiza horizonte bajo Groq Free. Suspendida combinación; dos familias y backend admisible pendientes."
   }
 }

@@ -113,3 +113,6 @@
 
 ## M0-T02-DW-CONTEXT-2026-12-02
 - [Contexto real y codificación reversible](evidence/M0/T02-discoveryworld-context-01.md): dos jobs privados sin inferencia (35+31 s), 7 observaciones reales/6 acciones, 10439 vs 6618 tokens (-36.6%), roundtrip exacto 7/7. Escenario 8K supera cuota en acción 3/5 respectivamente; no rechazo API observado. Consulta común a detalle sólo cálculo ilustrativo 7142 al final, no validada. No imponer memoria/resumen a C0/C1, no E01. Próxima comprobación de recorrido nativo y contexto o suspensión.
+
+## M0-T02-DW-NATIVE-2026-12-02
+- [Intervención nativa y contexto](evidence/M0/T02-discoveryworld-native-01.md): recorrido favorable conocido por investigador, 21/21 acciones, 4 consultas, maduración +6 ticks. Job 37 s, sin LLM. 11076 tokens observables, estimación 14726 cruza referencia 8K antes de intervención; no rechazo HTTP probado. Registro privado verificado. Suspender combinación DiscoveryWorld+Groq Free como candidato; solicitar evaluación de backend alternativo gratuito. Sin E01, no cambio de condiciones.
