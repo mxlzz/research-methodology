@@ -19,7 +19,7 @@
     "title": "Revisión de selección y viabilidad de entorno existente",
     "acceptance": "Dos familias discriminantes, entorno gratuito admisible con adquisición de evidencia, cierre voluntario, verdad/observables separados y costo proporcionado; selección provisional DiscoveryWorld F1, F2 no resuelta."
   },
-  "next_action": "Validar constructo científico de DiscoveryWorld Plant Nutrients Normal: revisar fuente fijada y realizar recorrido público acotado sin IA para obtener observación instrumental real y evaluar latencia, decisiones y separación de evaluación. Comprobar segunda familia y predicción retenida antes de cerrar T02; F2 anterior sigue bloqueado, no repetir. No E01.",
+  "next_action": "Comprobar viabilidad de contexto y horizonte con observaciones reales de DiscoveryWorld y GPT-OSS-120B Free (sin nuevas inferencias inicialmente); evaluar si C0/C1 continuos pueden operar sin truncación diferencial. Plant Nutrients instrumental y crecimiento de fixture validados, recorrido nativo completo y segunda familia pendientes. Si no viable, suspender/revisar antes de más integración.",
   "completed_tasks": [
     "T01",
     "T03",
@@ -39,8 +39,8 @@
   },
   "open_uncertainties": [
     "C2: borrador normativo v0.1 congelado, materialización y equivalencia por verificar T06; no réplica conductual",
-    "DiscoveryWorld Plant Nutrients Normal inicializa y ejecuta 4/4 transiciones de rotación/movimiento; adquisición instrumental, crecimiento, horizonte, predicciones retenidas y segunda familia aún no probados.",
-    "Runner privado ejecuta nuevo motor sin credenciales; proyección de observación excluye campos taskProgress/vision y scorecard separada en fixture. Frontera anidada, actor, recuperación y costos de campaña no probados.",
+    "Plant Nutrients: 2 mediciones reales por API, crecimiento positivo a tick 6 en fixture controlado; falta intervención completa por API, oportunidades discriminantes, predicción retenida y segunda familia. Reactor Lab fuente muestra tarea de inferencia acotada, F2 no demostrado.",
+    "Proyección básica sin taskProgress/vision comprobada. Teleport global por UUID es riesgo: restringir a identificadores observados. Frontera anidada, actor, recuperación del mundo y costos de campaña no probados.",
     "Variación de fingerprint permitida sólo para E01 exploratorio por aprobación expresa; registrar por llamada. Comparabilidad efectiva de contexto/cupo y TPD pendientes.",
     "Rúbrica de mecanismo verificada sobre ocho fixtures deterministas públicos; codificación semántica manual no ciega y parcial, evaluación externa/cap no definidos."
   ],
@@ -48,8 +48,8 @@
     {
       "scope": "T02 selección, T05/T06/T07 y E01",
       "status": "conditional_block",
-      "reason": "Motor disponible en preflight sin IA; falta adquisición científica efectiva, validez de dos familias, evaluación, aislamiento y comparabilidad. F2 anterior sigue bloqueado.",
-      "resolution": "Validar constructo con desarrollo público acotado; no repetir F2 ni iniciar E01. Suspender si no hay evidencia proporcional."
+      "reason": "Motor y adquisición instrumental disponibles, dinámica de demora verificada en fixture. Falta demostrar viabilidad de contexto y horizonte sin censura diferencial, dos familias, aislamiento y evaluación. F2 anterior sigue bloqueado.",
+      "resolution": "Medir carga de contexto real antes de nueva inferencia o integración; validar oportunidades científicas y segunda familia, o suspender. No repetir F2 anterior ni iniciar E01."
     }
   ],
   "constraints": [
@@ -93,7 +93,8 @@
       "evidence/M0/T06-f1-suspension.md",
       "evidence/M0/T06-construct-rubric-review.md",
       "evidence/M0/T02-environment-reselection-v0.2.md",
-      "evidence/M0/T02-discoveryworld-contract-01.md"
+      "evidence/M0/T02-discoveryworld-contract-01.md",
+      "evidence/M0/T02-discoveryworld-science-01.md"
     ],
     "audits": [
       "audits/design-review-2026-11-27.md"
@@ -103,14 +104,14 @@
     ]
   },
   "last_transaction": {
-    "id": "M0-T02-DW-CONTRACT-2026-12-02",
-    "parent_commit": "b5982113ce8d013d8bead1b70b42476bc3db3b80",
-    "record": "LOG.md#m0-t02-dw-contract-2026-12-02",
+    "id": "M0-T02-DW-SCIENCE-2026-12-02",
+    "parent_commit": "9f5ac90dd959ee4ebf53a0f5ec866d93f6c17dfb",
+    "record": "LOG.md#m0-t02-dw-science-2026-12-02",
     "verification": "Verify published commit and evidence, log, decisions and state."
   },
   "partial_tasks": {
     "T05": "Casos analíticos y rúbrica parcial; 8 fixtures F1 verificados, puntos retenidos e horizonte insuficientes en DEV-F1-01; capacidad discriminante y manifiesto pendientes.",
     "T06": "Frontera, recuperación local, transferencia y API verificadas en alcance técnico; F1 no produjo observaciones; revisión de constructo y rúbrica determinista parcial realizada. F2 no ejecutado por bloqueo; no M0.",
-    "T02": "Revisión v0.2; preflight nuevo DiscoveryWorld PASS limitado a instalación, inicialización, 4 transiciones y separación de campos de progreso. Constructo científico y segunda familia pendientes."
+    "T02": "DiscoveryWorld disponible; 4 transiciones de contrato, 2 mediciones instrumentales y contraste de crecimiento demorado en fixture separado. Contexto/horizonte, intervención nativa completa, segunda familia y predicción retenida pendientes."
   }
 }

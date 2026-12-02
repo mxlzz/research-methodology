@@ -107,3 +107,6 @@
 
 ## M0-T02-DW-CONTRACT-2026-12-02
 - [Contrato DiscoveryWorld](evidence/M0/T02-discoveryworld-contract-01.md): trabajo privado sin secretos/IA, 31 s; Plant Nutrients Normal seed público 0, 4/4 acciones y ticks, script 1.56 s. Proyección elimina taskProgress/vision, scorecard aparte. Registro privado releído exacto. PASS técnico limitado, no adquisición científica ni constructo F2. T02 reanudada, siguiente validar medición y oportunidad científica. Sin E01.
+
+## M0-T02-DW-SCIENCE-2026-12-02
+- [Adquisición y crecimiento](evidence/M0/T02-discoveryworld-science-01.md): job 28 s sin LLM, 6 acciones de API y 2 mediciones; fixture separado por investigador, primera maduración positiva tick 6, negativo 0 al tick 8. 14 transiciones; registro privado verificado. No intervención completa por actor ni F2. Riesgo de teleport UUID global; siguiente medir viabilidad de contexto/horizonte antes de integrar. M0 pendiente.
