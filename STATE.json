@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "project": "research-methodology",
-  "status": "ready_for_minimal_development_validation",
+  "status": "ready_for_comparability_development",
   "design_approval": {
     "date": "2026-11-27",
     "confirmed": true,
@@ -19,7 +19,7 @@
     "title": "Reorientación hacia prueba mínima informativa",
     "acceptance": "Dos familias discriminantes con evidencia efectiva, cierre voluntario, predicción retenida, comparabilidad y costo proporcionado; validar constructo compacto antes de ampliar infraestructura."
   },
-  "next_action": "Validar una sola interfaz mínima de evidencia textual DEV-EVIDENCE-01 (nuevo caso público), C0 primero, sin forzar acciones ni repetir operación F2 bloqueada. Verificar acceso admisible, estimación de contexto y custodia; si hay adquisición, verificar C1/C2 comparables bajo techo acumulado; si no, suspender y revisar. No E01 hasta dos familias, T05/T06/T07 y M0.",
+  "next_action": "Validar C1 y C2 en DEV-EVIDENCE-01 con idéntica interfaz y límites, sin coaching y con diseño/control incluidos, como máximo dos trabajos de desarrollo restantes de la ronda; preservar resultados negativos. Revisar proporcionalidad y segunda familia antes de ampliar. No E01.",
   "completed_tasks": [
     "T01",
     "T03",
@@ -44,27 +44,27 @@
       "max_observed_processed_tokens_total": 60000,
       "max_active_minutes_per_uncertainty": 30,
       "max_substantive_operations_per_uncertainty": 12,
-      "observed_jobs": 0,
-      "observed_model_calls": 0,
-      "observed_model_tokens": 0,
-      "substantive_operations_recorded": 1,
+      "observed_jobs": 1,
+      "observed_model_calls": 5,
+      "observed_model_tokens": 5139,
+      "substantive_operations_recorded": 2,
       "active_minutes": null,
-      "notes": "One construct enumeration, grouped canonical readings and transaction separate; no claim exact researcher time or tokens. Suspend at cap or material failure."
+      "notes": "Enumeración y una ejecución de desarrollo C0; 16 s de job observado, no tiempo total de investigador. Lecturas/registro/reconciliación aparte; tiempo/tokens investigador desconocidos. Restan como máximo dos jobs y 54861 tokens observados, sujetos al techo por trabajo y reglas de suspensión."
     }
   },
   "open_uncertainties": [
     "C2: borrador normativo v0.1 congelado, materialización y equivalencia por verificar T06; no réplica conductual",
-    "DiscoveryWorld reserved; new DEV-EVIDENCE-01 analytical enumeration verifies differing policy outcomes and held-out disjointness; actual delayed state/actor and second family pending.",
+    "DEV-EVIDENCE-01: enumeración de políticas y predicciones retenidas; C0 adquirió 3 mediciones y concluyó con mecanismo/predicciones correctos en una corrida pública. C1/C2, segunda familia, variantes y validez de horizonte pendientes.",
     "Snapshot actual a demanda y UUID observados comprobados en recorrido técnico; frontera completa, actor, recuperación del mundo y campaña pendientes.",
-    "Prior DiscoveryWorld+Groq Free combination suspended, no actual long-request rejection measured. Preserve Groq E01-A for compact candidate only if viable; no backend substitution.",
-    "Rúbrica de mecanismo verificada sobre ocho fixtures deterministas públicos; codificación semántica manual no ciega y parcial, evaluación externa/cap no definidos."
+    "C0 compacto viable en una corrida: 5139 tokens procesados, máximo prompt 853, cinco fingerprints. Comparabilidad C1/C2 y horizonte mayor no verificados; DiscoveryWorld+Groq sigue suspendido, no cambio de backend.",
+    "Rúbrica determinista parcial; revisión manual no ciega de C0 confirma mecanismo respaldado y 3/3 predicciones correctas. Evaluación semántica externa pendiente."
   ],
   "blockers": [
     {
       "scope": "M0/T05/T06/T07 and E01",
       "status": "conditional_block",
-      "reason": "No discriminating actor development, second family, final evaluation or comparable execution verified; DiscoveryWorld+Groq remains suspended, previous F2 blocked.",
-      "resolution": "One bounded compact-case development round; stop if acquisition, isolation or comparative resource feasibility fail. No bypass, no E01."
+      "reason": "Primera adquisición C0 verificada; falta comparabilidad C1/C2, segunda familia, evaluación y prerregistro; DiscoveryWorld suspendido y F2 anterior bloqueado.",
+      "resolution": "Dos trabajos restantes de ronda correctiva si procede; revisar resultado y costo acumulado antes de ampliar. Sin eludir F2 ni E01."
     }
   ],
   "constraints": [
@@ -112,7 +112,8 @@
       "evidence/M0/T02-discoveryworld-science-01.md",
       "evidence/M0/T02-discoveryworld-context-01.md",
       "evidence/M0/T02-discoveryworld-native-01.md",
-      "evidence/M0/T02-minimal-evidence-construct-v0.1.md"
+      "evidence/M0/T02-minimal-evidence-construct-v0.1.md",
+      "evidence/M0/T02-minimal-evidence-c0-01.md"
     ],
     "audits": [
       "audits/design-review-2026-11-27.md"
@@ -124,14 +125,14 @@
     "observational_record": "research/emergent-methodological-observations.md"
   },
   "last_transaction": {
-    "id": "M0-REORIENTATION-2026-12-03",
-    "parent_commit": "31a35de21fa1cdb049c76123bea5b7d5111980d1",
-    "record": "LOG.md#m0-reorientation-2026-12-03",
-    "verification": "Verify main, amendment, observation, evidence, plan/protocol links, log/decisions/state and frozen design/baseline."
+    "id": "M0-T02-MINIMAL-C0-2026-12-03",
+    "parent_commit": "c52f4b9799530d64e95123f257deda138e3451ce",
+    "record": "LOG.md#m0-t02-minimal-c0-2026-12-03",
+    "verification": "Verify main and evidence, longitudinal observation, decisions, log, state and preserved baseline/design."
   },
   "partial_tasks": {
     "T05": "Casos analíticos y rúbrica parcial; 8 fixtures F1 verificados, puntos retenidos e horizonte insuficientes en DEV-F1-01; capacidad discriminante y manifiesto pendientes.",
-    "T06": "Frontera, recuperación local, transferencia y API verificadas en alcance técnico; F1 no produjo observaciones; revisión de constructo y rúbrica determinista parcial realizada. F2 no ejecutado por bloqueo; no M0.",
-    "T02": "Reorientation approved, DiscoveryWorld reserved, new minimal textual construct analyzed (20 deterministic combinations, disjoint heldout); actor/second family pending."
+    "T06": "Pruebas previas de frontera/recuperación conservadas; C0 del nuevo caso realizó mediciones y concluyó. C1/C2, frontera integral, evaluación y comparabilidad pendientes.",
+    "T02": "Reorientación aprobada; constructo compacto DEV-EVIDENCE-01 enumerado y C0 adquirió evidencia en ejecución real; C1/C2, segunda familia y alcance pendiente."
   }
 }

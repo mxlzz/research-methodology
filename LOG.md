@@ -119,3 +119,6 @@
 
 ## M0-REORIENTATION-2026-12-03
 - Usuario aprueba reorientación y registro de aprendizajes. [Enmienda](decisions/amendments/M0-proportionality-2026-12-03.md), [observación O-001](research/emergent-methodological-observations.md), [constructo mínimo](evidence/M0/T02-minimal-evidence-construct-v0.1.md): 20 combinaciones enumeradas, perfiles de políticas distintos y predicciones retenidas disjuntas. Sin actores ni nuevos jobs. DiscoveryWorld en reserva, siguiente calibración compacta acotada; sin E01. No modificar diseñador ni comparadores.
+
+## M0-T02-MINIMAL-C0-2026-12-03
+- [C0 compacto](evidence/M0/T02-minimal-evidence-c0-01.md): primera adquisición efectiva en desarrollo, 5 solicitudes/5139 tokens, 4 acciones/3 mediciones, mecanismo respaldado y 3/3 predicciones retenidas, cierre voluntario. Registro privado verificado. Seguimiento O-001 provisional; C1/C2 y F2 pendientes. Sin E01.
