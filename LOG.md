@@ -116,3 +116,6 @@
 
 ## M0-T02-DW-NATIVE-2026-12-02
 - [Intervención nativa y contexto](evidence/M0/T02-discoveryworld-native-01.md): recorrido favorable conocido por investigador, 21/21 acciones, 4 consultas, maduración +6 ticks. Job 37 s, sin LLM. 11076 tokens observables, estimación 14726 cruza referencia 8K antes de intervención; no rechazo HTTP probado. Registro privado verificado. Suspender combinación DiscoveryWorld+Groq Free como candidato; solicitar evaluación de backend alternativo gratuito. Sin E01, no cambio de condiciones.
+
+## M0-REORIENTATION-2026-12-03
+- Usuario aprueba reorientación y registro de aprendizajes. [Enmienda](decisions/amendments/M0-proportionality-2026-12-03.md), [observación O-001](research/emergent-methodological-observations.md), [constructo mínimo](evidence/M0/T02-minimal-evidence-construct-v0.1.md): 20 combinaciones enumeradas, perfiles de políticas distintos y predicciones retenidas disjuntas. Sin actores ni nuevos jobs. DiscoveryWorld en reserva, siguiente calibración compacta acotada; sin E01. No modificar diseñador ni comparadores.

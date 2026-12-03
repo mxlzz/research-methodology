@@ -30,3 +30,6 @@ Repetir en instancias inéditas, semillas y horizontes; eventualmente modelos/do
 
 ## M5 — Transferencia y cierre
 Proponer qué modificar, conservar o retirar del diseñador, con evidencia y condiciones de uso. Casos retrospectivos autorizados pueden orientar transferencia, no sustituir contrafactuales; no reanudar Autonomous Scientific Research sin aprobación. Puerta M5: auditoría final frente al objetivo original, resultados negativos, trazabilidad, costos, limitaciones y propuesta humana de transferencia. No modificar el diseñador sin autorización.
+
+## Enmienda de dirección — 03/12/2026
+Aplicar [enmienda de proporcionalidad M0](decisions/amendments/M0-proportionality-2026-12-03.md) y [registro observacional](research/emergent-methodological-observations.md) sin agregar fases ni modificar puertas, condiciones o mandato. Priorizar prueba mínima informativa y evaluar costo acumulado antes de ampliar preparación; DiscoveryWorld queda candidato de transferencia posterior. La observación retrospectiva no sustituye E01.

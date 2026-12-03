@@ -22,3 +22,6 @@ Evidencias: crear archivos específicos cuando existan en evidence/<hito>/<tarea
 ## Límites
 
 Presupuesto monetario 0. No usar recursos pagos, cambiar objetivo sustantivo, modificar diseñador activo, ni reanudar Autonomous Scientific Research sin aprobación. No construir plataformas/auditores por defecto. Si falla aislamiento, medición o disponibilidad gratuita, documentar bloqueo y alternativa. El diseño aprobado permite preparar el piloto y ejecutarlo tras prerregistro y puerta M0; no omitir estos prerrequisitos. Ajustes sustantivos de comparadores, presupuesto autorizado o mandato requieren revisión humana. La calidad de este protocolo también es revisable; no contaminar tratamientos y no cambiar métricas tras conocer datos sin registrar desviación y separar análisis exploratorio.
+
+## Revisión de trayectoria y aprendizaje observacional
+Aplicar [enmienda de dirección](decisions/amendments/M0-proportionality-2026-12-03.md). Al resolver incertidumbre material o ampliar preparación, revisar esfuerzo acumulado frente a incertidumbre científica reducida, alternativa directa y costo de oportunidad. Registrar observaciones y consecuencias relevantes en [registro longitudinal](research/emergent-methodological-observations.md), sin convertirlo en tarea periódica ni comunicarlo a sujetos. Mantener límites y puertas del plan.

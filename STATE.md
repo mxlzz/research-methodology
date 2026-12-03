@@ -11,3 +11,5 @@ Punto de entrada. El diseño experimental fue aprobado el 27/11/2026. El estado 
 - [Línea base congelada](baselines/designer-2026-11-27.md), [bitácora](LOG.md), [decisiones](decisions/DECISIONS.md).
 
 No reanudar Autonomous Scientific Research ni modificar el diseñador sin autorización. La inicialización no equivale a prueba experimental. Antes de E01 completar preparación y prerregistro.
+
+- [Enmienda de dirección M0](decisions/amendments/M0-proportionality-2026-12-03.md) y [observaciones metodológicas emergentes](research/emergent-methodological-observations.md): estrategia del investigador; no tratamiento ni estado dinámico.

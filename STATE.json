@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "project": "research-methodology",
-  "status": "blocked_waiting_for_backend_viability_decision",
+  "status": "ready_for_minimal_development_validation",
   "design_approval": {
     "date": "2026-11-27",
     "confirmed": true,
@@ -15,11 +15,11 @@
   },
   "current_task": {
     "id": "T02",
-    "status": "blocked",
-    "title": "Revisión de selección y viabilidad de entorno existente",
-    "acceptance": "Dos familias discriminantes, entorno gratuito admisible con adquisición de evidencia, cierre voluntario, verdad/observables separados y costo proporcionado; selección provisional DiscoveryWorld F1, F2 no resuelta."
+    "status": "in_progress",
+    "title": "Reorientación hacia prueba mínima informativa",
+    "acceptance": "Dos familias discriminantes con evidencia efectiva, cierre voluntario, predicción retenida, comparabilidad y costo proporcionado; validar constructo compacto antes de ampliar infraestructura."
   },
-  "next_action": "Solicitar autorización acotada para evaluar backend alternativo gratuito de contexto suficiente y custodia verificable, preservando C0/C1/C2; preferir mismo modelo si viable, no sustituir backend/modelo E01-A sin aprobación. Si no hay alternativa admisible, suspender. DiscoveryWorld+Groq Free suspendido como candidato de piloto por viabilidad no demostrada; no más compresión por inercia, no F2 bloqueado ni E01.",
+  "next_action": "Validar una sola interfaz mínima de evidencia textual DEV-EVIDENCE-01 (nuevo caso público), C0 primero, sin forzar acciones ni repetir operación F2 bloqueada. Verificar acceso admisible, estimación de contexto y custodia; si hay adquisición, verificar C1/C2 comparables bajo techo acumulado; si no, suspender y revisar. No E01 hasta dos familias, T05/T06/T07 y M0.",
   "completed_tasks": [
     "T01",
     "T03",
@@ -35,21 +35,36 @@
     "per_run_tokens_provisional": 100000,
     "per_run_environment_actions_provisional": 150,
     "pilot_runs_provisional": 18,
-    "external_evaluation_cap": null
+    "external_evaluation_cap": null,
+    "corrective_preparation": {
+      "scope": "M0-REORIENTATION-2026-12-03",
+      "max_jobs": 3,
+      "max_minutes_per_job": 5,
+      "max_model_calls_per_job": 12,
+      "max_observed_processed_tokens_total": 60000,
+      "max_active_minutes_per_uncertainty": 30,
+      "max_substantive_operations_per_uncertainty": 12,
+      "observed_jobs": 0,
+      "observed_model_calls": 0,
+      "observed_model_tokens": 0,
+      "substantive_operations_recorded": 1,
+      "active_minutes": null,
+      "notes": "One construct enumeration, grouped canonical readings and transaction separate; no claim exact researcher time or tokens. Suspend at cap or material failure."
+    }
   },
   "open_uncertainties": [
     "C2: borrador normativo v0.1 congelado, materialización y equivalencia por verificar T06; no réplica conductual",
-    "Plant Nutrients: recorrido nativo favorable guiado 21/21 acciones, cuatro consultas, maduración +6 ticks. Falta identificación autónoma, contraste negativo nativo, predicción retenida, variantes y segunda familia.",
+    "DiscoveryWorld reserved; new DEV-EVIDENCE-01 analytical enumeration verifies differing policy outcomes and held-out disjointness; actual delayed state/actor and second family pending.",
     "Snapshot actual a demanda y UUID observados comprobados en recorrido técnico; frontera completa, actor, recuperación del mundo y campaña pendientes.",
-    "Interfaz a demanda: 11076 tokens reales de texto observable, estimación con reserva 14726 cruza referencia 8K antes de configurar suelo. No rechazo API largo medido ni garantía de caché; GPT-OSS-20B comparte cuota nominal. Alternativa gratuita y custodia por verificar; E01-A no alterada.",
+    "Prior DiscoveryWorld+Groq Free combination suspended, no actual long-request rejection measured. Preserve Groq E01-A for compact candidate only if viable; no backend substitution.",
     "Rúbrica de mecanismo verificada sobre ocho fixtures deterministas públicos; codificación semántica manual no ciega y parcial, evaluación externa/cap no definidos."
   ],
   "blockers": [
     {
-      "scope": "T02, T05/T06/T07 y E01",
-      "status": "blocked_waiting_for_backend_viability_decision",
-      "reason": "Recorrido nativo favorable mínimo acumula 11076 tokens observables y estimación 14726 con reserva; no se demuestra horizonte comparable sin depender de caché. Segunda familia pendiente; F2 anterior bloqueado.",
-      "resolution": "Autorización para evaluar alternativa gratuita de backend con contexto/custodia suficiente; no cambio efectivo sin aprobación, no más compresión por inercia, no repetir F2 ni E01. Si no viable, suspender."
+      "scope": "M0/T05/T06/T07 and E01",
+      "status": "conditional_block",
+      "reason": "No discriminating actor development, second family, final evaluation or comparable execution verified; DiscoveryWorld+Groq remains suspended, previous F2 blocked.",
+      "resolution": "One bounded compact-case development round; stop if acquisition, isolation or comparative resource feasibility fail. No bypass, no E01."
     }
   ],
   "constraints": [
@@ -96,24 +111,27 @@
       "evidence/M0/T02-discoveryworld-contract-01.md",
       "evidence/M0/T02-discoveryworld-science-01.md",
       "evidence/M0/T02-discoveryworld-context-01.md",
-      "evidence/M0/T02-discoveryworld-native-01.md"
+      "evidence/M0/T02-discoveryworld-native-01.md",
+      "evidence/M0/T02-minimal-evidence-construct-v0.1.md"
     ],
     "audits": [
       "audits/design-review-2026-11-27.md"
     ],
     "amendments": [
-      "decisions/amendments/E01-backend-variation-v1.md"
-    ]
+      "decisions/amendments/E01-backend-variation-v1.md",
+      "decisions/amendments/M0-proportionality-2026-12-03.md"
+    ],
+    "observational_record": "research/emergent-methodological-observations.md"
   },
   "last_transaction": {
-    "id": "M0-T02-DW-NATIVE-2026-12-02",
-    "parent_commit": "93dc27cc4a2e7ce5cf86f347912ea37852b231cf",
-    "record": "LOG.md#m0-t02-dw-native-2026-12-02",
-    "verification": "Verify published commit and evidence, log, decisions and state."
+    "id": "M0-REORIENTATION-2026-12-03",
+    "parent_commit": "31a35de21fa1cdb049c76123bea5b7d5111980d1",
+    "record": "LOG.md#m0-reorientation-2026-12-03",
+    "verification": "Verify main, amendment, observation, evidence, plan/protocol links, log/decisions/state and frozen design/baseline."
   },
   "partial_tasks": {
     "T05": "Casos analíticos y rúbrica parcial; 8 fixtures F1 verificados, puntos retenidos e horizonte insuficientes en DEV-F1-01; capacidad discriminante y manifiesto pendientes.",
     "T06": "Frontera, recuperación local, transferencia y API verificadas en alcance técnico; F1 no produjo observaciones; revisión de constructo y rúbrica determinista parcial realizada. F2 no ejecutado por bloqueo; no M0.",
-    "T02": "DiscoveryWorld disponible, mediciones instrumentales, crecimiento demorado y recorrido nativo favorable validados; acceso a demanda no garantiza horizonte bajo Groq Free. Suspendida combinación; dos familias y backend admisible pendientes."
+    "T02": "Reorientation approved, DiscoveryWorld reserved, new minimal textual construct analyzed (20 deterministic combinations, disjoint heldout); actor/second family pending."
   }
 }
