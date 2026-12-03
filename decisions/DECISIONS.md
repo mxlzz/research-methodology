@@ -91,3 +91,5 @@
 - 2026-12-03 (M0-REORIENTATION-2026-12-03): aprobación humana de [reorientación](amendments/M0-proportionality-2026-12-03.md); registrar fenómeno y consecuencias en [registro observacional](../research/emergent-methodological-observations.md), no evidencia causal. Priorizar constructo mínimo y límite acumulado, sin cambiar condiciones, puertas, gasto ni backend. DiscoveryWorld reservado; nuevo caso analítico, no ejecución F2 bloqueada.
 
 - 2026-12-03 (M0-T02-MINIMAL-C0-2026-12-03): [C0 compacto](../evidence/M0/T02-minimal-evidence-c0-01.md) pasa adquisición y cierre en desarrollo. Continuar comprobación C1/C2 dentro del techo restante sin cambiar condiciones ni modelo; no inferir superioridad ni levantar puerta M0.
+
+- 2026-12-03 (M0-T02-MINIMAL-TRIAD-2026-12-03): [cierre de ronda correctiva](../evidence/M0/T02-minimal-evidence-triad-01.md). Preservar resultados y falta de adherencia; analizar por asignación, no corregir C2 retrospectivamente. Suspender al alcanzar techo de tres trabajos y someter a revisión humana la preparación mínima de segunda familia estratégica distinta. No ampliar por saldo de tokens, no repetir F2 bloqueado, no E01.

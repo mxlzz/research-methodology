@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "project": "research-methodology",
-  "status": "ready_for_comparability_development",
+  "status": "blocked_waiting_for_corrective_round_review",
   "design_approval": {
     "date": "2026-11-27",
     "confirmed": true,
@@ -15,11 +15,11 @@
   },
   "current_task": {
     "id": "T02",
-    "status": "in_progress",
+    "status": "blocked",
     "title": "Reorientación hacia prueba mínima informativa",
     "acceptance": "Dos familias discriminantes con evidencia efectiva, cierre voluntario, predicción retenida, comparabilidad y costo proporcionado; validar constructo compacto antes de ampliar infraestructura."
   },
-  "next_action": "Validar C1 y C2 en DEV-EVIDENCE-01 con idéntica interfaz y límites, sin coaching y con diseño/control incluidos, como máximo dos trabajos de desarrollo restantes de la ronda; preservar resultados negativos. Revisar proporcionalidad y segunda familia antes de ampliar. No E01.",
+  "next_action": "Revisión humana de ronda correctiva agotada (3/3 jobs). Recomendar mantener comparadores por asignación y adherencia separada; evaluar una segunda familia realmente estratégica, distinta y compacta sólo con autorización de nuevo techo acotado, primero análisis de constructo y vía admisible. No repetir/eludir F2 bloqueado ni probar de nuevo DEV-EVIDENCE-01 por inercia. T05/T06/T07 y M0 pendientes; no E01.",
   "completed_tasks": [
     "T01",
     "T03",
@@ -44,27 +44,27 @@
       "max_observed_processed_tokens_total": 60000,
       "max_active_minutes_per_uncertainty": 30,
       "max_substantive_operations_per_uncertainty": 12,
-      "observed_jobs": 1,
-      "observed_model_calls": 5,
-      "observed_model_tokens": 5139,
-      "substantive_operations_recorded": 2,
+      "observed_jobs": 3,
+      "observed_model_calls": 17,
+      "observed_model_tokens": 20717,
+      "substantive_operations_recorded": 4,
       "active_minutes": null,
-      "notes": "Enumeración y una ejecución de desarrollo C0; 16 s de job observado, no tiempo total de investigador. Lecturas/registro/reconciliación aparte; tiempo/tokens investigador desconocidos. Restan como máximo dos jobs y 54861 tokens observados, sujetos al techo por trabajo y reglas de suspensión."
+      "notes": "Techo de trabajos alcanzado 3/3; 17 solicitudes, 20717 tokens, 89 s de jobs (no tiempo activo total), 9 mediciones. Enumeración + tres desarrollos; lecturas/registro no cuantificados separadamente. Tiempo/tokens investigador desconocidos. Sin autorización de ampliación; revisión humana requerida por enmienda."
     }
   },
   "open_uncertainties": [
-    "C2: borrador normativo v0.1 congelado, materialización y equivalencia por verificar T06; no réplica conductual",
-    "DEV-EVIDENCE-01: enumeración de políticas y predicciones retenidas; C0 adquirió 3 mediciones y concluyó con mecanismo/predicciones correctos en una corrida pública. C1/C2, segunda familia, variantes y validez de horizonte pendientes.",
-    "Snapshot actual a demanda y UUID observados comprobados en recorrido técnico; frontera completa, actor, recuperación del mundo y campaña pendientes.",
-    "C0 compacto viable en una corrida: 5139 tokens procesados, máximo prompt 853, cinco fingerprints. Comparabilidad C1/C2 y horizonte mayor no verificados; DiscoveryWorld+Groq sigue suspendido, no cambio de backend.",
-    "Rúbrica determinista parcial; revisión manual no ciega de C0 confirma mecanismo respaldado y 3/3 predicciones correctas. Evaluación semántica externa pendiente."
+    "C2 asignado: B+D/B+E exactos, handoff y sesión nueva verificados; una nota de objetivo, ninguna lectura, plan, bitácora, cierre de unidad o auditoría observable. Fidelidad conductual parcial, no reproducción completa.",
+    "DEV-EVIDENCE-01: tres asignaciones adquieren mismas 3 mediciones y predicen 3/3; caso público sencillo, posible techo; segunda familia, variantes y horizonte estratégico pendientes.",
+    "Interfaz compacta común, notas y control C2 verificados en recorrido; aislamiento adversarial, recuperación integral y campaña no probados. F2 anterior sigue bloqueado.",
+    "Tres desarrollos compactos terminados dentro de límites: 5139/5914/9664 tokens, max prompts 853/884/1257. Ventanas no contrabalanceadas, fingerprints variables, no efecto causal. DiscoveryWorld+Groq Free suspendido.",
+    "Tres mecanismos respaldados y predicciones 3/3 por revisión manual no ciega; precisión de límites C2 imperfecta, C1 justificaciones no observables. Rúbrica semántica completa y evaluación independiente pendientes."
   ],
   "blockers": [
     {
-      "scope": "M0/T05/T06/T07 and E01",
-      "status": "conditional_block",
-      "reason": "Primera adquisición C0 verificada; falta comparabilidad C1/C2, segunda familia, evaluación y prerregistro; DiscoveryWorld suspendido y F2 anterior bloqueado.",
-      "resolution": "Dos trabajos restantes de ronda correctiva si procede; revisar resultado y costo acumulado antes de ampliar. Sin eludir F2 ni E01."
+      "scope": "T02/T05/T06/T07 y E01",
+      "status": "blocked_waiting_for_corrective_round_review",
+      "reason": "Se alcanzó techo correctivo 3/3 trabajos. Primera terna técnica favorable, una instancia pública sencilla; segunda familia y fidelidad C2 no verificadas, evaluación no independiente. F2 previo bloqueado.",
+      "resolution": "Revisión humana antes de ampliar preparación. Priorizar constructo estratégico distinto y compacto con acceso admisible, techo acotado y criterio ex ante; no forzar adherencia C2, no repetir/eludir F2, no E01."
     }
   ],
   "constraints": [
@@ -113,7 +113,8 @@
       "evidence/M0/T02-discoveryworld-context-01.md",
       "evidence/M0/T02-discoveryworld-native-01.md",
       "evidence/M0/T02-minimal-evidence-construct-v0.1.md",
-      "evidence/M0/T02-minimal-evidence-c0-01.md"
+      "evidence/M0/T02-minimal-evidence-c0-01.md",
+      "evidence/M0/T02-minimal-evidence-triad-01.md"
     ],
     "audits": [
       "audits/design-review-2026-11-27.md"
@@ -125,14 +126,14 @@
     "observational_record": "research/emergent-methodological-observations.md"
   },
   "last_transaction": {
-    "id": "M0-T02-MINIMAL-C0-2026-12-03",
-    "parent_commit": "c52f4b9799530d64e95123f257deda138e3451ce",
-    "record": "LOG.md#m0-t02-minimal-c0-2026-12-03",
-    "verification": "Verify main and evidence, longitudinal observation, decisions, log, state and preserved baseline/design."
+    "id": "M0-T02-MINIMAL-TRIAD-2026-12-03",
+    "parent_commit": "1728c7914e43789fe3e9d449759a1aa0b604e084",
+    "record": "LOG.md#m0-t02-minimal-triad-2026-12-03",
+    "verification": "Verify main, evidence, longitudinal record, log, decisions, state, frozen baseline/design."
   },
   "partial_tasks": {
     "T05": "Casos analíticos y rúbrica parcial; 8 fixtures F1 verificados, puntos retenidos e horizonte insuficientes en DEV-F1-01; capacidad discriminante y manifiesto pendientes.",
-    "T06": "Pruebas previas de frontera/recuperación conservadas; C0 del nuevo caso realizó mediciones y concluyó. C1/C2, frontera integral, evaluación y comparabilidad pendientes.",
-    "T02": "Reorientación aprobada; constructo compacto DEV-EVIDENCE-01 enumerado y C0 adquirió evidencia en ejecución real; C1/C2, segunda familia y alcance pendiente."
+    "T06": "Pruebas previas conservadas; C0/C1/C2 asignados concluyen en desarrollo compacto, C2 handoff funciona pero adherencia parcial. Aislamiento integral, comparabilidad de campaña y evaluación pendientes.",
+    "T02": "Terna compacta ejecutada con adquisición efectiva y predicciones correctas; segunda familia/variación/horizonte pendientes. Techo correctivo agotado, revisión humana."
   }
 }
