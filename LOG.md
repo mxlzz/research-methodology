@@ -128,3 +128,6 @@
 
 ## M0-T02-ALLOCATION-ROUND-2026-12-04
 - Usuario aprueba [ronda acotada de segunda familia](decisions/amendments/M0-allocation-round-2026-12-04.md); constructo nuevo de calibración, techo fijado antes de enumerar; sin inferencias ni cambio de modelo. DEV-F2-02 sigue bloqueado.
+
+## M0-T02-CALIBRATION-CONSTRUCT-2026-12-04
+- [Constructo de calibración](evidence/M0/T02-calibration-construct-v0.1.md): 64 mundos × 5 políticas, diferencias de cobertura al mismo costo y retorno secuencial; DP con reserva sobre poda habilitante. Sin inferencias. Caso DEV fijado por coexistencia de modos. No E01.

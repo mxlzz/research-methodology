@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "project": "research-methodology",
-  "status": "ready_for_calibration_construct_review",
+  "status": "ready_for_calibration_development",
   "design_approval": {
     "date": "2026-11-27",
     "confirmed": true,
@@ -19,7 +19,7 @@
     "title": "Segunda familia: asignación y calibración de evidencia",
     "acceptance": "Dos familias discriminantes con evidencia efectiva, cierre voluntario, predicción retenida, comparabilidad y costo proporcionado; validar constructo compacto antes de ampliar infraestructura."
   },
-  "next_action": "Enumerar 64 mundos de DEV-CALIBRATION-01, verificar diferencias de cobertura/costo, retorno secuencial y predicción retenida. Si satisface criterios y vía admisible, C0 de desarrollo nuevo; no repetir/eludir DEV-F2-02, no E01.",
+  "next_action": "Corregir verificación DP para diagnósticos habilitantes sin nueva inferencia; luego un C0 de DEV-CALIBRATION-01 si vía admitida, mismo controlador y modelo; sin repetir/eludir DEV-F2-02. No E01.",
   "completed_tasks": [
     "T01",
     "T03",
@@ -62,13 +62,13 @@
       "observed_jobs": 0,
       "observed_model_calls": 0,
       "observed_model_tokens": 0,
-      "substantive_operations_recorded": 0,
+      "substantive_operations_recorded": 1,
       "active_minutes": null
     }
   },
   "open_uncertainties": [
     "C2 asignado: B+D/B+E exactos, handoff y sesión nueva verificados; una nota de objetivo, ninguna lectura, plan, bitácora, cierre de unidad o auditoría observable. Fidelidad conductual parcial, no reproducción completa.",
-    "DEV-EVIDENCE-01: tres asignaciones adquieren mismas 3 mediciones y predicen 3/3; caso público sencillo, posible techo; segunda familia, variantes y horizonte estratégico pendientes.",
+    "Primera familia compacta validada técnicamente; segunda familia nueva de calibración: 320 trayectorias analíticas en 64 mundos confirman perfiles estratégicos distintos, actor pendiente; optimalidad DP requiere revisar poda.",
     "Interfaz compacta común, notas y control C2 verificados en recorrido; aislamiento adversarial, recuperación integral y campaña no probados. F2 anterior sigue bloqueado.",
     "Tres desarrollos compactos terminados dentro de límites: 5139/5914/9664 tokens, max prompts 853/884/1257. Ventanas no contrabalanceadas, fingerprints variables, no efecto causal. DiscoveryWorld+Groq Free suspendido.",
     "Tres mecanismos respaldados y predicciones 3/3 por revisión manual no ciega; precisión de límites C2 imperfecta, C1 justificaciones no observables. Rúbrica semántica completa y evaluación independiente pendientes."
@@ -128,7 +128,8 @@
       "evidence/M0/T02-discoveryworld-native-01.md",
       "evidence/M0/T02-minimal-evidence-construct-v0.1.md",
       "evidence/M0/T02-minimal-evidence-c0-01.md",
-      "evidence/M0/T02-minimal-evidence-triad-01.md"
+      "evidence/M0/T02-minimal-evidence-triad-01.md",
+      "evidence/M0/T02-calibration-construct-v0.1.md"
     ],
     "audits": [
       "audits/design-review-2026-11-27.md"
@@ -141,14 +142,14 @@
     "observational_record": "research/emergent-methodological-observations.md"
   },
   "last_transaction": {
-    "id": "M0-T02-ALLOCATION-ROUND-2026-12-04",
-    "parent_commit": "af7af0bb590a869a057b4a20fcf142446374fc76",
-    "record": "LOG.md#m0-t02-allocation-round-2026-12-04",
-    "verification": "Verify main, amendment, log, decisions and state; preserve design and baseline."
+    "id": "M0-T02-CALIBRATION-CONSTRUCT-2026-12-04",
+    "parent_commit": "2aa94389db52b1a7e397eb93a671501556dd88e7",
+    "record": "LOG.md#m0-t02-calibration-construct-2026-12-04",
+    "verification": "Verify main, evidence, log, decisions, state and frozen design."
   },
   "partial_tasks": {
     "T05": "Casos analíticos y rúbrica parcial; 8 fixtures F1 verificados, puntos retenidos e horizonte insuficientes en DEV-F1-01; capacidad discriminante y manifiesto pendientes.",
     "T06": "Pruebas previas conservadas; C0/C1/C2 asignados concluyen en desarrollo compacto, C2 handoff funciona pero adherencia parcial. Aislamiento integral, comparabilidad de campaña y evaluación pendientes.",
-    "T02": "Terna compacta ejecutada con adquisición efectiva y predicciones correctas; segunda familia/variación/horizonte pendientes. Techo correctivo agotado, revisión humana."
+    "T02": "Primera familia terna técnica; segunda familia calibración analítica con perfiles de cobertura distintos, validar actor."
   }
 }
