@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "project": "research-methodology",
-  "status": "blocked_waiting_for_corrective_round_review",
+  "status": "ready_for_calibration_construct_review",
   "design_approval": {
     "date": "2026-11-27",
     "confirmed": true,
@@ -15,11 +15,11 @@
   },
   "current_task": {
     "id": "T02",
-    "status": "blocked",
-    "title": "Reorientación hacia prueba mínima informativa",
+    "status": "in_progress",
+    "title": "Segunda familia: asignación y calibración de evidencia",
     "acceptance": "Dos familias discriminantes con evidencia efectiva, cierre voluntario, predicción retenida, comparabilidad y costo proporcionado; validar constructo compacto antes de ampliar infraestructura."
   },
-  "next_action": "Revisión humana de ronda correctiva agotada (3/3 jobs). Recomendar mantener comparadores por asignación y adherencia separada; evaluar una segunda familia realmente estratégica, distinta y compacta sólo con autorización de nuevo techo acotado, primero análisis de constructo y vía admisible. No repetir/eludir F2 bloqueado ni probar de nuevo DEV-EVIDENCE-01 por inercia. T05/T06/T07 y M0 pendientes; no E01.",
+  "next_action": "Enumerar 64 mundos de DEV-CALIBRATION-01, verificar diferencias de cobertura/costo, retorno secuencial y predicción retenida. Si satisface criterios y vía admisible, C0 de desarrollo nuevo; no repetir/eludir DEV-F2-02, no E01.",
   "completed_tasks": [
     "T01",
     "T03",
@@ -50,6 +50,20 @@
       "substantive_operations_recorded": 4,
       "active_minutes": null,
       "notes": "Techo de trabajos alcanzado 3/3; 17 solicitudes, 20717 tokens, 89 s de jobs (no tiempo activo total), 9 mediciones. Enumeración + tres desarrollos; lecturas/registro no cuantificados separadamente. Tiempo/tokens investigador desconocidos. Sin autorización de ampliación; revisión humana requerida por enmienda."
+    },
+    "allocation_preparation": {
+      "scope": "M0-T02-ALLOCATION-ROUND-2026-12-04",
+      "max_jobs": 3,
+      "max_minutes_per_job": 5,
+      "max_model_calls_per_job": 12,
+      "max_observed_processed_tokens_total": 60000,
+      "max_active_minutes_per_uncertainty": 30,
+      "max_substantive_operations_per_uncertainty": 12,
+      "observed_jobs": 0,
+      "observed_model_calls": 0,
+      "observed_model_tokens": 0,
+      "substantive_operations_recorded": 0,
+      "active_minutes": null
     }
   },
   "open_uncertainties": [
@@ -62,9 +76,9 @@
   "blockers": [
     {
       "scope": "T02/T05/T06/T07 y E01",
-      "status": "blocked_waiting_for_corrective_round_review",
-      "reason": "Se alcanzó techo correctivo 3/3 trabajos. Primera terna técnica favorable, una instancia pública sencilla; segunda familia y fidelidad C2 no verificadas, evaluación no independiente. F2 previo bloqueado.",
-      "resolution": "Revisión humana antes de ampliar preparación. Priorizar constructo estratégico distinto y compacto con acceso admisible, techo acotado y criterio ex ante; no forzar adherencia C2, no repetir/eludir F2, no E01."
+      "status": "conditional_block",
+      "reason": "Segunda familia y capacidad discriminante sin demostrar; adherencia C2 parcial y evaluación no independiente; DEV-F2-02 bloqueado.",
+      "resolution": "Nueva ronda autorizada con techo previo; analizar constructo nuevo de calibración, sólo ejecutar prueba nueva si admisible; no E01."
     }
   ],
   "constraints": [
@@ -121,15 +135,16 @@
     ],
     "amendments": [
       "decisions/amendments/E01-backend-variation-v1.md",
-      "decisions/amendments/M0-proportionality-2026-12-03.md"
+      "decisions/amendments/M0-proportionality-2026-12-03.md",
+      "decisions/amendments/M0-allocation-round-2026-12-04.md"
     ],
     "observational_record": "research/emergent-methodological-observations.md"
   },
   "last_transaction": {
-    "id": "M0-T02-MINIMAL-TRIAD-2026-12-03",
-    "parent_commit": "1728c7914e43789fe3e9d449759a1aa0b604e084",
-    "record": "LOG.md#m0-t02-minimal-triad-2026-12-03",
-    "verification": "Verify main, evidence, longitudinal record, log, decisions, state, frozen baseline/design."
+    "id": "M0-T02-ALLOCATION-ROUND-2026-12-04",
+    "parent_commit": "af7af0bb590a869a057b4a20fcf142446374fc76",
+    "record": "LOG.md#m0-t02-allocation-round-2026-12-04",
+    "verification": "Verify main, amendment, log, decisions and state; preserve design and baseline."
   },
   "partial_tasks": {
     "T05": "Casos analíticos y rúbrica parcial; 8 fixtures F1 verificados, puntos retenidos e horizonte insuficientes en DEV-F1-01; capacidad discriminante y manifiesto pendientes.",

@@ -93,3 +93,5 @@
 - 2026-12-03 (M0-T02-MINIMAL-C0-2026-12-03): [C0 compacto](../evidence/M0/T02-minimal-evidence-c0-01.md) pasa adquisición y cierre en desarrollo. Continuar comprobación C1/C2 dentro del techo restante sin cambiar condiciones ni modelo; no inferir superioridad ni levantar puerta M0.
 
 - 2026-12-03 (M0-T02-MINIMAL-TRIAD-2026-12-03): [cierre de ronda correctiva](../evidence/M0/T02-minimal-evidence-triad-01.md). Preservar resultados y falta de adherencia; analizar por asignación, no corregir C2 retrospectivamente. Suspender al alcanzar techo de tres trabajos y someter a revisión humana la preparación mínima de segunda familia estratégica distinta. No ampliar por saldo de tokens, no repetir F2 bloqueado, no E01.
+
+- 2026-12-04 (M0-T02-ALLOCATION-ROUND-2026-12-04): [segunda ronda](amendments/M0-allocation-round-2026-12-04.md) autorizada, techo 3 jobs/60000 tokens, primero análisis de 64 mundos. No repetir operación bloqueada, no E01.

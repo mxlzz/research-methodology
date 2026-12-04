@@ -125,3 +125,6 @@
 
 ## M0-T02-MINIMAL-TRIAD-2026-12-03
 - [Terna compacta](evidence/M0/T02-minimal-evidence-triad-01.md): C1 y C2 terminados, misma adquisición/predicciones que C0, 5914 y 9664 tokens. C2 handoff y sesión fresca, adherencia parcial; sin comparación causal. Total ronda 3 jobs/17 llamadas/20717 tokens, nueve mediciones, 89 s de jobs. Techo alcanzado; suspender para revisión humana de siguiente ronda centrada en segunda familia, sin eludir F2 ni E01. Registros privados verificados.
+
+## M0-T02-ALLOCATION-ROUND-2026-12-04
+- Usuario aprueba [ronda acotada de segunda familia](decisions/amendments/M0-allocation-round-2026-12-04.md); constructo nuevo de calibración, techo fijado antes de enumerar; sin inferencias ni cambio de modelo. DEV-F2-02 sigue bloqueado.
