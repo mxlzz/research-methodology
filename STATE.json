@@ -19,7 +19,7 @@
     "title": "Preparación final: frontera/custodia y recuperación",
     "acceptance": "Prueba efectiva de frontera y custodia integrada, recuperación/corte terminal, banco/evaluador y presupuesto común antes de T07/M0."
   },
-  "next_action": "Avanzar T05 con calibración semántica sobre entregas de desarrollo existentes; en paralelo buscar diagnóstico accionable o vía integrada admisible gratuita para T06. No repetir workflows rechazados sin nueva evidencia, no generar reservado ni E01.",
+  "next_action": "Revisar una vía integrada gratuita distinta para T06 y reconciliar workflow defectuoso (sin nuevos intentos a ciegas); verificar manejo terminal, aislamiento real y exportación/custodia. Evaluación semántica separada si viable. No generar reservado ni E01.",
   "completed_tasks": [
     "T01",
     "T03",
@@ -97,22 +97,30 @@
       "notes": "1 rechazo de admisión sin runner, alternativa local ejecutada (4 procesos, 28 acciones técnicas, 34 eventos). 0 inferencias. No repetir sin diagnóstico; tiempo/tokens investigador y facturación efectiva desconocidos.",
       "observed_remote_jobs": 0,
       "observed_local_subprocesses": 4,
-      "observed_local_actions": 28
+      "observed_local_actions": 28,
+      "automatic_rejected_workflows": 2,
+      "semantic_calibration": {
+        "development_records": 6,
+        "complete_deliveries": 5,
+        "truncated_deliveries": 1,
+        "new_actor_calls": 0,
+        "independent_evaluation": false
+      }
     }
   },
   "open_uncertainties": [
     "C2 asignado: prompts exactos y handoff en dos familias; adherencia parcial en primera (una nota sin lectura), sin archivos en segunda, segunda entrega truncada. No reproducción fiel completa; mantener asignación y separar adherencia.",
     "Dos familias compactas con constructos analíticos y adquisición real. Segunda: evidencia 4/6 por brazo, C0/C1 cierre con crédito y oportunidad informativa, C2 truncado. Variantes reservadas y horizonte estratégico/discriminación de campaña pendientes.",
-    "Frontera parcial: tercer workflow rechazado sin runner; funciones reales de despacho/SQLite pasaron fixture local (4 procesos, 28 acciones, 34 eventos, 4 bases íntegras). Frontera completa, corte terminal y custodia integrada pendientes; no generar oro.",
+    "Frontera parcial: tres rechazos deliberados sin runner y dos rechazos automáticos posteriores por commits de evidencia; prueba local limitada registrada previamente. Frontera completa, corte terminal y custodia integrada pendientes.",
     "33 llamadas previas revisadas, margen proxy mínimo 583; salida común 2000 y 20k agregados candidatos no verificados ni congelados; cuota nominal requiere programación serial. C2 truncación preservada.",
-    "13/13 fixtures de rúbrica normalizada pasaron; extracción semántica y evaluador separado pendientes. Banco reservado no generado y T07 borrador."
+    "13 fixtures normalizados previos y 6 entregas reales calibradas manualmente con verificación determinista; no evaluación independiente ni vínculo general por afirmación validado. Banco reservado/manifiesto pendientes."
   ],
   "blockers": [
     {
       "scope": "T06 integrado, T05 reservado, T07 y E01",
       "status": "blocked_integrated_preflight",
-      "reason": "Tres rechazos de workflow sin runner; alternativa local verificó sólo despacho y durabilidad. No PASS integrado de actor/custodia ni política terminal.",
-      "resolution": "Diagnóstico accionable o vía admisible gratuita distinta; T05 semántica sobre desarrollo puede avanzar independientemente. Sin reservado ni E01."
+      "reason": "Tres intentos deliberados y dos ejecuciones automáticas por commits de evidencia, todos sin runner; sin diagnóstico accionable. Prueba local previa limitada. No PASS integrado.",
+      "resolution": "Reconciliar workflow defectuoso sin reintentar; buscar vía gratuita admisible de actor, registro privado y corte terminal. T05 manual calibrado; reservado no generado."
     }
   ],
   "constraints": [
@@ -169,7 +177,8 @@
       "evidence/M0/T05-pilot-rubric-draft-v0.2.md",
       "evidence/M0/T06-final-preflight-01.md",
       "evidence/M0/T07-preregistration-draft-v0.1.md",
-      "evidence/M0/T06-final-preflight-02-local.md"
+      "evidence/M0/T06-final-preflight-02-local.md",
+      "evidence/M0/T05-semantic-calibration-01.md"
     ],
     "audits": [
       "audits/design-review-2026-11-27.md"
@@ -184,13 +193,13 @@
     "observational_record": "research/emergent-methodological-observations.md"
   },
   "last_transaction": {
-    "id": "M0-T06-LOCAL-BOUNDARY-2026-12-04",
-    "parent_commit": "f6b718788f3f679f8f8731a0a2393d6072b7a9e0",
-    "record": "LOG.md#m0-t06-local-boundary-2026-12-04",
-    "verification": "Verify evidence, decisions, log, state, original design and baseline unchanged; private exact script/result verified separately."
+    "id": "M0-T05-SEMANTIC-CALIBRATION-2026-12-04",
+    "parent_commit": "9f1dd79bd192e35eae328c61f3577adc2caf8ecb",
+    "record": "LOG.md#m0-t05-semantic-calibration-2026-12-04",
+    "verification": "Verify private normalization, public evidence, log, decisions, state and unchanged design/baseline."
   },
   "partial_tasks": {
-    "T05": "Reglas candidatas para variantes, rúbrica y 13 fixtures normalizados; banco reservado/manifiesto y evaluación semántica pendientes.",
+    "T05": "Calibración semántica manual no ciega sobre seis entregas reales, enumeración de mundos ejecutada y normalización privada verificada; cinco completas, una truncada separada. Pendientes evaluación separada/vinculación general por afirmación y banco reservado/manifiesto.",
     "T06": "Revisión metering histórica; tres workflows sin runner; PASS local limitado de despacho, notas y durabilidad SQLite, no frontera/custodia integrada ni corte terminal. Presupuesto definitivo pendiente.",
     "T02": "Dos familias candidatas analíticamente discriminantes y seis desarrollos reales; segunda identifica oportunidad de cierre y error de contabilidad. Aceptación limitada por comparabilidad, truncación y variantes; ronda agotada.",
     "T07": "Borrador de diseño analítico y orden; no prerregistrado ni congelado."

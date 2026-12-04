@@ -149,3 +149,6 @@
 
 ## M0-T06-LOCAL-BOUNDARY-2026-12-04
 - [Preflight alternativo](evidence/M0/T06-final-preflight-02-local.md): tercer workflow rechazado con 0 jobs; prueba local real de ambos controladores, 4 procesos, 28 acciones técnicas, 34 eventos, 4/4 bases íntegras, 0 inferencias. Script exacto y resultados verificados en custodia privada. PASS parcial, integración y política terminal pendientes. T05 semántica puede avanzar sin reservado. No E01.
+
+## M0-T05-SEMANTIC-CALIBRATION-2026-12-04
+- [Calibración semántica](evidence/M0/T05-semantic-calibration-01.md): seis entregas de desarrollo leídas y normalizadas manualmente, cinco completas y una truncada, enumeración de mundos y contraste de eventos; registro privado verificado. No juez independiente. Dos rechazos automáticos adicionales sin runner asociados a commits de evidencia; no nuevo intento deliberado. Mantener bloqueo integrado, no reservado ni E01.
