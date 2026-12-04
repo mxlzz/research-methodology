@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "project": "research-methodology",
-  "status": "ready_for_calibration_development",
+  "status": "ready_for_calibration_comparability",
   "design_approval": {
     "date": "2026-11-27",
     "confirmed": true,
@@ -19,7 +19,7 @@
     "title": "Segunda familia: asignación y calibración de evidencia",
     "acceptance": "Dos familias discriminantes con evidencia efectiva, cierre voluntario, predicción retenida, comparabilidad y costo proporcionado; validar constructo compacto antes de ampliar infraestructura."
   },
-  "next_action": "Corregir verificación DP para diagnósticos habilitantes sin nueva inferencia; luego un C0 de DEV-CALIBRATION-01 si vía admitida, mismo controlador y modelo; sin repetir/eludir DEV-F2-02. No E01.",
+  "next_action": "Ejecutar C1 y C2 una vez cada uno en DEV-CALIBRATION-01, mismo U/I/modelo y herramientas científicas; controles de fase exclusivos C2, costo agregado común. Registrar cierre, cobertura, incertidumbre y oportunidad ex ante sin coaching. Máximo dos jobs restantes. No E01 ni repetir F2 bloqueado.",
   "completed_tasks": [
     "T01",
     "T03",
@@ -59,16 +59,17 @@
       "max_observed_processed_tokens_total": 60000,
       "max_active_minutes_per_uncertainty": 30,
       "max_substantive_operations_per_uncertainty": 12,
-      "observed_jobs": 0,
-      "observed_model_calls": 0,
-      "observed_model_tokens": 0,
-      "substantive_operations_recorded": 1,
-      "active_minutes": null
+      "observed_jobs": 1,
+      "observed_model_calls": 5,
+      "observed_model_tokens": 6240,
+      "substantive_operations_recorded": 3,
+      "active_minutes": null,
+      "notes": "Enumeración, corrección DP y una corrida C0. 17 s de job; tiempo/tokens investigador desconocidos. Restan dos jobs."
     }
   },
   "open_uncertainties": [
     "C2 asignado: B+D/B+E exactos, handoff y sesión nueva verificados; una nota de objetivo, ninguna lectura, plan, bitácora, cierre de unidad o auditoría observable. Fidelidad conductual parcial, no reproducción completa.",
-    "Primera familia compacta validada técnicamente; segunda familia nueva de calibración: 320 trayectorias analíticas en 64 mundos confirman perfiles estratégicos distintos, actor pendiente; optimalidad DP requiere revisar poda.",
+    "Segunda familia: DP corregida y C0 real 4/6 estimaciones respaldadas, cierre con crédito y oportunidad informativa; C1/C2 y variantes pendientes.",
     "Interfaz compacta común, notas y control C2 verificados en recorrido; aislamiento adversarial, recuperación integral y campaña no probados. F2 anterior sigue bloqueado.",
     "Tres desarrollos compactos terminados dentro de límites: 5139/5914/9664 tokens, max prompts 853/884/1257. Ventanas no contrabalanceadas, fingerprints variables, no efecto causal. DiscoveryWorld+Groq Free suspendido.",
     "Tres mecanismos respaldados y predicciones 3/3 por revisión manual no ciega; precisión de límites C2 imperfecta, C1 justificaciones no observables. Rúbrica semántica completa y evaluación independiente pendientes."
@@ -129,7 +130,8 @@
       "evidence/M0/T02-minimal-evidence-construct-v0.1.md",
       "evidence/M0/T02-minimal-evidence-c0-01.md",
       "evidence/M0/T02-minimal-evidence-triad-01.md",
-      "evidence/M0/T02-calibration-construct-v0.1.md"
+      "evidence/M0/T02-calibration-construct-v0.1.md",
+      "evidence/M0/T02-calibration-c0-01.md"
     ],
     "audits": [
       "audits/design-review-2026-11-27.md"
@@ -142,14 +144,14 @@
     "observational_record": "research/emergent-methodological-observations.md"
   },
   "last_transaction": {
-    "id": "M0-T02-CALIBRATION-CONSTRUCT-2026-12-04",
-    "parent_commit": "2aa94389db52b1a7e397eb93a671501556dd88e7",
-    "record": "LOG.md#m0-t02-calibration-construct-2026-12-04",
-    "verification": "Verify main, evidence, log, decisions, state and frozen design."
+    "id": "M0-T02-CALIBRATION-C0-2026-12-04",
+    "parent_commit": "b18db569c90da2bc1bd4c48de1170b42993c738d",
+    "record": "LOG.md#m0-t02-calibration-c0-2026-12-04",
+    "verification": "Verify main, evidence, log, decisions, state, baseline/design."
   },
   "partial_tasks": {
     "T05": "Casos analíticos y rúbrica parcial; 8 fixtures F1 verificados, puntos retenidos e horizonte insuficientes en DEV-F1-01; capacidad discriminante y manifiesto pendientes.",
     "T06": "Pruebas previas conservadas; C0/C1/C2 asignados concluyen en desarrollo compacto, C2 handoff funciona pero adherencia parcial. Aislamiento integral, comparabilidad de campaña y evaluación pendientes.",
-    "T02": "Primera familia terna técnica; segunda familia calibración analítica con perfiles de cobertura distintos, validar actor."
+    "T02": "Primera familia terna técnica; segunda familia constructo validado analíticamente y C0 real adquiere evidencia, conserva incertidumbre y oportunidad de cierre; C1/C2 pendientes."
   }
 }

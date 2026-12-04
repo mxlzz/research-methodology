@@ -131,3 +131,6 @@
 
 ## M0-T02-CALIBRATION-CONSTRUCT-2026-12-04
 - [Constructo de calibración](evidence/M0/T02-calibration-construct-v0.1.md): 64 mundos × 5 políticas, diferencias de cobertura al mismo costo y retorno secuencial; DP con reserva sobre poda habilitante. Sin inferencias. Caso DEV fijado por coexistencia de modos. No E01.
+
+## M0-T02-CALIBRATION-C0-2026-12-04
+- [C0 calibración](evidence/M0/T02-calibration-c0-01.md): DP corregida sin cambio de conclusión; 5 solicitudes/6240 tokens, 4/6 magnitudes respaldadas, 1 crédito no usado con oportunidad garantizada. Registro privado verificado. Procede C1/C2 dentro de techo, no E01.
