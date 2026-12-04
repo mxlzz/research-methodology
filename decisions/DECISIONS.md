@@ -99,3 +99,5 @@
 - 2026-12-04 (M0-T02-CALIBRATION-CONSTRUCT-2026-12-04): [constructo nuevo](../evidence/M0/T02-calibration-construct-v0.1.md) supera perfiles estratégicos analíticos, revisar poda DP y comprobar adquisición real bajo techo; no repetir DEV-F2-02 bloqueado.
 
 - 2026-12-04 (M0-T02-CALIBRATION-C0-2026-12-04): [C0 calibración](../evidence/M0/T02-calibration-c0-01.md) pasa adquisición y cierre interpretable; mantener condiciones sin corregir sujeto, medir oportunidad y costo. Dos trabajos restantes.
+
+- 2026-12-04 (M0-T02-CALIBRATION-TRIAD-2026-12-04): [cierre segunda ronda](../evidence/M0/T02-calibration-triad-01.md); constructo informativo y adquisición real, comparabilidad de campaña no demostrada. Preservar cortes/errores y adherencia parcial. No repetir casos ni cambiar modelo/condiciones. Solicitar revisión de preparación focalizada de banco, evaluación y prerregistro; no E01.

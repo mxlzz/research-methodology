@@ -134,3 +134,6 @@
 
 ## M0-T02-CALIBRATION-C0-2026-12-04
 - [C0 calibración](evidence/M0/T02-calibration-c0-01.md): DP corregida sin cambio de conclusión; 5 solicitudes/6240 tokens, 4/6 magnitudes respaldadas, 1 crédito no usado con oportunidad garantizada. Registro privado verificado. Procede C1/C2 dentro de techo, no E01.
+
+## M0-T02-CALIBRATION-TRIAD-2026-12-04
+- [Terna de calibración](evidence/M0/T02-calibration-triad-01.md): C1 6616 y C2 9847 tokens; evidencia 4/6 en cada asignación, C1 error de saldo, C2 entrega truncada y handoff sin archivos. 3 jobs/16 solicitudes/22703 tokens, 100 s. Custodia privada verificada. Techo alcanzado; revisión humana para preparación acotada T05/T06/T07, no E01.
