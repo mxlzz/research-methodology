@@ -146,3 +146,6 @@
 
 ## M0-FINAL-PREPARATION-PROPORTIONATE-2026-12-04
 - Usuario pide flexibilizar restricciones innecesarias. [Enmienda](decisions/amendments/M0-final-preparation-proportionate-2026-12-04.md): dos rechazos sin runner preservados, techo de jobs efectivos y diagnóstico dirigido; reabrir T06 sin cambiar condiciones ni puerta. No nueva inferencia, no E01.
+
+## M0-T06-LOCAL-BOUNDARY-2026-12-04
+- [Preflight alternativo](evidence/M0/T06-final-preflight-02-local.md): tercer workflow rechazado con 0 jobs; prueba local real de ambos controladores, 4 procesos, 28 acciones técnicas, 34 eventos, 4/4 bases íntegras, 0 inferencias. Script exacto y resultados verificados en custodia privada. PASS parcial, integración y política terminal pendientes. T05 semántica puede avanzar sin reservado. No E01.

@@ -107,3 +107,5 @@
 - 2026-12-04 (M0-T05-T06-FINAL-PREFLIGHT-2026-12-04): [preflight](../evidence/M0/T06-final-preflight-01.md) no iniciado en dos intentos, no ampliar ni crear reservado. Rúbrica y borrador conservados. Salida 2000 y 20k agregados sólo candidatos comunes, no congelados; no concurrencia API ni E01.
 
 - 2026-12-04 (M0-FINAL-PREPARATION-PROPORTIONATE-2026-12-04): [enmienda](amendments/M0-final-preparation-proportionate-2026-12-04.md) autorizada por instrucción de continuar con restricciones proporcionales. Distinguir admisión de consumo efectivo, probar separación de payload técnico y workflow; conservar fallos y criterios científicos. Sin gasto, cambio de modelo ni E01.
+
+- 2026-12-04 (M0-T06-LOCAL-BOUNDARY-2026-12-04): [alternativa local](../evidence/M0/T06-final-preflight-02-local.md) verifica funciones reales y persistencia local, no integración. Preservar tres rechazos; no repetir por inercia. Desacoplar T05 semántica sobre desarrollo de admisión T06; conservar puerta M0 y custodia del reservado. No cambiar condiciones, modelo ni gasto.

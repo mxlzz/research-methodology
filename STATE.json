@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "project": "research-methodology",
-  "status": "final_preparation_preflight_reopened",
+  "status": "preparation_partial_integrated_preflight_blocked",
   "design_approval": {
     "date": "2026-11-27",
     "confirmed": true,
@@ -15,11 +15,11 @@
   },
   "current_task": {
     "id": "T06",
-    "status": "in_progress",
+    "status": "partial",
     "title": "Preparación final: frontera/custodia y recuperación",
     "acceptance": "Prueba efectiva de frontera y custodia integrada, recuperación/corte terminal, banco/evaluador y presupuesto común antes de T07/M0."
   },
-  "next_action": "Intento técnico con fixture separado de YAML en repositorio privado; sólo datos de desarrollo, cero inferencias. Verificar admisión, asserts y registro; reconciliar antes de otro intento.",
+  "next_action": "Avanzar T05 con calibración semántica sobre entregas de desarrollo existentes; en paralelo buscar diagnóstico accionable o vía integrada admisible gratuita para T06. No repetir workflows rechazados sin nueva evidencia, no generar reservado ni E01.",
   "completed_tasks": [
     "T01",
     "T03",
@@ -90,26 +90,29 @@
       "max_started_technical_jobs": 2,
       "max_minutes_per_job": 5,
       "max_admission_attempts": 2,
-      "observed_jobs": 0,
+      "observed_jobs": 1,
       "observed_model_calls": 0,
       "observed_model_tokens": 0,
-      "attempted_workflows": 0,
-      "notes": "Segundo intento sólo con evidencia diagnóstica accionable o alternativa materialmente distinta."
+      "attempted_workflows": 1,
+      "notes": "1 rechazo de admisión sin runner, alternativa local ejecutada (4 procesos, 28 acciones técnicas, 34 eventos). 0 inferencias. No repetir sin diagnóstico; tiempo/tokens investigador y facturación efectiva desconocidos.",
+      "observed_remote_jobs": 0,
+      "observed_local_subprocesses": 4,
+      "observed_local_actions": 28
     }
   },
   "open_uncertainties": [
     "C2 asignado: prompts exactos y handoff en dos familias; adherencia parcial en primera (una nota sin lectura), sin archivos en segunda, segunda entrega truncada. No reproducción fiel completa; mantener asignación y separar adherencia.",
     "Dos familias compactas con constructos analíticos y adquisición real. Segunda: evidencia 4/6 por brazo, C0/C1 cierre con crédito y oportunidad informativa, C2 truncado. Variantes reservadas y horizonte estratégico/discriminación de campaña pendientes.",
-    "Frontera compacta integrada no verificada: dos workflows técnicos fallaron antes de runner, cero jobs; primera infracción tamaño run, corrección sin resolver. Recuperación integral pendiente, no generar oro.",
+    "Frontera parcial: tercer workflow rechazado sin runner; funciones reales de despacho/SQLite pasaron fixture local (4 procesos, 28 acciones, 34 eventos, 4 bases íntegras). Frontera completa, corte terminal y custodia integrada pendientes; no generar oro.",
     "33 llamadas previas revisadas, margen proxy mínimo 583; salida común 2000 y 20k agregados candidatos no verificados ni congelados; cuota nominal requiere programación serial. C2 truncación preservada.",
     "13/13 fixtures de rúbrica normalizada pasaron; extracción semántica y evaluador separado pendientes. Banco reservado no generado y T07 borrador."
   ],
   "blockers": [
     {
-      "scope": "T05/T06/T07 y E01",
-      "status": "reopened_for_targeted_preflight",
-      "reason": "Dos intentos de preflight sin runner, no comprobación de frontera/custodia y recuperación integrada. Techo técnico consumido por prudencia. Banco reservado y evaluación pendientes.",
-      "resolution": "Ruta de preparación reabierta; verificar fixture sin inferencias; no E01."
+      "scope": "T06 integrado, T05 reservado, T07 y E01",
+      "status": "blocked_integrated_preflight",
+      "reason": "Tres rechazos de workflow sin runner; alternativa local verificó sólo despacho y durabilidad. No PASS integrado de actor/custodia ni política terminal.",
+      "resolution": "Diagnóstico accionable o vía admisible gratuita distinta; T05 semántica sobre desarrollo puede avanzar independientemente. Sin reservado ni E01."
     }
   ],
   "constraints": [
@@ -165,7 +168,8 @@
       "evidence/M0/T02-calibration-triad-01.md",
       "evidence/M0/T05-pilot-rubric-draft-v0.2.md",
       "evidence/M0/T06-final-preflight-01.md",
-      "evidence/M0/T07-preregistration-draft-v0.1.md"
+      "evidence/M0/T07-preregistration-draft-v0.1.md",
+      "evidence/M0/T06-final-preflight-02-local.md"
     ],
     "audits": [
       "audits/design-review-2026-11-27.md"
@@ -180,14 +184,14 @@
     "observational_record": "research/emergent-methodological-observations.md"
   },
   "last_transaction": {
-    "id": "M0-FINAL-PREPARATION-PROPORTIONATE-2026-12-04",
-    "parent_commit": "c8fb71cda231bc1b4368b7ca28b1470e207a50df",
-    "record": "LOG.md#m0-final-preparation-proportionate-2026-12-04",
-    "verification": "Verify amendment, log, decisions, state before technical attempt."
+    "id": "M0-T06-LOCAL-BOUNDARY-2026-12-04",
+    "parent_commit": "f6b718788f3f679f8f8731a0a2393d6072b7a9e0",
+    "record": "LOG.md#m0-t06-local-boundary-2026-12-04",
+    "verification": "Verify evidence, decisions, log, state, original design and baseline unchanged; private exact script/result verified separately."
   },
   "partial_tasks": {
     "T05": "Reglas candidatas para variantes, rúbrica y 13 fixtures normalizados; banco reservado/manifiesto y evaluación semántica pendientes.",
-    "T06": "Metering histórico revisado; dos workflows de frontera no iniciaron. No PASS de aislamiento/custodia/recuperación integrada ni límites definitivos.",
+    "T06": "Revisión metering histórica; tres workflows sin runner; PASS local limitado de despacho, notas y durabilidad SQLite, no frontera/custodia integrada ni corte terminal. Presupuesto definitivo pendiente.",
     "T02": "Dos familias candidatas analíticamente discriminantes y seis desarrollos reales; segunda identifica oportunidad de cierre y error de contabilidad. Aceptación limitada por comparabilidad, truncación y variantes; ronda agotada.",
     "T07": "Borrador de diseño analítico y orden; no prerregistrado ni congelado."
   }
