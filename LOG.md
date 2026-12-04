@@ -143,3 +143,6 @@
 
 ## M0-T05-T06-FINAL-PREFLIGHT-2026-12-04
 - T05 [rúbrica candidata](evidence/M0/T05-pilot-rubric-draft-v0.2.md): 13/13 fixtures normalizados; T06 [preflight](evidence/M0/T06-final-preflight-01.md): 33 llamadas previas revisadas, dos intentos técnicos sin runner, no PASS de frontera. T07 [borrador](evidence/M0/T07-preregistration-draft-v0.1.md) no congelado. Cero nuevas inferencias, no reservado ni E01. Suspender al techo técnico y revisar vía admisible.
+
+## M0-FINAL-PREPARATION-PROPORTIONATE-2026-12-04
+- Usuario pide flexibilizar restricciones innecesarias. [Enmienda](decisions/amendments/M0-final-preparation-proportionate-2026-12-04.md): dos rechazos sin runner preservados, techo de jobs efectivos y diagnóstico dirigido; reabrir T06 sin cambiar condiciones ni puerta. No nueva inferencia, no E01.

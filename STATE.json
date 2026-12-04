@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "project": "research-methodology",
-  "status": "blocked_final_preparation_preflight",
+  "status": "final_preparation_preflight_reopened",
   "design_approval": {
     "date": "2026-11-27",
     "confirmed": true,
@@ -15,11 +15,11 @@
   },
   "current_task": {
     "id": "T06",
-    "status": "blocked",
+    "status": "in_progress",
     "title": "Preparación final: frontera/custodia y recuperación",
     "acceptance": "Prueba efectiva de frontera y custodia integrada, recuperación/corte terminal, banco/evaluador y presupuesto común antes de T07/M0."
   },
-  "next_action": "Reconciliar causa de dos workflows técnicos rechazados antes de runner; ambos intentos agotados, sin repetir por inercia. Revisión humana para resolver vía admisible de preflight mínimo o suspender. No generar reservado ni E01. T05 rúbrica candidata y T07 borrador conservados; no cambiar modelo.",
+  "next_action": "Intento técnico con fixture separado de YAML en repositorio privado; sólo datos de desarrollo, cero inferencias. Verificar admisión, asserts y registro; reconciliar antes de otro intento.",
   "completed_tasks": [
     "T01",
     "T03",
@@ -84,6 +84,17 @@
       "active_minutes": null,
       "attempted_technical_workflows": 2,
       "notes": "Revisión 33 llamadas previas (no nuevo consumo), 13 fixtures de rúbrica, dos intentos de workflow sin jobs. Se computan 2/2 intentos contra techo por prudencia. Tiempo activo y tokens investigador desconocidos."
+    },
+    "final_preparation_correction": {
+      "scope": "M0-FINAL-PREPARATION-PROPORTIONATE-2026-12-04",
+      "max_started_technical_jobs": 2,
+      "max_minutes_per_job": 5,
+      "max_admission_attempts": 2,
+      "observed_jobs": 0,
+      "observed_model_calls": 0,
+      "observed_model_tokens": 0,
+      "attempted_workflows": 0,
+      "notes": "Segundo intento sólo con evidencia diagnóstica accionable o alternativa materialmente distinta."
     }
   },
   "open_uncertainties": [
@@ -96,9 +107,9 @@
   "blockers": [
     {
       "scope": "T05/T06/T07 y E01",
-      "status": "blocked_final_preparation_preflight",
+      "status": "reopened_for_targeted_preflight",
       "reason": "Dos intentos de preflight sin runner, no comprobación de frontera/custodia y recuperación integrada. Techo técnico consumido por prudencia. Banco reservado y evaluación pendientes.",
-      "resolution": "Revisar causa y ruta admisible mínima con autorización de nuevo techo si necesario; no generar reservado ni E01 ni repetir DEV-F2-02."
+      "resolution": "Ruta de preparación reabierta; verificar fixture sin inferencias; no E01."
     }
   ],
   "constraints": [
@@ -163,15 +174,16 @@
       "decisions/amendments/E01-backend-variation-v1.md",
       "decisions/amendments/M0-proportionality-2026-12-03.md",
       "decisions/amendments/M0-allocation-round-2026-12-04.md",
-      "decisions/amendments/M0-final-preparation-2026-12-04.md"
+      "decisions/amendments/M0-final-preparation-2026-12-04.md",
+      "decisions/amendments/M0-final-preparation-proportionate-2026-12-04.md"
     ],
     "observational_record": "research/emergent-methodological-observations.md"
   },
   "last_transaction": {
-    "id": "M0-T05-T06-FINAL-PREFLIGHT-2026-12-04",
-    "parent_commit": "8bb2e87ac30443f61b9dd4d8739132c4b757fb98",
-    "record": "LOG.md#m0-t05-t06-final-preflight-2026-12-04",
-    "verification": "Verify main, three evidence files, decisions, log, state and frozen design/baseline."
+    "id": "M0-FINAL-PREPARATION-PROPORTIONATE-2026-12-04",
+    "parent_commit": "c8fb71cda231bc1b4368b7ca28b1470e207a50df",
+    "record": "LOG.md#m0-final-preparation-proportionate-2026-12-04",
+    "verification": "Verify amendment, log, decisions, state before technical attempt."
   },
   "partial_tasks": {
     "T05": "Reglas candidatas para variantes, rúbrica y 13 fixtures normalizados; banco reservado/manifiesto y evaluación semántica pendientes.",

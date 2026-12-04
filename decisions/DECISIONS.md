@@ -105,3 +105,5 @@
 - 2026-12-04 (M0-FINAL-PREPARATION-2026-12-04): [paralelización selectiva y preparación final](amendments/M0-final-preparation-2026-12-04.md) aprobadas. Concurrencia condicionada por independencia, aislamiento y cuota; política exclusiva del investigador. Mantener puertas y límites.
 
 - 2026-12-04 (M0-T05-T06-FINAL-PREFLIGHT-2026-12-04): [preflight](../evidence/M0/T06-final-preflight-01.md) no iniciado en dos intentos, no ampliar ni crear reservado. Rúbrica y borrador conservados. Salida 2000 y 20k agregados sólo candidatos comunes, no congelados; no concurrencia API ni E01.
+
+- 2026-12-04 (M0-FINAL-PREPARATION-PROPORTIONATE-2026-12-04): [enmienda](amendments/M0-final-preparation-proportionate-2026-12-04.md) autorizada por instrucción de continuar con restricciones proporcionales. Distinguir admisión de consumo efectivo, probar separación de payload técnico y workflow; conservar fallos y criterios científicos. Sin gasto, cambio de modelo ni E01.
