@@ -103,3 +103,5 @@
 - 2026-12-04 (M0-T02-CALIBRATION-TRIAD-2026-12-04): [cierre segunda ronda](../evidence/M0/T02-calibration-triad-01.md); constructo informativo y adquisición real, comparabilidad de campaña no demostrada. Preservar cortes/errores y adherencia parcial. No repetir casos ni cambiar modelo/condiciones. Solicitar revisión de preparación focalizada de banco, evaluación y prerregistro; no E01.
 
 - 2026-12-04 (M0-FINAL-PREPARATION-2026-12-04): [paralelización selectiva y preparación final](amendments/M0-final-preparation-2026-12-04.md) aprobadas. Concurrencia condicionada por independencia, aislamiento y cuota; política exclusiva del investigador. Mantener puertas y límites.
+
+- 2026-12-04 (M0-T05-T06-FINAL-PREFLIGHT-2026-12-04): [preflight](../evidence/M0/T06-final-preflight-01.md) no iniciado en dos intentos, no ampliar ni crear reservado. Rúbrica y borrador conservados. Salida 2000 y 20k agregados sólo candidatos comunes, no congelados; no concurrencia API ni E01.

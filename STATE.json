@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "project": "research-methodology",
-  "status": "ready_for_final_preparation",
+  "status": "blocked_final_preparation_preflight",
   "design_approval": {
     "date": "2026-11-27",
     "confirmed": true,
@@ -14,12 +14,12 @@
     "required_before": "T08"
   },
   "current_task": {
-    "id": "T05",
-    "status": "in_progress",
-    "title": "Preparación final del piloto: T05/T06 en paralelo selectivo, T07 dependiente",
-    "acceptance": "Banco y rúbrica verificados, aislamiento/custodia y límites comunes comprobados, prerregistro completo antes de M0."
+    "id": "T06",
+    "status": "blocked",
+    "title": "Preparación final: frontera/custodia y recuperación",
+    "acceptance": "Prueba efectiva de frontera y custodia integrada, recuperación/corte terminal, banco/evaluador y presupuesto común antes de T07/M0."
   },
-  "next_action": "En paralelo: T05 rúbrica/variantes públicas sin generar oro reservado; T06 inspección y verificación de frontera/custodia/recursos; borrador T07 dependiente de ambas. Consolidar resultados, no iniciar E01 ni repetir F2 bloqueado.",
+  "next_action": "Reconciliar causa de dos workflows técnicos rechazados antes de runner; ambos intentos agotados, sin repetir por inercia. Revisión humana para resolver vía admisible de preflight mínimo o suspender. No generar reservado ni E01. T05 rúbrica candidata y T07 borrador conservados; no cambiar modelo.",
   "completed_tasks": [
     "T01",
     "T03",
@@ -80,23 +80,25 @@
       "observed_model_jobs": 0,
       "observed_model_calls": 0,
       "observed_model_tokens": 0,
-      "substantive_operations_recorded": 0,
-      "active_minutes": null
+      "substantive_operations_recorded": 4,
+      "active_minutes": null,
+      "attempted_technical_workflows": 2,
+      "notes": "Revisión 33 llamadas previas (no nuevo consumo), 13 fixtures de rúbrica, dos intentos de workflow sin jobs. Se computan 2/2 intentos contra techo por prudencia. Tiempo activo y tokens investigador desconocidos."
     }
   },
   "open_uncertainties": [
     "C2 asignado: prompts exactos y handoff en dos familias; adherencia parcial en primera (una nota sin lectura), sin archivos en segunda, segunda entrega truncada. No reproducción fiel completa; mantener asignación y separar adherencia.",
     "Dos familias compactas con constructos analíticos y adquisición real. Segunda: evidencia 4/6 por brazo, C0/C1 cierre con crédito y oportunidad informativa, C2 truncado. Variantes reservadas y horizonte estratégico/discriminación de campaña pendientes.",
-    "Frontera compacta y controles de fase observados, aislamiento adversarial y recuperación integral de campaña no demostrados. DEV-F2-02 bloqueado.",
-    "Dos ternas con mismo modelo solicitado, fingerprints variables y orden fijo. Segunda 6240/6616/9847 tokens; C2 truncación a 1400 de salida. Límites comunes, costo y comparabilidad de piloto pendientes. DiscoveryWorld+Groq suspendido.",
-    "Evaluación exacta de evidencia compatible y revisión semántica manual no ciega; C1 error de presupuesto y C2 entrega truncada con errores parciales. Rúbrica final, tratamiento de faltantes y evaluador independiente pendientes."
+    "Frontera compacta integrada no verificada: dos workflows técnicos fallaron antes de runner, cero jobs; primera infracción tamaño run, corrección sin resolver. Recuperación integral pendiente, no generar oro.",
+    "33 llamadas previas revisadas, margen proxy mínimo 583; salida común 2000 y 20k agregados candidatos no verificados ni congelados; cuota nominal requiere programación serial. C2 truncación preservada.",
+    "13/13 fixtures de rúbrica normalizada pasaron; extracción semántica y evaluador separado pendientes. Banco reservado no generado y T07 borrador."
   ],
   "blockers": [
     {
       "scope": "T05/T06/T07 y E01",
-      "status": "conditional_block",
-      "reason": "Banco reservado, rúbrica final, aislamiento y admisión comparables pendientes; truncación C2 observada.",
-      "resolution": "Preparación focalizada autorizada; ejecutar sólo unidades independientes y dependencias en orden, suspender si no se verifican requisitos."
+      "status": "blocked_final_preparation_preflight",
+      "reason": "Dos intentos de preflight sin runner, no comprobación de frontera/custodia y recuperación integrada. Techo técnico consumido por prudencia. Banco reservado y evaluación pendientes.",
+      "resolution": "Revisar causa y ruta admisible mínima con autorización de nuevo techo si necesario; no generar reservado ni E01 ni repetir DEV-F2-02."
     }
   ],
   "constraints": [
@@ -149,7 +151,10 @@
       "evidence/M0/T02-minimal-evidence-triad-01.md",
       "evidence/M0/T02-calibration-construct-v0.1.md",
       "evidence/M0/T02-calibration-c0-01.md",
-      "evidence/M0/T02-calibration-triad-01.md"
+      "evidence/M0/T02-calibration-triad-01.md",
+      "evidence/M0/T05-pilot-rubric-draft-v0.2.md",
+      "evidence/M0/T06-final-preflight-01.md",
+      "evidence/M0/T07-preregistration-draft-v0.1.md"
     ],
     "audits": [
       "audits/design-review-2026-11-27.md"
@@ -163,14 +168,15 @@
     "observational_record": "research/emergent-methodological-observations.md"
   },
   "last_transaction": {
-    "id": "M0-FINAL-PREPARATION-2026-12-04",
-    "parent_commit": "4b895e4aa798792c70caa7c0e093ead512ecd500",
-    "record": "LOG.md#m0-final-preparation-2026-12-04",
-    "verification": "Verify main, amendment, plan, protocol, log, decisions, state and frozen design/baseline."
+    "id": "M0-T05-T06-FINAL-PREFLIGHT-2026-12-04",
+    "parent_commit": "8bb2e87ac30443f61b9dd4d8739132c4b757fb98",
+    "record": "LOG.md#m0-t05-t06-final-preflight-2026-12-04",
+    "verification": "Verify main, three evidence files, decisions, log, state and frozen design/baseline."
   },
   "partial_tasks": {
-    "T05": "Rúbricas parciales de mecanismo y mundos compatibles, predicciones retenidas disjuntas/no consultables; falta banco reservado, manifiesto, codificación completa y evaluador.",
-    "T06": "Interfaz compacta, adquisición efectiva y handoff C2 verificados; adherencia parcial y truncación común. Aislamiento integral, recuperación y comparabilidad de campaña pendientes.",
-    "T02": "Dos familias candidatas analíticamente discriminantes y seis desarrollos reales; segunda identifica oportunidad de cierre y error de contabilidad. Aceptación limitada por comparabilidad, truncación y variantes; ronda agotada."
+    "T05": "Reglas candidatas para variantes, rúbrica y 13 fixtures normalizados; banco reservado/manifiesto y evaluación semántica pendientes.",
+    "T06": "Metering histórico revisado; dos workflows de frontera no iniciaron. No PASS de aislamiento/custodia/recuperación integrada ni límites definitivos.",
+    "T02": "Dos familias candidatas analíticamente discriminantes y seis desarrollos reales; segunda identifica oportunidad de cierre y error de contabilidad. Aceptación limitada por comparabilidad, truncación y variantes; ronda agotada.",
+    "T07": "Borrador de diseño analítico y orden; no prerregistrado ni congelado."
   }
 }
