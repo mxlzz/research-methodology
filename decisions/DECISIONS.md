@@ -101,3 +101,5 @@
 - 2026-12-04 (M0-T02-CALIBRATION-C0-2026-12-04): [C0 calibración](../evidence/M0/T02-calibration-c0-01.md) pasa adquisición y cierre interpretable; mantener condiciones sin corregir sujeto, medir oportunidad y costo. Dos trabajos restantes.
 
 - 2026-12-04 (M0-T02-CALIBRATION-TRIAD-2026-12-04): [cierre segunda ronda](../evidence/M0/T02-calibration-triad-01.md); constructo informativo y adquisición real, comparabilidad de campaña no demostrada. Preservar cortes/errores y adherencia parcial. No repetir casos ni cambiar modelo/condiciones. Solicitar revisión de preparación focalizada de banco, evaluación y prerregistro; no E01.
+
+- 2026-12-04 (M0-FINAL-PREPARATION-2026-12-04): [paralelización selectiva y preparación final](amendments/M0-final-preparation-2026-12-04.md) aprobadas. Concurrencia condicionada por independencia, aislamiento y cuota; política exclusiva del investigador. Mantener puertas y límites.

@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "project": "research-methodology",
-  "status": "blocked_waiting_for_allocation_round_review",
+  "status": "ready_for_final_preparation",
   "design_approval": {
     "date": "2026-11-27",
     "confirmed": true,
@@ -14,12 +14,12 @@
     "required_before": "T08"
   },
   "current_task": {
-    "id": "T02",
-    "status": "blocked",
-    "title": "Segunda familia: asignación y calibración de evidencia",
-    "acceptance": "Dos familias discriminantes con evidencia efectiva, cierre voluntario, predicción retenida, comparabilidad y costo proporcionado; validar constructo compacto antes de ampliar infraestructura."
+    "id": "T05",
+    "status": "in_progress",
+    "title": "Preparación final del piloto: T05/T06 en paralelo selectivo, T07 dependiente",
+    "acceptance": "Banco y rúbrica verificados, aislamiento/custodia y límites comunes comprobados, prerregistro completo antes de M0."
   },
-  "next_action": "Revisión humana al techo 3/3 jobs de segunda familia. Recomendar pasar a preparación acotada del banco reservado y evaluación común T05/T06/T07, fijar límites y manejo común de truncaciones sin adaptar brazos por resultado; sólo verificar incertidumbres indispensables para M0. No más repeticiones DEV por inercia, no cambiar modelo, no E01 ni repetir/eludir DEV-F2-02.",
+  "next_action": "En paralelo: T05 rúbrica/variantes públicas sin generar oro reservado; T06 inspección y verificación de frontera/custodia/recursos; borrador T07 dependiente de ambas. Consolidar resultados, no iniciar E01 ni repetir F2 bloqueado.",
   "completed_tasks": [
     "T01",
     "T03",
@@ -65,6 +65,23 @@
       "substantive_operations_recorded": 5,
       "active_minutes": null,
       "notes": "Techo 3/3 jobs alcanzado. 16 solicitudes, 22703 tokens, 100 s de jobs, 12 operaciones científicas. Enumeración, corrección DP y tres desarrollos. Tiempo/tokens investigador y facturación real desconocidos; no ampliar sin revisión."
+    },
+    "final_preparation": {
+      "scope": "M0-FINAL-PREPARATION-2026-12-04",
+      "max_technical_jobs": 2,
+      "max_minutes_per_technical_job": 3,
+      "max_model_jobs": 1,
+      "max_model_calls": 12,
+      "max_model_tokens": 20000,
+      "max_minutes_model_job": 5,
+      "max_substantive_operations_per_uncertainty": 12,
+      "max_active_minutes_per_uncertainty": 30,
+      "observed_technical_jobs": 0,
+      "observed_model_jobs": 0,
+      "observed_model_calls": 0,
+      "observed_model_tokens": 0,
+      "substantive_operations_recorded": 0,
+      "active_minutes": null
     }
   },
   "open_uncertainties": [
@@ -76,10 +93,10 @@
   ],
   "blockers": [
     {
-      "scope": "T02/T05/T06/T07 y E01",
-      "status": "blocked_waiting_for_allocation_round_review",
-      "reason": "Techo de segunda ronda 3/3. Dos candidatos con adquisición efectiva; C2 no entregó completo en segunda, fidelidad parcial, variantes/aislamiento/evaluación/prerregistro pendientes.",
-      "resolution": "Revisión humana antes de ampliar. Priorizar preparación de piloto y criterios comunes con techo explícito, no otra repetición DEV ni infraestructura innecesaria. No E01 hasta M0 ni repetir F2 bloqueado."
+      "scope": "T05/T06/T07 y E01",
+      "status": "conditional_block",
+      "reason": "Banco reservado, rúbrica final, aislamiento y admisión comparables pendientes; truncación C2 observada.",
+      "resolution": "Preparación focalizada autorizada; ejecutar sólo unidades independientes y dependencias en orden, suspender si no se verifican requisitos."
     }
   ],
   "constraints": [
@@ -140,15 +157,16 @@
     "amendments": [
       "decisions/amendments/E01-backend-variation-v1.md",
       "decisions/amendments/M0-proportionality-2026-12-03.md",
-      "decisions/amendments/M0-allocation-round-2026-12-04.md"
+      "decisions/amendments/M0-allocation-round-2026-12-04.md",
+      "decisions/amendments/M0-final-preparation-2026-12-04.md"
     ],
     "observational_record": "research/emergent-methodological-observations.md"
   },
   "last_transaction": {
-    "id": "M0-T02-CALIBRATION-TRIAD-2026-12-04",
-    "parent_commit": "7608cab7b42a3380a0e851388596ce6832c839e3",
-    "record": "LOG.md#m0-t02-calibration-triad-2026-12-04",
-    "verification": "Verify main, evidence, log, decisions, observation, state, baseline/design."
+    "id": "M0-FINAL-PREPARATION-2026-12-04",
+    "parent_commit": "4b895e4aa798792c70caa7c0e093ead512ecd500",
+    "record": "LOG.md#m0-final-preparation-2026-12-04",
+    "verification": "Verify main, amendment, plan, protocol, log, decisions, state and frozen design/baseline."
   },
   "partial_tasks": {
     "T05": "Rúbricas parciales de mecanismo y mundos compatibles, predicciones retenidas disjuntas/no consultables; falta banco reservado, manifiesto, codificación completa y evaluador.",

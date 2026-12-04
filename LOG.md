@@ -137,3 +137,6 @@
 
 ## M0-T02-CALIBRATION-TRIAD-2026-12-04
 - [Terna de calibración](evidence/M0/T02-calibration-triad-01.md): C1 6616 y C2 9847 tokens; evidencia 4/6 en cada asignación, C1 error de saldo, C2 entrega truncada y handoff sin archivos. 3 jobs/16 solicitudes/22703 tokens, 100 s. Custodia privada verificada. Techo alcanzado; revisión humana para preparación acotada T05/T06/T07, no E01.
+
+## M0-FINAL-PREPARATION-2026-12-04
+- Aprobación humana de [preparación final y paralelización selectiva](decisions/amendments/M0-final-preparation-2026-12-04.md). Techo previo registrado; T05/T06 independientes en lo posible, T07 dependiente. Sin E01 ni inferencias nuevas.

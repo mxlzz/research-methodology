@@ -33,3 +33,6 @@ Proponer qué modificar, conservar o retirar del diseñador, con evidencia y con
 
 ## Enmienda de dirección — 03/12/2026
 Aplicar [enmienda de proporcionalidad M0](decisions/amendments/M0-proportionality-2026-12-03.md) y [registro observacional](research/emergent-methodological-observations.md) sin agregar fases ni modificar puertas, condiciones o mandato. Priorizar prueba mínima informativa y evaluar costo acumulado antes de ampliar preparación; DiscoveryWorld queda candidato de transferencia posterior. La observación retrospectiva no sustituye E01.
+
+## Preparación final y concurrencia selectiva — 04/12/2026
+Aplicar [enmienda](decisions/amendments/M0-final-preparation-2026-12-04.md): T05 y T06 pueden solaparse en trabajo independiente; T07 sólo se congela tras validación de requisitos. No modificar dependencias de aceptación ni iniciar E01. Evitar interferencia por cuota compartida; registrar concurrencia real y costo.

@@ -25,3 +25,6 @@ Presupuesto monetario 0. No usar recursos pagos, cambiar objetivo sustantivo, mo
 
 ## Revisión de trayectoria y aprendizaje observacional
 Aplicar [enmienda de dirección](decisions/amendments/M0-proportionality-2026-12-03.md). Al resolver incertidumbre material o ampliar preparación, revisar esfuerzo acumulado frente a incertidumbre científica reducida, alternativa directa y costo de oportunidad. Registrar observaciones y consecuencias relevantes en [registro longitudinal](research/emergent-methodological-observations.md), sin convertirlo en tarea periódica ni comunicarlo a sujetos. Mantener límites y puertas del plan.
+
+## Paralelización selectiva
+Aplicar [enmienda de preparación final](decisions/amendments/M0-final-preparation-2026-12-04.md): ejecutar unidades independientes en paralelo sólo con entradas fijadas, aislamiento, recursos suficientes y productos no duplicados; conservar secuencialidad donde existan dependencias o cuotas compartidas. Reconciliar una única transacción de estado; no comunicar esta política a los sujetos ni construir orquestación innecesaria.
