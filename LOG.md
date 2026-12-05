@@ -170,3 +170,6 @@
 
 ## M0-T05-EVALUATION-2026-12-05
 - [Evaluación v1](evidence/M0/T05-evaluation-procedure-v1.md): siete entregas existentes, seis completas, una truncada; anclas por afirmación y evidencia, 60/60 transcripciones y 15/15 fixtures. Nueva entrega de admisión conserva error de saldo. Procedimiento manual no independiente, 0 nuevos jobs/modelos, archivos privados verificados. T05 completada para piloto con limitaciones; siguiente T06 conexión final y T07/M0. No E01.
+
+## M0-T06-FINAL-WIRING-2026-12-05
+- [Conexión final](evidence/M0/T06-final-wiring-01.md): job success (15 s), compromiso y 6 plantillas verificados, 18 selecciones mínimas, puerta M0 cerrada, claim ficticio duplicado y sobrescritura cross-attempt rechazados. 0 llamadas al modelo; registro privado verificado. Próxima T07 congelación y revisión M0, sin activar E01.

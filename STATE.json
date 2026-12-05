@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "project": "research-methodology",
-  "status": "preparation_evaluation_procedure_verified",
+  "status": "preparation_final_wiring_verified",
   "design_approval": {
     "date": "2026-11-27",
     "confirmed": true,
@@ -14,12 +14,12 @@
     "required_before": "T08"
   },
   "current_task": {
-    "id": "T06",
+    "id": "T07",
     "status": "partial",
-    "title": "Conexión final de instancias e identidad de corrida",
-    "acceptance": "Seleccionar sólo datos del caso sellado y controlador asignado, verificar compromiso y versiones sin revelar oro, persistir identidad y cierre sin replay, comprobar wiring con material ficticio sin iniciar E01."
+    "title": "Prerregistro definitivo y revisión de puerta M0",
+    "acceptance": "Congelar versiones, banco, orden, presupuesto y análisis; fijar admisión gratuita y suspensión; workflow explícito serial sin retry; revisión de T02/T05/T06, limitaciones e integridad antes de aceptación M0."
   },
-  "next_action": "T06: cerrar conexión final de caso/identidad/custodia, comprobar compromiso sellado y versiones, asegurar que lanzador no permite ejecutar E01 antes de M0 ni repetir asignación. Verificar con material ficticio o inspección determinista, sin nueva inferencia ni acceso de sujetos a oro. Después T07: congelar presupuesto, análisis y evaluación, revisar M0. No regenerar banco ni ejecutar E01.",
+  "next_action": "T07: preparar y congelar prerregistro y workflow explícito de ejecución serial (sin disparador automático ni retry), vincular hashes de lanzador/custodia y compromiso del banco; revisar M0 con alcance exploratorio, evaluación no independiente y regla de admisión gratuita/censura/suspensión. Verificar disponibilidad sin gasto; no iniciar E01 antes de aceptar M0. No repetir preflights ni modificar banco/diseñador.",
   "completed_tasks": [
     "T01",
     "T03",
@@ -197,21 +197,36 @@
       "external_model_calls_candidate": 0,
       "independent_evaluation": false,
       "notes": "Tiempo/tokens del investigador no medidos; no se inspeccionó facturación. Evaluación semántica manual con verificación determinista, sin inferencia nueva."
+    },
+    "final_wiring": {
+      "scope": "M0-T06-FINAL-WIRING-2026-12-05",
+      "max_technical_jobs": 1,
+      "max_minutes_per_job": 5,
+      "observed_jobs": 1,
+      "observed_job_duration_seconds": 15,
+      "observed_model_calls": 0,
+      "selected_assignments": 18,
+      "verified_templates": 6,
+      "verified_execution_files": 3,
+      "gate_mismatch_checks": 4,
+      "observed_fixture_ack_count": 2,
+      "observed_fixture_ack_seconds": 2.953,
+      "notes": "Sin sujetos ni claims de producción; facturación y tiempo/tokens investigador desconocidos."
     }
   },
   "open_uncertainties": [
     "C2 asignado: prompts exactos y handoff en dos familias; adherencia parcial en primera (una nota sin lectura), sin archivos en segunda, segunda entrega truncada. No reproducción fiel completa; mantener asignación y separar adherencia.",
     "Dos familias compactas con adquisición real en desarrollo; seis variantes reservadas generadas y validadas por enumeración/funciones reales, orden balanceado. Capacidad discriminante analítica no demuestra diferencia entre agentes ni dirección prolongada.",
-    "Frontera/terminalización/custodia técnica y admisión real candidata verificadas; parametrización de seis plantillas y 18 combinaciones validada sin inferencia. Pendientes conexión final de datos por caso, identidad/metadata de custodia y revisión de frontera; riesgo residual de pérdida de infraestructura.",
+    "Frontera, terminalización, custodia y admisión real candidata verificadas; 18 selecciones mínimas y compromiso/6 plantillas, claim ficticio y bloqueo M0 verificados. Sin prueba de carrera, caída real ni ruta positiva de lanzamiento del piloto; workflow explícito y conciliación final en T07.",
     "39 solicitudes reales históricas (33 previas + 6 de admisión), nuevo candidato común salida 2000, 12 solicitudes, 50 acciones, 20k tokens y proxy 7400; guardia 220 s. Prueba real completa 9670 tokens, sin garantía de ausencia de censura en campaña ni de cuota efectiva. Congelación en T07.",
     "Banco sellado, procedimiento manual por afirmación y cálculo determinista verificados en siete entregas (6 completas, 1 truncada); 60 transcripciones concordantes y 15 fixtures. No independencia/cegamiento garantizados ni reproducibilidad entre evaluadores; evaluación semántica manual y sensibilidad documentadas."
   ],
   "blockers": [
     {
-      "scope": "T06 definitiva, T07 y E01",
-      "status": "blocked_final_wiring_and_preregistration",
-      "reason": "Banco y evaluación funcional preparados. Falta conexión definitiva de datos mínimos/identidad/custodia y congelación/revisión M0. Evaluación manual no independiente, alcance a valorar en M0.",
-      "resolution": "Conectar y verificar sin ejecutar banco; congelar análisis/recursos, revisar puerta M0 y solicitar autorización si cambio sustantivo. No E01."
+      "scope": "T07/M0 y E01",
+      "status": "blocked_preregistration_and_gate",
+      "reason": "Preparación técnica de banco, evaluación y conexión concluida con limitaciones. Faltan prerregistro definitivo, workflow explícito, regla de admisión gratuita y dictamen M0.",
+      "resolution": "Revisar y congelar antes de autorizar ejecución. Sin inferencias nuevas ni repetición de preflights. Si integridad o disponibilidad gratuita no son suficientes, suspender."
     }
   ],
   "constraints": [
@@ -275,7 +290,8 @@
       "evidence/M0/T06-final-preflight-05-custody.md",
       "evidence/M0/T06-final-preflight-06-admission.md",
       "evidence/M0/T05-bank-seal-01.md",
-      "evidence/M0/T05-evaluation-procedure-v1.md"
+      "evidence/M0/T05-evaluation-procedure-v1.md",
+      "evidence/M0/T06-final-wiring-01.md"
     ],
     "audits": [
       "audits/design-review-2026-11-27.md"
@@ -290,15 +306,15 @@
     "observational_record": "research/emergent-methodological-observations.md"
   },
   "last_transaction": {
-    "id": "M0-T05-EVALUATION-2026-12-05",
-    "parent_commit": "ee41852d6d5c615830977c753c7efad21653a1c5",
-    "record": "LOG.md#m0-t05-evaluation-2026-12-05",
-    "verification": "Verify evidence, decisions, log, state and unchanged design/baseline; private exact readback of development packages, annotations, scoring and transcription check completed."
+    "id": "M0-T06-FINAL-WIRING-2026-12-05",
+    "parent_commit": "42f38fd045498c9d0aa15a171b928f6effdb9010",
+    "record": "LOG.md#m0-t06-final-wiring-2026-12-05",
+    "verification": "Public evidence/log/decisions/state and frozen design/baseline exact readback; private job result, fixture claim/checkpoint and code references verified separately."
   },
   "partial_tasks": {
-    "T06": "Admisión real y custodia candidata verificadas; seis plantillas parametrizadas, funciones/esquemas comprobados sin inferencia en 18 combinaciones. Falta conexión final del caso y metadatos/identidad de custodia, congelar límites; sin garantía de cuota efectiva ni censura.",
+    "T06": "Frontera/terminalización/custodia/admisión real verificadas; conexión final de banco e identidad verificada sin sujetos, 18 selecciones, gate cerrado, claim y checkpoint ficticios. Preparado para aceptación conjunta M0; pendiente workflow explícito, admisión efectiva gratuita y congelación de límites.",
     "T02": "Dos familias compactas analíticamente discriminantes y desarrollos reales; seis variantes reservadas validadas. Alcance limitado a evidencia compacta, no dirección prolongada; revisar suficiencia del piloto en M0.",
-    "T07": "Borrador de análisis y orden; banco reservado y orden efectivo sellados privadamente, aún no prerregistro/congelación final."
+    "T07": "Banco y orden sellados, evaluación v1 y conexión técnica verificados; falta congelación final de versiones, workflow, recursos, análisis y dictamen M0."
   },
   "reserved_bank": {
     "version": "E01-bank-v1",
