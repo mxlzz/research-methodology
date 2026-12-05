@@ -161,3 +161,6 @@
 
 ## M0-T06-DURABLE-CUSTODY-2026-12-05
 - [Custodia externa](evidence/M0/T06-final-preflight-05-custody.md): un job success (26 s), 12/12 digests anteriores verificados, dos recuperaciones desde remoto tras eliminación deliberada de directorio local, cero replay, fallo cerrado. 12 ACK (15.879 s), 0 inferencias reales; registro y checkpoints privados verificados. No caída real de infraestructura. Siguiente: hook idéntico y límites finales con proveedor real, sin repetir fixtures ni E01.
+
+## M0-T06-CANDIDATE-ADMISSION-2026-12-05
+- [Admisión real](evidence/M0/T06-final-preflight-06-admission.md): seis copias candidatas verificadas por inversión de cambios, hook común; un job desarrollo C2 success (69 s), 6 solicitudes/9670 tokens, cierre voluntario, 26 eventos, 14 ACK (25.245 s), sin replay ni uso desconocido. Custodia y registro privados verificados. No inferencia causal ni gasto autorizado; siguiente T05 banco privado sin sujetos y revisión final M0, no E01.

@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "project": "research-methodology",
-  "status": "preparation_partial_durable_custody_verified",
+  "status": "preparation_candidate_admission_verified",
   "design_approval": {
     "date": "2026-11-27",
     "confirmed": true,
@@ -14,12 +14,12 @@
     "required_before": "T08"
   },
   "current_task": {
-    "id": "T06",
+    "id": "T05",
     "status": "partial",
-    "title": "Preparación final: frontera/custodia y recuperación",
-    "acceptance": "Prueba efectiva de frontera y custodia integrada, recuperación/corte terminal, banco/evaluador y presupuesto común antes de T07/M0."
+    "title": "Banco reservado y evaluación final",
+    "acceptance": "Instancias privadas distintas, manifiesto y orden preespecificados, validación determinista de variantes y separación de verdad/evaluación, sin exponer a sujetos ni ejecutar E01."
   },
-  "next_action": "T06: aplicar el hook de custodia verificado de forma idéntica a los seis controladores finales; revisar límites comunes (tokens/salida/acciones/tiempo y costo de ACK) y preparar una única prueba de admisión real de desarrollo proporcionada, con presupuesto monetario cero y alcance previo. No repetir fixtures técnicos superados. Después cerrar T05 reservado, evaluación y T07/M0. No E01.",
+  "next_action": "T05: preparar banco privado de seis variantes conforme a rúbrica candidata, verificar determinísticamente capacidad discriminante y adaptación de parámetros con idéntica frontera/custodia; separar verdad, datos del sujeto y mapa de evaluación, comprometer manifiesto sin publicar oro. Sin llamadas a sujetos ni repetir preflights. Después T06/T07 revisión definitiva y M0; no E01.",
   "completed_tasks": [
     "T01",
     "T03",
@@ -77,13 +77,13 @@
       "max_substantive_operations_per_uncertainty": 12,
       "max_active_minutes_per_uncertainty": 30,
       "observed_technical_jobs": 0,
-      "observed_model_jobs": 0,
-      "observed_model_calls": 0,
-      "observed_model_tokens": 0,
+      "observed_model_jobs": 1,
+      "observed_model_calls": 6,
+      "observed_model_tokens": 9670,
       "substantive_operations_recorded": 4,
       "active_minutes": null,
       "attempted_technical_workflows": 2,
-      "notes": "Revisión 33 llamadas previas (no nuevo consumo), 13 fixtures de rúbrica, dos intentos de workflow sin jobs. Se computan 2/2 intentos contra techo por prudencia. Tiempo activo y tokens investigador desconocidos."
+      "notes": "Revisión 33 llamadas previas (no nuevo consumo), 13 fixtures de rúbrica, dos intentos de workflow sin jobs. Se computan 2/2 intentos contra techo por prudencia. Tiempo activo y tokens investigador desconocidos.; única comprobación real de desarrollo prevista ejecutada 05/12, 6 llamadas/9670 tokens, sin repetir."
     },
     "final_preparation_correction": {
       "scope": "M0-FINAL-PREPARATION-PROPORTIONATE-2026-12-04",
@@ -145,21 +145,45 @@
       "observed_ack_min_seconds": 1.162,
       "observed_ack_max_seconds": 1.527,
       "notes": "Fallo cerrado inyectado y pérdida deliberada de estado local verificados. 19 eventos terminales. No caída real de GitHub ni facturación inspeccionada; tiempo/tokens investigador desconocidos."
+    },
+    "candidate_admission": {
+      "scope": "M0-T06-CANDIDATE-ADMISSION-2026-12-05",
+      "max_model_jobs": 1,
+      "max_minutes_per_job": 5,
+      "max_model_calls": 12,
+      "max_model_tokens": 20000,
+      "observed_jobs": 1,
+      "observed_job_duration_seconds": 69,
+      "observed_controller_seconds": 59.74,
+      "observed_model_calls": 6,
+      "observed_model_tokens": 9670,
+      "observed_ack_count": 14,
+      "observed_ack_seconds": 25.245,
+      "observed_rate_wait_seconds": 30.97,
+      "common_candidate": {
+        "max_calls": 12,
+        "max_actions": 50,
+        "max_total_tokens": 20000,
+        "max_completion_tokens": 2000,
+        "max_request_proxy": 7400,
+        "technical_request_guard_seconds": 220
+      },
+      "notes": "Ronda de inferencia agotada por cumplimiento de objetivo de admisión; no repetir. Facturación/cupo efectivo y tiempo/tokens investigador no medidos."
     }
   },
   "open_uncertainties": [
     "C2 asignado: prompts exactos y handoff en dos familias; adherencia parcial en primera (una nota sin lectura), sin archivos en segunda, segunda entrega truncada. No reproducción fiel completa; mantener asignación y separar adherencia.",
     "Dos familias compactas con constructos analíticos y adquisición real. Segunda: evidencia 4/6 por brazo, C0/C1 cierre con crédito y oportunidad informativa, C2 truncado. Variantes reservadas y horizonte estratégico/discriminación de campaña pendientes.",
-    "Custodia externa en dos controladores representativos verificada con doble: recuperación tras pérdida deliberada del directorio local, 12 ACK, cero replay, fallo cerrado; digest anterior y 12 paquetes verificados. No caída real de infraestructura ni prueba de proveedor con hook y límites finales; operaciones locales entre checkpoints pueden perderse.",
-    "33 llamadas previas revisadas, margen proxy mínimo 583; salida común 2000 y 20k agregados candidatos no verificados ni congelados; cuota nominal requiere programación serial. C2 truncación preservada.",
+    "Frontera/terminalización/custodia técnica probadas; hook idéntico en seis candidatas, admisión real C2 calibración con 26 eventos y 14 ACK, cierre completo. Pendientes adaptación de variantes reservadas, revisión final de frontera y riesgo residual de caída de infraestructura.",
+    "39 solicitudes reales históricas (33 previas + 6 de admisión), nuevo candidato común salida 2000, 12 solicitudes, 50 acciones, 20k tokens y proxy 7400; guardia 220 s. Prueba real completa 9670 tokens, sin garantía de ausencia de censura en campaña ni de cuota efectiva. Congelación en T07.",
     "13 fixtures normalizados previos y 6 entregas reales calibradas manualmente con verificación determinista; no evaluación independiente ni vínculo general por afirmación validado. Banco reservado/manifiesto pendientes."
   ],
   "blockers": [
     {
-      "scope": "T06 definitivo, T05 reservado, T07 y E01",
-      "status": "blocked_final_controller_and_limits",
-      "reason": "Frontera, cierre terminal y custodia externa de desarrollo comprobados técnicamente. Falta integración idéntica del hook en configuración final de seis controladores, admisión real del proveedor con límites comunes y prerregistro.",
-      "resolution": "Integración mínima y revisión de presupuesto común; una prueba real de desarrollo proporcionada si admisible y gratuita. Sin repetir fixtures superados ni generar reservado hasta frontera/custodia definitiva."
+      "scope": "T05 reservado, T06 definitiva, T07 y E01",
+      "status": "blocked_bank_and_preregistration",
+      "reason": "Admisión real y custodia candidata verificadas; faltan seis variantes reservadas validadas, evaluación y congelación de configuración/presupuesto/análisis. M0 pendiente.",
+      "resolution": "Preparar banco en custodia privada verificada sin inferencia; validar adaptación y evaluación; revisar todas las dependencias antes de T07/M0. No E01 ni nuevas pruebas de desarrollo por inercia."
     }
   ],
   "constraints": [
@@ -220,7 +244,8 @@
       "evidence/M0/T05-semantic-calibration-01.md",
       "evidence/M0/T06-final-preflight-03-remote.md",
       "evidence/M0/T06-final-preflight-04-terminal.md",
-      "evidence/M0/T06-final-preflight-05-custody.md"
+      "evidence/M0/T06-final-preflight-05-custody.md",
+      "evidence/M0/T06-final-preflight-06-admission.md"
     ],
     "audits": [
       "audits/design-review-2026-11-27.md"
@@ -235,14 +260,14 @@
     "observational_record": "research/emergent-methodological-observations.md"
   },
   "last_transaction": {
-    "id": "M0-T06-DURABLE-CUSTODY-2026-12-05",
-    "parent_commit": "2001c08ed1ac7ad745b5251fc9195c4b10747362",
-    "record": "LOG.md#m0-t06-durable-custody-2026-12-05",
-    "verification": "Verify public evidence, decisions, log, state and frozen design/baseline; private exact record and external checkpoint readback completed separately."
+    "id": "M0-T06-CANDIDATE-ADMISSION-2026-12-05",
+    "parent_commit": "ad1dd5cc9bbdb24d103c617c391649119c6dc5e5",
+    "record": "LOG.md#m0-t06-candidate-admission-2026-12-05",
+    "verification": "Verify evidence, decisions, log, state, design/baseline unchanged; private controller exact inverse and real result/terminal checkpoint readback checked separately."
   },
   "partial_tasks": {
-    "T05": "Calibración semántica manual no ciega sobre seis entregas reales, enumeración de mundos ejecutada y normalización privada verificada; cinco completas, una truncada separada. Pendientes evaluación separada/vinculación general por afirmación y banco reservado/manifiesto.",
-    "T06": "Frontera remota, cierre terminal de seis copias de desarrollo, custodia externa representativa de dos controladores y digest/12 paquetes anteriores verificados. Falta configuración final común con hook, admisión real bajo límites finales y revisión de M0; caída de infraestructura no probada.",
+    "T05": "Calibración semántica manual y fixtures deterministas previos; admisión/custodia candidata permite preparar banco reservado privado sin exponer oro. Pendientes generación/validación/manifiesto y evaluación separada si viable.",
+    "T06": "Frontera, terminalización y custodia externa técnicas; seis candidatas con hook idéntico y admisión real en desarrollo C2 (6 llamadas, 9670 tokens, entrega completa, 26 eventos, 14 ACK). Pendiente revisión final sobre adaptación de banco y congelación de límites; sin garantía de cuota efectiva o ausencia de censura.",
     "T02": "Dos familias candidatas analíticamente discriminantes y seis desarrollos reales; segunda identifica oportunidad de cierre y error de contabilidad. Aceptación limitada por comparabilidad, truncación y variantes; ronda agotada.",
     "T07": "Borrador de diseño analítico y orden; no prerregistrado ni congelado."
   }
