@@ -158,3 +158,6 @@
 
 ## M0-T06-TERMINAL-INTEGRATION-2026-12-05
 - [Cierre terminal integrado](evidence/M0/T06-final-preflight-04-terminal.md): 6 controladores derivados, un fallo por aserción incorrecta C2 (preservado), segundo job success 12/12, seis cortes sin replay, 110 eventos, cero llamadas reales al modelo. Exportación completa sintética con readback privado exacto. Pendientes pérdida de runner y custodia durante corrida, digest independiente y límites finales. No E01.
+
+## M0-T06-DURABLE-CUSTODY-2026-12-05
+- [Custodia externa](evidence/M0/T06-final-preflight-05-custody.md): un job success (26 s), 12/12 digests anteriores verificados, dos recuperaciones desde remoto tras eliminación deliberada de directorio local, cero replay, fallo cerrado. 12 ACK (15.879 s), 0 inferencias reales; registro y checkpoints privados verificados. No caída real de infraestructura. Siguiente: hook idéntico y límites finales con proveedor real, sin repetir fixtures ni E01.

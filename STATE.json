@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "project": "research-methodology",
-  "status": "preparation_partial_terminal_integration_verified",
+  "status": "preparation_partial_durable_custody_verified",
   "design_approval": {
     "date": "2026-11-27",
     "confirmed": true,
@@ -19,7 +19,7 @@
     "title": "Preparación final: frontera/custodia y recuperación",
     "acceptance": "Prueba efectiva de frontera y custodia integrada, recuperación/corte terminal, banco/evaluador y presupuesto común antes de T07/M0."
   },
-  "next_action": "T06: verificar independientemente digest del archivo comprimido y resolver custodia durante corrida/pérdida de runner con mecanismo mínimo de registro externo, sin repetir cierre terminal probado. Después calibrar límites comunes y cerrar dependencias M0. No generar reservado ni E01.",
+  "next_action": "T06: aplicar el hook de custodia verificado de forma idéntica a los seis controladores finales; revisar límites comunes (tokens/salida/acciones/tiempo y costo de ACK) y preparar una única prueba de admisión real de desarrollo proporcionada, con presupuesto monetario cero y alcance previo. No repetir fixtures técnicos superados. Después cerrar T05 reservado, evaluación y T07/M0. No E01.",
   "completed_tasks": [
     "T01",
     "T03",
@@ -129,21 +129,37 @@
       "observed_successful_fixture_events": 110,
       "observed_archive_bytes_runner": 325410,
       "notes": "Primer job falló por aserción incorrecta del investigador, segundo success tras corregir sólo expectativa de test. Facturación y tiempo/tokens investigador no medidos; no nuevas inferencias."
+    },
+    "durable_custody": {
+      "scope": "M0-T06-DURABLE-CUSTODY-2026-12-05",
+      "max_technical_jobs": 1,
+      "max_minutes_per_job": 5,
+      "observed_jobs": 1,
+      "observed_job_duration_seconds": 26,
+      "observed_real_model_calls": 0,
+      "verified_prior_packages": 12,
+      "successful_external_recoveries": 2,
+      "observed_fixture_transport_calls": 5,
+      "observed_ack_count": 12,
+      "observed_ack_seconds": 15.879,
+      "observed_ack_min_seconds": 1.162,
+      "observed_ack_max_seconds": 1.527,
+      "notes": "Fallo cerrado inyectado y pérdida deliberada de estado local verificados. 19 eventos terminales. No caída real de GitHub ni facturación inspeccionada; tiempo/tokens investigador desconocidos."
     }
   },
   "open_uncertainties": [
     "C2 asignado: prompts exactos y handoff en dos familias; adherencia parcial en primera (una nota sin lectura), sin archivos en segunda, segunda entrega truncada. No reproducción fiel completa; mantener asignación y separar adherencia.",
     "Dos familias compactas con constructos analíticos y adquisición real. Segunda: evidencia 4/6 por brazo, C0/C1 cierre con crédito y oportunidad informativa, C2 truncado. Variantes reservadas y horizonte estratégico/discriminación de campaña pendientes.",
-    "Cierre terminal integrado de seis controladores de desarrollo verificado con doble de transporte: 12/12 casos, 6/6 cortes de proceso sin replay, 110 eventos y exportación privada exacta. Pendientes pérdida de runner, custodia durante corrida, digest descomprimido independiente y proveedor real con límites finales.",
+    "Custodia externa en dos controladores representativos verificada con doble: recuperación tras pérdida deliberada del directorio local, 12 ACK, cero replay, fallo cerrado; digest anterior y 12 paquetes verificados. No caída real de infraestructura ni prueba de proveedor con hook y límites finales; operaciones locales entre checkpoints pueden perderse.",
     "33 llamadas previas revisadas, margen proxy mínimo 583; salida común 2000 y 20k agregados candidatos no verificados ni congelados; cuota nominal requiere programación serial. C2 truncación preservada.",
     "13 fixtures normalizados previos y 6 entregas reales calibradas manualmente con verificación determinista; no evaluación independiente ni vínculo general por afirmación validado. Banco reservado/manifiesto pendientes."
   ],
   "blockers": [
     {
-      "scope": "T06 integrado, T05 reservado, T07 y E01",
-      "status": "blocked_durable_custody_and_final_limits",
-      "reason": "Cierre terminal y exportación privada de desarrollo validados con transporte ficticio. No se ha probado pérdida completa del runner, custodia durante corrida ni límites comunes definitivos.",
-      "resolution": "Verificar digest y mecanismo mínimo de custodia/pérdida del runner; no repetir fixtures exitosos. Mantener modelo y diseño; no generar reservado ni E01."
+      "scope": "T06 definitivo, T05 reservado, T07 y E01",
+      "status": "blocked_final_controller_and_limits",
+      "reason": "Frontera, cierre terminal y custodia externa de desarrollo comprobados técnicamente. Falta integración idéntica del hook en configuración final de seis controladores, admisión real del proveedor con límites comunes y prerregistro.",
+      "resolution": "Integración mínima y revisión de presupuesto común; una prueba real de desarrollo proporcionada si admisible y gratuita. Sin repetir fixtures superados ni generar reservado hasta frontera/custodia definitiva."
     }
   ],
   "constraints": [
@@ -203,7 +219,8 @@
       "evidence/M0/T06-final-preflight-02-local.md",
       "evidence/M0/T05-semantic-calibration-01.md",
       "evidence/M0/T06-final-preflight-03-remote.md",
-      "evidence/M0/T06-final-preflight-04-terminal.md"
+      "evidence/M0/T06-final-preflight-04-terminal.md",
+      "evidence/M0/T06-final-preflight-05-custody.md"
     ],
     "audits": [
       "audits/design-review-2026-11-27.md"
@@ -218,14 +235,14 @@
     "observational_record": "research/emergent-methodological-observations.md"
   },
   "last_transaction": {
-    "id": "M0-T06-TERMINAL-INTEGRATION-2026-12-05",
-    "parent_commit": "af29214bf11f07e2179bc6d5d6b70e628ba39a00",
-    "record": "LOG.md#m0-t06-terminal-integration-2026-12-05",
-    "verification": "Verify public evidence, log, decisions, state and frozen design/baseline; private terminal results and compressed trace exact readback completed."
+    "id": "M0-T06-DURABLE-CUSTODY-2026-12-05",
+    "parent_commit": "2001c08ed1ac7ad745b5251fc9195c4b10747362",
+    "record": "LOG.md#m0-t06-durable-custody-2026-12-05",
+    "verification": "Verify public evidence, decisions, log, state and frozen design/baseline; private exact record and external checkpoint readback completed separately."
   },
   "partial_tasks": {
     "T05": "Calibración semántica manual no ciega sobre seis entregas reales, enumeración de mundos ejecutada y normalización privada verificada; cinco completas, una truncada separada. Pendientes evaluación separada/vinculación general por afirmación y banco reservado/manifiesto.",
-    "T06": "Metering histórico; frontera remota y cierre terminal integrado en seis copias de desarrollo verificados con doble de transporte. Exportación comprimida y readback privado exactos. Pendientes persistencia externa durante corrida, pérdida de runner, digest independiente y límites definitivos.",
+    "T06": "Frontera remota, cierre terminal de seis copias de desarrollo, custodia externa representativa de dos controladores y digest/12 paquetes anteriores verificados. Falta configuración final común con hook, admisión real bajo límites finales y revisión de M0; caída de infraestructura no probada.",
     "T02": "Dos familias candidatas analíticamente discriminantes y seis desarrollos reales; segunda identifica oportunidad de cierre y error de contabilidad. Aceptación limitada por comparabilidad, truncación y variantes; ronda agotada.",
     "T07": "Borrador de diseño analítico y orden; no prerregistrado ni congelado."
   }
