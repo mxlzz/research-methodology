@@ -167,3 +167,6 @@
 
 ## M0-T05-BANK-SEAL-2026-12-05
 - [Banco reservado](evidence/M0/T05-bank-seal-01.md): job success (11 s), 6 instancias, 18 asignaciones contrabalanceadas, 18/18 despacho y esquema, 6 archivos privados con readback exacto, compromiso con nonce. 0 llamadas a modelos, no E01. Pendientes evaluación final, conexión definitiva y M0; no regenerar banco.
+
+## M0-T05-EVALUATION-2026-12-05
+- [Evaluación v1](evidence/M0/T05-evaluation-procedure-v1.md): siete entregas existentes, seis completas, una truncada; anclas por afirmación y evidencia, 60/60 transcripciones y 15/15 fixtures. Nueva entrega de admisión conserva error de saldo. Procedimiento manual no independiente, 0 nuevos jobs/modelos, archivos privados verificados. T05 completada para piloto con limitaciones; siguiente T06 conexión final y T07/M0. No E01.

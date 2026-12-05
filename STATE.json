@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "project": "research-methodology",
-  "status": "preparation_reserved_bank_sealed",
+  "status": "preparation_evaluation_procedure_verified",
   "design_approval": {
     "date": "2026-11-27",
     "confirmed": true,
@@ -14,16 +14,17 @@
     "required_before": "T08"
   },
   "current_task": {
-    "id": "T05",
+    "id": "T06",
     "status": "partial",
-    "title": "Evaluación final y preparación de paquetes opacos",
-    "acceptance": "Procedimiento de evaluación funcional, normalización y vínculo afirmación-evidencia, referencia y mapa separados, sin retroalimentar sujetos; independencia cuando viable y limitaciones declaradas."
+    "title": "Conexión final de instancias e identidad de corrida",
+    "acceptance": "Seleccionar sólo datos del caso sellado y controlador asignado, verificar compromiso y versiones sin revelar oro, persistir identidad y cierre sin replay, comprobar wiring con material ficticio sin iniciar E01."
   },
-  "next_action": "T05: cerrar procedimiento de evaluación con paquetes opacos y contraste determinista sobre registros de desarrollo ya disponibles, fijar regla de normalización y costo; no volver a generar banco ni ejecutar sujetos. T06/T07: conectar exclusivamente datos necesarios del caso sellado, ajustar metadatos/identidad de custodia y verificar configuración final sin exponer oro, congelar análisis/presupuesto y revisar M0. No E01.",
+  "next_action": "T06: cerrar conexión final de caso/identidad/custodia, comprobar compromiso sellado y versiones, asegurar que lanzador no permite ejecutar E01 antes de M0 ni repetir asignación. Verificar con material ficticio o inspección determinista, sin nueva inferencia ni acceso de sujetos a oro. Después T07: congelar presupuesto, análisis y evaluación, revisar M0. No regenerar banco ni ejecutar E01.",
   "completed_tasks": [
     "T01",
     "T03",
-    "T04"
+    "T04",
+    "T05"
   ],
   "experiments": {
     "started": 0,
@@ -183,6 +184,19 @@
       "schema_checks": 18,
       "private_files_verified": 6,
       "notes": "CSPRNG, commit y readback privado; sin inferencia, sin facturación efectiva ni tiempo/tokens investigador medidos."
+    },
+    "evaluation_procedure": {
+      "scope": "M0-T05-EVALUATION-2026-12-05",
+      "development_deliveries": 7,
+      "complete_deliveries": 6,
+      "truncated_deliveries": 1,
+      "transcription_checks": 60,
+      "deterministic_fixtures": 15,
+      "observed_model_calls": 0,
+      "observed_jobs": 0,
+      "external_model_calls_candidate": 0,
+      "independent_evaluation": false,
+      "notes": "Tiempo/tokens del investigador no medidos; no se inspeccionó facturación. Evaluación semántica manual con verificación determinista, sin inferencia nueva."
     }
   },
   "open_uncertainties": [
@@ -190,14 +204,14 @@
     "Dos familias compactas con adquisición real en desarrollo; seis variantes reservadas generadas y validadas por enumeración/funciones reales, orden balanceado. Capacidad discriminante analítica no demuestra diferencia entre agentes ni dirección prolongada.",
     "Frontera/terminalización/custodia técnica y admisión real candidata verificadas; parametrización de seis plantillas y 18 combinaciones validada sin inferencia. Pendientes conexión final de datos por caso, identidad/metadata de custodia y revisión de frontera; riesgo residual de pérdida de infraestructura.",
     "39 solicitudes reales históricas (33 previas + 6 de admisión), nuevo candidato común salida 2000, 12 solicitudes, 50 acciones, 20k tokens y proxy 7400; guardia 220 s. Prueba real completa 9670 tokens, sin garantía de ausencia de censura en campaña ni de cuota efectiva. Congelación en T07.",
-    "Banco reservado sellado y compromiso público, seis archivos privados verificados. Rúbrica/normalización manual sobre seis desarrollos y 13 fixtures previos; pendiente procedimiento final, vinculación por afirmación y evaluación separada si viable."
+    "Banco sellado, procedimiento manual por afirmación y cálculo determinista verificados en siete entregas (6 completas, 1 truncada); 60 transcripciones concordantes y 15 fixtures. No independencia/cegamiento garantizados ni reproducibilidad entre evaluadores; evaluación semántica manual y sensibilidad documentadas."
   ],
   "blockers": [
     {
-      "scope": "T05 evaluación, T06 definitiva, T07 y E01",
-      "status": "blocked_final_evaluation_and_preregistration",
-      "reason": "Banco reservado sellado y asignación balanceada verificadas. Falta procedimiento evaluador final, conexión de configuración/identidad de corrida con datos mínimos, congelación de límites/análisis y puerta M0.",
-      "resolution": "No regenerar banco ni llamar sujetos. Cerrar evaluación con registros de desarrollo, verificación final de frontera/custodia y prerregistro; M0 pendiente."
+      "scope": "T06 definitiva, T07 y E01",
+      "status": "blocked_final_wiring_and_preregistration",
+      "reason": "Banco y evaluación funcional preparados. Falta conexión definitiva de datos mínimos/identidad/custodia y congelación/revisión M0. Evaluación manual no independiente, alcance a valorar en M0.",
+      "resolution": "Conectar y verificar sin ejecutar banco; congelar análisis/recursos, revisar puerta M0 y solicitar autorización si cambio sustantivo. No E01."
     }
   ],
   "constraints": [
@@ -260,7 +274,8 @@
       "evidence/M0/T06-final-preflight-04-terminal.md",
       "evidence/M0/T06-final-preflight-05-custody.md",
       "evidence/M0/T06-final-preflight-06-admission.md",
-      "evidence/M0/T05-bank-seal-01.md"
+      "evidence/M0/T05-bank-seal-01.md",
+      "evidence/M0/T05-evaluation-procedure-v1.md"
     ],
     "audits": [
       "audits/design-review-2026-11-27.md"
@@ -275,13 +290,12 @@
     "observational_record": "research/emergent-methodological-observations.md"
   },
   "last_transaction": {
-    "id": "M0-T05-BANK-SEAL-2026-12-05",
-    "parent_commit": "24b996b861fea368bfefed29b189be2e5033251a",
-    "record": "LOG.md#m0-t05-bank-seal-2026-12-05",
-    "verification": "Verify public evidence, log, decisions, state, frozen design/baseline; sealed private commit/file listing and exact private result record verified separately."
+    "id": "M0-T05-EVALUATION-2026-12-05",
+    "parent_commit": "ee41852d6d5c615830977c753c7efad21653a1c5",
+    "record": "LOG.md#m0-t05-evaluation-2026-12-05",
+    "verification": "Verify evidence, decisions, log, state and unchanged design/baseline; private exact readback of development packages, annotations, scoring and transcription check completed."
   },
   "partial_tasks": {
-    "T05": "Banco reservado de seis instancias y 18 asignaciones, archivos separados, compromiso SHA-256 con nonce, validación determinista de capacidad y 18 funciones/esquemas; custodia privada verificada. Pendiente procedimiento semántico final y evaluación separada si viable.",
     "T06": "Admisión real y custodia candidata verificadas; seis plantillas parametrizadas, funciones/esquemas comprobados sin inferencia en 18 combinaciones. Falta conexión final del caso y metadatos/identidad de custodia, congelar límites; sin garantía de cuota efectiva ni censura.",
     "T02": "Dos familias compactas analíticamente discriminantes y desarrollos reales; seis variantes reservadas validadas. Alcance limitado a evidencia compacta, no dirección prolongada; revisar suficiencia del piloto en M0.",
     "T07": "Borrador de análisis y orden; banco reservado y orden efectivo sellados privadamente, aún no prerregistro/congelación final."
