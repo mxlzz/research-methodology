@@ -155,3 +155,6 @@
 
 ## M0-T06-YAML-ADMISSION-BOUNDARY-2026-12-04
 - [Diagnóstico y preflight remoto](evidence/M0/T06-final-preflight-03-remote.md): error de escalar YAML reproducido con blob exacto, corrección de una línea y job remoto success (10 s). Fixture: 4 procesos, 28 acciones, 16 rechazos, 34 eventos, 0 inferencias; registro privado verificado. Admisión del fixture resuelta; integración terminal/custodia aún pendientes. Cerrar ronda correctiva, no repetir fixture ni E01.
+
+## M0-T06-TERMINAL-INTEGRATION-2026-12-05
+- [Cierre terminal integrado](evidence/M0/T06-final-preflight-04-terminal.md): 6 controladores derivados, un fallo por aserción incorrecta C2 (preservado), segundo job success 12/12, seis cortes sin replay, 110 eventos, cero llamadas reales al modelo. Exportación completa sintética con readback privado exacto. Pendientes pérdida de runner y custodia durante corrida, digest independiente y límites finales. No E01.
