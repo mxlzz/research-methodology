@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "project": "research-methodology",
-  "status": "preparation_partial_integrated_preflight_blocked",
+  "status": "preparation_partial_boundary_remote_verified",
   "design_approval": {
     "date": "2026-11-27",
     "confirmed": true,
@@ -19,7 +19,7 @@
     "title": "Preparación final: frontera/custodia y recuperación",
     "acceptance": "Prueba efectiva de frontera y custodia integrada, recuperación/corte terminal, banco/evaluador y presupuesto común antes de T07/M0."
   },
-  "next_action": "Revisar una vía integrada gratuita distinta para T06 y reconciliar workflow defectuoso (sin nuevos intentos a ciegas); verificar manejo terminal, aislamiento real y exportación/custodia. Evaluación semántica separada si viable. No generar reservado ni E01.",
+  "next_action": "T06: revisar ciclo real de solicitud, cierre terminal ante intención incierta y puente de custodia existente; preparar integración mínima y fijar alcance proporcionado de nueva verificación antes de jobs adicionales. No repetir fixture de frontera ya exitoso ni cambiar backend. No generar reservado ni E01.",
   "completed_tasks": [
     "T01",
     "T03",
@@ -90,12 +90,12 @@
       "max_started_technical_jobs": 2,
       "max_minutes_per_job": 5,
       "max_admission_attempts": 2,
-      "observed_jobs": 1,
+      "observed_jobs": 2,
       "observed_model_calls": 0,
       "observed_model_tokens": 0,
-      "attempted_workflows": 1,
-      "notes": "1 rechazo de admisión sin runner, alternativa local ejecutada (4 procesos, 28 acciones técnicas, 34 eventos). 0 inferencias. No repetir sin diagnóstico; tiempo/tokens investigador y facturación efectiva desconocidos.",
-      "observed_remote_jobs": 0,
+      "attempted_workflows": 2,
+      "notes": "Ronda cerrada por resolución de incertidumbre de admisión: 1 local y 1 remoto, 2 intentos deliberados de admisión (1 rechazo, 1 success), dos rechazos automáticos por separado. 0 inferencias; tiempo/tokens investigador y facturación efectiva desconocidos. No repetir fixture.",
+      "observed_remote_jobs": 1,
       "observed_local_subprocesses": 4,
       "observed_local_actions": 28,
       "automatic_rejected_workflows": 2,
@@ -105,22 +105,30 @@
         "truncated_deliveries": 1,
         "new_actor_calls": 0,
         "independent_evaluation": false
+      },
+      "remote_technical": {
+        "duration_seconds": 10,
+        "processes": 4,
+        "actions": 28,
+        "denied": 16,
+        "persisted_events": 34,
+        "model_calls": 0
       }
     }
   },
   "open_uncertainties": [
     "C2 asignado: prompts exactos y handoff en dos familias; adherencia parcial en primera (una nota sin lectura), sin archivos en segunda, segunda entrega truncada. No reproducción fiel completa; mantener asignación y separar adherencia.",
     "Dos familias compactas con constructos analíticos y adquisición real. Segunda: evidencia 4/6 por brazo, C0/C1 cierre con crédito y oportunidad informativa, C2 truncado. Variantes reservadas y horizonte estratégico/discriminación de campaña pendientes.",
-    "Frontera parcial: tres rechazos deliberados sin runner y dos rechazos automáticos posteriores por commits de evidencia; prueba local limitada registrada previamente. Frontera completa, corte terminal y custodia integrada pendientes.",
+    "Admisión resuelta por corrección de YAML reproducida; fixture remoto success, 4 procesos, 28 acciones, 16 rechazos, 34 eventos, 0 inferencias. Frontera de actor completo, terminalización, pérdida de runner y custodia integrada pendientes.",
     "33 llamadas previas revisadas, margen proxy mínimo 583; salida común 2000 y 20k agregados candidatos no verificados ni congelados; cuota nominal requiere programación serial. C2 truncación preservada.",
     "13 fixtures normalizados previos y 6 entregas reales calibradas manualmente con verificación determinista; no evaluación independiente ni vínculo general por afirmación validado. Banco reservado/manifiesto pendientes."
   ],
   "blockers": [
     {
       "scope": "T06 integrado, T05 reservado, T07 y E01",
-      "status": "blocked_integrated_preflight",
-      "reason": "Tres intentos deliberados y dos ejecuciones automáticas por commits de evidencia, todos sin runner; sin diagnóstico accionable. Prueba local previa limitada. No PASS integrado.",
-      "resolution": "Reconciliar workflow defectuoso sin reintentar; buscar vía gratuita admisible de actor, registro privado y corte terminal. T05 manual calibrado; reservado no generado."
+      "status": "blocked_integrated_acceptance_not_admission",
+      "reason": "Admisión del fixture corregida y prueba remota acotada exitosa. Falta ciclo completo de actor, corte terminal, persistencia/custodia integrada y límites definitivos.",
+      "resolution": "Reutilizar vía privada y backend actual; integrar y verificar sólo requisitos faltantes, no repetir fixture ni generar reservado hasta frontera/custodia."
     }
   ],
   "constraints": [
@@ -178,7 +186,8 @@
       "evidence/M0/T06-final-preflight-01.md",
       "evidence/M0/T07-preregistration-draft-v0.1.md",
       "evidence/M0/T06-final-preflight-02-local.md",
-      "evidence/M0/T05-semantic-calibration-01.md"
+      "evidence/M0/T05-semantic-calibration-01.md",
+      "evidence/M0/T06-final-preflight-03-remote.md"
     ],
     "audits": [
       "audits/design-review-2026-11-27.md"
@@ -193,14 +202,14 @@
     "observational_record": "research/emergent-methodological-observations.md"
   },
   "last_transaction": {
-    "id": "M0-T05-SEMANTIC-CALIBRATION-2026-12-04",
-    "parent_commit": "9f1dd79bd192e35eae328c61f3577adc2caf8ecb",
-    "record": "LOG.md#m0-t05-semantic-calibration-2026-12-04",
-    "verification": "Verify private normalization, public evidence, log, decisions, state and unchanged design/baseline."
+    "id": "M0-T06-YAML-ADMISSION-BOUNDARY-2026-12-04",
+    "parent_commit": "69313707f170ba139ba4bb540fbce58265d69032",
+    "record": "LOG.md#m0-t06-yaml-admission-boundary-2026-12-04",
+    "verification": "Verify public evidence, log, decisions, state and unchanged design/baseline; private exact remote result verified separately."
   },
   "partial_tasks": {
     "T05": "Calibración semántica manual no ciega sobre seis entregas reales, enumeración de mundos ejecutada y normalización privada verificada; cinco completas, una truncada separada. Pendientes evaluación separada/vinculación general por afirmación y banco reservado/manifiesto.",
-    "T06": "Revisión metering histórica; tres workflows sin runner; PASS local limitado de despacho, notas y durabilidad SQLite, no frontera/custodia integrada ni corte terminal. Presupuesto definitivo pendiente.",
+    "T06": "Metering histórico; error YAML reproducido/corregido, fixture remoto success con alcance acotado de despacho, notas, checkpoint SQLite, constructor de contexto C2 y lectura privada de resultado. No frontera/custodia integrada del actor completo ni corte terminal; presupuesto definitivo pendiente.",
     "T02": "Dos familias candidatas analíticamente discriminantes y seis desarrollos reales; segunda identifica oportunidad de cierre y error de contabilidad. Aceptación limitada por comparabilidad, truncación y variantes; ronda agotada.",
     "T07": "Borrador de diseño analítico y orden; no prerregistrado ni congelado."
   }

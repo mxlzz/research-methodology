@@ -152,3 +152,6 @@
 
 ## M0-T05-SEMANTIC-CALIBRATION-2026-12-04
 - [Calibración semántica](evidence/M0/T05-semantic-calibration-01.md): seis entregas de desarrollo leídas y normalizadas manualmente, cinco completas y una truncada, enumeración de mundos y contraste de eventos; registro privado verificado. No juez independiente. Dos rechazos automáticos adicionales sin runner asociados a commits de evidencia; no nuevo intento deliberado. Mantener bloqueo integrado, no reservado ni E01.
+
+## M0-T06-YAML-ADMISSION-BOUNDARY-2026-12-04
+- [Diagnóstico y preflight remoto](evidence/M0/T06-final-preflight-03-remote.md): error de escalar YAML reproducido con blob exacto, corrección de una línea y job remoto success (10 s). Fixture: 4 procesos, 28 acciones, 16 rechazos, 34 eventos, 0 inferencias; registro privado verificado. Admisión del fixture resuelta; integración terminal/custodia aún pendientes. Cerrar ronda correctiva, no repetir fixture ni E01.
