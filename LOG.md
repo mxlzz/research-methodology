@@ -164,3 +164,6 @@
 
 ## M0-T06-CANDIDATE-ADMISSION-2026-12-05
 - [Admisión real](evidence/M0/T06-final-preflight-06-admission.md): seis copias candidatas verificadas por inversión de cambios, hook común; un job desarrollo C2 success (69 s), 6 solicitudes/9670 tokens, cierre voluntario, 26 eventos, 14 ACK (25.245 s), sin replay ni uso desconocido. Custodia y registro privados verificados. No inferencia causal ni gasto autorizado; siguiente T05 banco privado sin sujetos y revisión final M0, no E01.
+
+## M0-T05-BANK-SEAL-2026-12-05
+- [Banco reservado](evidence/M0/T05-bank-seal-01.md): job success (11 s), 6 instancias, 18 asignaciones contrabalanceadas, 18/18 despacho y esquema, 6 archivos privados con readback exacto, compromiso con nonce. 0 llamadas a modelos, no E01. Pendientes evaluación final, conexión definitiva y M0; no regenerar banco.

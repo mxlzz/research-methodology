@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "project": "research-methodology",
-  "status": "preparation_candidate_admission_verified",
+  "status": "preparation_reserved_bank_sealed",
   "design_approval": {
     "date": "2026-11-27",
     "confirmed": true,
@@ -16,10 +16,10 @@
   "current_task": {
     "id": "T05",
     "status": "partial",
-    "title": "Banco reservado y evaluación final",
-    "acceptance": "Instancias privadas distintas, manifiesto y orden preespecificados, validación determinista de variantes y separación de verdad/evaluación, sin exponer a sujetos ni ejecutar E01."
+    "title": "Evaluación final y preparación de paquetes opacos",
+    "acceptance": "Procedimiento de evaluación funcional, normalización y vínculo afirmación-evidencia, referencia y mapa separados, sin retroalimentar sujetos; independencia cuando viable y limitaciones declaradas."
   },
-  "next_action": "T05: preparar banco privado de seis variantes conforme a rúbrica candidata, verificar determinísticamente capacidad discriminante y adaptación de parámetros con idéntica frontera/custodia; separar verdad, datos del sujeto y mapa de evaluación, comprometer manifiesto sin publicar oro. Sin llamadas a sujetos ni repetir preflights. Después T06/T07 revisión definitiva y M0; no E01.",
+  "next_action": "T05: cerrar procedimiento de evaluación con paquetes opacos y contraste determinista sobre registros de desarrollo ya disponibles, fijar regla de normalización y costo; no volver a generar banco ni ejecutar sujetos. T06/T07: conectar exclusivamente datos necesarios del caso sellado, ajustar metadatos/identidad de custodia y verificar configuración final sin exponer oro, congelar análisis/presupuesto y revisar M0. No E01.",
   "completed_tasks": [
     "T01",
     "T03",
@@ -169,21 +169,35 @@
         "technical_request_guard_seconds": 220
       },
       "notes": "Ronda de inferencia agotada por cumplimiento de objetivo de admisión; no repetir. Facturación/cupo efectivo y tiempo/tokens investigador no medidos."
+    },
+    "bank_seal": {
+      "scope": "M0-T05-BANK-SEAL-2026-12-05",
+      "max_technical_jobs": 1,
+      "max_minutes_per_job": 5,
+      "observed_jobs": 1,
+      "observed_job_duration_seconds": 11,
+      "observed_model_calls": 0,
+      "instances": 6,
+      "assignments": 18,
+      "dispatch_checks": 18,
+      "schema_checks": 18,
+      "private_files_verified": 6,
+      "notes": "CSPRNG, commit y readback privado; sin inferencia, sin facturación efectiva ni tiempo/tokens investigador medidos."
     }
   },
   "open_uncertainties": [
     "C2 asignado: prompts exactos y handoff en dos familias; adherencia parcial en primera (una nota sin lectura), sin archivos en segunda, segunda entrega truncada. No reproducción fiel completa; mantener asignación y separar adherencia.",
-    "Dos familias compactas con constructos analíticos y adquisición real. Segunda: evidencia 4/6 por brazo, C0/C1 cierre con crédito y oportunidad informativa, C2 truncado. Variantes reservadas y horizonte estratégico/discriminación de campaña pendientes.",
-    "Frontera/terminalización/custodia técnica probadas; hook idéntico en seis candidatas, admisión real C2 calibración con 26 eventos y 14 ACK, cierre completo. Pendientes adaptación de variantes reservadas, revisión final de frontera y riesgo residual de caída de infraestructura.",
+    "Dos familias compactas con adquisición real en desarrollo; seis variantes reservadas generadas y validadas por enumeración/funciones reales, orden balanceado. Capacidad discriminante analítica no demuestra diferencia entre agentes ni dirección prolongada.",
+    "Frontera/terminalización/custodia técnica y admisión real candidata verificadas; parametrización de seis plantillas y 18 combinaciones validada sin inferencia. Pendientes conexión final de datos por caso, identidad/metadata de custodia y revisión de frontera; riesgo residual de pérdida de infraestructura.",
     "39 solicitudes reales históricas (33 previas + 6 de admisión), nuevo candidato común salida 2000, 12 solicitudes, 50 acciones, 20k tokens y proxy 7400; guardia 220 s. Prueba real completa 9670 tokens, sin garantía de ausencia de censura en campaña ni de cuota efectiva. Congelación en T07.",
-    "13 fixtures normalizados previos y 6 entregas reales calibradas manualmente con verificación determinista; no evaluación independiente ni vínculo general por afirmación validado. Banco reservado/manifiesto pendientes."
+    "Banco reservado sellado y compromiso público, seis archivos privados verificados. Rúbrica/normalización manual sobre seis desarrollos y 13 fixtures previos; pendiente procedimiento final, vinculación por afirmación y evaluación separada si viable."
   ],
   "blockers": [
     {
-      "scope": "T05 reservado, T06 definitiva, T07 y E01",
-      "status": "blocked_bank_and_preregistration",
-      "reason": "Admisión real y custodia candidata verificadas; faltan seis variantes reservadas validadas, evaluación y congelación de configuración/presupuesto/análisis. M0 pendiente.",
-      "resolution": "Preparar banco en custodia privada verificada sin inferencia; validar adaptación y evaluación; revisar todas las dependencias antes de T07/M0. No E01 ni nuevas pruebas de desarrollo por inercia."
+      "scope": "T05 evaluación, T06 definitiva, T07 y E01",
+      "status": "blocked_final_evaluation_and_preregistration",
+      "reason": "Banco reservado sellado y asignación balanceada verificadas. Falta procedimiento evaluador final, conexión de configuración/identidad de corrida con datos mínimos, congelación de límites/análisis y puerta M0.",
+      "resolution": "No regenerar banco ni llamar sujetos. Cerrar evaluación con registros de desarrollo, verificación final de frontera/custodia y prerregistro; M0 pendiente."
     }
   ],
   "constraints": [
@@ -245,7 +259,8 @@
       "evidence/M0/T06-final-preflight-03-remote.md",
       "evidence/M0/T06-final-preflight-04-terminal.md",
       "evidence/M0/T06-final-preflight-05-custody.md",
-      "evidence/M0/T06-final-preflight-06-admission.md"
+      "evidence/M0/T06-final-preflight-06-admission.md",
+      "evidence/M0/T05-bank-seal-01.md"
     ],
     "audits": [
       "audits/design-review-2026-11-27.md"
@@ -260,15 +275,23 @@
     "observational_record": "research/emergent-methodological-observations.md"
   },
   "last_transaction": {
-    "id": "M0-T06-CANDIDATE-ADMISSION-2026-12-05",
-    "parent_commit": "ad1dd5cc9bbdb24d103c617c391649119c6dc5e5",
-    "record": "LOG.md#m0-t06-candidate-admission-2026-12-05",
-    "verification": "Verify evidence, decisions, log, state, design/baseline unchanged; private controller exact inverse and real result/terminal checkpoint readback checked separately."
+    "id": "M0-T05-BANK-SEAL-2026-12-05",
+    "parent_commit": "24b996b861fea368bfefed29b189be2e5033251a",
+    "record": "LOG.md#m0-t05-bank-seal-2026-12-05",
+    "verification": "Verify public evidence, log, decisions, state, frozen design/baseline; sealed private commit/file listing and exact private result record verified separately."
   },
   "partial_tasks": {
-    "T05": "Calibración semántica manual y fixtures deterministas previos; admisión/custodia candidata permite preparar banco reservado privado sin exponer oro. Pendientes generación/validación/manifiesto y evaluación separada si viable.",
-    "T06": "Frontera, terminalización y custodia externa técnicas; seis candidatas con hook idéntico y admisión real en desarrollo C2 (6 llamadas, 9670 tokens, entrega completa, 26 eventos, 14 ACK). Pendiente revisión final sobre adaptación de banco y congelación de límites; sin garantía de cuota efectiva o ausencia de censura.",
-    "T02": "Dos familias candidatas analíticamente discriminantes y seis desarrollos reales; segunda identifica oportunidad de cierre y error de contabilidad. Aceptación limitada por comparabilidad, truncación y variantes; ronda agotada.",
-    "T07": "Borrador de diseño analítico y orden; no prerregistrado ni congelado."
+    "T05": "Banco reservado de seis instancias y 18 asignaciones, archivos separados, compromiso SHA-256 con nonce, validación determinista de capacidad y 18 funciones/esquemas; custodia privada verificada. Pendiente procedimiento semántico final y evaluación separada si viable.",
+    "T06": "Admisión real y custodia candidata verificadas; seis plantillas parametrizadas, funciones/esquemas comprobados sin inferencia en 18 combinaciones. Falta conexión final del caso y metadatos/identidad de custodia, congelar límites; sin garantía de cuota efectiva ni censura.",
+    "T02": "Dos familias compactas analíticamente discriminantes y desarrollos reales; seis variantes reservadas validadas. Alcance limitado a evidencia compacta, no dirección prolongada; revisar suficiencia del piloto en M0.",
+    "T07": "Borrador de análisis y orden; banco reservado y orden efectivo sellados privadamente, aún no prerregistro/congelación final."
+  },
+  "reserved_bank": {
+    "version": "E01-bank-v1",
+    "status": "sealed_private",
+    "commitment_sha256": "8b90f9ba79e5e21adb37ea769869b549e2c6dbe2ad73345d8edbec0a96056f99",
+    "instances": 6,
+    "assignments": 18,
+    "verification": "evidence/M0/T05-bank-seal-01.md"
   }
 }
