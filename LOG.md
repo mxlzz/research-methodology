@@ -212,3 +212,6 @@
 
 ## E01-P05-COMPLETE-P06-AUTHORIZATION-2026-12-06
 - [P05 completa](evidence/E01/P05-terminal-reconciliation-01.md): 7 resultados/11376 tokens, 16 ACK, espera 34.487 s, terminal íntegro. P06 autorizada sin emitir. Calidad no puntuada.
+
+## E01-P06-COMPLETE-P07-AUTHORIZATION-2026-12-06
+- [P06 completa](evidence/E01/P06-terminal-reconciliation-01.md): 5 resultados/7179 tokens, 12 ACK, terminal íntegro. Segundo bloque completo, 4/6 entregas acumuladas, P07 autorizada bajo reserva 188078/200000 nominal. No emitir cuarto bloque en esta ventana.
