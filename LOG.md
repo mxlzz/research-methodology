@@ -176,3 +176,6 @@
 
 ## M0-T07-PREREGISTRATION-2026-12-06
 - [Prerregistro v1](evidence/M0/T07-preregistration-v1.md) y [revisión M0](audits/M0-gate-review-2026-12-06.md): protocolo fijado, workflow manual sin disparador automático, 0 jobs/modelos; M0 pendiente por cupos efectivos/protección de gasto y disponibilidad de dispatch. No E01; requiere confirmación de usuario.
+
+## M0-T07-FREE-AUTHORIZATION-2026-12-06
+- [Autorización gratuita](evidence/M0/T07-free-authorization-01.md): titular confirma ausencia de método de pago y libertad de uso gratuito; workflow activo. Pendiente capacidad efectiva y despacho explícito; M0 pendiente, 0 corridas.

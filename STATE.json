@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "project": "research-methodology",
-  "status": "preregistration_fixed_blocked_free_admission",
+  "status": "preregistration_fixed_free_use_authorized_dispatch_blocked",
   "design_approval": {
     "date": "2026-11-27",
     "confirmed": true,
@@ -16,10 +16,10 @@
   "current_task": {
     "id": "T07",
     "status": "blocked",
-    "title": "Admisión gratuita efectiva y aceptación M0",
-    "acceptance": "Confirmar plan/cupo Groq y uso incluido GitHub con protección de gasto; verificar disponibilidad de despacho manual. Vincular digest de prerregistro y aceptar M0 sólo si se satisfacen condiciones."
+    "title": "Admisión de primera terna y despacho explícito",
+    "acceptance": "Confirmar capacidad gratuita de primera terna, cotejar versiones/digest y vía de despacho explícita; aceptar M0 antes de E01."
   },
-  "next_action": "T07: obtener confirmación verificable de usuario sobre Groq Free (límites efectivos y sin cargos) y GitHub Actions (saldo incluido y bloqueo de sobrecostos); comprobar workflow manual registrado/usable. Releer prerregistro v1 y hashes, fijar digest exacto y autorizar M0/T08 sólo si se cumplen requisitos; si no, mantener suspensión. No lanzar E01 ni más preflights por inercia.",
+  "next_action": "T07: uso gratuito y ausencia de método de pago confirmados por usuario; no pedirlo de nuevo. Workflow manual activo. Confirmar capacidad efectiva de primera terna (60000 tokens/36 solicitudes y 15 min runner con margen), verificar versiones/digest y vía de despacho explícito. Conector no expone dispatch. No repetir preflights ni iniciar E01 antes de M0. Cualquier alternativa de disparo requiere enmienda prospectiva, no sustitución silenciosa.",
   "completed_tasks": [
     "T01",
     "T03",
@@ -238,6 +238,14 @@
       "observed_jobs": 0,
       "observed_model_calls": 0,
       "notes": "Prerregistro, flujo manual y revisión M0; cupos efectivos/facturación no verificados, sin cambios de plan ni settings. Tiempo/tokens investigador desconocidos."
+    },
+    "free_use_confirmation": {
+      "date": "2026-12-06",
+      "source": "user_attestation",
+      "no_payment_method_reported": true,
+      "free_use_authorized": true,
+      "paid_amount_authorized": 0,
+      "effective_quota_verified": false
     }
   },
   "open_uncertainties": [
@@ -250,9 +258,9 @@
   "blockers": [
     {
       "scope": "M0/T07 y E01",
-      "status": "blocked_account_admission_and_manual_dispatch",
-      "reason": "No se pudo verificar cupos efectivos ni protección contra sobrecostos de Groq/GitHub; consulta de workflows y facturación rechazada por conector, no herramienta de dispatch directo.",
-      "resolution": "Usuario confirma plan/cupos/protección de gasto y disponibilidad de interfaz manual; revisar y autorizar M0 sólo con evidencia suficiente."
+      "status": "blocked_first_block_capacity_and_dispatch",
+      "reason": "Uso gratuito autorizado por titular y workflow manual registrado activo. Saldo efectivo desconocido y conector sin acción workflow_dispatch.",
+      "resolution": "Confirmar capacidad gratuita del bloque y disponer de despacho explícito; preservar prerregistro y no repetir pruebas."
     }
   ],
   "constraints": [
@@ -319,7 +327,8 @@
       "evidence/M0/T05-evaluation-procedure-v1.md",
       "evidence/M0/T06-final-wiring-01.md",
       "evidence/M0/T07-preregistration-v1.md",
-      "audits/M0-gate-review-2026-12-06.md"
+      "audits/M0-gate-review-2026-12-06.md",
+      "evidence/M0/T07-free-authorization-01.md"
     ],
     "audits": [
       "audits/design-review-2026-11-27.md"
@@ -334,10 +343,10 @@
     "observational_record": "research/emergent-methodological-observations.md"
   },
   "last_transaction": {
-    "id": "M0-T07-PREREGISTRATION-2026-12-06",
-    "parent_commit": "a4baf1f667564a6b84b988e6c30de8c4eeef5fbf",
-    "record": "LOG.md#m0-t07-preregistration-2026-12-06",
-    "verification": "Public preregistration/gate audit/log/decisions/state exact readback; private code freeze exact readback. No dispatch and no M0 acceptance."
+    "id": "M0-T07-FREE-AUTHORIZATION-2026-12-06",
+    "parent_commit": "2315edaabadba4b7e29b0c0a2bc696e92a5ac9d7",
+    "record": "LOG.md#m0-t07-free-authorization-2026-12-06",
+    "verification": "Evidence/log/decisions/state exact readback; workflow active verified separately; no inference or dispatch."
   },
   "partial_tasks": {
     "T06": "Preparación técnica verificada; aceptación gratuita efectiva y disponibilidad de despacho pendientes. Censura futura y fallo excepcional de metering se gestionan mediante revisión externa y suspensión, sin replay.",

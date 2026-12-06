@@ -127,3 +127,5 @@
 - 2026-12-05 (M0-T06-FINAL-WIRING-2026-12-05): [conexión final](../evidence/M0/T06-final-wiring-01.md) adopta selección mínima confiable y claim create-only por identidad permanente, autorización vinculada a M0/prerregistro/código y admisión gratuita explícita. No habilitar producción automática ni replay; comprobar suspensión y disponibilidad al congelar. No modificar banco, diseñador o tratamientos.
 
 - 2026-12-06 (M0-T07-PREREGISTRATION-2026-12-06): [prerregistro v1](../evidence/M0/T07-preregistration-v1.md) fija límites comunes, análisis, criterios de censura/suspensión y ejecución serial manual. T02 aceptada sólo para piloto compacto. [M0](../audits/M0-gate-review-2026-12-06.md) no aceptada: confirmar gratuidad efectiva y disponibilidad del despacho; no flexibilizar gasto, no lanzar ni repetir preflights.
+
+- 2026-12-06 (M0-T07-FREE-AUTHORIZATION-2026-12-06): [confirmación](../evidence/M0/T07-free-authorization-01.md) elimina bloqueo de autorización monetaria según declaración del titular, mantiene USD 0 y reservas por terna. No pedir de nuevo método de pago ni inferir saldo. Preservar disparo explícito y puerta M0.
