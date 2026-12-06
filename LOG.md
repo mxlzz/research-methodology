@@ -294,3 +294,7 @@
 ## M2-T11-PREREGISTERED-ADMISSION-2026-12-06
 
 - [Prerregistro v1](evidence/M2/T11-preregistration-v1.md) y [admisión](audits/M2-T11-admission-2026-12-06.md). Tres instancias y 18 posiciones selladas, cinco archivos privados verificados, cero sujetos. T11 completa; T12 admitida para despacho serial sujeto a conciliación y a las reglas de suspensión.
+
+## M2-T12-P01-P03-VERIFIED-2026-12-06
+
+- [Conciliación](evidence/M2/T12-p01-p03-verified.md). 3/18 terminales, 3 cierres voluntarios, 28417 tokens confirmados acumulados. Continúa la posición 4.

@@ -20,7 +20,7 @@
     "title": "Ejecutar y conciliar la campaña M2",
     "acceptance": "Posiciones selladas en orden con custodia y disponibilidad verificadas; fallos y faltantes preservados según prerregistro."
   },
-  "next_action": "T12: despachar manualmente la posición 1, verificar resultado y custodia antes de emitir la siguiente. Aplicar la admisión gratuita y las reglas de suspensión.",
+  "next_action": "T12: despachar manualmente la posición 4 y conciliar antes de la siguiente.",
   "completed_tasks": [
     "T01",
     "T03",
@@ -589,7 +589,8 @@
       "evidence/M2/T11-actions-admission-check-01.md",
       "evidence/M2/T11-actions-admission-check-02.md",
       "evidence/M2/T11-instrument-validation-v1.md",
-      "evidence/M2/T11-preregistration-v1.md"
+      "evidence/M2/T11-preregistration-v1.md",
+      "evidence/M2/T12-p01-p03-verified.md"
     ],
     "audits": [
       "audits/design-review-2026-11-27.md",
@@ -606,10 +607,10 @@
     "observational_record": "research/emergent-methodological-observations.md"
   },
   "last_transaction": {
-    "id": "M2-T11-PREREGISTERED-ADMISSION-2026-12-06",
-    "parent_commit": "4b6a9ce00a86b2019c2c7577994100e2be79e7ce",
-    "record": "LOG.md#m2-t11-preregistered-admission-2026-12-06",
-    "verification": "Actions, custody recovery, development, sealed bank and byte-exact reread of preregistration, audit, decision, log and state."
+    "id": "M2-T12-P01-P03-VERIFIED-2026-12-06",
+    "parent_commit": "f13bd40262fdba37620bb8bcbf73ba60ae59f267",
+    "record": "LOG.md#m2-t12-p01-p03-verified-2026-12-06",
+    "verification": "Canonical byte-exact readback of execution reconciliation and state; terminal markers and checkout revisions observed in private custody."
   },
   "partial_tasks": {
     "T08": {
@@ -743,8 +744,8 @@
     "target_dimensions": 9,
     "preregistered": true,
     "authorized_to_execute": true,
-    "observed_subject_runs": 0,
-    "observed_model_calls": 0,
+    "observed_subject_runs": 3,
+    "observed_model_calls": 20,
     "paid_amount_authorized": 0,
     "design_approved": true,
     "design_approved_date": "2026-12-06",
@@ -790,7 +791,7 @@
       17,
       18
     ],
-    "positions_observed": 0,
+    "positions_observed": 3,
     "positions_planned": 18,
     "bank_commitment_sha256": "b67525f3a7857f0da10874cec0b010fe4d28c60a9f23969fb309074f25d86166",
     "preregistration_path": "evidence/M2/T11-preregistration-v1.md",
@@ -804,6 +805,11 @@
     },
     "workflow_sha256": "84aecf052ffd78b9128eec98ef0883ec5b9c1351493abfe9faebe402a59a0159",
     "evaluator_sha256": "aaa32c49df64ac06038f446133f92e6cc6f681b8a12b5e6477a0bbac8eb1ce66",
-    "free_admission": "actual provider rejection; zero paid quota; no preventive daily limit or wait"
+    "free_admission": "actual provider rejection; zero paid quota; no preventive daily limit or wait",
+    "last_verified_position": 3,
+    "known_tokens": 28417,
+    "started_calls": 20,
+    "positions_with_unknown_usage": 0,
+    "voluntary_stops": 3
   }
 }
