@@ -201,3 +201,5 @@
 - 2026-12-06 (M2-T11-ACTIONS-ROUTE-VERIFIED-2026-12-06). Admitir `workflow_dispatch` como vía de operación desde Work para M2, con workflow exclusivo y permisos mínimos. El fixture confirma la vía. La decisión de lanzar queda condicionada a validación integrada, custodia, sellado y prerregistro. [Evidencia](../evidence/M2/T11-actions-admission-check-02.md).
 
 - 2026-12-06 (M2-T11-INSTRUMENTS-VALIDATED-2026-12-06). Aceptar el entorno, la custodia y el evaluador para sellado de M2 tras la comprobación sintética y una entrega real de desarrollo. Conservar los límites del diseño y la clasificación de fallos. [Evidencia](../evidence/M2/T11-instrument-validation-v1.md).
+
+- 2026-12-06 (M2-T11-PREREGISTERED-ADMISSION-2026-12-06). Congelar el [prerregistro v1](../evidence/M2/T11-preregistration-v1.md) y aceptar [la admisión técnica](../audits/M2-T11-admission-2026-12-06.md) de C0/C1/C3. Autorizar la recolección serial de M2 con la cohorte inédita, el uso gratuito hasta rechazo efectivo y la preservación de fallos. Ningún resultado científico observado al aceptar.

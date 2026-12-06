@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "project": "research-methodology",
-  "status": "M2_instruments_validated_bank_and_preregistration_required",
+  "status": "M2_campaign_authorized",
   "design_approval": {
     "date": "2026-11-27",
     "confirmed": true,
@@ -9,18 +9,18 @@
   },
   "phase": "M2",
   "gate": {
-    "id": "M1",
-    "status": "accepted_exploratory_partial",
-    "evidence": "audits/M1-gate-review-2026-12-06.md",
-    "scope": "Pilot E01 partial descriptive evaluation, not confirmatory; prospective design only"
+    "id": "M2-admission",
+    "status": "accepted",
+    "evidence": "audits/M2-T11-admission-2026-12-06.md",
+    "scope": "Prospective C0/C1/C3 campaign with M2 preregistration v1"
   },
   "current_task": {
-    "id": "T11",
+    "id": "T12",
     "status": "in_progress",
-    "title": "Revisión y admisión de contraste prospectivo de cierre",
-    "acceptance": "Vía autorizada verificable, instrumentos mínimos validados, prerregistro y aceptación antes de cualquier sujeto; diseño humano aprobado."
+    "title": "Ejecutar y conciliar la campaña M2",
+    "acceptance": "Posiciones selladas en orden con custodia y disponibilidad verificadas; fallos y faltantes preservados según prerregistro."
   },
-  "next_action": "T11: sellar las 3 instancias en custodia privada, fijar el compromiso y el prerregistro, verificar la puerta y completar la admisión antes del primer sujeto.",
+  "next_action": "T12: despachar manualmente la posición 1, verificar resultado y custodia antes de emitir la siguiente. Aplicar la admisión gratuita y las reglas de suspensión.",
   "completed_tasks": [
     "T01",
     "T03",
@@ -30,7 +30,8 @@
     "T06",
     "T07",
     "T09",
-    "T10"
+    "T10",
+    "T11"
   ],
   "experiments": {
     "started": 0,
@@ -587,11 +588,13 @@
       "evidence/M2/T10-closure-contrast-design-v0.1.md",
       "evidence/M2/T11-actions-admission-check-01.md",
       "evidence/M2/T11-actions-admission-check-02.md",
-      "evidence/M2/T11-instrument-validation-v1.md"
+      "evidence/M2/T11-instrument-validation-v1.md",
+      "evidence/M2/T11-preregistration-v1.md"
     ],
     "audits": [
       "audits/design-review-2026-11-27.md",
-      "audits/M1-gate-review-2026-12-06.md"
+      "audits/M1-gate-review-2026-12-06.md",
+      "audits/M2-T11-admission-2026-12-06.md"
     ],
     "amendments": [
       "decisions/amendments/E01-backend-variation-v1.md",
@@ -603,10 +606,10 @@
     "observational_record": "research/emergent-methodological-observations.md"
   },
   "last_transaction": {
-    "id": "M2-T11-INSTRUMENTS-VALIDATED-2026-12-06",
-    "parent_commit": "a4b6aea8603fc5f93170db1b82db9f03abfff5b0",
-    "record": "LOG.md#m2-t11-instruments-validated-2026-12-06",
-    "verification": "Verified workflow jobs/artifact markers and byte-exact canonical commit readback; no reserved cohort subject."
+    "id": "M2-T11-PREREGISTERED-ADMISSION-2026-12-06",
+    "parent_commit": "4b6a9ce00a86b2019c2c7577994100e2be79e7ce",
+    "record": "LOG.md#m2-t11-preregistered-admission-2026-12-06",
+    "verification": "Actions, custody recovery, development, sealed bank and byte-exact reread of preregistration, audit, decision, log and state."
   },
   "partial_tasks": {
     "T08": {
@@ -738,8 +741,8 @@
     "assignments": 18,
     "scientific_credits": 7,
     "target_dimensions": 9,
-    "preregistered": false,
-    "authorized_to_execute": false,
+    "preregistered": true,
+    "authorized_to_execute": true,
     "observed_subject_runs": 0,
     "observed_model_calls": 0,
     "paid_amount_authorized": 0,
@@ -764,5 +767,43 @@
       "development_scientific_actions": 7,
       "observed_subject_runs": 0
     }
+  },
+  "m2_execution": {
+    "status": "authorized",
+    "authorized_positions": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18
+    ],
+    "positions_observed": 0,
+    "positions_planned": 18,
+    "bank_commitment_sha256": "b67525f3a7857f0da10874cec0b010fe4d28c60a9f23969fb309074f25d86166",
+    "preregistration_path": "evidence/M2/T11-preregistration-v1.md",
+    "preregistration_sha256": "f6b4732272631cec4584f71734051bc8d0ac5b326df7dce6e73861a1328da125",
+    "execution_code": {
+      "calibration.py": "83ed4f47f9037fb2cf032edfc979af9e07d8241d5b09b79b4c61cf979da5bda3",
+      "custody.py": "fefc420247433b7323e41595489acabfdcf25fc290954dfc3c7e5c9d1cebfcb3",
+      "m2_calibration.py": "d3eb93c8c7463e37226fa077ce764654a58ffc1f3450f7e8c6568f13cd534a9c",
+      "m2_gate.py": "53a32f4862a579b2505992a5ee446702cf496c2075db2112308136514e2cbcf7",
+      "transport.py": "13b1e132ff5129687a5dfecbc47d55f592de1eda52e5766439186220701f97bd"
+    },
+    "workflow_sha256": "84aecf052ffd78b9128eec98ef0883ec5b9c1351493abfe9faebe402a59a0159",
+    "evaluator_sha256": "aaa32c49df64ac06038f446133f92e6cc6f681b8a12b5e6477a0bbac8eb1ce66",
+    "free_admission": "actual provider rejection; zero paid quota; no preventive daily limit or wait"
   }
 }

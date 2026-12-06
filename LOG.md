@@ -290,3 +290,7 @@
 ## M2-T11-INSTRUMENTS-VALIDATED-2026-12-06
 
 - [Validación de instrumentos](evidence/M2/T11-instrument-validation-v1.md): entorno y evaluador sintéticos, recuperación Git privada y una entrega de desarrollo con 7 operaciones, 8 llamadas y 10.963 tokens. Tres rechazos YAML sin jobs preservados. Cero sujetos de campaña. Pendientes el sellado y el prerregistro.
+
+## M2-T11-PREREGISTERED-ADMISSION-2026-12-06
+
+- [Prerregistro v1](evidence/M2/T11-preregistration-v1.md) y [admisión](audits/M2-T11-admission-2026-12-06.md). Tres instancias y 18 posiciones selladas, cinco archivos privados verificados, cero sujetos. T11 completa; T12 admitida para despacho serial sujeto a conciliación y a las reglas de suspensión.
