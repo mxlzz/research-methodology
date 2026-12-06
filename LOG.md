@@ -318,3 +318,7 @@
 ## M2-T12-COLLECTION-CLOSED-2026-12-06
 
 - [Conciliación](evidence/M2/T12-collection-closed.md). 18/18 terminales, 15 cierres voluntarios, 167227 tokens confirmados acumulados. Se ejecutaron todas las posiciones selladas. Se preservan tres truncamientos como entregas faltantes. No hubo rechazo efectivo de cuota ni uso incierto registrado.
+
+## M2-T13-ANNOTATIONS-FROZEN-2026-12-06
+
+- [M2: congelar normalización opaca](evidence/M2/T13-opaque-normalization-v1.md). 18 paquetes, 15 entregas, tres faltantes y anotaciones con anclas verificadas. Sigue puntuación determinista antes del mapa.

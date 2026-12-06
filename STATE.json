@@ -20,7 +20,7 @@
     "title": "Evaluación de M2",
     "acceptance": "Paquetes opacos, normalización congelada antes de oro, puntuación determinista y análisis emparejado con faltantes."
   },
-  "next_action": "T13: preparar los paquetes opacos privados, cerrar normalización antes de abrir la verdad y puntuar antes del mapa.",
+  "next_action": "T13: puntuar los paquetes opacos con el evaluador fijado y congelar el resultado antes de abrir el mapa.",
   "completed_tasks": [
     "T01",
     "T03",
@@ -596,7 +596,8 @@
       "evidence/M2/T12-p07-p09-verified.md",
       "evidence/M2/T12-p10-p12-verified.md",
       "evidence/M2/T12-p13-p15-verified.md",
-      "evidence/M2/T12-collection-closed.md"
+      "evidence/M2/T12-collection-closed.md",
+      "evidence/M2/T13-opaque-normalization-v1.md"
     ],
     "audits": [
       "audits/design-review-2026-11-27.md",
@@ -613,10 +614,10 @@
     "observational_record": "research/emergent-methodological-observations.md"
   },
   "last_transaction": {
-    "id": "M2-T12-COLLECTION-CLOSED-2026-12-06",
-    "parent_commit": "6c3c78ef18872f55c403c161b5e78b9533aa80c9",
-    "record": "LOG.md#m2-t12-collection-closed-2026-12-06",
-    "verification": "Canonical byte-exact readback of execution reconciliation and state; terminal markers and checkout revisions observed in private custody."
+    "id": "M2-T13-ANNOTATIONS-FROZEN-2026-12-06",
+    "parent_commit": "7e8cff9c1e958b77424f57f9c4917e7f3efcfe72",
+    "record": "LOG.md#m2-t13-annotations-frozen-2026-12-06",
+    "verification": "Private stage checksum confirmed and exact canonical byte readback."
   },
   "partial_tasks": {
     "T08": {
@@ -798,6 +799,26 @@
     "started_calls": 120,
     "positions_with_unknown_usage": 0,
     "voluntary_stops": 15,
-    "collection_reason": "Se ejecutaron todas las posiciones selladas. Se preservan tres truncamientos como entregas faltantes. No hubo rechazo efectivo de cuota ni uso incierto registrado."
+    "collection_reason": "Se ejecutaron todas las posiciones selladas. Se preservan tres truncamientos como entregas faltantes. No hubo rechazo efectivo de cuota ni uso incierto registrado.",
+    "evaluation_packets": {
+      "sha256": "e10a61797578ab534c8058bac7dda27a30860cab515b87b926c52ab6fcf833a0",
+      "source_map_sha256": "419bd9fce49135e5b162ec8fb5ee56cc771b233ac32391c38a4d91e5e8c9a5de",
+      "packets": 18,
+      "complete": 15
+    },
+    "evaluation_normalization": {
+      "sha256": "5572659f0426f5e2fea8c74783b28c36072788324352f8e574a2c22b30943532",
+      "counts": {
+        "point": 212,
+        "set": 57,
+        "missing": 54,
+        "conflict": 1,
+        "anchors": 1049,
+        "links": 475,
+        "declaredBalances": 12,
+        "discordantBalances": 9,
+        "postCoverageNeeds": 1
+      }
+    }
   }
 }
