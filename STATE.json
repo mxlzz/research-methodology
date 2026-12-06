@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "project": "research-methodology",
-  "status": "pilot_authorized_position_09_pending_dispatch",
+  "status": "pilot_paused_nominal_daily_window_position_10_ready",
   "design_approval": {
     "date": "2026-11-27",
     "confirmed": true,
@@ -17,11 +17,11 @@
   },
   "current_task": {
     "id": "T08",
-    "status": "in_progress",
-    "title": "E01 — posición sellada 09",
-    "acceptance": "Reconciliar P09 y cerrar la ventana nominal de tres ternas."
+    "status": "blocked",
+    "title": "E01 — cuarta terna, admisión en nueva ventana nominal",
+    "acceptance": "Revisar nueva ventana de cuota y reserva de cuarta terna; preservar P01/P02, autorizar P10 única sólo cuando admisible."
   },
-  "next_action": "T08: emitir P09 única, reconciliar y suspender nuevas asignaciones en esta ventana nominal; revisar admisión de P10 en ventana siguiente.",
+  "next_action": "T08: al abrir nueva ventana de cuota, reconciliar consumo medido y reserva de cuarta terna, verificar estado/hashes, autorizar P10 única. No repetir corridas ni iniciar en ventana cerrada; si reset desconocido, tomar 24 h desde último job 2026-12-06T15:32:01Z como criterio conservador, no como reset verificado. No evaluar oro antes de fase prevista.",
   "completed_tasks": [
     "T01",
     "T03",
@@ -233,13 +233,13 @@
       "nominal_max_ternas_daily": 3,
       "external_evaluation_model_calls": 0,
       "authorized_paid_amount": 0,
-      "observed_pilot_runs": 8,
-      "observed_pilot_calls": 39,
-      "observed_pilot_tokens": 51846,
+      "observed_pilot_runs": 9,
+      "observed_pilot_calls": 45,
+      "observed_pilot_tokens": 60860,
       "observed_preclaim_failed_jobs": 1,
       "observed_preclaim_runner_seconds": 16,
-      "observed_pilot_runner_seconds": 352,
-      "observed_pilot_actions": 33,
+      "observed_pilot_runner_seconds": 432,
+      "observed_pilot_actions": 38,
       "pending_unknown_usage_intents": 2,
       "p01_repair": {
         "observed_jobs": 1,
@@ -336,6 +336,27 @@
         "ack_seconds": 14.095,
         "terminal_status": "voluntary_final",
         "pending_intents": 0
+      },
+      "p09": {
+        "known_tokens": 9014,
+        "known_calls": 6,
+        "actions": 5,
+        "runner_seconds": 80,
+        "controller_seconds": 58.27,
+        "rate_wait_seconds": 31.562,
+        "ack_count": 14,
+        "ack_seconds": 23.799,
+        "terminal_status": "voluntary_final",
+        "pending_intents": 0
+      },
+      "nominal_window_closed": {
+        "date": "2026-12-06",
+        "blocks_consumed": 3,
+        "last_job_completed_utc": "2026-12-06T15:32:01Z",
+        "conservative_next_window_utc": "2026-12-07T15:32:01Z",
+        "provider_reset_verified": false,
+        "nominal_next_block_reservation_tokens": 208750,
+        "nominal_limit_tokens": 200000
       }
     },
     "preregistration": {
@@ -366,7 +387,14 @@
     "Native Git custody verified on 26 fictitious remote commits, lost-response/stale-read and failed-push injections; no real subject with this backend yet. Original P01/P02 root causes remain unknown; P01/P02 NA, first block incomplete, version confound.",
     "P03 primera entrega completa con Git nativo, 12/12 commits y digest terminal verificados; una corrida no acredita fiabilidad general. Primera terna incompleta por dos fallos externos; no contraste emparejado completo ni puntuación científica aún."
   ],
-  "blockers": [],
+  "blockers": [
+    {
+      "scope": "T08/E01 P10",
+      "status": "temporary_nominal_quota_window_closed",
+      "reason": "Tres ternas consumidas; reserva nominal conservadora siguiente 208750 >200000, saldo efectivo desconocido.",
+      "resolution": "Revisar nueva ventana y reserva (24 h desde último job conocido si reset no verificable), no modificar condiciones; no intervención humana requerida."
+    }
+  ],
   "constraints": [
     "No ejecutar E01 antes de T07 y puerta M0",
     "No modificar diseñador vigente",
@@ -447,7 +475,8 @@
       "evidence/E01/P05-terminal-reconciliation-01.md",
       "evidence/E01/P06-terminal-reconciliation-01.md",
       "evidence/E01/P07-terminal-reconciliation-01.md",
-      "evidence/E01/P08-terminal-reconciliation-01.md"
+      "evidence/E01/P08-terminal-reconciliation-01.md",
+      "evidence/E01/P09-terminal-reconciliation-01.md"
     ],
     "audits": [
       "audits/design-review-2026-11-27.md"
@@ -462,10 +491,10 @@
     "observational_record": "research/emergent-methodological-observations.md"
   },
   "last_transaction": {
-    "id": "E01-P08-COMPLETE-P09-AUTHORIZATION-2026-12-06",
-    "parent_commit": "30ba2b6fc562f8089b1884a5a10207f1df353db0",
-    "record": "LOG.md#e01-p08-complete-p09-authorization-2026-12-06",
-    "verification": "Private terminal digest, metering, log and commit chain verified; public readback before P09."
+    "id": "E01-P09-COMPLETE-NOMINAL-WINDOW-CLOSED-2026-12-06",
+    "parent_commit": "68293525bb7fa3c7691b46bb6b995145107124ab",
+    "record": "LOG.md#e01-p09-complete-nominal-window-closed-2026-12-06",
+    "verification": "Private terminal digest, metering, log and commit chain verified; third block complete; nominal window closure recorded, public exact readback."
   },
   "partial_tasks": {},
   "reserved_bank": {
@@ -477,7 +506,7 @@
     "verification": "evidence/M0/T05-bank-seal-01.md"
   },
   "execution_authorization": {
-    "status": "authorized",
+    "status": "withheld",
     "bank_commitment_sha256": "8b90f9ba79e5e21adb37ea769869b549e2c6dbe2ad73345d8edbec0a96056f99",
     "preregistration_path": "evidence/M0/T07-preregistration-v1.md",
     "preregistration_sha256": "e9bc0563cdcb68b7268b7391d1d9e2a3b5ef10aadf2e08657aad189fab71dacb",
@@ -488,8 +517,8 @@
     "workflow_sha256": "9236a0176b846a46f901557355a83cd356ca5af1df910e62a167edf11fb71fc9",
     "trigger_amendment_path": "decisions/amendments/E01-native-custody-v5.md",
     "trigger_amendment_sha256": "0e8ab43307b26c87ccb2df1f7a2b12bcdacf6b2961438e0c650aeaa34816507e",
-    "authorized_position": 9,
-    "request_id": "E01-P09-v5-20261206",
+    "authorized_position": null,
+    "request_id": null,
     "free_admission_basis": "user_attestation_and_nominal_conservative_reservation_actual_balance_unknown",
     "p01_external_disposition": {
       "position": 1,
@@ -502,15 +531,15 @@
   },
   "pilot_progress": {
     "positions_total": 18,
-    "positions_terminal": 7,
-    "positions_claimed_confirmed": 8,
-    "next_position": 9,
-    "dispatch_status": "authorized_not_yet_sent",
-    "request_id": "E01-P09-v5-20261206",
+    "positions_terminal": 8,
+    "positions_claimed_confirmed": 9,
+    "next_position": 10,
+    "dispatch_status": "paused_nominal_quota_window",
+    "request_id": null,
     "preclaim_failed_dispatches": 1,
     "positions_failed_external": 2,
-    "complete_deliveries": 6,
-    "last_position": 8,
+    "complete_deliveries": 7,
+    "last_position": 9,
     "pending_model_intent": true,
     "positions_administratively_reconciled": 2
   }

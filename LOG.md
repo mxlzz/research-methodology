@@ -221,3 +221,6 @@
 
 ## E01-P08-COMPLETE-P09-AUTHORIZATION-2026-12-06
 - [P08 completa](evidence/E01/P08-terminal-reconciliation-01.md): 5 resultados/5834 tokens, 12 ACK, terminal íntegro. P09 autorizada dentro de tercera terna, sin emitir.
+
+## E01-P09-COMPLETE-NOMINAL-WINDOW-CLOSED-2026-12-06
+- [P09 completa](evidence/E01/P09-terminal-reconciliation-01.md): 6 resultados/9014 tokens, 14 ACK, terminal íntegro. 9/18 asignaciones consumidas, 7 entregas completas y 2 fallos externos preservados. Cierre de tres ternas nominales; reserva cuarta 208750/200000, saldo efectivo desconocido. P10 no autorizada hasta nueva ventana.

@@ -157,3 +157,5 @@
 - 2026-12-06 (E01-P07-COMPLETE-P08-AUTHORIZATION-2026-12-06): P07 admisible; continuar P08 en orden sin alterar condiciones ni puntuar calidad.
 
 - 2026-12-06 (E01-P08-COMPLETE-P09-AUTHORIZATION-2026-12-06): P08 admisible; continuar P09 y revisar ventana nominal antes de P10, sin puntuar calidad.
+
+- 2026-12-06 (E01-P09-COMPLETE-NOMINAL-WINDOW-CLOSED-2026-12-06): cerrar ventana nominal tras tercera terna, no lanzar P10 antes de readmisión. Si reset no verificable, usar intervalo conservador de 24 h desde último job como referencia, sin inferir saldo real. No cambio de límites, tratamientos ni gasto.
