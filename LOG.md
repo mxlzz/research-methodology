@@ -236,3 +236,6 @@
 
 ## E01-P12-COMPLETE-P13-AUTHORIZATION-2026-12-06
 - [P12 completa](evidence/E01/P12-terminal-reconciliation-01.md): 4 resultados/4918 tokens, 10 ACK, terminal íntegro. Cuarta terna 2 entregas/1 rechazo preservado; P13 autorizada sin emitir, no rechazo cuota.
+
+## E01-P13-COMPLETE-P14-AUTHORIZATION-2026-12-06
+- [P13 completa](evidence/E01/P13-terminal-reconciliation-01.md): 3 resultados/4703 tokens, 8 ACK; P14 autorizada, sin emitir.

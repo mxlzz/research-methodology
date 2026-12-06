@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "project": "research-methodology",
-  "status": "pilot_authorized_position_13_pending_dispatch",
+  "status": "pilot_authorized_position_14_pending_dispatch",
   "design_approval": {
     "date": "2026-11-27",
     "confirmed": true,
@@ -18,10 +18,10 @@
   "current_task": {
     "id": "T08",
     "status": "in_progress",
-    "title": "E01 — quinta terna, posición sellada 13",
-    "acceptance": "Reconciliar P13 antes de P14; suspender ante criterio real."
+    "title": "E01 — posición sellada 14",
+    "acceptance": "Reconciliar P14 antes de siguiente posición; suspender ante criterio real."
   },
-  "next_action": "T08: emitir P13 única, reconciliar antes de P14; continuar hasta rechazo real de cuota o criterio de suspensión.",
+  "next_action": "T08: emitir P14 única, reconciliar antes de siguiente posición; continuar hasta rechazo real de cuota o criterio de suspensión.",
   "completed_tasks": [
     "T01",
     "T03",
@@ -233,13 +233,13 @@
       "nominal_max_ternas_daily": null,
       "external_evaluation_model_calls": 0,
       "authorized_paid_amount": 0,
-      "observed_pilot_runs": 12,
-      "observed_pilot_calls": 55,
-      "observed_pilot_tokens": 73558,
+      "observed_pilot_runs": 13,
+      "observed_pilot_calls": 58,
+      "observed_pilot_tokens": 78261,
       "observed_preclaim_failed_jobs": 1,
       "observed_preclaim_runner_seconds": 16,
-      "observed_pilot_runner_seconds": 554,
-      "observed_pilot_actions": 46,
+      "observed_pilot_runner_seconds": 591,
+      "observed_pilot_actions": 48,
       "pending_unknown_usage_intents": 3,
       "p01_repair": {
         "observed_jobs": 1,
@@ -393,6 +393,17 @@
         "ack_seconds": 15.057,
         "terminal_status": "voluntary_final",
         "pending_intents": 0
+      },
+      "p13": {
+        "known_tokens": 4703,
+        "known_calls": 3,
+        "actions": 2,
+        "runner_seconds": 37,
+        "controller_seconds": 17.26,
+        "ack_count": 8,
+        "ack_seconds": 11.816999999999998,
+        "terminal_status": "voluntary_final",
+        "pending_intents": 0
       }
     },
     "preregistration": {
@@ -510,7 +521,8 @@
       "evidence/E01/P10-terminal-reconciliation-01.md",
       "evidence/E01/P11-provider-rejection-01.md",
       "decisions/amendments/E01-P11-specific-disposition-v7.md",
-      "evidence/E01/P12-terminal-reconciliation-01.md"
+      "evidence/E01/P12-terminal-reconciliation-01.md",
+      "evidence/E01/P13-terminal-reconciliation-01.md"
     ],
     "audits": [
       "audits/design-review-2026-11-27.md"
@@ -525,10 +537,10 @@
     "observational_record": "research/emergent-methodological-observations.md"
   },
   "last_transaction": {
-    "id": "E01-P12-COMPLETE-P13-AUTHORIZATION-2026-12-06",
-    "parent_commit": "ef3d8233ae3c55c02a0c2b6692b91e21d4094399",
-    "record": "LOG.md#e01-p12-complete-p13-authorization-2026-12-06",
-    "verification": "Private terminal digest, metering, log and commit chain verified; P11-specific guard passed integrated; public exact readback before P13."
+    "id": "E01-P13-COMPLETE-P14-AUTHORIZATION-2026-12-06",
+    "parent_commit": "e519dc90f56e69c7e692fc36fd7db9759d53a310",
+    "record": "LOG.md#e01-p13-complete-p14-authorization-2026-12-06",
+    "verification": "Private terminal digest, metering, log and commit chain verified; public exact readback before next dispatch."
   },
   "partial_tasks": {},
   "reserved_bank": {
@@ -551,8 +563,8 @@
     "workflow_sha256": "9236a0176b846a46f901557355a83cd356ca5af1df910e62a167edf11fb71fc9",
     "trigger_amendment_path": "decisions/amendments/E01-P11-specific-disposition-v7.md",
     "trigger_amendment_sha256": "6e80ae8751aee03b0c33fad8ee4e412b73a5096e53c72fb149d7a021b4864079",
-    "authorized_position": 13,
-    "request_id": "E01-P13-v7-20261206",
+    "authorized_position": 14,
+    "request_id": "E01-P14-v7-20261206",
     "free_admission_basis": "explicit_owner_free_quota_until_provider_rejects_no_paid_use",
     "p01_external_disposition": {
       "position": 1,
@@ -569,15 +581,15 @@
   },
   "pilot_progress": {
     "positions_total": 18,
-    "positions_terminal": 11,
-    "positions_claimed_confirmed": 12,
-    "next_position": 13,
+    "positions_terminal": 12,
+    "positions_claimed_confirmed": 13,
+    "next_position": 14,
     "dispatch_status": "authorized_not_yet_sent",
-    "request_id": "E01-P13-v7-20261206",
+    "request_id": "E01-P14-v7-20261206",
     "preclaim_failed_dispatches": 1,
     "positions_failed_external": 2,
-    "complete_deliveries": 9,
-    "last_position": 12,
+    "complete_deliveries": 10,
+    "last_position": 13,
     "pending_model_intent": true,
     "positions_administratively_reconciled": 3,
     "positions_failed_provider_rejection": 1
