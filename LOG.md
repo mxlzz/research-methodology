@@ -194,3 +194,6 @@
 
 ## E01-P02-AUTHORIZATION-2026-12-06
 - P02 autorizada bajo E01-D, hashes del prerregistro, código externo y disposición coincidentes; P01 queda NA sin replay. Reserva nominal conservadora: historial 53090 + P01 2595 + pendiente <=7400 + 2 posiciones <=40000 + margen 20000 =123085 tokens, inferior a 200000 nominal; saldo compartido real desconocido, suspensión ante fallo. Sin jobs activos observados en repo privado. Solicitud todavía no emitida.
+
+## E01-P02-TECHNICAL-FAILURE-2026-12-06
+- [P02: fallo técnico terminal](evidence/E01/P02-technical-failure-01.md): job success administrativo (37 s), controlador technical_error, cuatro respuestas/4338 tokens, cuatro acciones y diez ACK. Terminal secuencia 20 íntegro; intención 5 pendiente, sin entrega. P01/P02 NA, suspensión, sin replay/P03. Revisar alternativa mínima de persistencia antes de invertir más.

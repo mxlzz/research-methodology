@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "project": "research-methodology",
-  "status": "pilot_authorized_position_02_pending_dispatch",
+  "status": "pilot_suspended_recurrent_technical_failure_position_02",
   "design_approval": {
     "date": "2026-11-27",
     "confirmed": true,
@@ -17,11 +17,11 @@
   },
   "current_task": {
     "id": "T08",
-    "status": "in_progress",
-    "title": "E01 — posición sellada 02",
-    "acceptance": "Verificar autorización, versiones y registro de conciliación de P01; emitir una única solicitud para P02, reconciliar terminal, metering y suspensión antes de avanzar."
+    "status": "blocked",
+    "title": "E01 — segundo fallo técnico, revisión de viabilidad de custodia",
+    "acceptance": "Preservar P01/P02 sin replay; diagnosticar y comparar alternativa mínima de custodia, decidir continuidad sólo si integridad recuperable y beneficio proporcional."
   },
-  "next_action": "T08: emitir una única solicitud P02 vinculada a revisión canónica; verificar resultado/claim/checkpoint y reconciliar antes de P03. No replay de P01.",
+  "next_action": "T08: revisar segundo fallo (intención 5 no confirmada en secuencia 18, terminal técnico íntegro), evaluar alternativa mínima de persistencia externa append-only o Git nativo sin pago ni nuevos sujetos; contrastar costo y garantías, no repetir la misma reparación sin evidencia. Mantener P01/P02 NA y no replay, P03 bloqueada. Si no se obtiene vía fiable proporcional, cerrar parcial/inconcluso.",
   "completed_tasks": [
     "T01",
     "T03",
@@ -233,14 +233,14 @@
       "nominal_max_ternas_daily": 3,
       "external_evaluation_model_calls": 0,
       "authorized_paid_amount": 0,
-      "observed_pilot_runs": 1,
-      "observed_pilot_calls": 2,
-      "observed_pilot_tokens": 2595,
+      "observed_pilot_runs": 2,
+      "observed_pilot_calls": 6,
+      "observed_pilot_tokens": 6933,
       "observed_preclaim_failed_jobs": 1,
       "observed_preclaim_runner_seconds": 16,
-      "observed_pilot_runner_seconds": 32,
-      "observed_pilot_actions": 2,
-      "pending_unknown_usage_intents": 1,
+      "observed_pilot_runner_seconds": 69,
+      "observed_pilot_actions": 6,
+      "pending_unknown_usage_intents": 2,
       "p01_repair": {
         "observed_jobs": 1,
         "observed_runner_seconds": 17,
@@ -250,7 +250,17 @@
         "fixture_ack_count": 2,
         "fixture_ack_seconds": 3.853
       },
-      "pending_intent_reservation_max_tokens": 7400
+      "pending_intent_reservation_max_tokens": 14800,
+      "p02": {
+        "known_tokens": 4338,
+        "known_calls": 4,
+        "actions": 4,
+        "runner_seconds": 37,
+        "ack_count": 10,
+        "ack_seconds": 19.551,
+        "terminal_status": "technical_error",
+        "pending_intents": 1
+      }
     },
     "preregistration": {
       "scope": "M0-T07-PREREGISTRATION-2026-12-06",
@@ -275,9 +285,17 @@
     "39 solicitudes reales históricas (33 previas + 6 de admisión), nuevo candidato común salida 2000, 12 solicitudes, 50 acciones, 20k tokens y proxy 7400; guardia 220 s. Prueba real completa 9670 tokens, sin garantía de ausencia de censura en campaña ni de cuota efectiva. Congelación en T07.",
     "Banco sellado, procedimiento manual por afirmación y cálculo determinista verificados en siete entregas (6 completas, 1 truncada); 60 transcripciones concordantes y 15 fixtures. No independencia/cegamiento garantizados ni reproducibilidad entre evaluadores; evaluación semántica manual y sensibilidad documentadas.",
     "E01 posición 1: fallo de confirmación de custodia tras dos resultados, checkpoint remoto 11 no confirmado por runner y sin terminal. Causa raíz desconocida; alcance del prefijo recuperado verificado, SHA-256 payload pendiente de recálculo independiente.",
-    "P01: seis snapshots y hash verificados; conciliación externa específica, causa original no concluyente. Confirmación inmutable/lost-response fixture superado; versión definitiva de lector de disposición por hash no ejercitada integrada. P01 NA y sin stop; reserva de intención pendiente."
+    "P01: seis snapshots y hash verificados; conciliación externa específica, causa original no concluyente. Confirmación inmutable/lost-response fixture superado; versión definitiva de lector de disposición por hash no ejercitada integrada. P01 NA y sin stop; reserva de intención pendiente.",
+    "P02: terminal íntegro y SHA-256 verificado, intención 5 sin resultado, fallo AssertionError sin pila/mensaje; ausencia de commit de seq 18 distinta de P01. Causa exacta desconocida y fiabilidad de custodia no acreditada; dos fallos externos y ningún dato primario completo."
   ],
-  "blockers": [],
+  "blockers": [
+    {
+      "scope": "T08/E01",
+      "status": "suspended_recurrent_technical_failure",
+      "reason": "P02 terminó con technical_error, intención pendiente y sin entrega. Corrección de custodia previa no evitó nueva interrupción; P01/P02 preservadas.",
+      "resolution": "No replay ni P03. Comparar alternativa mínima que reduzca incertidumbre/fragilidad de persistencia; sólo continuar con integridad y proporcionalidad justificadas, o cerrar inconcluso."
+    }
+  ],
   "constraints": [
     "No ejecutar E01 antes de T07 y puerta M0",
     "No modificar diseñador vigente",
@@ -349,7 +367,8 @@
       "decisions/amendments/E01-public-read-transport-v3.md",
       "evidence/E01/P01-custody-failure-01.md",
       "evidence/E01/P01-custody-repair-01.md",
-      "decisions/amendments/E01-custody-reconciliation-v4.md"
+      "decisions/amendments/E01-custody-reconciliation-v4.md",
+      "evidence/E01/P02-technical-failure-01.md"
     ],
     "audits": [
       "audits/design-review-2026-11-27.md"
@@ -364,10 +383,10 @@
     "observational_record": "research/emergent-methodological-observations.md"
   },
   "last_transaction": {
-    "id": "E01-P02-AUTHORIZATION-2026-12-06",
-    "parent_commit": "921b0d0eef82f1bb91a18196096cf9ea073b29b7",
-    "record": "LOG.md#e01-p02-authorization-2026-12-06",
-    "verification": "Six controladores/evaluador blobs unchanged, five infrastructure/disposition SHA-256 and preregistration checked; exact public readback before request."
+    "id": "E01-P02-TECHNICAL-FAILURE-2026-12-06",
+    "parent_commit": "c43002eea9fa84bbae8b4c055ec101ef4341ea14",
+    "record": "LOG.md#e01-p02-technical-failure-2026-12-06",
+    "verification": "Public evidence/log/decisions/state exact readback; private terminal checkpoint payload SHA-256, claim, log/ACK and metering verified; no replay or P03."
   },
   "partial_tasks": {},
   "reserved_bank": {
@@ -379,7 +398,7 @@
     "verification": "evidence/M0/T05-bank-seal-01.md"
   },
   "execution_authorization": {
-    "status": "authorized",
+    "status": "suspended",
     "bank_commitment_sha256": "8b90f9ba79e5e21adb37ea769869b549e2c6dbe2ad73345d8edbec0a96056f99",
     "preregistration_path": "evidence/M0/T07-preregistration-v1.md",
     "preregistration_sha256": "e9bc0563cdcb68b7268b7391d1d9e2a3b5ef10aadf2e08657aad189fab71dacb",
@@ -390,7 +409,7 @@
     "workflow_sha256": "9236a0176b846a46f901557355a83cd356ca5af1df910e62a167edf11fb71fc9",
     "trigger_amendment_path": "decisions/amendments/E01-custody-reconciliation-v4.md",
     "trigger_amendment_sha256": "f16addb8e3506ddcc52d23697899eab908e285c98dee83286065007dccc2a076",
-    "authorized_position": 2,
+    "authorized_position": null,
     "request_id": "E01-P02-v4-20261206",
     "free_admission_basis": "user_attestation_and_nominal_conservative_reservation_actual_balance_unknown",
     "p01_external_disposition": {
@@ -400,15 +419,15 @@
   },
   "pilot_progress": {
     "positions_total": 18,
-    "positions_terminal": 0,
-    "positions_claimed_confirmed": 1,
-    "next_position": 2,
-    "dispatch_status": "authorized_not_yet_sent",
+    "positions_terminal": 1,
+    "positions_claimed_confirmed": 2,
+    "next_position": null,
+    "dispatch_status": "suspended_recurrent_technical_failure",
     "request_id": "E01-P02-v4-20261206",
     "preclaim_failed_dispatches": 1,
-    "positions_failed_external": 1,
+    "positions_failed_external": 2,
     "complete_deliveries": 0,
-    "last_position": 1,
+    "last_position": 2,
     "pending_model_intent": true,
     "positions_administratively_reconciled": 1
   }
