@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "project": "research-methodology",
-  "status": "pilot_paused_nominal_daily_window_position_10_ready",
+  "status": "pilot_authorized_position_10_pending_dispatch",
   "design_approval": {
     "date": "2026-11-27",
     "confirmed": true,
@@ -17,11 +17,11 @@
   },
   "current_task": {
     "id": "T08",
-    "status": "blocked",
-    "title": "E01 — cuarta terna, admisión en nueva ventana nominal",
-    "acceptance": "Revisar nueva ventana de cuota y reserva de cuarta terna; preservar P01/P02, autorizar P10 única sólo cuando admisible."
+    "status": "in_progress",
+    "title": "E01 — cuarta terna, posición sellada 10",
+    "acceptance": "Ejecutar y reconciliar P10 antes de P11; continuar hasta cuota real, criterio de suspensión o fin de campaña."
   },
-  "next_action": "T08: al abrir nueva ventana de cuota, reconciliar consumo medido y reserva de cuarta terna, verificar estado/hashes, autorizar P10 única. No repetir corridas ni iniciar en ventana cerrada; si reset desconocido, tomar 24 h desde último job 2026-12-06T15:32:01Z como criterio conservador, no como reset verificado. No evaluar oro antes de fase prevista.",
+  "next_action": "T08: emitir P10 única y reconciliar antes de P11; sin límite diario artificial, margen obligatorio o espera de 24 h. Mantener presupuesto cero y suspensión real.",
   "completed_tasks": [
     "T01",
     "T03",
@@ -230,7 +230,7 @@
       "max_campaign_tokens": 360000,
       "max_campaign_calls": 216,
       "max_campaign_actions": 900,
-      "nominal_max_ternas_daily": 3,
+      "nominal_max_ternas_daily": null,
       "external_evaluation_model_calls": 0,
       "authorized_paid_amount": 0,
       "observed_pilot_runs": 9,
@@ -356,7 +356,8 @@
         "conservative_next_window_utc": "2026-12-07T15:32:01Z",
         "provider_reset_verified": false,
         "nominal_next_block_reservation_tokens": 208750,
-        "nominal_limit_tokens": 200000
+        "nominal_limit_tokens": 200000,
+        "superseded_by": "decisions/amendments/E01-free-quota-real-admission-v6.md"
       }
     },
     "preregistration": {
@@ -372,7 +373,7 @@
       "free_use_authorized": true,
       "paid_amount_authorized": 0,
       "effective_quota_verified": false,
-      "admission_rule": "E01-B: owner free-use attestation, nominal reservation, actual balance unknown; suspend on quota or metering failure"
+      "admission_rule": "E01-F: use available free quota until actual provider rejection; no artificial daily block limit, reserve or 24h wait; USD 0; preserve experimental caps/integrity"
     }
   },
   "open_uncertainties": [
@@ -387,14 +388,7 @@
     "Native Git custody verified on 26 fictitious remote commits, lost-response/stale-read and failed-push injections; no real subject with this backend yet. Original P01/P02 root causes remain unknown; P01/P02 NA, first block incomplete, version confound.",
     "P03 primera entrega completa con Git nativo, 12/12 commits y digest terminal verificados; una corrida no acredita fiabilidad general. Primera terna incompleta por dos fallos externos; no contraste emparejado completo ni puntuación científica aún."
   ],
-  "blockers": [
-    {
-      "scope": "T08/E01 P10",
-      "status": "temporary_nominal_quota_window_closed",
-      "reason": "Tres ternas consumidas; reserva nominal conservadora siguiente 208750 >200000, saldo efectivo desconocido.",
-      "resolution": "Revisar nueva ventana y reserva (24 h desde último job conocido si reset no verificable), no modificar condiciones; no intervención humana requerida."
-    }
-  ],
+  "blockers": [],
   "constraints": [
     "No ejecutar E01 antes de T07 y puerta M0",
     "No modificar diseñador vigente",
@@ -476,7 +470,8 @@
       "evidence/E01/P06-terminal-reconciliation-01.md",
       "evidence/E01/P07-terminal-reconciliation-01.md",
       "evidence/E01/P08-terminal-reconciliation-01.md",
-      "evidence/E01/P09-terminal-reconciliation-01.md"
+      "evidence/E01/P09-terminal-reconciliation-01.md",
+      "decisions/amendments/E01-free-quota-real-admission-v6.md"
     ],
     "audits": [
       "audits/design-review-2026-11-27.md"
@@ -491,10 +486,10 @@
     "observational_record": "research/emergent-methodological-observations.md"
   },
   "last_transaction": {
-    "id": "E01-P09-COMPLETE-NOMINAL-WINDOW-CLOSED-2026-12-06",
-    "parent_commit": "68293525bb7fa3c7691b46bb6b995145107124ab",
-    "record": "LOG.md#e01-p09-complete-nominal-window-closed-2026-12-06",
-    "verification": "Private terminal digest, metering, log and commit chain verified; third block complete; nominal window closure recorded, public exact readback."
+    "id": "E01-F-FREE-QUOTA-REAL-ADMISSION-2026-12-06",
+    "parent_commit": "cc5ebcea08ab68b9449c43fb123a77ce3ccb89b6",
+    "record": "LOG.md#e01-f-free-quota-real-admission-2026-12-06",
+    "verification": "Exact public readback; 30 private source/evaluation/disposition blobs unchanged, P09 terminal and no active jobs checked."
   },
   "partial_tasks": {},
   "reserved_bank": {
@@ -506,7 +501,7 @@
     "verification": "evidence/M0/T05-bank-seal-01.md"
   },
   "execution_authorization": {
-    "status": "withheld",
+    "status": "authorized",
     "bank_commitment_sha256": "8b90f9ba79e5e21adb37ea769869b549e2c6dbe2ad73345d8edbec0a96056f99",
     "preregistration_path": "evidence/M0/T07-preregistration-v1.md",
     "preregistration_sha256": "e9bc0563cdcb68b7268b7391d1d9e2a3b5ef10aadf2e08657aad189fab71dacb",
@@ -515,11 +510,11 @@
     "evaluator_sha256": "c7aa43920177c77add2421fa35ae42d2661081c2bb8354386a1150e62d5351b9",
     "wrapper_sha256": "85aaea4b8f70548829dabc77244fd2d7ccc845c4c14248a72145f6967d0c580e",
     "workflow_sha256": "9236a0176b846a46f901557355a83cd356ca5af1df910e62a167edf11fb71fc9",
-    "trigger_amendment_path": "decisions/amendments/E01-native-custody-v5.md",
-    "trigger_amendment_sha256": "0e8ab43307b26c87ccb2df1f7a2b12bcdacf6b2961438e0c650aeaa34816507e",
-    "authorized_position": null,
-    "request_id": null,
-    "free_admission_basis": "user_attestation_and_nominal_conservative_reservation_actual_balance_unknown",
+    "trigger_amendment_path": "decisions/amendments/E01-free-quota-real-admission-v6.md",
+    "trigger_amendment_sha256": "a8df10c388d8c9f955b01ca297147f2fd9c07635d80e570a1acd5da5ca423150",
+    "authorized_position": 10,
+    "request_id": "E01-P10-v6-20261206",
+    "free_admission_basis": "explicit_owner_free_quota_until_provider_rejects_no_paid_use",
     "p01_external_disposition": {
       "position": 1,
       "sha256": "717ee1944f22cf0c5c517f8c46f858ccf14017cd02a3259759a619e1a778c0df"
@@ -534,8 +529,8 @@
     "positions_terminal": 8,
     "positions_claimed_confirmed": 9,
     "next_position": 10,
-    "dispatch_status": "paused_nominal_quota_window",
-    "request_id": null,
+    "dispatch_status": "authorized_not_yet_sent",
+    "request_id": "E01-P10-v6-20261206",
     "preclaim_failed_dispatches": 1,
     "positions_failed_external": 2,
     "complete_deliveries": 7,

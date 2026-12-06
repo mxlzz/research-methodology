@@ -224,3 +224,6 @@
 
 ## E01-P09-COMPLETE-NOMINAL-WINDOW-CLOSED-2026-12-06
 - [P09 completa](evidence/E01/P09-terminal-reconciliation-01.md): 6 resultados/9014 tokens, 14 ACK, terminal íntegro. 9/18 asignaciones consumidas, 7 entregas completas y 2 fallos externos preservados. Cierre de tres ternas nominales; reserva cuarta 208750/200000, saldo efectivo desconocido. P10 no autorizada hasta nueva ventana.
+
+## E01-F-FREE-QUOTA-REAL-ADMISSION-2026-12-06
+- [E01-F](decisions/amendments/E01-free-quota-real-admission-v6.md): el titular autoriza explícitamente consumir cuota gratuita hasta rechazo efectivo. Se elimina espera 24 h, tope diario y reserva preventiva obligatoria; P10 autorizada, sin modificar código ni comparadores. Preservar fallos y detener ante criterio real.
