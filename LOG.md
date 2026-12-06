@@ -179,3 +179,6 @@
 
 ## M0-T07-FREE-AUTHORIZATION-2026-12-06
 - [Autorización gratuita](evidence/M0/T07-free-authorization-01.md): titular confirma ausencia de método de pago y libertad de uso gratuito; workflow activo. Pendiente capacidad efectiva y despacho explícito; M0 pendiente, 0 corridas.
+
+## M0-T07-TRIGGER-AMENDMENT-2026-12-06
+- [Enmienda E01-B](decisions/amendments/E01-explicit-trigger-v2.md) y [aceptación M0](audits/M0-gate-acceptance-2026-12-06.md): disparo explícito por solicitud, admisión gratuita declarada y estimación nominal (saldo desconocido). Artefactos congelados intactos salvo wrapper/workflow, no nueva inferencia; M0 aceptada para piloto exploratorio, posición 1 autorizada aún no emitida.

@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "project": "research-methodology",
-  "status": "preregistration_fixed_free_use_authorized_dispatch_blocked",
+  "status": "pilot_authorized_position_01_pending_dispatch",
   "design_approval": {
     "date": "2026-11-27",
     "confirmed": true,
@@ -10,22 +10,26 @@
   "phase": "M0",
   "gate": {
     "id": "M0",
-    "status": "pending",
-    "required_before": "T08"
+    "status": "accepted",
+    "required_before": "T08",
+    "evidence": "audits/M0-gate-acceptance-2026-12-06.md",
+    "scope": "Exploratory pilot, E01-B; effective quota unknown, owner free-use attestation and bounded admission"
   },
   "current_task": {
-    "id": "T07",
-    "status": "blocked",
-    "title": "Admisión de primera terna y despacho explícito",
-    "acceptance": "Confirmar capacidad gratuita de primera terna, cotejar versiones/digest y vía de despacho explícita; aceptar M0 antes de E01."
+    "id": "T08",
+    "status": "in_progress",
+    "title": "E01 — primera asignación sellada",
+    "acceptance": "Reconciliar ejecución única, checkpoint terminal y metering; detener ante fallo técnico/cuota."
   },
-  "next_action": "T07: uso gratuito y ausencia de método de pago confirmados por usuario; no pedirlo de nuevo. Workflow manual activo. Confirmar capacidad efectiva de primera terna (60000 tokens/36 solicitudes y 15 min runner con margen), verificar versiones/digest y vía de despacho explícito. Conector no expone dispatch. No repetir preflights ni iniciar E01 antes de M0. Cualquier alternativa de disparo requiere enmienda prospectiva, no sustitución silenciosa.",
+  "next_action": "T08: emitir solicitud explícita única para posición 1 vinculada a esta revisión, comprobar job/claim/checkpoint y reconciliar antes de autorizar posición 2; no replay ni evaluación con mapa revelado.",
   "completed_tasks": [
     "T01",
     "T03",
     "T04",
     "T05",
-    "T02"
+    "T02",
+    "T06",
+    "T07"
   ],
   "experiments": {
     "started": 0,
@@ -245,7 +249,8 @@
       "no_payment_method_reported": true,
       "free_use_authorized": true,
       "paid_amount_authorized": 0,
-      "effective_quota_verified": false
+      "effective_quota_verified": false,
+      "admission_rule": "E01-B: owner free-use attestation, nominal reservation, actual balance unknown; suspend on quota or metering failure"
     }
   },
   "open_uncertainties": [
@@ -255,14 +260,7 @@
     "39 solicitudes reales históricas (33 previas + 6 de admisión), nuevo candidato común salida 2000, 12 solicitudes, 50 acciones, 20k tokens y proxy 7400; guardia 220 s. Prueba real completa 9670 tokens, sin garantía de ausencia de censura en campaña ni de cuota efectiva. Congelación en T07.",
     "Banco sellado, procedimiento manual por afirmación y cálculo determinista verificados en siete entregas (6 completas, 1 truncada); 60 transcripciones concordantes y 15 fixtures. No independencia/cegamiento garantizados ni reproducibilidad entre evaluadores; evaluación semántica manual y sensibilidad documentadas."
   ],
-  "blockers": [
-    {
-      "scope": "M0/T07 y E01",
-      "status": "blocked_first_block_capacity_and_dispatch",
-      "reason": "Uso gratuito autorizado por titular y workflow manual registrado activo. Saldo efectivo desconocido y conector sin acción workflow_dispatch.",
-      "resolution": "Confirmar capacidad gratuita del bloque y disponer de despacho explícito; preservar prerregistro y no repetir pruebas."
-    }
-  ],
+  "blockers": [],
   "constraints": [
     "No ejecutar E01 antes de T07 y puerta M0",
     "No modificar diseñador vigente",
@@ -328,7 +326,9 @@
       "evidence/M0/T06-final-wiring-01.md",
       "evidence/M0/T07-preregistration-v1.md",
       "audits/M0-gate-review-2026-12-06.md",
-      "evidence/M0/T07-free-authorization-01.md"
+      "evidence/M0/T07-free-authorization-01.md",
+      "decisions/amendments/E01-explicit-trigger-v2.md",
+      "audits/M0-gate-acceptance-2026-12-06.md"
     ],
     "audits": [
       "audits/design-review-2026-11-27.md"
@@ -343,15 +343,12 @@
     "observational_record": "research/emergent-methodological-observations.md"
   },
   "last_transaction": {
-    "id": "M0-T07-FREE-AUTHORIZATION-2026-12-06",
-    "parent_commit": "2315edaabadba4b7e29b0c0a2bc696e92a5ac9d7",
-    "record": "LOG.md#m0-t07-free-authorization-2026-12-06",
-    "verification": "Evidence/log/decisions/state exact readback; workflow active verified separately; no inference or dispatch."
+    "id": "M0-T07-TRIGGER-AMENDMENT-2026-12-06",
+    "parent_commit": "5e4d81cff4e52cad202b215b54f4e0a561a8da30",
+    "record": "LOG.md#m0-t07-trigger-amendment-2026-12-06",
+    "verification": "Preregistration and amendment SHA-256, original launcher/custody, new wrapper/workflow, frozen nine blobs and workflow active checked; public transaction readback before first dispatch."
   },
-  "partial_tasks": {
-    "T06": "Preparación técnica verificada; aceptación gratuita efectiva y disponibilidad de despacho pendientes. Censura futura y fallo excepcional de metering se gestionan mediante revisión externa y suspensión, sin replay.",
-    "T07": "Prerregistro v1 fijado, flujo manual escrito y leído exactamente, dictamen M0 pendiente por admisión gratuita y disponibilidad de dispatch. No autorización."
-  },
+  "partial_tasks": {},
   "reserved_bank": {
     "version": "E01-bank-v1",
     "status": "sealed_private",
@@ -361,14 +358,27 @@
     "verification": "evidence/M0/T05-bank-seal-01.md"
   },
   "execution_authorization": {
-    "status": "withheld",
+    "status": "authorized",
     "bank_commitment_sha256": "8b90f9ba79e5e21adb37ea769869b549e2c6dbe2ad73345d8edbec0a96056f99",
     "preregistration_path": "evidence/M0/T07-preregistration-v1.md",
-    "preregistration_sha256": null,
+    "preregistration_sha256": "e9bc0563cdcb68b7268b7391d1d9e2a3b5ef10aadf2e08657aad189fab71dacb",
     "launcher_sha256": "534b7bd695d35d9c9942e1a9cc9eff7f8bf74d7cb3583ec6195b027289fb055a",
     "custody_sha256": "647416d31e6b1a424026e1165ae9b5c95da6d7fe02fda235e5ae2c52ff054cc9",
     "evaluator_sha256": "c7aa43920177c77add2421fa35ae42d2661081c2bb8354386a1150e62d5351b9",
-    "wrapper_sha256": "a8f048816d9571e09fc155bc79a03734cc420c73791eea178bb6a3ae942397ad",
-    "workflow_sha256": "0d0e27e7e04a76c21177cddd8c903d06982be88e70aba2298a253dcf78c56fac"
+    "wrapper_sha256": "70ce05d9da2ff8b76ee972344191f47e26dcd928f329eafff4239ba19e0686f8",
+    "workflow_sha256": "9236a0176b846a46f901557355a83cd356ca5af1df910e62a167edf11fb71fc9",
+    "trigger_amendment_path": "decisions/amendments/E01-explicit-trigger-v2.md",
+    "trigger_amendment_sha256": "1a16969f7c68937e9ed06cccdc4fba7ecb82c352e1b47148cb079ee4fb2e15f1",
+    "authorized_position": 1,
+    "request_id": "E01-P01-v2-20261206",
+    "free_admission_basis": "user_attestation_and_nominal_conservative_reservation_actual_balance_unknown"
+  },
+  "pilot_progress": {
+    "positions_total": 18,
+    "positions_terminal": 0,
+    "positions_claimed_confirmed": 0,
+    "next_position": 1,
+    "dispatch_status": "authorized_not_yet_sent",
+    "request_id": "E01-P01-v2-20261206"
   }
 }
