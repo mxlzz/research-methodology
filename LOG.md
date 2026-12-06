@@ -203,3 +203,6 @@
 
 ## E01-P03-FIRST-COMPLETE-2026-12-06
 - [P03: primera entrega completa](evidence/E01/P03-terminal-reconciliation-01.md): job success 39 s, voluntary_final, cinco respuestas/7100 tokens, cuatro acciones, 12 ACK y commits concordantes, terminal íntegro sin pendiente. P01/P02 preservadas NA, 1/3 entregas completas, calidad no puntuada. P04 siguiente, sin nuevo preflight.
+
+## E01-P04-AUTHORIZATION-2026-12-06
+- P04 autorizada: P03 íntegra, 30 blobs de código/evaluación/disposiciones sin cambios, segundo bloque reservado nominalmente 161923/200000 tokens (historial, pendientes y margen incluidos). Saldo real compartido desconocido; sin jobs activos observados. Sin replay ni cambio de tratamiento.

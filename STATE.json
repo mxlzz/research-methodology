@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "project": "research-methodology",
-  "status": "pilot_first_complete_delivery_position_04_ready",
+  "status": "pilot_authorized_position_04_pending_dispatch",
   "design_approval": {
     "date": "2026-11-27",
     "confirmed": true,
@@ -21,7 +21,7 @@
     "title": "E01 — segundo bloque, posición sellada 04",
     "acceptance": "Autorizar una única posición 4 tras revisar precedentes, cuota nominal, versiones y estado; verificar cada terminal antes de avanzar. No evaluar oro antes de normalización ni repetir P01/P02."
   },
-  "next_action": "T08: continuar en orden sellado con P04 (segundo bloque), previa revisión de estado, hashes y reserva nominal de terna; preservar primera terna incompleta, no replay. Agrupar avances consecutivos sólo si cada terminal y criterio de suspensión se verifica antes de la siguiente solicitud. Sin nuevos preflights por defecto.",
+  "next_action": "T08: emitir P04 una sola vez, reconciliar antes de P05. Reserva nominal de segunda terna 161923/200000 tokens con historial y margen; saldo real desconocido.",
   "completed_tasks": [
     "T01",
     "T03",
@@ -401,10 +401,10 @@
     "observational_record": "research/emergent-methodological-observations.md"
   },
   "last_transaction": {
-    "id": "E01-P03-FIRST-COMPLETE-2026-12-06",
-    "parent_commit": "7c6e8216eb167ca4a0b115c8c21a6766a036e586",
-    "record": "LOG.md#e01-p03-first-complete-2026-12-06",
-    "verification": "Public evidence/log/decisions/state exact readback; private terminal digest, claim, all log events, metering and remote commit chain verified; no P04 dispatch."
+    "id": "E01-P04-AUTHORIZATION-2026-12-06",
+    "parent_commit": "afa33936c6ec50b27de8281fef9638d015e68cff",
+    "record": "LOG.md#e01-p04-authorization-2026-12-06",
+    "verification": "30 trusted source/evaluation/disposition blobs identical to verified revision, P03 checkpoint and absence of active jobs checked."
   },
   "partial_tasks": {},
   "reserved_bank": {
@@ -416,7 +416,7 @@
     "verification": "evidence/M0/T05-bank-seal-01.md"
   },
   "execution_authorization": {
-    "status": "withheld",
+    "status": "authorized",
     "bank_commitment_sha256": "8b90f9ba79e5e21adb37ea769869b549e2c6dbe2ad73345d8edbec0a96056f99",
     "preregistration_path": "evidence/M0/T07-preregistration-v1.md",
     "preregistration_sha256": "e9bc0563cdcb68b7268b7391d1d9e2a3b5ef10aadf2e08657aad189fab71dacb",
@@ -427,8 +427,8 @@
     "workflow_sha256": "9236a0176b846a46f901557355a83cd356ca5af1df910e62a167edf11fb71fc9",
     "trigger_amendment_path": "decisions/amendments/E01-native-custody-v5.md",
     "trigger_amendment_sha256": "0e8ab43307b26c87ccb2df1f7a2b12bcdacf6b2961438e0c650aeaa34816507e",
-    "authorized_position": null,
-    "request_id": null,
+    "authorized_position": 4,
+    "request_id": "E01-P04-v5-20261206",
     "free_admission_basis": "user_attestation_and_nominal_conservative_reservation_actual_balance_unknown",
     "p01_external_disposition": {
       "position": 1,
@@ -444,8 +444,8 @@
     "positions_terminal": 2,
     "positions_claimed_confirmed": 3,
     "next_position": 4,
-    "dispatch_status": "ready_for_explicit_authorization",
-    "request_id": null,
+    "dispatch_status": "authorized_not_yet_sent",
+    "request_id": "E01-P04-v5-20261206",
     "preclaim_failed_dispatches": 1,
     "positions_failed_external": 2,
     "complete_deliveries": 1,
