@@ -275,3 +275,6 @@
 
 ## M2-T10-CLOSURE-CONTRAST-DESIGN-2026-12-06
 - [Diseño candidato T10](evidence/M2/T10-closure-contrast-design-v0.1.md): C0/C1/C3, comprobación explícita de cierre; enumeración real de 512 mundos en tres lotes, cobertura máxima 7–9/9 con siete créditos. Tres instancias × dos repeticiones × tres brazos propuestos; C2 reservada. Revisión de reutilización: plantilla actual no admite tres lotes sin adaptación; no hay ruta de lanzamiento verificada. Sin nuevos sujetos ni gasto. Pendiente revisión del diseño y admisión autorizada.
+
+## M2-T11-DESIGN-APPROVED-2026-12-06
+- Aprobación humana explícita de C0/C1/C3 conforme [T10](evidence/M2/T10-closure-contrast-design-v0.1.md). Verificación de herramientas: sigue sin acción de dispatch expuesta; no se identificó vía autorizada nueva. Sin nuevos sujetos ni cambios de lanzador. Sólo resta resolver admisión técnica y después validar y prerregistrar nueva cohorte.
