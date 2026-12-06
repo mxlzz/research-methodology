@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "project": "research-methodology",
-  "status": "preparation_final_wiring_verified",
+  "status": "preregistration_fixed_blocked_free_admission",
   "design_approval": {
     "date": "2026-11-27",
     "confirmed": true,
@@ -15,16 +15,17 @@
   },
   "current_task": {
     "id": "T07",
-    "status": "partial",
-    "title": "Prerregistro definitivo y revisión de puerta M0",
-    "acceptance": "Congelar versiones, banco, orden, presupuesto y análisis; fijar admisión gratuita y suspensión; workflow explícito serial sin retry; revisión de T02/T05/T06, limitaciones e integridad antes de aceptación M0."
+    "status": "blocked",
+    "title": "Admisión gratuita efectiva y aceptación M0",
+    "acceptance": "Confirmar plan/cupo Groq y uso incluido GitHub con protección de gasto; verificar disponibilidad de despacho manual. Vincular digest de prerregistro y aceptar M0 sólo si se satisfacen condiciones."
   },
-  "next_action": "T07: preparar y congelar prerregistro y workflow explícito de ejecución serial (sin disparador automático ni retry), vincular hashes de lanzador/custodia y compromiso del banco; revisar M0 con alcance exploratorio, evaluación no independiente y regla de admisión gratuita/censura/suspensión. Verificar disponibilidad sin gasto; no iniciar E01 antes de aceptar M0. No repetir preflights ni modificar banco/diseñador.",
+  "next_action": "T07: obtener confirmación verificable de usuario sobre Groq Free (límites efectivos y sin cargos) y GitHub Actions (saldo incluido y bloqueo de sobrecostos); comprobar workflow manual registrado/usable. Releer prerregistro v1 y hashes, fijar digest exacto y autorizar M0/T08 sólo si se cumplen requisitos; si no, mantener suspensión. No lanzar E01 ni más preflights por inercia.",
   "completed_tasks": [
     "T01",
     "T03",
     "T04",
-    "T05"
+    "T05",
+    "T02"
   ],
   "experiments": {
     "started": 0,
@@ -36,7 +37,7 @@
     "per_run_tokens_provisional": 100000,
     "per_run_environment_actions_provisional": 150,
     "pilot_runs_provisional": 18,
-    "external_evaluation_cap": null,
+    "external_evaluation_cap": 0,
     "corrective_preparation": {
       "scope": "M0-REORIENTATION-2026-12-03",
       "max_jobs": 3,
@@ -212,6 +213,31 @@
       "observed_fixture_ack_count": 2,
       "observed_fixture_ack_seconds": 2.953,
       "notes": "Sin sujetos ni claims de producción; facturación y tiempo/tokens investigador desconocidos."
+    },
+    "pilot_fixed": {
+      "max_assignments": 18,
+      "max_calls_per_run": 12,
+      "max_actions_per_run": 50,
+      "max_processed_tokens_per_run": 20000,
+      "max_completion_tokens": 2000,
+      "max_request_proxy": 7400,
+      "technical_request_guard_seconds": 220,
+      "max_job_minutes": 5,
+      "max_campaign_tokens": 360000,
+      "max_campaign_calls": 216,
+      "max_campaign_actions": 900,
+      "nominal_max_ternas_daily": 3,
+      "external_evaluation_model_calls": 0,
+      "authorized_paid_amount": 0,
+      "observed_pilot_runs": 0,
+      "observed_pilot_calls": 0,
+      "observed_pilot_tokens": 0
+    },
+    "preregistration": {
+      "scope": "M0-T07-PREREGISTRATION-2026-12-06",
+      "observed_jobs": 0,
+      "observed_model_calls": 0,
+      "notes": "Prerregistro, flujo manual y revisión M0; cupos efectivos/facturación no verificados, sin cambios de plan ni settings. Tiempo/tokens investigador desconocidos."
     }
   },
   "open_uncertainties": [
@@ -223,10 +249,10 @@
   ],
   "blockers": [
     {
-      "scope": "T07/M0 y E01",
-      "status": "blocked_preregistration_and_gate",
-      "reason": "Preparación técnica de banco, evaluación y conexión concluida con limitaciones. Faltan prerregistro definitivo, workflow explícito, regla de admisión gratuita y dictamen M0.",
-      "resolution": "Revisar y congelar antes de autorizar ejecución. Sin inferencias nuevas ni repetición de preflights. Si integridad o disponibilidad gratuita no son suficientes, suspender."
+      "scope": "M0/T07 y E01",
+      "status": "blocked_account_admission_and_manual_dispatch",
+      "reason": "No se pudo verificar cupos efectivos ni protección contra sobrecostos de Groq/GitHub; consulta de workflows y facturación rechazada por conector, no herramienta de dispatch directo.",
+      "resolution": "Usuario confirma plan/cupos/protección de gasto y disponibilidad de interfaz manual; revisar y autorizar M0 sólo con evidencia suficiente."
     }
   ],
   "constraints": [
@@ -291,7 +317,9 @@
       "evidence/M0/T06-final-preflight-06-admission.md",
       "evidence/M0/T05-bank-seal-01.md",
       "evidence/M0/T05-evaluation-procedure-v1.md",
-      "evidence/M0/T06-final-wiring-01.md"
+      "evidence/M0/T06-final-wiring-01.md",
+      "evidence/M0/T07-preregistration-v1.md",
+      "audits/M0-gate-review-2026-12-06.md"
     ],
     "audits": [
       "audits/design-review-2026-11-27.md"
@@ -306,15 +334,14 @@
     "observational_record": "research/emergent-methodological-observations.md"
   },
   "last_transaction": {
-    "id": "M0-T06-FINAL-WIRING-2026-12-05",
-    "parent_commit": "42f38fd045498c9d0aa15a171b928f6effdb9010",
-    "record": "LOG.md#m0-t06-final-wiring-2026-12-05",
-    "verification": "Public evidence/log/decisions/state and frozen design/baseline exact readback; private job result, fixture claim/checkpoint and code references verified separately."
+    "id": "M0-T07-PREREGISTRATION-2026-12-06",
+    "parent_commit": "a4baf1f667564a6b84b988e6c30de8c4eeef5fbf",
+    "record": "LOG.md#m0-t07-preregistration-2026-12-06",
+    "verification": "Public preregistration/gate audit/log/decisions/state exact readback; private code freeze exact readback. No dispatch and no M0 acceptance."
   },
   "partial_tasks": {
-    "T06": "Frontera/terminalización/custodia/admisión real verificadas; conexión final de banco e identidad verificada sin sujetos, 18 selecciones, gate cerrado, claim y checkpoint ficticios. Preparado para aceptación conjunta M0; pendiente workflow explícito, admisión efectiva gratuita y congelación de límites.",
-    "T02": "Dos familias compactas analíticamente discriminantes y desarrollos reales; seis variantes reservadas validadas. Alcance limitado a evidencia compacta, no dirección prolongada; revisar suficiencia del piloto en M0.",
-    "T07": "Banco y orden sellados, evaluación v1 y conexión técnica verificados; falta congelación final de versiones, workflow, recursos, análisis y dictamen M0."
+    "T06": "Preparación técnica verificada; aceptación gratuita efectiva y disponibilidad de despacho pendientes. Censura futura y fallo excepcional de metering se gestionan mediante revisión externa y suspensión, sin replay.",
+    "T07": "Prerregistro v1 fijado, flujo manual escrito y leído exactamente, dictamen M0 pendiente por admisión gratuita y disponibilidad de dispatch. No autorización."
   },
   "reserved_bank": {
     "version": "E01-bank-v1",
@@ -323,5 +350,16 @@
     "instances": 6,
     "assignments": 18,
     "verification": "evidence/M0/T05-bank-seal-01.md"
+  },
+  "execution_authorization": {
+    "status": "withheld",
+    "bank_commitment_sha256": "8b90f9ba79e5e21adb37ea769869b549e2c6dbe2ad73345d8edbec0a96056f99",
+    "preregistration_path": "evidence/M0/T07-preregistration-v1.md",
+    "preregistration_sha256": null,
+    "launcher_sha256": "534b7bd695d35d9c9942e1a9cc9eff7f8bf74d7cb3583ec6195b027289fb055a",
+    "custody_sha256": "647416d31e6b1a424026e1165ae9b5c95da6d7fe02fda235e5ae2c52ff054cc9",
+    "evaluator_sha256": "c7aa43920177c77add2421fa35ae42d2661081c2bb8354386a1150e62d5351b9",
+    "wrapper_sha256": "a8f048816d9571e09fc155bc79a03734cc420c73791eea178bb6a3ae942397ad",
+    "workflow_sha256": "0d0e27e7e04a76c21177cddd8c903d06982be88e70aba2298a253dcf78c56fac"
   }
 }

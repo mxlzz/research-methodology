@@ -173,3 +173,6 @@
 
 ## M0-T06-FINAL-WIRING-2026-12-05
 - [Conexión final](evidence/M0/T06-final-wiring-01.md): job success (15 s), compromiso y 6 plantillas verificados, 18 selecciones mínimas, puerta M0 cerrada, claim ficticio duplicado y sobrescritura cross-attempt rechazados. 0 llamadas al modelo; registro privado verificado. Próxima T07 congelación y revisión M0, sin activar E01.
+
+## M0-T07-PREREGISTRATION-2026-12-06
+- [Prerregistro v1](evidence/M0/T07-preregistration-v1.md) y [revisión M0](audits/M0-gate-review-2026-12-06.md): protocolo fijado, workflow manual sin disparador automático, 0 jobs/modelos; M0 pendiente por cupos efectivos/protección de gasto y disponibilidad de dispatch. No E01; requiere confirmación de usuario.
