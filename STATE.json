@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "project": "research-methodology",
-  "status": "pilot_authorized_position_03_pending_dispatch",
+  "status": "pilot_first_complete_delivery_position_04_ready",
   "design_approval": {
     "date": "2026-11-27",
     "confirmed": true,
@@ -18,10 +18,10 @@
   "current_task": {
     "id": "T08",
     "status": "in_progress",
-    "title": "E01 — posición sellada 03",
-    "acceptance": "Verificar ejecución real con Git nativo, terminal, metering y suspensión antes de P04; no replay de P01/P02."
+    "title": "E01 — segundo bloque, posición sellada 04",
+    "acceptance": "Autorizar una única posición 4 tras revisar precedentes, cuota nominal, versiones y estado; verificar cada terminal antes de avanzar. No evaluar oro antes de normalización ni repetir P01/P02."
   },
-  "next_action": "T08: emitir solicitud explícita única P03 vinculada a revisión canónica; reconciliar resultado antes de P04. P01/P02 NA, no replay. Si falla técnica material, suspender y revisión estratégica, no otra reparación por inercia.",
+  "next_action": "T08: continuar en orden sellado con P04 (segundo bloque), previa revisión de estado, hashes y reserva nominal de terna; preservar primera terna incompleta, no replay. Agrupar avances consecutivos sólo si cada terminal y criterio de suspensión se verifica antes de la siguiente solicitud. Sin nuevos preflights por defecto.",
   "completed_tasks": [
     "T01",
     "T03",
@@ -233,13 +233,13 @@
       "nominal_max_ternas_daily": 3,
       "external_evaluation_model_calls": 0,
       "authorized_paid_amount": 0,
-      "observed_pilot_runs": 2,
-      "observed_pilot_calls": 6,
-      "observed_pilot_tokens": 6933,
+      "observed_pilot_runs": 3,
+      "observed_pilot_calls": 11,
+      "observed_pilot_tokens": 14033,
       "observed_preclaim_failed_jobs": 1,
       "observed_preclaim_runner_seconds": 16,
-      "observed_pilot_runner_seconds": 69,
-      "observed_pilot_actions": 6,
+      "observed_pilot_runner_seconds": 108,
+      "observed_pilot_actions": 10,
       "pending_unknown_usage_intents": 2,
       "p01_repair": {
         "observed_jobs": 1,
@@ -269,6 +269,17 @@
         "ack_seconds": 52.025,
         "fixture_elapsed_seconds": 57.906,
         "negative_disposition_checks": 4
+      },
+      "p03": {
+        "known_tokens": 7100,
+        "known_calls": 5,
+        "actions": 4,
+        "runner_seconds": 39,
+        "controller_seconds": 25.9,
+        "ack_count": 12,
+        "ack_seconds": 18.562,
+        "terminal_status": "voluntary_final",
+        "pending_intents": 0
       }
     },
     "preregistration": {
@@ -296,7 +307,8 @@
     "E01 posición 1: fallo de confirmación de custodia tras dos resultados, checkpoint remoto 11 no confirmado por runner y sin terminal. Causa raíz desconocida; alcance del prefijo recuperado verificado, SHA-256 payload pendiente de recálculo independiente.",
     "P01: seis snapshots y hash verificados; conciliación externa específica, causa original no concluyente. Confirmación inmutable/lost-response fixture superado; versión definitiva de lector de disposición por hash no ejercitada integrada. P01 NA y sin stop; reserva de intención pendiente.",
     "P02: terminal íntegro y SHA-256 verificado, intención 5 sin resultado, fallo AssertionError sin pila/mensaje; ausencia de commit de seq 18 distinta de P01. Causa exacta desconocida y fiabilidad de custodia no acreditada; dos fallos externos y ningún dato primario completo.",
-    "Native Git custody verified on 26 fictitious remote commits, lost-response/stale-read and failed-push injections; no real subject with this backend yet. Original P01/P02 root causes remain unknown; P01/P02 NA, first block incomplete, version confound."
+    "Native Git custody verified on 26 fictitious remote commits, lost-response/stale-read and failed-push injections; no real subject with this backend yet. Original P01/P02 root causes remain unknown; P01/P02 NA, first block incomplete, version confound.",
+    "P03 primera entrega completa con Git nativo, 12/12 commits y digest terminal verificados; una corrida no acredita fiabilidad general. Primera terna incompleta por dos fallos externos; no contraste emparejado completo ni puntuación científica aún."
   ],
   "blockers": [],
   "constraints": [
@@ -373,7 +385,8 @@
       "decisions/amendments/E01-custody-reconciliation-v4.md",
       "evidence/E01/P02-technical-failure-01.md",
       "evidence/E01/native-custody-check-01.md",
-      "decisions/amendments/E01-native-custody-v5.md"
+      "decisions/amendments/E01-native-custody-v5.md",
+      "evidence/E01/P03-terminal-reconciliation-01.md"
     ],
     "audits": [
       "audits/design-review-2026-11-27.md"
@@ -388,10 +401,10 @@
     "observational_record": "research/emergent-methodological-observations.md"
   },
   "last_transaction": {
-    "id": "E01-NATIVE-CUSTODY-2026-12-06",
-    "parent_commit": "64ace66cec5c52266e91923f4a010646384adfb7",
-    "record": "LOG.md#e01-native-custody-2026-12-06",
-    "verification": "Public evidence/amendment/log/decisions/state exact readback; six private source/disposition hashes and preregistration checked; technical job success verified; no P03 dispatch yet."
+    "id": "E01-P03-FIRST-COMPLETE-2026-12-06",
+    "parent_commit": "7c6e8216eb167ca4a0b115c8c21a6766a036e586",
+    "record": "LOG.md#e01-p03-first-complete-2026-12-06",
+    "verification": "Public evidence/log/decisions/state exact readback; private terminal digest, claim, all log events, metering and remote commit chain verified; no P04 dispatch."
   },
   "partial_tasks": {},
   "reserved_bank": {
@@ -403,7 +416,7 @@
     "verification": "evidence/M0/T05-bank-seal-01.md"
   },
   "execution_authorization": {
-    "status": "authorized",
+    "status": "withheld",
     "bank_commitment_sha256": "8b90f9ba79e5e21adb37ea769869b549e2c6dbe2ad73345d8edbec0a96056f99",
     "preregistration_path": "evidence/M0/T07-preregistration-v1.md",
     "preregistration_sha256": "e9bc0563cdcb68b7268b7391d1d9e2a3b5ef10aadf2e08657aad189fab71dacb",
@@ -414,8 +427,8 @@
     "workflow_sha256": "9236a0176b846a46f901557355a83cd356ca5af1df910e62a167edf11fb71fc9",
     "trigger_amendment_path": "decisions/amendments/E01-native-custody-v5.md",
     "trigger_amendment_sha256": "0e8ab43307b26c87ccb2df1f7a2b12bcdacf6b2961438e0c650aeaa34816507e",
-    "authorized_position": 3,
-    "request_id": "E01-P03-v5-20261206",
+    "authorized_position": null,
+    "request_id": null,
     "free_admission_basis": "user_attestation_and_nominal_conservative_reservation_actual_balance_unknown",
     "p01_external_disposition": {
       "position": 1,
@@ -428,15 +441,15 @@
   },
   "pilot_progress": {
     "positions_total": 18,
-    "positions_terminal": 1,
-    "positions_claimed_confirmed": 2,
-    "next_position": 3,
-    "dispatch_status": "authorized_not_yet_sent",
-    "request_id": "E01-P03-v5-20261206",
+    "positions_terminal": 2,
+    "positions_claimed_confirmed": 3,
+    "next_position": 4,
+    "dispatch_status": "ready_for_explicit_authorization",
+    "request_id": null,
     "preclaim_failed_dispatches": 1,
     "positions_failed_external": 2,
-    "complete_deliveries": 0,
-    "last_position": 2,
+    "complete_deliveries": 1,
+    "last_position": 3,
     "pending_model_intent": true,
     "positions_administratively_reconciled": 2
   }

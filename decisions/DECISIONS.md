@@ -143,3 +143,5 @@
 - 2026-12-06 (E01-P02-TECHNICAL-FAILURE-2026-12-06): [segundo fallo](../evidence/E01/P02-technical-failure-01.md) obliga suspender E01, preservar P02 y su terminal técnico sin reinterpretarlo como éxito. No repetir P01/P02, no P03 hasta evaluar viabilidad de custodia proporcional. Sin cambio de tratamientos ni gasto.
 
 - 2026-12-06 (E01-NATIVE-CUSTODY-2026-12-06): [E01-E](../decisions/amendments/E01-native-custody-v5.md) adopta Git nativo por asignación con una escritura no forzada y confirmación de commit remoto. P01/P02 NA y disposición específica, no replay. P03 autorizada para piloto, no cambio de tratamientos; revisión estratégica si nuevo fallo material.
+
+- 2026-12-06 (E01-P03-FIRST-COMPLETE-2026-12-06): [P03](../evidence/E01/P03-terminal-reconciliation-01.md) acredita factibilidad real de custodia nativa en una corrida completa, no fiabilidad general ni efecto de tratamiento. Conservar faltantes de primer bloque y continuar cinco ternas restantes en orden, bajo reserva y suspensión por posición. No alterar condiciones ni gasto.

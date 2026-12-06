@@ -200,3 +200,6 @@
 
 ## E01-NATIVE-CUSTODY-2026-12-06
 - [Git nativo](evidence/E01/native-custody-check-01.md) y [E01-E](decisions/amendments/E01-native-custody-v5.md): 26/26 commits remotos, job 65 s, 52.025 s confirmaciones; recuperación y negativos superados sin inferencia. P02 conciliada como fallo técnico, P01 intacta; P03 autorizada sin emitir. No ampliar infraestructura por inercia.
+
+## E01-P03-FIRST-COMPLETE-2026-12-06
+- [P03: primera entrega completa](evidence/E01/P03-terminal-reconciliation-01.md): job success 39 s, voluntary_final, cinco respuestas/7100 tokens, cuatro acciones, 12 ACK y commits concordantes, terminal íntegro sin pendiente. P01/P02 preservadas NA, 1/3 entregas completas, calidad no puntuada. P04 siguiente, sin nuevo preflight.
