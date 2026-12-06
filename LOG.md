@@ -191,3 +191,6 @@
 
 ## E01-P01-CUSTODY-RECONCILED-2026-12-06
 - [Conciliación y corrección](evidence/E01/P01-custody-repair-01.md) y [E01-D](decisions/amendments/E01-custody-reconciliation-v4.md): 6/6 snapshots íntegros, 4 rechazos de disposición, job técnico 17 s sin inferencia. P01 fallo externo conciliado sin stop ni replay; confirmación inmutable y lecturas acotadas verificadas. P02 siguiente, pendiente autorización individual; no nuevos sujetos.
+
+## E01-P02-AUTHORIZATION-2026-12-06
+- P02 autorizada bajo E01-D, hashes del prerregistro, código externo y disposición coincidentes; P01 queda NA sin replay. Reserva nominal conservadora: historial 53090 + P01 2595 + pendiente <=7400 + 2 posiciones <=40000 + margen 20000 =123085 tokens, inferior a 200000 nominal; saldo compartido real desconocido, suspensión ante fallo. Sin jobs activos observados en repo privado. Solicitud todavía no emitida.

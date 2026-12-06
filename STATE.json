@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "project": "research-methodology",
-  "status": "pilot_position_01_reconciled_position_02_ready",
+  "status": "pilot_authorized_position_02_pending_dispatch",
   "design_approval": {
     "date": "2026-11-27",
     "confirmed": true,
@@ -21,7 +21,7 @@
     "title": "E01 — posición sellada 02",
     "acceptance": "Verificar autorización, versiones y registro de conciliación de P01; emitir una única solicitud para P02, reconciliar terminal, metering y suspensión antes de avanzar."
   },
-  "next_action": "T08: verificar hashes de E01-D y disposición privada, conservar P01 como fallo externo NA sin terminal ni replay; autorizar y emitir únicamente posición 2 en orden sellado. Revisar estado, admisión nominal y criterio de suspensión antes de cada solicitud. No repetir preflights.",
+  "next_action": "T08: emitir una única solicitud P02 vinculada a revisión canónica; verificar resultado/claim/checkpoint y reconciliar antes de P03. No replay de P01.",
   "completed_tasks": [
     "T01",
     "T03",
@@ -364,10 +364,10 @@
     "observational_record": "research/emergent-methodological-observations.md"
   },
   "last_transaction": {
-    "id": "E01-P01-CUSTODY-RECONCILED-2026-12-06",
-    "parent_commit": "6826049498a4d5cbdf30891aab146ccd28e3e6f8",
-    "record": "LOG.md#e01-p01-custody-reconciled-2026-12-06",
-    "verification": "Public evidence/amendment/log/decisions/state exact readback; private disposition SHA-256, tested correction and final launcher readback verified. No E01 dispatch in this transaction."
+    "id": "E01-P02-AUTHORIZATION-2026-12-06",
+    "parent_commit": "921b0d0eef82f1bb91a18196096cf9ea073b29b7",
+    "record": "LOG.md#e01-p02-authorization-2026-12-06",
+    "verification": "Six controladores/evaluador blobs unchanged, five infrastructure/disposition SHA-256 and preregistration checked; exact public readback before request."
   },
   "partial_tasks": {},
   "reserved_bank": {
@@ -379,7 +379,7 @@
     "verification": "evidence/M0/T05-bank-seal-01.md"
   },
   "execution_authorization": {
-    "status": "withheld",
+    "status": "authorized",
     "bank_commitment_sha256": "8b90f9ba79e5e21adb37ea769869b549e2c6dbe2ad73345d8edbec0a96056f99",
     "preregistration_path": "evidence/M0/T07-preregistration-v1.md",
     "preregistration_sha256": "e9bc0563cdcb68b7268b7391d1d9e2a3b5ef10aadf2e08657aad189fab71dacb",
@@ -389,9 +389,9 @@
     "wrapper_sha256": "85aaea4b8f70548829dabc77244fd2d7ccc845c4c14248a72145f6967d0c580e",
     "workflow_sha256": "9236a0176b846a46f901557355a83cd356ca5af1df910e62a167edf11fb71fc9",
     "trigger_amendment_path": "decisions/amendments/E01-custody-reconciliation-v4.md",
-    "trigger_amendment_sha256": null,
-    "authorized_position": null,
-    "request_id": null,
+    "trigger_amendment_sha256": "f16addb8e3506ddcc52d23697899eab908e285c98dee83286065007dccc2a076",
+    "authorized_position": 2,
+    "request_id": "E01-P02-v4-20261206",
     "free_admission_basis": "user_attestation_and_nominal_conservative_reservation_actual_balance_unknown",
     "p01_external_disposition": {
       "position": 1,
@@ -403,8 +403,8 @@
     "positions_terminal": 0,
     "positions_claimed_confirmed": 1,
     "next_position": 2,
-    "dispatch_status": "ready_for_explicit_authorization",
-    "request_id": null,
+    "dispatch_status": "authorized_not_yet_sent",
+    "request_id": "E01-P02-v4-20261206",
     "preclaim_failed_dispatches": 1,
     "positions_failed_external": 1,
     "complete_deliveries": 0,
