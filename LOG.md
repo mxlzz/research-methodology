@@ -286,3 +286,7 @@
 ## M2-T11-ACTIONS-ROUTE-VERIFIED-2026-12-06
 
 - [Fixture de admisión](evidence/M2/T11-actions-admission-check-02.md): un despacho manual autorizado de Work en la custodia privada, con job y marcador verificados. Cero sujetos e inferencias. T11 pasa a validación integrada de instrumentos, custodia y prerregistro antes de la campaña.
+
+## M2-T11-INSTRUMENTS-VALIDATED-2026-12-06
+
+- [Validación de instrumentos](evidence/M2/T11-instrument-validation-v1.md): entorno y evaluador sintéticos, recuperación Git privada y una entrega de desarrollo con 7 operaciones, 8 llamadas y 10.963 tokens. Tres rechazos YAML sin jobs preservados. Cero sujetos de campaña. Pendientes el sellado y el prerregistro.

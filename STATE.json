@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "project": "research-methodology",
-  "status": "M2_actions_route_verified_technical_validation_required",
+  "status": "M2_instruments_validated_bank_and_preregistration_required",
   "design_approval": {
     "date": "2026-11-27",
     "confirmed": true,
@@ -20,7 +20,7 @@
     "title": "Revisión y admisión de contraste prospectivo de cierre",
     "acceptance": "Vía autorizada verificable, instrumentos mínimos validados, prerregistro y aceptación antes de cualquier sujeto; diseño humano aprobado."
   },
-  "next_action": "T11: validar instrumentos M2, aislamiento y recuperación privada; sellar la cohorte nueva, cerrar el prerregistro y aceptar la puerta antes del primer sujeto.",
+  "next_action": "T11: sellar las 3 instancias en custodia privada, fijar el compromiso y el prerregistro, verificar la puerta y completar la admisión antes del primer sujeto.",
   "completed_tasks": [
     "T01",
     "T03",
@@ -586,7 +586,8 @@
       "evidence/E01/T09-trajectory-review-01.md",
       "evidence/M2/T10-closure-contrast-design-v0.1.md",
       "evidence/M2/T11-actions-admission-check-01.md",
-      "evidence/M2/T11-actions-admission-check-02.md"
+      "evidence/M2/T11-actions-admission-check-02.md",
+      "evidence/M2/T11-instrument-validation-v1.md"
     ],
     "audits": [
       "audits/design-review-2026-11-27.md",
@@ -602,10 +603,10 @@
     "observational_record": "research/emergent-methodological-observations.md"
   },
   "last_transaction": {
-    "id": "M2-T11-ACTIONS-ROUTE-VERIFIED-2026-12-06",
-    "parent_commit": "883b16693ec105757e97d74c58a5dca7685bb8ee",
-    "record": "LOG.md#m2-t11-actions-route-verified-2026-12-06",
-    "verification": "Exact readback of evidence, log and decision; private dispatch job and output marker verified. No subject or inference."
+    "id": "M2-T11-INSTRUMENTS-VALIDATED-2026-12-06",
+    "parent_commit": "a4b6aea8603fc5f93170db1b82db9f03abfff5b0",
+    "record": "LOG.md#m2-t11-instruments-validated-2026-12-06",
+    "verification": "Verified workflow jobs/artifact markers and byte-exact canonical commit readback; no reserved cohort subject."
   },
   "partial_tasks": {
     "T08": {
@@ -752,6 +753,16 @@
       "observed_subject_runs": 0,
       "observed_model_calls": 0,
       "evidence": "evidence/M2/T11-actions-admission-check-02.md"
+    },
+    "technical_validation": {
+      "status": "accepted_for_sealing",
+      "evidence": "evidence/M2/T11-instrument-validation-v1.md",
+      "technical_jobs": 1,
+      "development_model_jobs": 1,
+      "development_model_calls": 8,
+      "development_model_tokens": 10963,
+      "development_scientific_actions": 7,
+      "observed_subject_runs": 0
     }
   }
 }

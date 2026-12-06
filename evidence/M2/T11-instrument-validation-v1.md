@@ -1,0 +1,13 @@
+# T11 — Validación de instrumentos de M2
+
+06/12/2026. M2-T11-INSTRUMENTS-VALIDATED-2026-12-06. [Diseño aprobado](T10-closure-contrast-design-v0.1.md) y [vía de despacho verificada](T11-actions-admission-check-02.md).
+
+Se reutilizaron la interfaz de calibración, la custodia Git nativa, el registro y las reglas de puntuación por afirmación. La adaptación amplía el banco a nueve muestras y siete créditos, replica ambos valores de semilla solicitada y agrega sólo el delta aprobado a C3. Los sujetos reciben su propio caso y sus funciones locales, con notas por corrida. El controlador restringe las acciones a esas funciones y no entrega el contenido de otros casos, referencias de evaluación ni credenciales al modelo. No se incorporó espera preventiva por cuota.
+
+- Actions ejecutó el fixture técnico sin credencial de Groq. Pasaron 1.536 comprobaciones mundo×lote y 52 intercambios guionados en los tres tratamientos y ambas semillas. La prueba del evaluador recorrió 512 mundos de desarrollo y casos dirigidos de anclaje, falsedad, falta de respaldo, faltantes y trayectoria. El tokenizador del fixture es un sustituto guionado.
+- El fixture privado escribió dos checkpoints ficticios por Git nativo, recuperó el terminal externamente y verificó denegación de claim y escritor repetidos. Pruebas locales adicionales verificaron 18 selecciones sintéticas y el rechazo de la puerta sin prerregistro. No se probaron indisponibilidad real del backend ni carreras simultáneas.
+- El caso sintético de desarrollo, distinto de la futura cohorte, se ejecutó una vez en el runner con el tokenizador fijado y Groq. Terminó voluntariamente con una entrega después de 7 operaciones científicas, 8 llamadas y 10963 tokens conocidos, sin uso pendiente. Acredita factibilidad del límite propuesto en ese caso. No estima censura, calidad, efecto de tratamiento ni saldo futuro de cuota. No hubo sujetos de campaña.
+- El YAML inicial tenía un escalar sin citar para la instalación de dependencias. GitHub rechazó tres eventos automáticos sin jobs. Se conservó ese resultado y se corrigió el escalar con un bloque YAML antes de los dos despachos válidos. Los jobs válidos y los marcadores fueron cotejados en custodia.
+- Se mantiene USD 0. Tiempo del investigador y facturación efectiva no inspeccionados. Los localizadores, logs y trazas privadas se conservan en custodia.
+
+Resultado de la revisión del investigador: instrumentos aptos para intentar el sellado y el cierre del prerregistro con los límites aprobados. La autorización de los sujetos sigue pendiente del compromiso de cohorte y la aceptación del prerregistro.

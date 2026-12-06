@@ -199,3 +199,5 @@
 - 2026-12-06 (M2-T11-ACTIONS-ADMISSION-CHECK-2026-12-06). Mantener T11 bloqueada hasta verificar una vía de Actions autorizada y específica para M2 mediante un fixture privado sin inferencia. Preservar el rechazo previo y el cierre de E01. Una vez verificada la vía, reutilizar los instrumentos existentes y cerrar la admisión y el prerregistro antes de sujetos. [Evidencia](../evidence/M2/T11-actions-admission-check-01.md).
 
 - 2026-12-06 (M2-T11-ACTIONS-ROUTE-VERIFIED-2026-12-06). Admitir `workflow_dispatch` como vía de operación desde Work para M2, con workflow exclusivo y permisos mínimos. El fixture confirma la vía. La decisión de lanzar queda condicionada a validación integrada, custodia, sellado y prerregistro. [Evidencia](../evidence/M2/T11-actions-admission-check-02.md).
+
+- 2026-12-06 (M2-T11-INSTRUMENTS-VALIDATED-2026-12-06). Aceptar el entorno, la custodia y el evaluador para sellado de M2 tras la comprobación sintética y una entrega real de desarrollo. Conservar los límites del diseño y la clasificación de fallos. [Evidencia](../evidence/M2/T11-instrument-validation-v1.md).
