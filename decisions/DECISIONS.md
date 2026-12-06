@@ -191,3 +191,5 @@
 - 2026-12-06 (E01-T09-PAIRED-ANALYSIS-2026-12-06): conservar contraste emparejado y sensibilidad sin imputar faltantes; señal provisional de sobrecosto C2 en empates, no superioridad general. No seleccionar mecanismo definitivo hasta revisar trayectoria y M1.
 
 - 2026-12-06 (E01-T09-TRAJECTORY-CLOSED-M1-2026-12-06): cerrar T09 y aceptar M1 exclusivamente como análisis exploratorio parcial; reservar complejidad, priorizar contraste de oportunidad/parada y repetición prospectiva, mantener comparadores aislados y no lanzar hasta verificar vía autorizada, presupuesto y prerregistro. Sin cambio del diseñador.
+
+- 2026-12-06 (M2-T10-CLOSURE-CONTRAST-DESIGN-2026-12-06): seleccionar como candidato prospectivo el contraste incremental C3−C1, conservar C0 y reservar C2; ampliar constructo a nueve magnitudes con siete créditos según enumeración, no congelar ni lanzar hasta revisión humana y ruta admisible. Preservar E01 y línea base.
