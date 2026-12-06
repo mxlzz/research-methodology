@@ -227,3 +227,6 @@
 
 ## E01-F-FREE-QUOTA-REAL-ADMISSION-2026-12-06
 - [E01-F](decisions/amendments/E01-free-quota-real-admission-v6.md): el titular autoriza explícitamente consumir cuota gratuita hasta rechazo efectivo. Se elimina espera 24 h, tope diario y reserva preventiva obligatoria; P10 autorizada, sin modificar código ni comparadores. Preservar fallos y detener ante criterio real.
+
+## E01-P10-COMPLETE-P11-AUTHORIZATION-2026-12-06
+- [P10 completa](evidence/E01/P10-terminal-reconciliation-01.md): 5 resultados/5929 tokens, 12 ACK, terminal íntegro. Sin rechazo de cuota; P11 autorizada bajo E01-F.

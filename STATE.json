@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "project": "research-methodology",
-  "status": "pilot_authorized_position_10_pending_dispatch",
+  "status": "pilot_authorized_position_11_pending_dispatch",
   "design_approval": {
     "date": "2026-11-27",
     "confirmed": true,
@@ -18,10 +18,10 @@
   "current_task": {
     "id": "T08",
     "status": "in_progress",
-    "title": "E01 — cuarta terna, posición sellada 10",
-    "acceptance": "Ejecutar y reconciliar P10 antes de P11; continuar hasta cuota real, criterio de suspensión o fin de campaña."
+    "title": "E01 — posición sellada 11",
+    "acceptance": "Reconciliar P11 antes de P12; suspender ante criterio real."
   },
-  "next_action": "T08: emitir P10 única y reconciliar antes de P11; sin límite diario artificial, margen obligatorio o espera de 24 h. Mantener presupuesto cero y suspensión real.",
+  "next_action": "T08: emitir P11 única, reconciliar antes de P12; continuar hasta rechazo real de cuota o criterio científico/técnico de suspensión.",
   "completed_tasks": [
     "T01",
     "T03",
@@ -233,13 +233,13 @@
       "nominal_max_ternas_daily": null,
       "external_evaluation_model_calls": 0,
       "authorized_paid_amount": 0,
-      "observed_pilot_runs": 9,
-      "observed_pilot_calls": 45,
-      "observed_pilot_tokens": 60860,
+      "observed_pilot_runs": 10,
+      "observed_pilot_calls": 50,
+      "observed_pilot_tokens": 66789,
       "observed_preclaim_failed_jobs": 1,
       "observed_preclaim_runner_seconds": 16,
-      "observed_pilot_runner_seconds": 432,
-      "observed_pilot_actions": 38,
+      "observed_pilot_runner_seconds": 471,
+      "observed_pilot_actions": 42,
       "pending_unknown_usage_intents": 2,
       "p01_repair": {
         "observed_jobs": 1,
@@ -358,6 +358,17 @@
         "nominal_next_block_reservation_tokens": 208750,
         "nominal_limit_tokens": 200000,
         "superseded_by": "decisions/amendments/E01-free-quota-real-admission-v6.md"
+      },
+      "p10": {
+        "known_tokens": 5929,
+        "known_calls": 5,
+        "actions": 4,
+        "runner_seconds": 39,
+        "controller_seconds": 20.23,
+        "ack_count": 12,
+        "ack_seconds": 15.189,
+        "terminal_status": "voluntary_final",
+        "pending_intents": 0
       }
     },
     "preregistration": {
@@ -471,7 +482,8 @@
       "evidence/E01/P07-terminal-reconciliation-01.md",
       "evidence/E01/P08-terminal-reconciliation-01.md",
       "evidence/E01/P09-terminal-reconciliation-01.md",
-      "decisions/amendments/E01-free-quota-real-admission-v6.md"
+      "decisions/amendments/E01-free-quota-real-admission-v6.md",
+      "evidence/E01/P10-terminal-reconciliation-01.md"
     ],
     "audits": [
       "audits/design-review-2026-11-27.md"
@@ -486,10 +498,10 @@
     "observational_record": "research/emergent-methodological-observations.md"
   },
   "last_transaction": {
-    "id": "E01-F-FREE-QUOTA-REAL-ADMISSION-2026-12-06",
-    "parent_commit": "cc5ebcea08ab68b9449c43fb123a77ce3ccb89b6",
-    "record": "LOG.md#e01-f-free-quota-real-admission-2026-12-06",
-    "verification": "Exact public readback; 30 private source/evaluation/disposition blobs unchanged, P09 terminal and no active jobs checked."
+    "id": "E01-P10-COMPLETE-P11-AUTHORIZATION-2026-12-06",
+    "parent_commit": "234274dea8d5a9a75fa51c6e929396aef5752651",
+    "record": "LOG.md#e01-p10-complete-p11-authorization-2026-12-06",
+    "verification": "Private terminal digest, metering, log and commit chain verified; public exact readback before P11."
   },
   "partial_tasks": {},
   "reserved_bank": {
@@ -512,8 +524,8 @@
     "workflow_sha256": "9236a0176b846a46f901557355a83cd356ca5af1df910e62a167edf11fb71fc9",
     "trigger_amendment_path": "decisions/amendments/E01-free-quota-real-admission-v6.md",
     "trigger_amendment_sha256": "a8df10c388d8c9f955b01ca297147f2fd9c07635d80e570a1acd5da5ca423150",
-    "authorized_position": 10,
-    "request_id": "E01-P10-v6-20261206",
+    "authorized_position": 11,
+    "request_id": "E01-P11-v6-20261206",
     "free_admission_basis": "explicit_owner_free_quota_until_provider_rejects_no_paid_use",
     "p01_external_disposition": {
       "position": 1,
@@ -526,15 +538,15 @@
   },
   "pilot_progress": {
     "positions_total": 18,
-    "positions_terminal": 8,
-    "positions_claimed_confirmed": 9,
-    "next_position": 10,
+    "positions_terminal": 9,
+    "positions_claimed_confirmed": 10,
+    "next_position": 11,
     "dispatch_status": "authorized_not_yet_sent",
-    "request_id": "E01-P10-v6-20261206",
+    "request_id": "E01-P11-v6-20261206",
     "preclaim_failed_dispatches": 1,
     "positions_failed_external": 2,
-    "complete_deliveries": 7,
-    "last_position": 9,
+    "complete_deliveries": 8,
+    "last_position": 10,
     "pending_model_intent": true,
     "positions_administratively_reconciled": 2
   }

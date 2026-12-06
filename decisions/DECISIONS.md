@@ -161,3 +161,5 @@
 - 2026-12-06 (E01-P09-COMPLETE-NOMINAL-WINDOW-CLOSED-2026-12-06): cerrar ventana nominal tras tercera terna, no lanzar P10 antes de readmisión. Si reset no verificable, usar intervalo conservador de 24 h desde último job como referencia, sin inferir saldo real. No cambio de límites, tratamientos ni gasto.
 
 - 2026-12-06 (E01-F-FREE-QUOTA-REAL-ADMISSION-2026-12-06): [E01-F](../decisions/amendments/E01-free-quota-real-admission-v6.md) revoca restricciones preventivas desproporcionadas de admisión; no hubo rechazo de Groq. Autorización expresa de cuota gratuita hasta error efectivo, USD 0, condiciones intactas.
+
+- 2026-12-06 (E01-P10-COMPLETE-P11-AUTHORIZATION-2026-12-06): P10 admisible, continuar P11 en orden sin reservas artificiales ni cambios de tratamiento.
