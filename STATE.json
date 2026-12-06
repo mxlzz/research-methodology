@@ -1,27 +1,26 @@
 {
   "schema_version": 1,
   "project": "research-methodology",
-  "status": "pilot_t09_paired_analysis_closed_trajectory_review_ready",
+  "status": "M2_focused_contrast_design_ready_no_execution",
   "design_approval": {
     "date": "2026-11-27",
     "confirmed": true,
     "scope": "experimental design and preparation; no spending or active designer changes"
   },
-  "phase": "M1",
+  "phase": "M2",
   "gate": {
-    "id": "M0",
-    "status": "accepted",
-    "required_before": "T08",
-    "evidence": "audits/M0-gate-acceptance-2026-12-06.md",
-    "scope": "Exploratory pilot, E01-B; effective quota unknown, owner free-use attestation and bounded admission"
+    "id": "M1",
+    "status": "accepted_exploratory_partial",
+    "evidence": "audits/M1-gate-review-2026-12-06.md",
+    "scope": "Pilot E01 partial descriptive evaluation, not confirmatory; prospective design only"
   },
   "current_task": {
-    "id": "T09",
-    "status": "in_progress",
-    "title": "E01 — revisión focalizada de trayectoria e integridad",
-    "acceptance": "Completar diagnósticos de oportunidad, adherencia, costos y heterogeneidad observables; resolver límites de medición y preparar dictamen M1."
+    "id": "T10",
+    "status": "ready",
+    "title": "Diseñar contraste focalizado de oportunidad y cierre",
+    "acceptance": "Definir intervención mínima, comparadores, instancias y repetición, criterios y presupuesto prospectivos; revisar factibilidad sin lanzar sujetos ni eludir bloqueo."
   },
-  "next_action": "T09: revisar trazas y diagnósticos de oportunidad/adherencia, tiempos y fingerprints, costo de preparación y control; concluir T09 y revisar puerta M1 sin nuevas corridas.",
+  "next_action": "T10: preparar diseño prospectivo proporcional de oportunidad/parada (P6, N3/N5/N7), evaluar reutilización y factibilidad autorizada; no ejecutar sin nuevo prerregistro y admisión.",
   "completed_tasks": [
     "T01",
     "T03",
@@ -29,7 +28,8 @@
     "T05",
     "T02",
     "T06",
-    "T07"
+    "T07",
+    "T09"
   ],
   "experiments": {
     "started": 0,
@@ -581,10 +581,12 @@
       "evidence/E01/T09-semantic-normalization-01.md",
       "evidence/E01/T09-annotation-closure-reconciliation-01.md",
       "evidence/E01/T09-deterministic-scoring-01.md",
-      "evidence/E01/T09-paired-analysis-01.md"
+      "evidence/E01/T09-paired-analysis-01.md",
+      "evidence/E01/T09-trajectory-review-01.md"
     ],
     "audits": [
-      "audits/design-review-2026-11-27.md"
+      "audits/design-review-2026-11-27.md",
+      "audits/M1-gate-review-2026-12-06.md"
     ],
     "amendments": [
       "decisions/amendments/E01-backend-variation-v1.md",
@@ -596,10 +598,10 @@
     "observational_record": "research/emergent-methodological-observations.md"
   },
   "last_transaction": {
-    "id": "E01-T09-PAIRED-ANALYSIS-2026-12-06",
-    "parent_commit": "df97c8ee8e075c5d1a68e35b4265c6ae247fedec",
-    "record": "LOG.md#e01-t09-paired-analysis-2026-12-06",
-    "verification": "Private paired-analysis exact readback, 18 assignment identities and accounting checked, public evidence/log/decision exact readback; arm map opened after scores closed."
+    "id": "E01-T09-TRAJECTORY-CLOSED-M1-2026-12-06",
+    "parent_commit": "7144cfa07636fe02ed8e9f9dd351a625d0e63386",
+    "record": "LOG.md#e01-t09-trajectory-closed-m1-2026-12-06",
+    "verification": "17 trace blobs checked; private summary exact readback and known token sum; public evidence, M1 review, log, decisions exact readback."
   },
   "partial_tasks": {
     "T08": {
@@ -661,7 +663,7 @@
     "not_executed": 1
   },
   "evaluation_progress": {
-    "stage": "paired_analysis_closed",
+    "stage": "T09_closed_M1_exploratory_partial",
     "planned_packets": 18,
     "complete_packets": 13,
     "incomplete_packets": 4,
@@ -711,6 +713,8 @@
       "C2_C0": 3,
       "C2_C1": 3
     },
-    "trajectory_review_pending": true
+    "trajectory_review_pending": false,
+    "trajectory_review_evidence": "evidence/E01/T09-trajectory-review-01.md",
+    "M1_review": "audits/M1-gate-review-2026-12-06.md"
   }
 }
