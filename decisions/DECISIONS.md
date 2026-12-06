@@ -147,3 +147,5 @@
 - 2026-12-06 (E01-P03-FIRST-COMPLETE-2026-12-06): [P03](../evidence/E01/P03-terminal-reconciliation-01.md) acredita factibilidad real de custodia nativa en una corrida completa, no fiabilidad general ni efecto de tratamiento. Conservar faltantes de primer bloque y continuar cinco ternas restantes en orden, bajo reserva y suspensión por posición. No alterar condiciones ni gasto.
 
 - 2026-12-06 (E01-P04-AUTHORIZATION-2026-12-06): iniciar segundo bloque en orden, una solicitud por posición y reconciliación antes de siguiente; conservar P01/P02 NA.
+
+- 2026-12-06 (E01-P04-COMPLETE-P05-AUTHORIZATION-2026-12-06): P04 admisible, continuar P05 dentro de reserva del segundo bloque; preservar faltantes y no modificar condiciones.

@@ -206,3 +206,6 @@
 
 ## E01-P04-AUTHORIZATION-2026-12-06
 - P04 autorizada: P03 íntegra, 30 blobs de código/evaluación/disposiciones sin cambios, segundo bloque reservado nominalmente 161923/200000 tokens (historial, pendientes y margen incluidos). Saldo real compartido desconocido; sin jobs activos observados. Sin replay ni cambio de tratamiento.
+
+## E01-P04-COMPLETE-P05-AUTHORIZATION-2026-12-06
+- [P04 completa](evidence/E01/P04-terminal-reconciliation-01.md): 6 resultados/7600 tokens, 14 ACK, terminal íntegro; P05 autorizada sin emitir. Calidad aún no puntuada.
