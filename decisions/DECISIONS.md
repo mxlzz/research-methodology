@@ -133,3 +133,5 @@
 - 2026-12-06 (M0-T07-TRIGGER-AMENDMENT-2026-12-06): [E01-B](../decisions/amendments/E01-explicit-trigger-v2.md) adopta disparo explícito por commit, sin autoencadenamiento ni replay, y reemplaza confirmación imposible de saldo por admisión nominal conservadora respaldada por autorización gratuita del titular, con suspensión inmediata ante agotamiento. [M0](../audits/M0-gate-acceptance-2026-12-06.md) aceptada sólo para piloto compacto. Ningún cambio científico ni gasto autorizado.
 
 - 2026-12-06 (M0-T08-PRECLAIM-CORRECTION-2026-12-06): [E01-C](../decisions/amendments/E01-public-read-transport-v3.md), adaptar exclusivamente transporte público y vincular revisión antes del claim. Preservar fallo, emitir solicitud correctiva sólo por ausencia verificada de corrida científica.
+
+- 2026-12-06 (E01-P01-CUSTODY-FAILURE-2026-12-06): [fallo real E01](evidence/E01/P01-custody-failure-01.md) se conserva como asignación reclamada con entrega NA, sin terminal observado. Suspender ante custodia fallida, no repetir. Revisar causa y alternativa mínima de continuidad sin inventar evidencia; no modificar condiciones ni gastar.

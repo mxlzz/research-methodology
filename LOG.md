@@ -185,3 +185,6 @@
 
 ## M0-T08-PRECLAIM-CORRECTION-2026-12-06
 - [E01-C](decisions/amendments/E01-public-read-transport-v3.md): primer disparo activó job, HTTP 403 de REST pública antes de claim, 16 s, cero llamadas/eventos y custodia intacta. Corrección por Git de lectura/raw inmutable; una nueva solicitud de posición 1, no replay.
+
+## E01-P01-CUSTODY-FAILURE-2026-12-06
+- [Posición 01: fallo de custodia](evidence/E01/P01-custody-failure-01.md): disparo autónomo exitoso, job real 32 s, 2 resultados/2595 tokens conocidos, 2 acciones, 5 ACK. Prefijo remoto 11 recuperado; cierre no confirmado. Claim consumido, sin entrega, suspensión de E01; no replay ni siguiente posición.
