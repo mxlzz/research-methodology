@@ -21,3 +21,7 @@ Fecha 03/12/2026; M0-REORIENTATION-2026-12-03.
 
 ### Seguimiento O-001 — cierre E01 y decisión M2, 06/12/2026
 [Puerta M1](../audits/M1-gate-review-2026-12-06.md) y [T10](../evidence/M2/T10-closure-contrast-design-v0.1.md): 17/18 asignaciones ejecutadas, 13 entregas, tres empates C2/C0 con acciones científicas idénticas y mayor consumo de C2; tres cierres incompletos con oportunidad disponible. Los resultados de sujetos no demuestran causalidad sobre el investigador. Se reduce el siguiente contraste a una instrucción de cierre, evitando extender infraestructura mientras no exista ruta autorizada. El esfuerzo de preparación previo y los fallos de admisión son costos relevantes; no confundir enumeración de 512 mundos con experimentos nuevos. O-001 sigue observacional, sin inferencia de causalidad.
+
+## 06/12/2026 — Saldo declarado y parada en M2
+
+En quince entregas de M2 hubo doce declaraciones de saldo y nueve discordaron con el instrumento. Diez cierres voluntarios dejaron una acción científica viable. En los pares C3−C1 la comprobación explícita redujo este diagnóstico dos veces y lo dejó igual tres veces. La interpretación se limita a estas sesiones de calibración y a afirmaciones explícitas. La decisión de dirección conserva el saldo observado externamente como diagnóstico y reserva la instrucción de cierre para un eventual contraste directo con C0. [Análisis emparejado](../evidence/M2/T13-paired-analysis-v1.md).

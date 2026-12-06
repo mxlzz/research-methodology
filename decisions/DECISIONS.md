@@ -205,3 +205,5 @@
 - 2026-12-06 (M2-T11-PREREGISTERED-ADMISSION-2026-12-06). Congelar el [prerregistro v1](../evidence/M2/T11-preregistration-v1.md) y aceptar [la admisión técnica](../audits/M2-T11-admission-2026-12-06.md) de C0/C1/C3. Autorizar la recolección serial de M2 con la cohorte inédita, el uso gratuito hasta rechazo efectivo y la preservación de fallos. Ningún resultado científico observado al aceptar.
 
 - 2026-12-06 (M2-T12-COLLECTION-CLOSED-2026-12-06). Cerrar recolección de M2 y pasar a evaluación opaca con los faltantes preservados. Se ejecutaron todas las posiciones selladas. Se preservan tres truncamientos como entregas faltantes. No hubo rechazo efectivo de cuota ni uso incierto registrado. [Evidencia](../evidence/M2/T12-collection-closed.md).
+
+- 2026-12-06 (M2-T13-PAIRED-ANALYSIS-CLOSED-2026-12-06). Cerrar M2 con evidencia incremental acotada de C3 frente a C1, mayor costo y ventaja indeterminada frente a C0. Conservar los truncamientos y la sensibilidad. Reservar C3 para un contraste prospectivo directo si una nueva pregunta lo justifica. No se justifica M3 o transferencia con esta cohorte. [Revisión de puerta](../audits/M2-gate-review-2026-12-06.md).

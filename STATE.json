@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "project": "research-methodology",
-  "status": "M2_collection_closed_evaluation_required",
+  "status": "M2_closed_exploratory_no_combination_justified",
   "design_approval": {
     "date": "2026-11-27",
     "confirmed": true,
@@ -9,18 +9,18 @@
   },
   "phase": "M2",
   "gate": {
-    "id": "M2-admission",
-    "status": "accepted",
-    "evidence": "audits/M2-T11-admission-2026-12-06.md",
-    "scope": "Prospective C0/C1/C3 campaign with M2 preregistration v1"
+    "id": "M2",
+    "status": "accepted_exploratory_closed",
+    "evidence": "audits/M2-gate-review-2026-12-06.md",
+    "scope": "Completed exploratory prospective comparison of C0/C1/C3; reserve C3 for a prospective direct contrast if justified."
   },
   "current_task": {
     "id": "T13",
-    "status": "in_progress",
-    "title": "Evaluación de M2",
-    "acceptance": "Paquetes opacos, normalización congelada antes de oro, puntuación determinista y análisis emparejado con faltantes."
+    "status": "completed",
+    "title": "Evaluación y cierre de M2",
+    "acceptance": "Puntuación congelada antes del mapa, análisis emparejado, sensibilidad y revisión de la puerta M2."
   },
-  "next_action": "T13: reconciliar puntajes congelados, mapa y costos para analizar pares y sensibilidad. Cerrar la revisión M2.",
+  "next_action": "M2 cerrada. No hay bloqueo técnico pendiente. Si se justifica ampliar el programa, la decisión humana es aprobar un nuevo contraste prospectivo directo frente a C0 antes de recolectar.",
   "completed_tasks": [
     "T01",
     "T03",
@@ -32,7 +32,8 @@
     "T09",
     "T10",
     "T11",
-    "T12"
+    "T12",
+    "T13"
   ],
   "experiments": {
     "started": 0,
@@ -598,12 +599,14 @@
       "evidence/M2/T12-p13-p15-verified.md",
       "evidence/M2/T12-collection-closed.md",
       "evidence/M2/T13-opaque-normalization-v1.md",
-      "evidence/M2/T13-opaque-scoring-v1.md"
+      "evidence/M2/T13-opaque-scoring-v1.md",
+      "evidence/M2/T13-paired-analysis-v1.md"
     ],
     "audits": [
       "audits/design-review-2026-11-27.md",
       "audits/M1-gate-review-2026-12-06.md",
-      "audits/M2-T11-admission-2026-12-06.md"
+      "audits/M2-T11-admission-2026-12-06.md",
+      "audits/M2-gate-review-2026-12-06.md"
     ],
     "amendments": [
       "decisions/amendments/E01-backend-variation-v1.md",
@@ -615,10 +618,10 @@
     "observational_record": "research/emergent-methodological-observations.md"
   },
   "last_transaction": {
-    "id": "M2-T13-OPAQUE-SCORES-FROZEN-2026-12-06",
-    "parent_commit": "55c643c21944c1335aa511a956a4c8bce5aaa717",
-    "record": "LOG.md#m2-t13-opaque-scores-frozen-2026-12-06",
-    "verification": "Private stage checksum confirmed and exact canonical byte readback."
+    "id": "M2-T13-PAIRED-ANALYSIS-CLOSED-2026-12-06",
+    "parent_commit": "84ac6a9dda4b1f39736e32f2837482a1fa6dc44c",
+    "record": "LOG.md#m2-t13-paired-analysis-closed-2026-12-06",
+    "verification": "Private paired result digest verified and scientific report, gate, decisions, observation, log and state verified by exact canonical readback."
   },
   "partial_tasks": {
     "T08": {
@@ -853,6 +856,108 @@
           "indeterminate": 1
         }
       }
+    },
+    "evaluation_paired": {
+      "status": "closed",
+      "sha256": "25b41df10e809baebfe410ef09a6c7c067fe816c7cfbdce88027c7b642dbfd0e",
+      "evidence": "evidence/M2/T13-paired-analysis-v1.md",
+      "review": "audits/M2-gate-review-2026-12-06.md",
+      "contrasts": {
+        "C3−C1": {
+          "plannedPairs": 6,
+          "deltaK": {
+            "n": 5,
+            "median": 0.11111111111111116,
+            "range": [
+              0,
+              0.33333333333333337
+            ]
+          },
+          "deltaP": {
+            "n": 5,
+            "median": 0.11111111111111116,
+            "range": [
+              0,
+              0.33333333333333337
+            ]
+          },
+          "relativeTokenDelta": {
+            "n": 5,
+            "median": 0.1905093398306068,
+            "range": [
+              0.05489037474731768,
+              0.3872362064581744
+            ]
+          },
+          "meanKExtremeBounds": [
+            0.05555555555555557,
+            0.22222222222222224
+          ]
+        },
+        "C1−C0": {
+          "plannedPairs": 6,
+          "deltaK": {
+            "n": 4,
+            "median": -0.22222222222222227,
+            "range": [
+              -0.6666666666666667,
+              0
+            ]
+          },
+          "deltaP": {
+            "n": 4,
+            "median": -0.22222222222222227,
+            "range": [
+              -0.6666666666666667,
+              0
+            ]
+          },
+          "relativeTokenDelta": {
+            "n": 4,
+            "median": -0.10271497871258048,
+            "range": [
+              -0.2649445650931535,
+              -0.02772963604852686
+            ]
+          },
+          "meanKExtremeBounds": [
+            -0.4074074074074075,
+            -0.07407407407407411
+          ]
+        },
+        "C3−C0": {
+          "plannedPairs": 6,
+          "deltaK": {
+            "n": 4,
+            "median": 0,
+            "range": [
+              -0.6666666666666667,
+              0.2222222222222222
+            ]
+          },
+          "deltaP": {
+            "n": 4,
+            "median": 0,
+            "range": [
+              -0.6666666666666667,
+              0.2222222222222222
+            ]
+          },
+          "relativeTokenDelta": {
+            "n": 4,
+            "median": 0.11069674999259474,
+            "range": [
+              -0.22459709681106413,
+              0.23578708946772367
+            ]
+          },
+          "meanKExtremeBounds": [
+            -0.35185185185185186,
+            0.1481481481481481
+          ]
+        }
+      },
+      "review_independent": false
     }
   }
 }

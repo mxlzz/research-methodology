@@ -326,3 +326,7 @@
 ## M2-T13-OPAQUE-SCORES-FROZEN-2026-12-06
 
 - [M2: congelar puntuaciones antes del mapa](evidence/M2/T13-opaque-scoring-v1.md). 18 puntajes opacos con tres entregas NA. Se verificó el resultado determinista antes de autorizar la conciliación con el mapa.
+
+## M2-T13-PAIRED-ANALYSIS-CLOSED-2026-12-06
+
+- [Análisis emparejado](evidence/M2/T13-paired-analysis-v1.md) y [puerta M2](audits/M2-gate-review-2026-12-06.md). Se verificaron 18 posiciones y 15 entregas. C3−C1 obtuvo +11,1 pp K y +19,1 % tokens de mediana en cinco pares. C3−C0 obtuvo mediana cero en K en cuatro pares. T13 y M2 cierran como contraste exploratorio; C3 queda reservado.
