@@ -282,3 +282,7 @@
 ## M2-T11-ACTIONS-ADMISSION-CHECK-2026-12-06
 
 - [Admisión de Actions desde Work](evidence/M2/T11-actions-admission-check-01.md). Se verificaron el estado aprobado, la lectura del repositorio privado y el disparador histórico por push de E01. No se encontró vía de despacho habilitada para M2. El paso pendiente es una vía autorizada para un fixture privado y separado, sin inferencia. T11 sigue bloqueada. Cero ejecuciones y llamadas nuevas.
+
+## M2-T11-ACTIONS-ROUTE-VERIFIED-2026-12-06
+
+- [Fixture de admisión](evidence/M2/T11-actions-admission-check-02.md): un despacho manual autorizado de Work en la custodia privada, con job y marcador verificados. Cero sujetos e inferencias. T11 pasa a validación integrada de instrumentos, custodia y prerregistro antes de la campaña.
