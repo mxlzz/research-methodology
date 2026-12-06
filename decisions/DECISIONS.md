@@ -181,3 +181,5 @@
 - 2026-12-06 (E01-T08-PARTIAL-COLLECTION-T09-PACKETS-2026-12-06): cerrar E01 parcial por control real sin vía autorizada identificada, no eludir ni reabrir tras evaluación; avanzar T09 con faltantes y análisis de sensibilidad fijado. Paquetes congelados, normalización antes de verdad.
 
 - 2026-12-06 (E01-T09-PACKET-FAMILY-CORRECTION-2026-12-06): usar v1.1 corregida, sin cambiar métricas ni entregas; no interpretar 35 eventos como total de evidencia.
+
+- 2026-12-06 (E01-T09-ANNOTATIONS-CLOSED-2026-12-06): congelar normalización de 18 paquetes v1.1 antes de verdad; mantener faltantes NA y diagnósticos separados; usar evaluador prerregistrado sin revelar brazos hasta cerrar resultados por paquete. No cambiar rúbrica.
