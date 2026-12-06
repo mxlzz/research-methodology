@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "project": "research-methodology",
-  "status": "M2_focused_contrast_design_ready_no_execution",
+  "status": "M2_candidate_design_review_and_execution_route_required",
   "design_approval": {
     "date": "2026-11-27",
     "confirmed": true,
@@ -15,12 +15,12 @@
     "scope": "Pilot E01 partial descriptive evaluation, not confirmatory; prospective design only"
   },
   "current_task": {
-    "id": "T10",
-    "status": "ready",
-    "title": "Diseñar contraste focalizado de oportunidad y cierre",
-    "acceptance": "Definir intervención mínima, comparadores, instancias y repetición, criterios y presupuesto prospectivos; revisar factibilidad sin lanzar sujetos ni eludir bloqueo."
+    "id": "T11",
+    "status": "blocked",
+    "title": "Revisión y admisión de contraste prospectivo de cierre",
+    "acceptance": "Revisión del nuevo diseño y comparador, vía autorizada verificable, instrumentos mínimos validados, prerregistro y aceptación antes de cualquier sujeto."
   },
-  "next_action": "T10: preparar diseño prospectivo proporcional de oportunidad/parada (P6, N3/N5/N7), evaluar reutilización y factibilidad autorizada; no ejecutar sin nuevo prerregistro y admisión.",
+  "next_action": "T11: esperar revisión del diseño candidato T10 y disponibilidad de vía de ejecución autorizada; no eludir bloqueo ni iniciar adaptación de lanzamiento hasta resolver admisión. Si se resuelve, validar instrumentos mínimos y sellar nueva cohorte.",
   "completed_tasks": [
     "T01",
     "T03",
@@ -29,7 +29,8 @@
     "T02",
     "T06",
     "T07",
-    "T09"
+    "T09",
+    "T10"
   ],
   "experiments": {
     "started": 0,
@@ -483,7 +484,10 @@
     "P03 primera entrega completa con Git nativo, 12/12 commits y digest terminal verificados; una corrida no acredita fiabilidad general. Primera terna incompleta por dos fallos externos; no contraste emparejado completo ni puntuación científica aún.",
     "P17 segundo HTTP 400 sin cuerpo de error, causa y uso desconocidos; posible dependencia de tratamiento. P18 no ejecutada por control de herramienta, no por cuota."
   ],
-  "blockers": [],
+  "blockers": [
+    "M2: diseño candidato C3 y nuevo constructo pendientes de revisión humana antes de congelación/ejecución.",
+    "M2: no hay vía de ejecución autorizada y verificada; acción de dispatch no disponible y rechazo previo del lanzador permanece. No intentar eludir."
+  ],
   "constraints": [
     "No ejecutar E01 antes de T07 y puerta M0",
     "No modificar diseñador vigente",
@@ -582,7 +586,8 @@
       "evidence/E01/T09-annotation-closure-reconciliation-01.md",
       "evidence/E01/T09-deterministic-scoring-01.md",
       "evidence/E01/T09-paired-analysis-01.md",
-      "evidence/E01/T09-trajectory-review-01.md"
+      "evidence/E01/T09-trajectory-review-01.md",
+      "evidence/M2/T10-closure-contrast-design-v0.1.md"
     ],
     "audits": [
       "audits/design-review-2026-11-27.md",
@@ -598,10 +603,10 @@
     "observational_record": "research/emergent-methodological-observations.md"
   },
   "last_transaction": {
-    "id": "E01-T09-TRAJECTORY-CLOSED-M1-2026-12-06",
-    "parent_commit": "7144cfa07636fe02ed8e9f9dd351a625d0e63386",
-    "record": "LOG.md#e01-t09-trajectory-closed-m1-2026-12-06",
-    "verification": "17 trace blobs checked; private summary exact readback and known token sum; public evidence, M1 review, log, decisions exact readback."
+    "id": "M2-T10-CLOSURE-CONTRAST-DESIGN-2026-12-06",
+    "parent_commit": "85227f1a4987257514066ce459c2499a151036ad",
+    "record": "LOG.md#m2-t10-closure-contrast-design-2026-12-06",
+    "verification": "Development enumeration of 512 states executed; read-only feasibility checked; design, log, decision and observation exact readback before state."
   },
   "partial_tasks": {
     "T08": {
@@ -716,5 +721,27 @@
     "trajectory_review_pending": false,
     "trajectory_review_evidence": "evidence/E01/T09-trajectory-review-01.md",
     "M1_review": "audits/M1-gate-review-2026-12-06.md"
+  },
+  "m2_candidate": {
+    "design": "evidence/M2/T10-closure-contrast-design-v0.1.md",
+    "conditions": [
+      "C0",
+      "C1",
+      "C3"
+    ],
+    "reserved": [
+      "C2"
+    ],
+    "development_worlds": 512,
+    "proposed_instances": 3,
+    "repetitions": 2,
+    "assignments": 18,
+    "scientific_credits": 7,
+    "target_dimensions": 9,
+    "preregistered": false,
+    "authorized_to_execute": false,
+    "observed_subject_runs": 0,
+    "observed_model_calls": 0,
+    "paid_amount_authorized": 0
   }
 }
