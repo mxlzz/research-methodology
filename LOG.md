@@ -266,3 +266,6 @@
 
 ## E01-T09-OPAQUE-SCORES-CLOSED-2026-12-06
 - [Puntuación determinista cerrada](evidence/E01/T09-deterministic-scoring-01.md): compromiso y evaluador verificados, 18/18 paquetes compatibles; 13 entregas, K 42/48 respaldadas y 6 conjuntos exactos; P 54/60 respaldadas, 5 conjuntos exactos, 1 incorrecta; 5 faltantes NA. Resultados privados releídos exactos antes del mapa; siguiente comparación emparejada.
+
+## E01-T09-PAIRED-ANALYSIS-2026-12-06
+- [Comparación emparejada](evidence/E01/T09-paired-analysis-01.md): 18 identidades conciliadas, 13 completas; C1−C0 n4 K +16.7 pp/mediana tokens −2.9%; C2−C0 n3 empate K/P/+54.5% tokens; C2−C1 n3 K +11.1 pp/+58.5% tokens. Sensibilidad global incluye cero en los tres contrastes. Análisis privado releído exacto. Pendiente trayectoria y puerta M1.
