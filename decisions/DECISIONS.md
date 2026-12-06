@@ -187,3 +187,5 @@
 - 2026-12-06 (E01-T09-ANNOTATION-CLOSURE-RECONCILED-2026-12-06): fijar cierre v1.1 concordante con etapas, preservar variante anterior, no cambiar métrica ni abrir oro antes de cierre; proceder a puntuación.
 
 - 2026-12-06 (E01-T09-OPAQUE-SCORES-CLOSED-2026-12-06): congelar resultados opacos del evaluador prerregistrado, conservar faltantes y diagnósticos; habilitar conciliación posterior con mapa y costos para análisis emparejado, sin modificar anotaciones ni rúbrica.
+
+- 2026-12-06 (E01-T09-PAIRED-ANALYSIS-2026-12-06): conservar contraste emparejado y sensibilidad sin imputar faltantes; señal provisional de sobrecosto C2 en empates, no superioridad general. No seleccionar mecanismo definitivo hasta revisar trayectoria y M1.
