@@ -269,3 +269,6 @@
 
 ## E01-T09-PAIRED-ANALYSIS-2026-12-06
 - [Comparación emparejada](evidence/E01/T09-paired-analysis-01.md): 18 identidades conciliadas, 13 completas; C1−C0 n4 K +16.7 pp/mediana tokens −2.9%; C2−C0 n3 empate K/P/+54.5% tokens; C2−C1 n3 K +11.1 pp/+58.5% tokens. Sensibilidad global incluye cero en los tres contrastes. Análisis privado releído exacto. Pendiente trayectoria y puerta M1.
+
+## E01-T09-TRAJECTORY-CLOSED-M1-2026-12-06
+- [Trayectoria](evidence/E01/T09-trajectory-review-01.md) y [puerta M1](audits/M1-gate-review-2026-12-06.md): 17 registros conciliados, tres empates C2/C0 con secuencia científica idéntica, C2 9159 tokens diseño en completas, cero lecturas de notas, tres cierres incompletos con oportunidad. M1 cierre exploratorio parcial; T09 completada, preparar contraste prospectivo mínimo de cierre M2, no lanzar ni rescatar E01.
