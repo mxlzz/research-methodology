@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "project": "research-methodology",
-  "status": "pilot_t09_annotations_closed_scoring_ready",
+  "status": "pilot_t09_opaque_scores_closed_pair_analysis_ready",
   "design_approval": {
     "date": "2026-11-27",
     "confirmed": true,
@@ -18,10 +18,10 @@
   "current_task": {
     "id": "T09",
     "status": "in_progress",
-    "title": "E01 — verificación determinista de anotaciones cerradas v1.1",
-    "acceptance": "Verificar oro sellado, coherencia de eventos y K/P por paquete con evaluador congelado; cerrar resultados antes de revelar mapa de brazos."
+    "title": "E01 — comparación emparejada y análisis de sensibilidad",
+    "acceptance": "Conciliar resultados opacos con mapa y costos, analizar seis instancias y contrastes, sensibilidad NA, integridad, oportunidad, adherencia y fingerprints según T07; preparar puerta M1."
   },
-  "next_action": "T09: verificar compromiso del banco y evaluador congelado; puntuar paquetes v1.1 y anotaciones cerradas v1.1, antes de revelar mapa de brazos. Mantener diagnósticos separados y faltantes NA.",
+  "next_action": "T09: revelar mapa y costos después del cierre opaco, comprobar correspondencia, analizar pares por instancia y sensibilidad, revisar trayectorias e integridad; no cambiar anotaciones.",
   "completed_tasks": [
     "T01",
     "T03",
@@ -579,7 +579,8 @@
       "evidence/E01/T09-packet-preparation-01.md",
       "evidence/E01/T09-packet-correction-01.md",
       "evidence/E01/T09-semantic-normalization-01.md",
-      "evidence/E01/T09-annotation-closure-reconciliation-01.md"
+      "evidence/E01/T09-annotation-closure-reconciliation-01.md",
+      "evidence/E01/T09-deterministic-scoring-01.md"
     ],
     "audits": [
       "audits/design-review-2026-11-27.md"
@@ -594,10 +595,10 @@
     "observational_record": "research/emergent-methodological-observations.md"
   },
   "last_transaction": {
-    "id": "E01-T09-ANNOTATION-CLOSURE-RECONCILED-2026-12-06",
-    "parent_commit": "c5e7f417b73fd83337505c319e41a450e0f134ed",
-    "record": "LOG.md#e01-t09-annotation-closure-reconciled-2026-12-06",
-    "verification": "Private closed v1.1 and manifest exact readback; all primary types/values/refs invariant across previous closure; all 505 claim anchors and separate diagnostic anchors checked; public exact readback."
+    "id": "E01-T09-OPAQUE-SCORES-CLOSED-2026-12-06",
+    "parent_commit": "63c6d15d8b5fb3d93332fb6042b702273f0e960d",
+    "record": "LOG.md#e01-t09-opaque-scores-closed-2026-12-06",
+    "verification": "Bank commitment and reference canonical SHA-256, evaluator digest and exact function source, 18 compatible packets, private score exact readback before arm-map access; public exact readback."
   },
   "partial_tasks": {
     "T08": {
@@ -659,14 +660,14 @@
     "not_executed": 1
   },
   "evaluation_progress": {
-    "stage": "annotations_closed",
+    "stage": "opaque_scores_closed",
     "planned_packets": 18,
     "complete_packets": 13,
     "incomplete_packets": 4,
     "not_executed_packets": 1,
     "scientific_events": 46,
     "annotations_closed": true,
-    "truth_opened": false,
+    "truth_opened": true,
     "arm_map_revealed_for_scoring": false,
     "independent_evaluation": false,
     "packet_version": "v1.1",
@@ -680,6 +681,26 @@
     "annotation_set_claims": 11,
     "annotation_missing_dimensions": 36,
     "annotation_diagnostics": 15,
-    "annotation_reconciliation": "evidence/E01/T09-annotation-closure-reconciliation-01.md"
+    "annotation_reconciliation": "evidence/E01/T09-annotation-closure-reconciliation-01.md",
+    "opaque_scores_closed": true,
+    "scored_packets": 18,
+    "score_evidence": "evidence/E01/T09-deterministic-scoring-01.md",
+    "score_version": "v1",
+    "aggregate_unmapped": {
+      "K": {
+        "denominator": 48,
+        "supported": 42,
+        "exactSets": 6,
+        "incorrect": 0,
+        "unsupported": 0
+      },
+      "P": {
+        "denominator": 60,
+        "supported": 54,
+        "exactSets": 5,
+        "incorrect": 1,
+        "unsupported": 0
+      }
+    }
   }
 }
