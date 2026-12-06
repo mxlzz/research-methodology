@@ -242,3 +242,6 @@
 
 ## E01-P14-COMPLETE-P15-AUTHORIZATION-2026-12-06
 - [P14 completa](evidence/E01/P14-terminal-reconciliation-01.md): 3 resultados/4262 tokens, 8 ACK; P15 autorizada, sin emitir.
+
+## E01-P15-COMPLETE-P16-AUTHORIZATION-2026-12-06
+- [P15 completa](evidence/E01/P15-terminal-reconciliation-01.md): 6 resultados/9385 tokens, 14 ACK; P16 autorizada, sin emitir.
