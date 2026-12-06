@@ -165,3 +165,5 @@
 - 2026-12-06 (E01-P10-COMPLETE-P11-AUTHORIZATION-2026-12-06): P10 admisible, continuar P11 en orden sin reservas artificiales ni cambios de tratamiento.
 
 - 2026-12-06 (E01-P11-HTTP400-RECONCILIATION-P12-AUTHORIZATION-2026-12-06): P11 rechazo HTTP 400 de causa desconocida preservado, no atribuir a cuota ni independencia de tratamiento. Conciliar sin replay, autorizar P12 bajo [E01-G](../decisions/amendments/E01-P11-specific-disposition-v7.md) con guard específico y condiciones intactas.
+
+- 2026-12-06 (E01-P12-COMPLETE-P13-AUTHORIZATION-2026-12-06): P12 admisible y disposición P11 verificada en ruta real; continuar P13 en orden, sin alterar condiciones.

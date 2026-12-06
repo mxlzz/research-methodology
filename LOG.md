@@ -233,3 +233,6 @@
 
 ## E01-P11-HTTP400-RECONCILIATION-P12-AUTHORIZATION-2026-12-06
 - [P11 HTTP 400](evidence/E01/P11-provider-rejection-01.md): 1 resultado/1851 tokens, 5 ACK, terminal íntegro, segundo intento de uso desconocido; NA sin replay, no evidencia de cuota agotada. [E01-G](decisions/amendments/E01-P11-specific-disposition-v7.md) disposición específica, P12 autorizada sin emitir.
+
+## E01-P12-COMPLETE-P13-AUTHORIZATION-2026-12-06
+- [P12 completa](evidence/E01/P12-terminal-reconciliation-01.md): 4 resultados/4918 tokens, 10 ACK, terminal íntegro. Cuarta terna 2 entregas/1 rechazo preservado; P13 autorizada sin emitir, no rechazo cuota.
