@@ -257,3 +257,6 @@
 
 ## E01-T09-PACKET-FAMILY-CORRECTION-2026-12-06
 - [Corrección T09](evidence/E01/T09-packet-correction-01.md): el filtro original omitió 11 mediciones F1 por alias de familia. 46 eventos correctos, paquete v1.1 verificado antes de puntuación; v1 preservado. No oro.
+
+## E01-T09-ANNOTATIONS-CLOSED-2026-12-06
+- [Normalización cerrada](evidence/E01/T09-semantic-normalization-01.md): 18 paquetes, 13 entregas completas, 108 dimensiones K/P, 580 anclas exactas; cinco faltantes NA. Dos parciales privados reconciliados, conjunto cerrado privado releído exacto. Sin oro, mapa ni puntuación; sigue verificación determinista.
