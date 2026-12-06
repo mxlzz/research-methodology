@@ -18,10 +18,10 @@
   "current_task": {
     "id": "T09",
     "status": "in_progress",
-    "title": "E01 — verificación determinista de entregas anotadas",
+    "title": "E01 — verificación determinista de anotaciones cerradas v1.1",
     "acceptance": "Verificar oro sellado, coherencia de eventos y K/P por paquete con evaluador congelado; cerrar resultados antes de revelar mapa de brazos."
   },
-  "next_action": "T09: verificar compromiso y evaluador congelado, aplicar verificación determinista a anotaciones cerradas y evidencia v1.1 contra referencia sellada; cerrar resultados por paquete antes de mapa de brazos.",
+  "next_action": "T09: verificar compromiso del banco y evaluador congelado; puntuar paquetes v1.1 y anotaciones cerradas v1.1, antes de revelar mapa de brazos. Mantener diagnósticos separados y faltantes NA.",
   "completed_tasks": [
     "T01",
     "T03",
@@ -578,7 +578,8 @@
       "evidence/E01/P17-provider-rejection-01.md",
       "evidence/E01/T09-packet-preparation-01.md",
       "evidence/E01/T09-packet-correction-01.md",
-      "evidence/E01/T09-semantic-normalization-01.md"
+      "evidence/E01/T09-semantic-normalization-01.md",
+      "evidence/E01/T09-annotation-closure-reconciliation-01.md"
     ],
     "audits": [
       "audits/design-review-2026-11-27.md"
@@ -593,10 +594,10 @@
     "observational_record": "research/emergent-methodological-observations.md"
   },
   "last_transaction": {
-    "id": "E01-T09-ANNOTATIONS-CLOSED-2026-12-06",
-    "parent_commit": "5470a222b9262ff7d4c29fa2096b5edc4b395bf8",
-    "record": "LOG.md#e01-t09-annotations-closed-2026-12-06",
-    "verification": "Private exact readback; 18 packets, 108 K/P dimensions, 580 anchors and reference IDs checked; public evidence/log/decision exact readback."
+    "id": "E01-T09-ANNOTATION-CLOSURE-RECONCILED-2026-12-06",
+    "parent_commit": "c5e7f417b73fd83337505c319e41a450e0f134ed",
+    "record": "LOG.md#e01-t09-annotation-closure-reconciled-2026-12-06",
+    "verification": "Private closed v1.1 and manifest exact readback; all primary types/values/refs invariant across previous closure; all 505 claim anchors and separate diagnostic anchors checked; public exact readback."
   },
   "partial_tasks": {
     "T08": {
@@ -671,8 +672,14 @@
     "packet_version": "v1.1",
     "packet_correction": "evidence/E01/T09-packet-correction-01.md",
     "annotation_dimensions": 108,
-    "annotation_anchors_verified": 580,
+    "annotation_anchors_verified": 505,
     "annotation_packets": 18,
-    "annotation_evidence": "evidence/E01/T09-semantic-normalization-01.md"
+    "annotation_evidence": "evidence/E01/T09-semantic-normalization-01.md",
+    "annotation_version": "v1.1",
+    "annotation_point_claims": 97,
+    "annotation_set_claims": 11,
+    "annotation_missing_dimensions": 36,
+    "annotation_diagnostics": 15,
+    "annotation_reconciliation": "evidence/E01/T09-annotation-closure-reconciliation-01.md"
   }
 }

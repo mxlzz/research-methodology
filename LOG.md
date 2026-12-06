@@ -260,3 +260,6 @@
 
 ## E01-T09-ANNOTATIONS-CLOSED-2026-12-06
 - [Normalización cerrada](evidence/E01/T09-semantic-normalization-01.md): 18 paquetes, 13 entregas completas, 108 dimensiones K/P, 580 anclas exactas; cinco faltantes NA. Dos parciales privados reconciliados, conjunto cerrado privado releído exacto. Sin oro, mapa ni puntuación; sigue verificación determinista.
+
+## E01-T09-ANNOTATION-CLOSURE-RECONCILED-2026-12-06
+- [Conciliación de cierre](evidence/E01/T09-annotation-closure-reconciliation-01.md): cinco registros con anclas/diagnósticos divergentes respecto de etapas, 108 afirmaciones primarias invariantes. v1.1 reproduce etapas exactas, 505 anclas de afirmaciones, 15 diagnósticos, sin oro.
