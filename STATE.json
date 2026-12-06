@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "project": "research-methodology",
-  "status": "pilot_collection_partial_closed_t09_normalization_ready",
+  "status": "pilot_t09_annotations_closed_scoring_ready",
   "design_approval": {
     "date": "2026-11-27",
     "confirmed": true,
@@ -18,10 +18,10 @@
   "current_task": {
     "id": "T09",
     "status": "in_progress",
-    "title": "E01 — normalización semántica de entregas opacas",
-    "acceptance": "Anotar K/P, vínculos de evidencia y diagnósticos de 18 paquetes sin mapa ni verdad; verificar anclas y cerrar anotación antes de puntuar."
+    "title": "E01 — verificación determinista de entregas anotadas",
+    "acceptance": "Verificar oro sellado, coherencia de eventos y K/P por paquete con evaluador congelado; cerrar resultados antes de revelar mapa de brazos."
   },
-  "next_action": "T09: normalizar únicamente paquetes privados v1.1, 46 eventos corregidos, anclas exactas, sin oro ni mapa; cerrar anotaciones antes de verificación determinista.",
+  "next_action": "T09: verificar compromiso y evaluador congelado, aplicar verificación determinista a anotaciones cerradas y evidencia v1.1 contra referencia sellada; cerrar resultados por paquete antes de mapa de brazos.",
   "completed_tasks": [
     "T01",
     "T03",
@@ -577,7 +577,8 @@
       "evidence/E01/P16-terminal-reconciliation-01.md",
       "evidence/E01/P17-provider-rejection-01.md",
       "evidence/E01/T09-packet-preparation-01.md",
-      "evidence/E01/T09-packet-correction-01.md"
+      "evidence/E01/T09-packet-correction-01.md",
+      "evidence/E01/T09-semantic-normalization-01.md"
     ],
     "audits": [
       "audits/design-review-2026-11-27.md"
@@ -592,10 +593,10 @@
     "observational_record": "research/emergent-methodological-observations.md"
   },
   "last_transaction": {
-    "id": "E01-T09-PACKET-FAMILY-CORRECTION-2026-12-06",
-    "parent_commit": "678442af4daed776cc2151fe568776cf16236ecf",
-    "record": "LOG.md#e01-t09-packet-family-correction-2026-12-06",
-    "verification": "All three corrected private files exact readback; source blob/identity, event counts/types and trajectory mapping checked; public exact readback."
+    "id": "E01-T09-ANNOTATIONS-CLOSED-2026-12-06",
+    "parent_commit": "5470a222b9262ff7d4c29fa2096b5edc4b395bf8",
+    "record": "LOG.md#e01-t09-annotations-closed-2026-12-06",
+    "verification": "Private exact readback; 18 packets, 108 K/P dimensions, 580 anchors and reference IDs checked; public evidence/log/decision exact readback."
   },
   "partial_tasks": {
     "T08": {
@@ -657,17 +658,21 @@
     "not_executed": 1
   },
   "evaluation_progress": {
-    "stage": "opaque_packets_frozen",
+    "stage": "annotations_closed",
     "planned_packets": 18,
     "complete_packets": 13,
     "incomplete_packets": 4,
     "not_executed_packets": 1,
     "scientific_events": 46,
-    "annotations_closed": false,
+    "annotations_closed": true,
     "truth_opened": false,
     "arm_map_revealed_for_scoring": false,
     "independent_evaluation": false,
     "packet_version": "v1.1",
-    "packet_correction": "evidence/E01/T09-packet-correction-01.md"
+    "packet_correction": "evidence/E01/T09-packet-correction-01.md",
+    "annotation_dimensions": 108,
+    "annotation_anchors_verified": 580,
+    "annotation_packets": 18,
+    "annotation_evidence": "evidence/E01/T09-semantic-normalization-01.md"
   }
 }
