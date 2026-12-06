@@ -193,3 +193,5 @@
 - 2026-12-06 (E01-T09-TRAJECTORY-CLOSED-M1-2026-12-06): cerrar T09 y aceptar M1 exclusivamente como análisis exploratorio parcial; reservar complejidad, priorizar contraste de oportunidad/parada y repetición prospectiva, mantener comparadores aislados y no lanzar hasta verificar vía autorizada, presupuesto y prerregistro. Sin cambio del diseñador.
 
 - 2026-12-06 (M2-T10-CLOSURE-CONTRAST-DESIGN-2026-12-06): seleccionar como candidato prospectivo el contraste incremental C3−C1, conservar C0 y reservar C2; ampliar constructo a nueve magnitudes con siete créditos según enumeración, no congelar ni lanzar hasta revisión humana y ruta admisible. Preservar E01 y línea base.
+
+- 2026-12-06 (M2-T11-DESIGN-APPROVED-2026-12-06): el usuario aprueba expresamente el diseño C0/C1/C3. Queda resuelta la revisión humana del diseño candidato T10; no constituye prerregistro ni autorización técnica de lanzamiento. Se conserva el bloqueo de vía de ejecución, presupuesto USD 0 y obligación de validar instrumentos y aislamiento antes de nuevos sujetos. No reabrir E01 ni modificar controles rechazados.
