@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
   "project": "research-methodology",
-  "status": "pilot_t09_opaque_scores_closed_pair_analysis_ready",
+  "status": "pilot_t09_paired_analysis_closed_trajectory_review_ready",
   "design_approval": {
     "date": "2026-11-27",
     "confirmed": true,
     "scope": "experimental design and preparation; no spending or active designer changes"
   },
-  "phase": "M0",
+  "phase": "M1",
   "gate": {
     "id": "M0",
     "status": "accepted",
@@ -18,10 +18,10 @@
   "current_task": {
     "id": "T09",
     "status": "in_progress",
-    "title": "E01 — comparación emparejada y análisis de sensibilidad",
-    "acceptance": "Conciliar resultados opacos con mapa y costos, analizar seis instancias y contrastes, sensibilidad NA, integridad, oportunidad, adherencia y fingerprints según T07; preparar puerta M1."
+    "title": "E01 — revisión focalizada de trayectoria e integridad",
+    "acceptance": "Completar diagnósticos de oportunidad, adherencia, costos y heterogeneidad observables; resolver límites de medición y preparar dictamen M1."
   },
-  "next_action": "T09: revelar mapa y costos después del cierre opaco, comprobar correspondencia, analizar pares por instancia y sensibilidad, revisar trayectorias e integridad; no cambiar anotaciones.",
+  "next_action": "T09: revisar trazas y diagnósticos de oportunidad/adherencia, tiempos y fingerprints, costo de preparación y control; concluir T09 y revisar puerta M1 sin nuevas corridas.",
   "completed_tasks": [
     "T01",
     "T03",
@@ -580,7 +580,8 @@
       "evidence/E01/T09-packet-correction-01.md",
       "evidence/E01/T09-semantic-normalization-01.md",
       "evidence/E01/T09-annotation-closure-reconciliation-01.md",
-      "evidence/E01/T09-deterministic-scoring-01.md"
+      "evidence/E01/T09-deterministic-scoring-01.md",
+      "evidence/E01/T09-paired-analysis-01.md"
     ],
     "audits": [
       "audits/design-review-2026-11-27.md"
@@ -595,10 +596,10 @@
     "observational_record": "research/emergent-methodological-observations.md"
   },
   "last_transaction": {
-    "id": "E01-T09-OPAQUE-SCORES-CLOSED-2026-12-06",
-    "parent_commit": "63c6d15d8b5fb3d93332fb6042b702273f0e960d",
-    "record": "LOG.md#e01-t09-opaque-scores-closed-2026-12-06",
-    "verification": "Bank commitment and reference canonical SHA-256, evaluator digest and exact function source, 18 compatible packets, private score exact readback before arm-map access; public exact readback."
+    "id": "E01-T09-PAIRED-ANALYSIS-2026-12-06",
+    "parent_commit": "df97c8ee8e075c5d1a68e35b4265c6ae247fedec",
+    "record": "LOG.md#e01-t09-paired-analysis-2026-12-06",
+    "verification": "Private paired-analysis exact readback, 18 assignment identities and accounting checked, public evidence/log/decision exact readback; arm map opened after scores closed."
   },
   "partial_tasks": {
     "T08": {
@@ -660,7 +661,7 @@
     "not_executed": 1
   },
   "evaluation_progress": {
-    "stage": "opaque_scores_closed",
+    "stage": "paired_analysis_closed",
     "planned_packets": 18,
     "complete_packets": 13,
     "incomplete_packets": 4,
@@ -701,6 +702,15 @@
         "incorrect": 1,
         "unsupported": 0
       }
-    }
+    },
+    "arm_map_revealed_after_scoring": true,
+    "paired_analysis_closed": true,
+    "paired_analysis_evidence": "evidence/E01/T09-paired-analysis-01.md",
+    "paired_counts": {
+      "C1_C0": 4,
+      "C2_C0": 3,
+      "C2_C1": 3
+    },
+    "trajectory_review_pending": true
   }
 }
