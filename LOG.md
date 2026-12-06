@@ -298,3 +298,7 @@
 ## M2-T12-P01-P03-VERIFIED-2026-12-06
 
 - [Conciliación](evidence/M2/T12-p01-p03-verified.md). 3/18 terminales, 3 cierres voluntarios, 28417 tokens confirmados acumulados. Continúa la posición 4.
+
+## M2-T12-P04-P06-VERIFIED-2026-12-06
+
+- [Conciliación](evidence/M2/T12-p04-p06-verified.md). 6/18 terminales, 6 cierres voluntarios, 50381 tokens confirmados acumulados. Continúa la posición 7.
