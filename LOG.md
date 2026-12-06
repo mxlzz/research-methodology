@@ -314,3 +314,7 @@
 ## M2-T12-P13-P15-VERIFIED-2026-12-06
 
 - [Conciliación](evidence/M2/T12-p13-p15-verified.md). 15/18 terminales, 12 cierres voluntarios, 136645 tokens confirmados acumulados. Continúa la posición 16.
+
+## M2-T12-COLLECTION-CLOSED-2026-12-06
+
+- [Conciliación](evidence/M2/T12-collection-closed.md). 18/18 terminales, 15 cierres voluntarios, 167227 tokens confirmados acumulados. Se ejecutaron todas las posiciones selladas. Se preservan tres truncamientos como entregas faltantes. No hubo rechazo efectivo de cuota ni uso incierto registrado.

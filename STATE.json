@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "project": "research-methodology",
-  "status": "M2_campaign_authorized",
+  "status": "M2_collection_closed_evaluation_required",
   "design_approval": {
     "date": "2026-11-27",
     "confirmed": true,
@@ -15,12 +15,12 @@
     "scope": "Prospective C0/C1/C3 campaign with M2 preregistration v1"
   },
   "current_task": {
-    "id": "T12",
+    "id": "T13",
     "status": "in_progress",
-    "title": "Ejecutar y conciliar la campaña M2",
-    "acceptance": "Posiciones selladas en orden con custodia y disponibilidad verificadas; fallos y faltantes preservados según prerregistro."
+    "title": "Evaluación de M2",
+    "acceptance": "Paquetes opacos, normalización congelada antes de oro, puntuación determinista y análisis emparejado con faltantes."
   },
-  "next_action": "T12: despachar manualmente la posición 16 y conciliar antes de la siguiente.",
+  "next_action": "T13: preparar los paquetes opacos privados, cerrar normalización antes de abrir la verdad y puntuar antes del mapa.",
   "completed_tasks": [
     "T01",
     "T03",
@@ -31,7 +31,8 @@
     "T07",
     "T09",
     "T10",
-    "T11"
+    "T11",
+    "T12"
   ],
   "experiments": {
     "started": 0,
@@ -594,7 +595,8 @@
       "evidence/M2/T12-p04-p06-verified.md",
       "evidence/M2/T12-p07-p09-verified.md",
       "evidence/M2/T12-p10-p12-verified.md",
-      "evidence/M2/T12-p13-p15-verified.md"
+      "evidence/M2/T12-p13-p15-verified.md",
+      "evidence/M2/T12-collection-closed.md"
     ],
     "audits": [
       "audits/design-review-2026-11-27.md",
@@ -611,9 +613,9 @@
     "observational_record": "research/emergent-methodological-observations.md"
   },
   "last_transaction": {
-    "id": "M2-T12-P13-P15-VERIFIED-2026-12-06",
-    "parent_commit": "bf0d5cd9e33a9bc55802d6bdd5e655e7338a826b",
-    "record": "LOG.md#m2-t12-p13-p15-verified-2026-12-06",
+    "id": "M2-T12-COLLECTION-CLOSED-2026-12-06",
+    "parent_commit": "6c3c78ef18872f55c403c161b5e78b9533aa80c9",
+    "record": "LOG.md#m2-t12-collection-closed-2026-12-06",
     "verification": "Canonical byte-exact readback of execution reconciliation and state; terminal markers and checkout revisions observed in private custody."
   },
   "partial_tasks": {
@@ -747,9 +749,9 @@
     "scientific_credits": 7,
     "target_dimensions": 9,
     "preregistered": true,
-    "authorized_to_execute": true,
-    "observed_subject_runs": 15,
-    "observed_model_calls": 98,
+    "authorized_to_execute": false,
+    "observed_subject_runs": 18,
+    "observed_model_calls": 120,
     "paid_amount_authorized": 0,
     "design_approved": true,
     "design_approved_date": "2026-12-06",
@@ -774,28 +776,9 @@
     }
   },
   "m2_execution": {
-    "status": "authorized",
-    "authorized_positions": [
-      1,
-      2,
-      3,
-      4,
-      5,
-      6,
-      7,
-      8,
-      9,
-      10,
-      11,
-      12,
-      13,
-      14,
-      15,
-      16,
-      17,
-      18
-    ],
-    "positions_observed": 15,
+    "status": "closed_complete",
+    "authorized_positions": [],
+    "positions_observed": 18,
     "positions_planned": 18,
     "bank_commitment_sha256": "b67525f3a7857f0da10874cec0b010fe4d28c60a9f23969fb309074f25d86166",
     "preregistration_path": "evidence/M2/T11-preregistration-v1.md",
@@ -810,10 +793,11 @@
     "workflow_sha256": "84aecf052ffd78b9128eec98ef0883ec5b9c1351493abfe9faebe402a59a0159",
     "evaluator_sha256": "aaa32c49df64ac06038f446133f92e6cc6f681b8a12b5e6477a0bbac8eb1ce66",
     "free_admission": "actual provider rejection; zero paid quota; no preventive daily limit or wait",
-    "last_verified_position": 15,
-    "known_tokens": 136645,
-    "started_calls": 98,
+    "last_verified_position": 18,
+    "known_tokens": 167227,
+    "started_calls": 120,
     "positions_with_unknown_usage": 0,
-    "voluntary_stops": 12
+    "voluntary_stops": 15,
+    "collection_reason": "Se ejecutaron todas las posiciones selladas. Se preservan tres truncamientos como entregas faltantes. No hubo rechazo efectivo de cuota ni uso incierto registrado."
   }
 }
