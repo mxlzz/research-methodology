@@ -155,3 +155,5 @@
 - 2026-12-06 (E01-P06-COMPLETE-P07-AUTHORIZATION-2026-12-06): segunda terna técnicamente íntegra, admitir tercera (188078 tokens reservados nominalmente); P07 única. Sin puntuación científica ni cambios de condiciones.
 
 - 2026-12-06 (E01-P07-COMPLETE-P08-AUTHORIZATION-2026-12-06): P07 admisible; continuar P08 en orden sin alterar condiciones ni puntuar calidad.
+
+- 2026-12-06 (E01-P08-COMPLETE-P09-AUTHORIZATION-2026-12-06): P08 admisible; continuar P09 y revisar ventana nominal antes de P10, sin puntuar calidad.

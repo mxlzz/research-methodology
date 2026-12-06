@@ -218,3 +218,6 @@
 
 ## E01-P07-COMPLETE-P08-AUTHORIZATION-2026-12-06
 - [P07 completa](evidence/E01/P07-terminal-reconciliation-01.md): 5 resultados/5824 tokens, 12 ACK, terminal íntegro. P08 autorizada dentro de tercera terna, sin emitir.
+
+## E01-P08-COMPLETE-P09-AUTHORIZATION-2026-12-06
+- [P08 completa](evidence/E01/P08-terminal-reconciliation-01.md): 5 resultados/5834 tokens, 12 ACK, terminal íntegro. P09 autorizada dentro de tercera terna, sin emitir.
