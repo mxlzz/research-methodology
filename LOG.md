@@ -272,3 +272,6 @@
 
 ## E01-T09-TRAJECTORY-CLOSED-M1-2026-12-06
 - [Trayectoria](evidence/E01/T09-trajectory-review-01.md) y [puerta M1](audits/M1-gate-review-2026-12-06.md): 17 registros conciliados, tres empates C2/C0 con secuencia científica idéntica, C2 9159 tokens diseño en completas, cero lecturas de notas, tres cierres incompletos con oportunidad. M1 cierre exploratorio parcial; T09 completada, preparar contraste prospectivo mínimo de cierre M2, no lanzar ni rescatar E01.
+
+## M2-T10-CLOSURE-CONTRAST-DESIGN-2026-12-06
+- [Diseño candidato T10](evidence/M2/T10-closure-contrast-design-v0.1.md): C0/C1/C3, comprobación explícita de cierre; enumeración real de 512 mundos en tres lotes, cobertura máxima 7–9/9 con siete créditos. Tres instancias × dos repeticiones × tres brazos propuestos; C2 reservada. Revisión de reutilización: plantilla actual no admite tres lotes sin adaptación; no hay ruta de lanzamiento verificada. Sin nuevos sujetos ni gasto. Pendiente revisión del diseño y admisión autorizada.
