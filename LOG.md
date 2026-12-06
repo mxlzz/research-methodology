@@ -251,3 +251,6 @@
 
 ## E01-P17-HTTP400-RECONCILED-P18-TOOL-BLOCKED-2026-12-06
 - [P17 HTTP 400](evidence/E01/P17-provider-rejection-01.md): 1 resultado/1258 tokens, 5 ACK, terminal íntegro; NA, no replay. Adaptación del lanzador rechazada por herramienta, no aplicada. P18 no autorizada ni emitida; no rechazo de cuota.
+
+## E01-T08-PARTIAL-COLLECTION-T09-PACKETS-2026-12-06
+- [Preparación T09](evidence/E01/T09-packet-preparation-01.md): recolección cerrada parcial, 17/18, 13 entregas; 18 paquetes opacos y mapas separados, 35 eventos científicos, contabilidad cotejada. No oro ni puntuación. P18 no ejecutada.

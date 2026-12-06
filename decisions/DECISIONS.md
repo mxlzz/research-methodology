@@ -177,3 +177,5 @@
 - 2026-12-06 (E01-P16-COMPLETE-P17-AUTHORIZATION-2026-12-06): P16 admisible; continuar P17 en orden, sin espera artificial ni cambios de tratamiento.
 
 - 2026-12-06 (E01-P17-HTTP400-RECONCILED-P18-TOOL-BLOCKED-2026-12-06): preservar segundo rechazo HTTP 400 y suspensión por control de herramienta; no eludir, no repetir, no atribuir a cuota. Si no hay vía autorizada, evaluar piloto parcial.
+
+- 2026-12-06 (E01-T08-PARTIAL-COLLECTION-T09-PACKETS-2026-12-06): cerrar E01 parcial por control real sin vía autorizada identificada, no eludir ni reabrir tras evaluación; avanzar T09 con faltantes y análisis de sensibilidad fijado. Paquetes congelados, normalización antes de verdad.
