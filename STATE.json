@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "project": "research-methodology",
-  "status": "pilot_authorized_position_07_pending_dispatch",
+  "status": "pilot_authorized_position_08_pending_dispatch",
   "design_approval": {
     "date": "2026-11-27",
     "confirmed": true,
@@ -18,10 +18,10 @@
   "current_task": {
     "id": "T08",
     "status": "in_progress",
-    "title": "E01 — tercer bloque, posición sellada 07",
-    "acceptance": "Reconciliar P07 antes de P08; mantener reserva de tercera terna."
+    "title": "E01 — posición sellada 08",
+    "acceptance": "Reconciliar P08 antes de P09."
   },
-  "next_action": "T08: emitir P07 única, reconciliar antes de P08; tercer bloque nominalmente admisible, no cuarto en la misma ventana.",
+  "next_action": "T08: emitir P08 única, reconciliar antes de P09, no cuarto bloque en esta ventana nominal.",
   "completed_tasks": [
     "T01",
     "T03",
@@ -233,13 +233,13 @@
       "nominal_max_ternas_daily": 3,
       "external_evaluation_model_calls": 0,
       "authorized_paid_amount": 0,
-      "observed_pilot_runs": 6,
-      "observed_pilot_calls": 29,
-      "observed_pilot_tokens": 40188,
+      "observed_pilot_runs": 7,
+      "observed_pilot_calls": 34,
+      "observed_pilot_tokens": 46012,
       "observed_preclaim_failed_jobs": 1,
       "observed_preclaim_runner_seconds": 16,
-      "observed_pilot_runner_seconds": 273,
-      "observed_pilot_actions": 25,
+      "observed_pilot_runner_seconds": 315,
+      "observed_pilot_actions": 29,
       "pending_unknown_usage_intents": 2,
       "p01_repair": {
         "observed_jobs": 1,
@@ -312,6 +312,17 @@
         "controller_seconds": 24.41,
         "ack_count": 12,
         "ack_seconds": 18.021,
+        "terminal_status": "voluntary_final",
+        "pending_intents": 0
+      },
+      "p07": {
+        "known_tokens": 5824,
+        "known_calls": 5,
+        "actions": 4,
+        "runner_seconds": 42,
+        "controller_seconds": 21.06,
+        "ack_count": 12,
+        "ack_seconds": 17.736,
         "terminal_status": "voluntary_final",
         "pending_intents": 0
       }
@@ -423,7 +434,8 @@
       "evidence/E01/P03-terminal-reconciliation-01.md",
       "evidence/E01/P04-terminal-reconciliation-01.md",
       "evidence/E01/P05-terminal-reconciliation-01.md",
-      "evidence/E01/P06-terminal-reconciliation-01.md"
+      "evidence/E01/P06-terminal-reconciliation-01.md",
+      "evidence/E01/P07-terminal-reconciliation-01.md"
     ],
     "audits": [
       "audits/design-review-2026-11-27.md"
@@ -438,10 +450,10 @@
     "observational_record": "research/emergent-methodological-observations.md"
   },
   "last_transaction": {
-    "id": "E01-P06-COMPLETE-P07-AUTHORIZATION-2026-12-06",
-    "parent_commit": "4eb4a0c1b0fbaebbb8ca01b1797c60d132ca0d60",
-    "record": "LOG.md#e01-p06-complete-p07-authorization-2026-12-06",
-    "verification": "Private terminal digest, metering, log and commit chain verified; second block complete; third-block nominal reservation checked, public readback before P07."
+    "id": "E01-P07-COMPLETE-P08-AUTHORIZATION-2026-12-06",
+    "parent_commit": "2fa64129335e3f36e1e4de9f078c0c33fa9ca8f7",
+    "record": "LOG.md#e01-p07-complete-p08-authorization-2026-12-06",
+    "verification": "Private terminal digest, metering, log and commit chain verified; public readback before P08."
   },
   "partial_tasks": {},
   "reserved_bank": {
@@ -464,8 +476,8 @@
     "workflow_sha256": "9236a0176b846a46f901557355a83cd356ca5af1df910e62a167edf11fb71fc9",
     "trigger_amendment_path": "decisions/amendments/E01-native-custody-v5.md",
     "trigger_amendment_sha256": "0e8ab43307b26c87ccb2df1f7a2b12bcdacf6b2961438e0c650aeaa34816507e",
-    "authorized_position": 7,
-    "request_id": "E01-P07-v5-20261206",
+    "authorized_position": 8,
+    "request_id": "E01-P08-v5-20261206",
     "free_admission_basis": "user_attestation_and_nominal_conservative_reservation_actual_balance_unknown",
     "p01_external_disposition": {
       "position": 1,
@@ -478,15 +490,15 @@
   },
   "pilot_progress": {
     "positions_total": 18,
-    "positions_terminal": 5,
-    "positions_claimed_confirmed": 6,
-    "next_position": 7,
+    "positions_terminal": 6,
+    "positions_claimed_confirmed": 7,
+    "next_position": 8,
     "dispatch_status": "authorized_not_yet_sent",
-    "request_id": "E01-P07-v5-20261206",
+    "request_id": "E01-P08-v5-20261206",
     "preclaim_failed_dispatches": 1,
     "positions_failed_external": 2,
-    "complete_deliveries": 4,
-    "last_position": 6,
+    "complete_deliveries": 5,
+    "last_position": 7,
     "pending_model_intent": true,
     "positions_administratively_reconciled": 2
   }

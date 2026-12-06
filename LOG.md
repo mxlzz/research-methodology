@@ -215,3 +215,6 @@
 
 ## E01-P06-COMPLETE-P07-AUTHORIZATION-2026-12-06
 - [P06 completa](evidence/E01/P06-terminal-reconciliation-01.md): 5 resultados/7179 tokens, 12 ACK, terminal íntegro. Segundo bloque completo, 4/6 entregas acumuladas, P07 autorizada bajo reserva 188078/200000 nominal. No emitir cuarto bloque en esta ventana.
+
+## E01-P07-COMPLETE-P08-AUTHORIZATION-2026-12-06
+- [P07 completa](evidence/E01/P07-terminal-reconciliation-01.md): 5 resultados/5824 tokens, 12 ACK, terminal íntegro. P08 autorizada dentro de tercera terna, sin emitir.
