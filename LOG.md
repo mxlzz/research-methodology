@@ -188,3 +188,6 @@
 
 ## E01-P01-CUSTODY-FAILURE-2026-12-06
 - [Posición 01: fallo de custodia](evidence/E01/P01-custody-failure-01.md): disparo autónomo exitoso, job real 32 s, 2 resultados/2595 tokens conocidos, 2 acciones, 5 ACK. Prefijo remoto 11 recuperado; cierre no confirmado. Claim consumido, sin entrega, suspensión de E01; no replay ni siguiente posición.
+
+## E01-P01-CUSTODY-RECONCILED-2026-12-06
+- [Conciliación y corrección](evidence/E01/P01-custody-repair-01.md) y [E01-D](decisions/amendments/E01-custody-reconciliation-v4.md): 6/6 snapshots íntegros, 4 rechazos de disposición, job técnico 17 s sin inferencia. P01 fallo externo conciliado sin stop ni replay; confirmación inmutable y lecturas acotadas verificadas. P02 siguiente, pendiente autorización individual; no nuevos sujetos.

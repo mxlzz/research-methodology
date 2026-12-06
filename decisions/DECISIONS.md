@@ -135,3 +135,5 @@
 - 2026-12-06 (M0-T08-PRECLAIM-CORRECTION-2026-12-06): [E01-C](../decisions/amendments/E01-public-read-transport-v3.md), adaptar exclusivamente transporte público y vincular revisión antes del claim. Preservar fallo, emitir solicitud correctiva sólo por ausencia verificada de corrida científica.
 
 - 2026-12-06 (E01-P01-CUSTODY-FAILURE-2026-12-06): [fallo real E01](evidence/E01/P01-custody-failure-01.md) se conserva como asignación reclamada con entrega NA, sin terminal observado. Suspender ante custodia fallida, no repetir. Revisar causa y alternativa mínima de continuidad sin inventar evidencia; no modificar condiciones ni gastar.
+
+- 2026-12-06 (E01-P01-CUSTODY-RECONCILED-2026-12-06): [E01-D](../decisions/amendments/E01-custody-reconciliation-v4.md) adopta confirmación inmutable común y disposición administrativa específica de P01, sin sustituir entrega ni alterar tratamiento, banco o orden. Mantener incertidumbre de uso y posible confusión de versión; siguiente P02 bajo autorización individual y suspensión ante falla.
