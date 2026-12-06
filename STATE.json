@@ -20,7 +20,7 @@
     "title": "Revisión y admisión de contraste prospectivo de cierre",
     "acceptance": "Vía autorizada verificable, instrumentos mínimos validados, prerregistro y aceptación antes de cualquier sujeto; diseño humano aprobado."
   },
-  "next_action": "T11: resolver vía de ejecución expresamente autorizada sin eludir rechazo anterior; luego validar instrumentos mínimos y sellar nueva cohorte. No lanzar antes de admisión y prerregistro.",
+  "next_action": "T11: tras habilitar una vía autorizada de GitHub Actions para M2 en el repositorio privado, verificarla con un fixture sin sujetos ni Groq. Luego validar instrumentos, sellar una cohorte nueva y cerrar admisión y prerregistro antes de lanzar.",
   "completed_tasks": [
     "T01",
     "T03",
@@ -485,7 +485,7 @@
     "P17 segundo HTTP 400 sin cuerpo de error, causa y uso desconocidos; posible dependencia de tratamiento. P18 no ejecutada por control de herramienta, no por cuota."
   ],
   "blockers": [
-    "M2: no hay vía de ejecución autorizada y verificada; acción de dispatch no disponible y rechazo previo del lanzador permanece. No intentar eludir."
+    "M2: Work puede consultar Actions, pero no hay flujo ni despacho M2 habilitado. El flujo existente por push sólo admite E01. Hace falta una vía autorizada para un fixture privado exclusivo de M2; conservar el control previo."
   ],
   "constraints": [
     "No ejecutar E01 antes de T07 y puerta M0",
@@ -586,7 +586,8 @@
       "evidence/E01/T09-deterministic-scoring-01.md",
       "evidence/E01/T09-paired-analysis-01.md",
       "evidence/E01/T09-trajectory-review-01.md",
-      "evidence/M2/T10-closure-contrast-design-v0.1.md"
+      "evidence/M2/T10-closure-contrast-design-v0.1.md",
+      "evidence/M2/T11-actions-admission-check-01.md"
     ],
     "audits": [
       "audits/design-review-2026-11-27.md",
@@ -602,10 +603,10 @@
     "observational_record": "research/emergent-methodological-observations.md"
   },
   "last_transaction": {
-    "id": "M2-T11-DESIGN-APPROVED-2026-12-06",
-    "parent_commit": "21b6cc6f58d9b0902814c98e995366063d1624df",
-    "record": "LOG.md#m2-t11-design-approved-2026-12-06",
-    "verification": "User approval recorded; log and decisions exact readback; no execution route established."
+    "id": "M2-T11-ACTIONS-ADMISSION-CHECK-2026-12-06",
+    "parent_commit": "9959d3a9b2d047b9379b7f8eed58fec5ce92a9dc",
+    "record": "LOG.md#m2-t11-actions-admission-check-2026-12-06",
+    "verification": "Exact readback of admission evidence, log and decision at parent. No M2 workflow dispatch, subjects or Groq calls."
   },
   "partial_tasks": {
     "T08": {
@@ -743,6 +744,7 @@
     "observed_model_calls": 0,
     "paid_amount_authorized": 0,
     "design_approved": true,
-    "design_approved_date": "2026-12-06"
+    "design_approved_date": "2026-12-06",
+    "actions_admission_check": "evidence/M2/T11-actions-admission-check-01.md"
   }
 }
