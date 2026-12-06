@@ -209,3 +209,6 @@
 
 ## E01-P04-COMPLETE-P05-AUTHORIZATION-2026-12-06
 - [P04 completa](evidence/E01/P04-terminal-reconciliation-01.md): 6 resultados/7600 tokens, 14 ACK, terminal íntegro; P05 autorizada sin emitir. Calidad aún no puntuada.
+
+## E01-P05-COMPLETE-P06-AUTHORIZATION-2026-12-06
+- [P05 completa](evidence/E01/P05-terminal-reconciliation-01.md): 7 resultados/11376 tokens, 16 ACK, espera 34.487 s, terminal íntegro. P06 autorizada sin emitir. Calidad no puntuada.

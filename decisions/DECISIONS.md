@@ -149,3 +149,5 @@
 - 2026-12-06 (E01-P04-AUTHORIZATION-2026-12-06): iniciar segundo bloque en orden, una solicitud por posición y reconciliación antes de siguiente; conservar P01/P02 NA.
 
 - 2026-12-06 (E01-P04-COMPLETE-P05-AUTHORIZATION-2026-12-06): P04 admisible, continuar P05 dentro de reserva del segundo bloque; preservar faltantes y no modificar condiciones.
+
+- 2026-12-06 (E01-P05-COMPLETE-P06-AUTHORIZATION-2026-12-06): P05 admisible, continuar P06 dentro de reserva de segundo bloque; revisar siguiente terna tras cierre.
