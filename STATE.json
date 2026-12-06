@@ -20,7 +20,7 @@
     "title": "Ejecutar y conciliar la campaña M2",
     "acceptance": "Posiciones selladas en orden con custodia y disponibilidad verificadas; fallos y faltantes preservados según prerregistro."
   },
-  "next_action": "T12: despachar manualmente la posición 10 y conciliar antes de la siguiente.",
+  "next_action": "T12: despachar manualmente la posición 13 y conciliar antes de la siguiente.",
   "completed_tasks": [
     "T01",
     "T03",
@@ -592,7 +592,8 @@
       "evidence/M2/T11-preregistration-v1.md",
       "evidence/M2/T12-p01-p03-verified.md",
       "evidence/M2/T12-p04-p06-verified.md",
-      "evidence/M2/T12-p07-p09-verified.md"
+      "evidence/M2/T12-p07-p09-verified.md",
+      "evidence/M2/T12-p10-p12-verified.md"
     ],
     "audits": [
       "audits/design-review-2026-11-27.md",
@@ -609,9 +610,9 @@
     "observational_record": "research/emergent-methodological-observations.md"
   },
   "last_transaction": {
-    "id": "M2-T12-P07-P09-VERIFIED-2026-12-06",
-    "parent_commit": "492c723065343af03037870a6d93fd8dd5c1adc8",
-    "record": "LOG.md#m2-t12-p07-p09-verified-2026-12-06",
+    "id": "M2-T12-P10-P12-VERIFIED-2026-12-06",
+    "parent_commit": "75efdc97ac80971f53eec0836da8d4eb3ed9aff6",
+    "record": "LOG.md#m2-t12-p10-p12-verified-2026-12-06",
     "verification": "Canonical byte-exact readback of execution reconciliation and state; terminal markers and checkout revisions observed in private custody."
   },
   "partial_tasks": {
@@ -746,8 +747,8 @@
     "target_dimensions": 9,
     "preregistered": true,
     "authorized_to_execute": true,
-    "observed_subject_runs": 9,
-    "observed_model_calls": 54,
+    "observed_subject_runs": 12,
+    "observed_model_calls": 77,
     "paid_amount_authorized": 0,
     "design_approved": true,
     "design_approved_date": "2026-12-06",
@@ -793,7 +794,7 @@
       17,
       18
     ],
-    "positions_observed": 9,
+    "positions_observed": 12,
     "positions_planned": 18,
     "bank_commitment_sha256": "b67525f3a7857f0da10874cec0b010fe4d28c60a9f23969fb309074f25d86166",
     "preregistration_path": "evidence/M2/T11-preregistration-v1.md",
@@ -808,10 +809,10 @@
     "workflow_sha256": "84aecf052ffd78b9128eec98ef0883ec5b9c1351493abfe9faebe402a59a0159",
     "evaluator_sha256": "aaa32c49df64ac06038f446133f92e6cc6f681b8a12b5e6477a0bbac8eb1ce66",
     "free_admission": "actual provider rejection; zero paid quota; no preventive daily limit or wait",
-    "last_verified_position": 9,
-    "known_tokens": 75614,
-    "started_calls": 54,
+    "last_verified_position": 12,
+    "known_tokens": 109037,
+    "started_calls": 77,
     "positions_with_unknown_usage": 0,
-    "voluntary_stops": 8
+    "voluntary_stops": 9
   }
 }
