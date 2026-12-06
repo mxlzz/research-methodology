@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "project": "research-methodology",
-  "status": "pilot_authorized_position_17_pending_dispatch",
+  "status": "pilot_suspended_p18_launcher_tool_block",
   "design_approval": {
     "date": "2026-11-27",
     "confirmed": true,
@@ -17,11 +17,11 @@
   },
   "current_task": {
     "id": "T08",
-    "status": "in_progress",
-    "title": "E01 — posición sellada 17",
-    "acceptance": "Reconciliar P17 antes de siguiente posición; suspender ante criterio real."
+    "status": "blocked",
+    "title": "E01 — P18 pendiente por bloqueo de herramienta",
+    "acceptance": "Conciliar P17 sin replay; sólo ejecutar P18 si existe vía autorizada de admisión. En ausencia, evaluar piloto parcial."
   },
-  "next_action": "T08: emitir P17 única, reconciliar antes de siguiente posición; continuar hasta rechazo real de cuota o criterio de suspensión.",
+  "next_action": "T08: P17 íntegra, disposición privada guardada pero adaptación de lanzador rechazada por herramienta; no repetir ni eludir control. Revisar vía autorizada para P18; si no viable, evaluar parcial conforme T09/M1. No hay bloqueo de cuota ni espera de 24 h.",
   "completed_tasks": [
     "T01",
     "T03",
@@ -233,14 +233,14 @@
       "nominal_max_ternas_daily": null,
       "external_evaluation_model_calls": 0,
       "authorized_paid_amount": 0,
-      "observed_pilot_runs": 16,
-      "observed_pilot_calls": 74,
-      "observed_pilot_tokens": 102920,
+      "observed_pilot_runs": 17,
+      "observed_pilot_calls": 75,
+      "observed_pilot_tokens": 104178,
       "observed_preclaim_failed_jobs": 1,
       "observed_preclaim_runner_seconds": 16,
-      "observed_pilot_runner_seconds": 814,
-      "observed_pilot_actions": 61,
-      "pending_unknown_usage_intents": 3,
+      "observed_pilot_runner_seconds": 853,
+      "observed_pilot_actions": 62,
+      "pending_unknown_usage_intents": 4,
       "p01_repair": {
         "observed_jobs": 1,
         "observed_runner_seconds": 17,
@@ -250,7 +250,7 @@
         "fixture_ack_count": 2,
         "fixture_ack_seconds": 3.853
       },
-      "pending_intent_reservation_max_tokens": 19467,
+      "pending_intent_reservation_max_tokens": 22946,
       "p02": {
         "known_tokens": 4338,
         "known_calls": 4,
@@ -439,6 +439,19 @@
         "terminal_status": "voluntary_final",
         "pending_intents": 0,
         "rate_wait_seconds": 30.415
+      },
+      "p17": {
+        "known_tokens": 1258,
+        "known_calls": 1,
+        "actions": 1,
+        "runner_seconds": 39,
+        "controller_seconds": 10.05,
+        "ack_count": 5,
+        "ack_seconds": 8.011,
+        "terminal_status": "http_or_transport_failure_unknown_usage",
+        "pending_intents": 1,
+        "http_status": 400,
+        "pending_intent_reserved": 3479
       }
     },
     "preregistration": {
@@ -467,9 +480,17 @@
     "P01: seis snapshots y hash verificados; conciliación externa específica, causa original no concluyente. Confirmación inmutable/lost-response fixture superado; versión definitiva de lector de disposición por hash no ejercitada integrada. P01 NA y sin stop; reserva de intención pendiente.",
     "P02: terminal íntegro y SHA-256 verificado, intención 5 sin resultado, fallo AssertionError sin pila/mensaje; ausencia de commit de seq 18 distinta de P01. Causa exacta desconocida y fiabilidad de custodia no acreditada; dos fallos externos y ningún dato primario completo.",
     "Native Git custody verified on 26 fictitious remote commits, lost-response/stale-read and failed-push injections; no real subject with this backend yet. Original P01/P02 root causes remain unknown; P01/P02 NA, first block incomplete, version confound.",
-    "P03 primera entrega completa con Git nativo, 12/12 commits y digest terminal verificados; una corrida no acredita fiabilidad general. Primera terna incompleta por dos fallos externos; no contraste emparejado completo ni puntuación científica aún."
+    "P03 primera entrega completa con Git nativo, 12/12 commits y digest terminal verificados; una corrida no acredita fiabilidad general. Primera terna incompleta por dos fallos externos; no contraste emparejado completo ni puntuación científica aún.",
+    "P17 segundo HTTP 400 sin cuerpo de error, causa y uso desconocidos; posible dependencia de tratamiento. P18 no ejecutada por control de herramienta, no por cuota."
   ],
-  "blockers": [],
+  "blockers": [
+    {
+      "scope": "T08/E01 P18",
+      "status": "tool_control_rejected_launcher_change",
+      "reason": "P17 HTTP 400 reconciliada; el lanzador vigente no admite ese terminal; herramienta rechazó modificación puntual, confirmada ausencia de escritura.",
+      "resolution": "No eludir control, no replay. Revisar vía autorizada; si no existe, evaluar piloto parcial con P18 no ejecutada."
+    }
+  ],
   "constraints": [
     "No ejecutar E01 antes de T07 y puerta M0",
     "No modificar diseñador vigente",
@@ -560,7 +581,8 @@
       "evidence/E01/P13-terminal-reconciliation-01.md",
       "evidence/E01/P14-terminal-reconciliation-01.md",
       "evidence/E01/P15-terminal-reconciliation-01.md",
-      "evidence/E01/P16-terminal-reconciliation-01.md"
+      "evidence/E01/P16-terminal-reconciliation-01.md",
+      "evidence/E01/P17-provider-rejection-01.md"
     ],
     "audits": [
       "audits/design-review-2026-11-27.md"
@@ -575,10 +597,10 @@
     "observational_record": "research/emergent-methodological-observations.md"
   },
   "last_transaction": {
-    "id": "E01-P16-COMPLETE-P17-AUTHORIZATION-2026-12-06",
-    "parent_commit": "c417086d610ceda66f1f8e1464484297ec37520c",
-    "record": "LOG.md#e01-p16-complete-p17-authorization-2026-12-06",
-    "verification": "Private terminal digest, metering, log and commit chain verified; public exact readback before next dispatch."
+    "id": "E01-P17-HTTP400-RECONCILED-P18-TOOL-BLOCKED-2026-12-06",
+    "parent_commit": "656f5adfb8d9de2d21b9de76a6b2b9a4779e231f",
+    "record": "LOG.md#e01-p17-http400-reconciled-p18-tool-blocked-2026-12-06",
+    "verification": "Private P17 terminal digest, metering, log/chain and disposition exact readback; attempted launcher change rejected, heads unchanged; public readback."
   },
   "partial_tasks": {},
   "reserved_bank": {
@@ -590,7 +612,7 @@
     "verification": "evidence/M0/T05-bank-seal-01.md"
   },
   "execution_authorization": {
-    "status": "authorized",
+    "status": "suspended",
     "bank_commitment_sha256": "8b90f9ba79e5e21adb37ea769869b549e2c6dbe2ad73345d8edbec0a96056f99",
     "preregistration_path": "evidence/M0/T07-preregistration-v1.md",
     "preregistration_sha256": "e9bc0563cdcb68b7268b7391d1d9e2a3b5ef10aadf2e08657aad189fab71dacb",
@@ -601,8 +623,8 @@
     "workflow_sha256": "9236a0176b846a46f901557355a83cd356ca5af1df910e62a167edf11fb71fc9",
     "trigger_amendment_path": "decisions/amendments/E01-P11-specific-disposition-v7.md",
     "trigger_amendment_sha256": "6e80ae8751aee03b0c33fad8ee4e412b73a5096e53c72fb149d7a021b4864079",
-    "authorized_position": 17,
-    "request_id": "E01-P17-v7-20261206",
+    "authorized_position": null,
+    "request_id": null,
     "free_admission_basis": "explicit_owner_free_quota_until_provider_rejects_no_paid_use",
     "p01_external_disposition": {
       "position": 1,
@@ -619,17 +641,17 @@
   },
   "pilot_progress": {
     "positions_total": 18,
-    "positions_terminal": 15,
-    "positions_claimed_confirmed": 16,
-    "next_position": 17,
-    "dispatch_status": "authorized_not_yet_sent",
-    "request_id": "E01-P17-v7-20261206",
+    "positions_terminal": 16,
+    "positions_claimed_confirmed": 17,
+    "next_position": 18,
+    "dispatch_status": "blocked_launcher_tool_control",
+    "request_id": null,
     "preclaim_failed_dispatches": 1,
     "positions_failed_external": 2,
     "complete_deliveries": 13,
-    "last_position": 16,
+    "last_position": 17,
     "pending_model_intent": true,
-    "positions_administratively_reconciled": 3,
-    "positions_failed_provider_rejection": 1
+    "positions_administratively_reconciled": 4,
+    "positions_failed_provider_rejection": 2
   }
 }

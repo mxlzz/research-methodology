@@ -248,3 +248,6 @@
 
 ## E01-P16-COMPLETE-P17-AUTHORIZATION-2026-12-06
 - [P16 completa](evidence/E01/P16-terminal-reconciliation-01.md): 7 resultados/11012 tokens, 16 ACK; P17 autorizada, sin emitir.
+
+## E01-P17-HTTP400-RECONCILED-P18-TOOL-BLOCKED-2026-12-06
+- [P17 HTTP 400](evidence/E01/P17-provider-rejection-01.md): 1 resultado/1258 tokens, 5 ACK, terminal íntegro; NA, no replay. Adaptación del lanzador rechazada por herramienta, no aplicada. P18 no autorizada ni emitida; no rechazo de cuota.
