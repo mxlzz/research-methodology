@@ -195,3 +195,5 @@
 - 2026-12-06 (M2-T10-CLOSURE-CONTRAST-DESIGN-2026-12-06): seleccionar como candidato prospectivo el contraste incremental C3−C1, conservar C0 y reservar C2; ampliar constructo a nueve magnitudes con siete créditos según enumeración, no congelar ni lanzar hasta revisión humana y ruta admisible. Preservar E01 y línea base.
 
 - 2026-12-06 (M2-T11-DESIGN-APPROVED-2026-12-06): el usuario aprueba expresamente el diseño C0/C1/C3. Queda resuelta la revisión humana del diseño candidato T10; no constituye prerregistro ni autorización técnica de lanzamiento. Se conserva el bloqueo de vía de ejecución, presupuesto USD 0 y obligación de validar instrumentos y aislamiento antes de nuevos sujetos. No reabrir E01 ni modificar controles rechazados.
+
+- 2026-12-06 (M2-T11-ACTIONS-ADMISSION-CHECK-2026-12-06). Mantener T11 bloqueada hasta verificar una vía de Actions autorizada y específica para M2 mediante un fixture privado sin inferencia. Preservar el rechazo previo y el cierre de E01. Una vez verificada la vía, reutilizar los instrumentos existentes y cerrar la admisión y el prerregistro antes de sujetos. [Evidencia](../evidence/M2/T11-actions-admission-check-01.md).
