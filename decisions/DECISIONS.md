@@ -131,3 +131,5 @@
 - 2026-12-06 (M0-T07-FREE-AUTHORIZATION-2026-12-06): [confirmación](../evidence/M0/T07-free-authorization-01.md) elimina bloqueo de autorización monetaria según declaración del titular, mantiene USD 0 y reservas por terna. No pedir de nuevo método de pago ni inferir saldo. Preservar disparo explícito y puerta M0.
 
 - 2026-12-06 (M0-T07-TRIGGER-AMENDMENT-2026-12-06): [E01-B](../decisions/amendments/E01-explicit-trigger-v2.md) adopta disparo explícito por commit, sin autoencadenamiento ni replay, y reemplaza confirmación imposible de saldo por admisión nominal conservadora respaldada por autorización gratuita del titular, con suspensión inmediata ante agotamiento. [M0](../audits/M0-gate-acceptance-2026-12-06.md) aceptada sólo para piloto compacto. Ningún cambio científico ni gasto autorizado.
+
+- 2026-12-06 (M0-T08-PRECLAIM-CORRECTION-2026-12-06): [E01-C](../decisions/amendments/E01-public-read-transport-v3.md), adaptar exclusivamente transporte público y vincular revisión antes del claim. Preservar fallo, emitir solicitud correctiva sólo por ausencia verificada de corrida científica.

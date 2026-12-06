@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "project": "research-methodology",
-  "status": "pilot_authorized_position_01_pending_dispatch",
+  "status": "pilot_authorized_position_01_corrective_dispatch",
   "design_approval": {
     "date": "2026-11-27",
     "confirmed": true,
@@ -21,7 +21,7 @@
     "title": "E01 — primera asignación sellada",
     "acceptance": "Reconciliar ejecución única, checkpoint terminal y metering; detener ante fallo técnico/cuota."
   },
-  "next_action": "T08: emitir solicitud explícita única para posición 1 vinculada a esta revisión, comprobar job/claim/checkpoint y reconciliar antes de autorizar posición 2; no replay ni evaluación con mapa revelado.",
+  "next_action": "T08: emitir única solicitud correctiva posición 1 tras fallo anterior pre-claim verificado, vinculada a revisión canónica; reconciliar resultado y registro antes de avanzar. No replay científico.",
   "completed_tasks": [
     "T01",
     "T03",
@@ -235,7 +235,9 @@
       "authorized_paid_amount": 0,
       "observed_pilot_runs": 0,
       "observed_pilot_calls": 0,
-      "observed_pilot_tokens": 0
+      "observed_pilot_tokens": 0,
+      "observed_preclaim_failed_jobs": 1,
+      "observed_preclaim_runner_seconds": 16
     },
     "preregistration": {
       "scope": "M0-T07-PREREGISTRATION-2026-12-06",
@@ -328,7 +330,8 @@
       "audits/M0-gate-review-2026-12-06.md",
       "evidence/M0/T07-free-authorization-01.md",
       "decisions/amendments/E01-explicit-trigger-v2.md",
-      "audits/M0-gate-acceptance-2026-12-06.md"
+      "audits/M0-gate-acceptance-2026-12-06.md",
+      "decisions/amendments/E01-public-read-transport-v3.md"
     ],
     "audits": [
       "audits/design-review-2026-11-27.md"
@@ -343,10 +346,10 @@
     "observational_record": "research/emergent-methodological-observations.md"
   },
   "last_transaction": {
-    "id": "M0-T07-TRIGGER-AMENDMENT-2026-12-06",
-    "parent_commit": "5e4d81cff4e52cad202b215b54f4e0a561a8da30",
-    "record": "LOG.md#m0-t07-trigger-amendment-2026-12-06",
-    "verification": "Preregistration and amendment SHA-256, original launcher/custody, new wrapper/workflow, frozen nine blobs and workflow active checked; public transaction readback before first dispatch."
+    "id": "M0-T08-PRECLAIM-CORRECTION-2026-12-06",
+    "parent_commit": "50282feb907e3d0edec6c1852753f59f35eb5647",
+    "record": "LOG.md#m0-t08-preclaim-correction-2026-12-06",
+    "verification": "Failure preclaim, custody unchanged, original workflow/custody hashes match, corrected code readback; public transaction verified before request."
   },
   "partial_tasks": {},
   "reserved_bank": {
@@ -362,15 +365,15 @@
     "bank_commitment_sha256": "8b90f9ba79e5e21adb37ea769869b549e2c6dbe2ad73345d8edbec0a96056f99",
     "preregistration_path": "evidence/M0/T07-preregistration-v1.md",
     "preregistration_sha256": "e9bc0563cdcb68b7268b7391d1d9e2a3b5ef10aadf2e08657aad189fab71dacb",
-    "launcher_sha256": "534b7bd695d35d9c9942e1a9cc9eff7f8bf74d7cb3583ec6195b027289fb055a",
+    "launcher_sha256": "0dc23609a279f36d5df9161ed04e6795c2a9066c9359569858b683d74fc22d1c",
     "custody_sha256": "647416d31e6b1a424026e1165ae9b5c95da6d7fe02fda235e5ae2c52ff054cc9",
     "evaluator_sha256": "c7aa43920177c77add2421fa35ae42d2661081c2bb8354386a1150e62d5351b9",
-    "wrapper_sha256": "70ce05d9da2ff8b76ee972344191f47e26dcd928f329eafff4239ba19e0686f8",
+    "wrapper_sha256": "85aaea4b8f70548829dabc77244fd2d7ccc845c4c14248a72145f6967d0c580e",
     "workflow_sha256": "9236a0176b846a46f901557355a83cd356ca5af1df910e62a167edf11fb71fc9",
-    "trigger_amendment_path": "decisions/amendments/E01-explicit-trigger-v2.md",
-    "trigger_amendment_sha256": "1a16969f7c68937e9ed06cccdc4fba7ecb82c352e1b47148cb079ee4fb2e15f1",
+    "trigger_amendment_path": "decisions/amendments/E01-public-read-transport-v3.md",
+    "trigger_amendment_sha256": "13126661811dd9477f180f66fa827b35fe9696ac9c03d8c8976a8cc07b12c80a",
     "authorized_position": 1,
-    "request_id": "E01-P01-v2-20261206",
+    "request_id": "E01-P01-v3-20261206",
     "free_admission_basis": "user_attestation_and_nominal_conservative_reservation_actual_balance_unknown"
   },
   "pilot_progress": {
@@ -379,6 +382,7 @@
     "positions_claimed_confirmed": 0,
     "next_position": 1,
     "dispatch_status": "authorized_not_yet_sent",
-    "request_id": "E01-P01-v2-20261206"
+    "request_id": "E01-P01-v3-20261206",
+    "preclaim_failed_dispatches": 1
   }
 }

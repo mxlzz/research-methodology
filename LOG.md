@@ -182,3 +182,6 @@
 
 ## M0-T07-TRIGGER-AMENDMENT-2026-12-06
 - [Enmienda E01-B](decisions/amendments/E01-explicit-trigger-v2.md) y [aceptación M0](audits/M0-gate-acceptance-2026-12-06.md): disparo explícito por solicitud, admisión gratuita declarada y estimación nominal (saldo desconocido). Artefactos congelados intactos salvo wrapper/workflow, no nueva inferencia; M0 aceptada para piloto exploratorio, posición 1 autorizada aún no emitida.
+
+## M0-T08-PRECLAIM-CORRECTION-2026-12-06
+- [E01-C](decisions/amendments/E01-public-read-transport-v3.md): primer disparo activó job, HTTP 403 de REST pública antes de claim, 16 s, cero llamadas/eventos y custodia intacta. Corrección por Git de lectura/raw inmutable; una nueva solicitud de posición 1, no replay.
