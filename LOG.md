@@ -230,3 +230,6 @@
 
 ## E01-P10-COMPLETE-P11-AUTHORIZATION-2026-12-06
 - [P10 completa](evidence/E01/P10-terminal-reconciliation-01.md): 5 resultados/5929 tokens, 12 ACK, terminal íntegro. Sin rechazo de cuota; P11 autorizada bajo E01-F.
+
+## E01-P11-HTTP400-RECONCILIATION-P12-AUTHORIZATION-2026-12-06
+- [P11 HTTP 400](evidence/E01/P11-provider-rejection-01.md): 1 resultado/1851 tokens, 5 ACK, terminal íntegro, segundo intento de uso desconocido; NA sin replay, no evidencia de cuota agotada. [E01-G](decisions/amendments/E01-P11-specific-disposition-v7.md) disposición específica, P12 autorizada sin emitir.
