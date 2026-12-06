@@ -185,3 +185,5 @@
 - 2026-12-06 (E01-T09-ANNOTATIONS-CLOSED-2026-12-06): congelar normalización de 18 paquetes v1.1 antes de verdad; mantener faltantes NA y diagnósticos separados; usar evaluador prerregistrado sin revelar brazos hasta cerrar resultados por paquete. No cambiar rúbrica.
 
 - 2026-12-06 (E01-T09-ANNOTATION-CLOSURE-RECONCILED-2026-12-06): fijar cierre v1.1 concordante con etapas, preservar variante anterior, no cambiar métrica ni abrir oro antes de cierre; proceder a puntuación.
+
+- 2026-12-06 (E01-T09-OPAQUE-SCORES-CLOSED-2026-12-06): congelar resultados opacos del evaluador prerregistrado, conservar faltantes y diagnósticos; habilitar conciliación posterior con mapa y costos para análisis emparejado, sin modificar anotaciones ni rúbrica.
