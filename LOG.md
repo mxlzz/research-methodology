@@ -263,3 +263,6 @@
 
 ## E01-T09-ANNOTATION-CLOSURE-RECONCILED-2026-12-06
 - [Conciliación de cierre](evidence/E01/T09-annotation-closure-reconciliation-01.md): cinco registros con anclas/diagnósticos divergentes respecto de etapas, 108 afirmaciones primarias invariantes. v1.1 reproduce etapas exactas, 505 anclas de afirmaciones, 15 diagnósticos, sin oro.
+
+## E01-T09-OPAQUE-SCORES-CLOSED-2026-12-06
+- [Puntuación determinista cerrada](evidence/E01/T09-deterministic-scoring-01.md): compromiso y evaluador verificados, 18/18 paquetes compatibles; 13 entregas, K 42/48 respaldadas y 6 conjuntos exactos; P 54/60 respaldadas, 5 conjuntos exactos, 1 incorrecta; 5 faltantes NA. Resultados privados releídos exactos antes del mapa; siguiente comparación emparejada.
