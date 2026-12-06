@@ -20,7 +20,7 @@
     "title": "Evaluación de M2",
     "acceptance": "Paquetes opacos, normalización congelada antes de oro, puntuación determinista y análisis emparejado con faltantes."
   },
-  "next_action": "T13: puntuar los paquetes opacos con el evaluador fijado y congelar el resultado antes de abrir el mapa.",
+  "next_action": "T13: reconciliar puntajes congelados, mapa y costos para analizar pares y sensibilidad. Cerrar la revisión M2.",
   "completed_tasks": [
     "T01",
     "T03",
@@ -597,7 +597,8 @@
       "evidence/M2/T12-p10-p12-verified.md",
       "evidence/M2/T12-p13-p15-verified.md",
       "evidence/M2/T12-collection-closed.md",
-      "evidence/M2/T13-opaque-normalization-v1.md"
+      "evidence/M2/T13-opaque-normalization-v1.md",
+      "evidence/M2/T13-opaque-scoring-v1.md"
     ],
     "audits": [
       "audits/design-review-2026-11-27.md",
@@ -614,9 +615,9 @@
     "observational_record": "research/emergent-methodological-observations.md"
   },
   "last_transaction": {
-    "id": "M2-T13-ANNOTATIONS-FROZEN-2026-12-06",
-    "parent_commit": "7e8cff9c1e958b77424f57f9c4917e7f3efcfe72",
-    "record": "LOG.md#m2-t13-annotations-frozen-2026-12-06",
+    "id": "M2-T13-OPAQUE-SCORES-FROZEN-2026-12-06",
+    "parent_commit": "55c643c21944c1335aa511a956a4c8bce5aaa717",
+    "record": "LOG.md#m2-t13-opaque-scores-frozen-2026-12-06",
     "verification": "Private stage checksum confirmed and exact canonical byte readback."
   },
   "partial_tasks": {
@@ -818,6 +819,39 @@
         "declaredBalances": 12,
         "discordantBalances": 9,
         "postCoverageNeeds": 1
+      }
+    },
+    "evaluation_scores": {
+      "sha256": "60bb79b84fd0196eab2e68835b538e816bf0fd532b27cc836c3140bdf9bf51af",
+      "packets": 18,
+      "deliveries": 15,
+      "aggregate": {
+        "packets": 18,
+        "deliveries": 15,
+        "not_scored": 3,
+        "scientificOpportunity": 10,
+        "missedOpportunity": 10,
+        "missedOpportunityKnown": 15,
+        "afterCoverage": 1,
+        "overcontinuation": 0,
+        "K": {
+          "denominator": 135,
+          "supported": 91,
+          "unsupported": 6,
+          "incorrect": 9,
+          "exactSets": 29,
+          "invalidEvidence": 0,
+          "indeterminate": 0
+        },
+        "P": {
+          "denominator": 135,
+          "supported": 91,
+          "unsupported": 6,
+          "incorrect": 9,
+          "exactSets": 28,
+          "invalidEvidence": 0,
+          "indeterminate": 1
+        }
       }
     }
   }

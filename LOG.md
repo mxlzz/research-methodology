@@ -322,3 +322,7 @@
 ## M2-T13-ANNOTATIONS-FROZEN-2026-12-06
 
 - [M2: congelar normalización opaca](evidence/M2/T13-opaque-normalization-v1.md). 18 paquetes, 15 entregas, tres faltantes y anotaciones con anclas verificadas. Sigue puntuación determinista antes del mapa.
+
+## M2-T13-OPAQUE-SCORES-FROZEN-2026-12-06
+
+- [M2: congelar puntuaciones antes del mapa](evidence/M2/T13-opaque-scoring-v1.md). 18 puntajes opacos con tres entregas NA. Se verificó el resultado determinista antes de autorizar la conciliación con el mapa.
