@@ -278,3 +278,7 @@
 
 ## M2-T11-DESIGN-APPROVED-2026-12-06
 - Aprobación humana explícita de C0/C1/C3 conforme [T10](evidence/M2/T10-closure-contrast-design-v0.1.md). Verificación de herramientas: sigue sin acción de dispatch expuesta; no se identificó vía autorizada nueva. Sin nuevos sujetos ni cambios de lanzador. Sólo resta resolver admisión técnica y después validar y prerregistrar nueva cohorte.
+
+## M2-T11-ACTIONS-ADMISSION-CHECK-2026-12-06
+
+- [Admisión de Actions desde Work](evidence/M2/T11-actions-admission-check-01.md). Se verificaron el estado aprobado, la lectura del repositorio privado y el disparador histórico por push de E01. No se encontró vía de despacho habilitada para M2. El paso pendiente es una vía autorizada para un fixture privado y separado, sin inferencia. T11 sigue bloqueada. Cero ejecuciones y llamadas nuevas.
