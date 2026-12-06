@@ -173,3 +173,5 @@
 - 2026-12-06 (E01-P14-COMPLETE-P15-AUTHORIZATION-2026-12-06): P14 admisible; continuar P15 en orden, sin espera artificial ni cambios de tratamiento.
 
 - 2026-12-06 (E01-P15-COMPLETE-P16-AUTHORIZATION-2026-12-06): P15 admisible; continuar P16 en orden, sin espera artificial ni cambios de tratamiento.
+
+- 2026-12-06 (E01-P16-COMPLETE-P17-AUTHORIZATION-2026-12-06): P16 admisible; continuar P17 en orden, sin espera artificial ni cambios de tratamiento.

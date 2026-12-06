@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "project": "research-methodology",
-  "status": "pilot_authorized_position_16_pending_dispatch",
+  "status": "pilot_authorized_position_17_pending_dispatch",
   "design_approval": {
     "date": "2026-11-27",
     "confirmed": true,
@@ -18,10 +18,10 @@
   "current_task": {
     "id": "T08",
     "status": "in_progress",
-    "title": "E01 — posición sellada 16",
-    "acceptance": "Reconciliar P16 antes de siguiente posición; suspender ante criterio real."
+    "title": "E01 — posición sellada 17",
+    "acceptance": "Reconciliar P17 antes de siguiente posición; suspender ante criterio real."
   },
-  "next_action": "T08: emitir P16 única, reconciliar antes de siguiente posición; continuar hasta rechazo real de cuota o criterio de suspensión.",
+  "next_action": "T08: emitir P17 única, reconciliar antes de siguiente posición; continuar hasta rechazo real de cuota o criterio de suspensión.",
   "completed_tasks": [
     "T01",
     "T03",
@@ -233,13 +233,13 @@
       "nominal_max_ternas_daily": null,
       "external_evaluation_model_calls": 0,
       "authorized_paid_amount": 0,
-      "observed_pilot_runs": 15,
-      "observed_pilot_calls": 67,
-      "observed_pilot_tokens": 91908,
+      "observed_pilot_runs": 16,
+      "observed_pilot_calls": 74,
+      "observed_pilot_tokens": 102920,
       "observed_preclaim_failed_jobs": 1,
       "observed_preclaim_runner_seconds": 16,
-      "observed_pilot_runner_seconds": 725,
-      "observed_pilot_actions": 55,
+      "observed_pilot_runner_seconds": 814,
+      "observed_pilot_actions": 61,
       "pending_unknown_usage_intents": 3,
       "p01_repair": {
         "observed_jobs": 1,
@@ -427,6 +427,18 @@
         "terminal_status": "voluntary_final",
         "pending_intents": 0,
         "rate_wait_seconds": 36.437
+      },
+      "p16": {
+        "known_tokens": 11012,
+        "known_calls": 7,
+        "actions": 6,
+        "runner_seconds": 89,
+        "controller_seconds": 63.38,
+        "ack_count": 16,
+        "ack_seconds": 26.502999999999997,
+        "terminal_status": "voluntary_final",
+        "pending_intents": 0,
+        "rate_wait_seconds": 30.415
       }
     },
     "preregistration": {
@@ -547,7 +559,8 @@
       "evidence/E01/P12-terminal-reconciliation-01.md",
       "evidence/E01/P13-terminal-reconciliation-01.md",
       "evidence/E01/P14-terminal-reconciliation-01.md",
-      "evidence/E01/P15-terminal-reconciliation-01.md"
+      "evidence/E01/P15-terminal-reconciliation-01.md",
+      "evidence/E01/P16-terminal-reconciliation-01.md"
     ],
     "audits": [
       "audits/design-review-2026-11-27.md"
@@ -562,9 +575,9 @@
     "observational_record": "research/emergent-methodological-observations.md"
   },
   "last_transaction": {
-    "id": "E01-P15-COMPLETE-P16-AUTHORIZATION-2026-12-06",
-    "parent_commit": "a9724325de6cd62bdd9a08fcdb8f60938ed748ef",
-    "record": "LOG.md#e01-p15-complete-p16-authorization-2026-12-06",
+    "id": "E01-P16-COMPLETE-P17-AUTHORIZATION-2026-12-06",
+    "parent_commit": "c417086d610ceda66f1f8e1464484297ec37520c",
+    "record": "LOG.md#e01-p16-complete-p17-authorization-2026-12-06",
     "verification": "Private terminal digest, metering, log and commit chain verified; public exact readback before next dispatch."
   },
   "partial_tasks": {},
@@ -588,8 +601,8 @@
     "workflow_sha256": "9236a0176b846a46f901557355a83cd356ca5af1df910e62a167edf11fb71fc9",
     "trigger_amendment_path": "decisions/amendments/E01-P11-specific-disposition-v7.md",
     "trigger_amendment_sha256": "6e80ae8751aee03b0c33fad8ee4e412b73a5096e53c72fb149d7a021b4864079",
-    "authorized_position": 16,
-    "request_id": "E01-P16-v7-20261206",
+    "authorized_position": 17,
+    "request_id": "E01-P17-v7-20261206",
     "free_admission_basis": "explicit_owner_free_quota_until_provider_rejects_no_paid_use",
     "p01_external_disposition": {
       "position": 1,
@@ -606,15 +619,15 @@
   },
   "pilot_progress": {
     "positions_total": 18,
-    "positions_terminal": 14,
-    "positions_claimed_confirmed": 15,
-    "next_position": 16,
+    "positions_terminal": 15,
+    "positions_claimed_confirmed": 16,
+    "next_position": 17,
     "dispatch_status": "authorized_not_yet_sent",
-    "request_id": "E01-P16-v7-20261206",
+    "request_id": "E01-P17-v7-20261206",
     "preclaim_failed_dispatches": 1,
     "positions_failed_external": 2,
-    "complete_deliveries": 12,
-    "last_position": 15,
+    "complete_deliveries": 13,
+    "last_position": 16,
     "pending_model_intent": true,
     "positions_administratively_reconciled": 3,
     "positions_failed_provider_rejection": 1
