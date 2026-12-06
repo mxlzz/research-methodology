@@ -141,3 +141,5 @@
 - 2026-12-06 (E01-P02-AUTHORIZATION-2026-12-06): autorizar únicamente P02 conforme E01-D, sin cambios de tratamiento ni presupuesto, preservar P01 y revisar metering/custodia antes de P03.
 
 - 2026-12-06 (E01-P02-TECHNICAL-FAILURE-2026-12-06): [segundo fallo](../evidence/E01/P02-technical-failure-01.md) obliga suspender E01, preservar P02 y su terminal técnico sin reinterpretarlo como éxito. No repetir P01/P02, no P03 hasta evaluar viabilidad de custodia proporcional. Sin cambio de tratamientos ni gasto.
+
+- 2026-12-06 (E01-NATIVE-CUSTODY-2026-12-06): [E01-E](../decisions/amendments/E01-native-custody-v5.md) adopta Git nativo por asignación con una escritura no forzada y confirmación de commit remoto. P01/P02 NA y disposición específica, no replay. P03 autorizada para piloto, no cambio de tratamientos; revisión estratégica si nuevo fallo material.

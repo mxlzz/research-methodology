@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "project": "research-methodology",
-  "status": "pilot_suspended_recurrent_technical_failure_position_02",
+  "status": "pilot_authorized_position_03_pending_dispatch",
   "design_approval": {
     "date": "2026-11-27",
     "confirmed": true,
@@ -17,11 +17,11 @@
   },
   "current_task": {
     "id": "T08",
-    "status": "blocked",
-    "title": "E01 — segundo fallo técnico, revisión de viabilidad de custodia",
-    "acceptance": "Preservar P01/P02 sin replay; diagnosticar y comparar alternativa mínima de custodia, decidir continuidad sólo si integridad recuperable y beneficio proporcional."
+    "status": "in_progress",
+    "title": "E01 — posición sellada 03",
+    "acceptance": "Verificar ejecución real con Git nativo, terminal, metering y suspensión antes de P04; no replay de P01/P02."
   },
-  "next_action": "T08: revisar segundo fallo (intención 5 no confirmada en secuencia 18, terminal técnico íntegro), evaluar alternativa mínima de persistencia externa append-only o Git nativo sin pago ni nuevos sujetos; contrastar costo y garantías, no repetir la misma reparación sin evidencia. Mantener P01/P02 NA y no replay, P03 bloqueada. Si no se obtiene vía fiable proporcional, cerrar parcial/inconcluso.",
+  "next_action": "T08: emitir solicitud explícita única P03 vinculada a revisión canónica; reconciliar resultado antes de P04. P01/P02 NA, no replay. Si falla técnica material, suspender y revisión estratégica, no otra reparación por inercia.",
   "completed_tasks": [
     "T01",
     "T03",
@@ -260,6 +260,15 @@
         "ack_seconds": 19.551,
         "terminal_status": "technical_error",
         "pending_intents": 1
+      },
+      "native_custody_test": {
+        "observed_jobs": 1,
+        "observed_runner_seconds": 65,
+        "observed_model_calls": 0,
+        "remote_commits": 26,
+        "ack_seconds": 52.025,
+        "fixture_elapsed_seconds": 57.906,
+        "negative_disposition_checks": 4
       }
     },
     "preregistration": {
@@ -286,16 +295,10 @@
     "Banco sellado, procedimiento manual por afirmación y cálculo determinista verificados en siete entregas (6 completas, 1 truncada); 60 transcripciones concordantes y 15 fixtures. No independencia/cegamiento garantizados ni reproducibilidad entre evaluadores; evaluación semántica manual y sensibilidad documentadas.",
     "E01 posición 1: fallo de confirmación de custodia tras dos resultados, checkpoint remoto 11 no confirmado por runner y sin terminal. Causa raíz desconocida; alcance del prefijo recuperado verificado, SHA-256 payload pendiente de recálculo independiente.",
     "P01: seis snapshots y hash verificados; conciliación externa específica, causa original no concluyente. Confirmación inmutable/lost-response fixture superado; versión definitiva de lector de disposición por hash no ejercitada integrada. P01 NA y sin stop; reserva de intención pendiente.",
-    "P02: terminal íntegro y SHA-256 verificado, intención 5 sin resultado, fallo AssertionError sin pila/mensaje; ausencia de commit de seq 18 distinta de P01. Causa exacta desconocida y fiabilidad de custodia no acreditada; dos fallos externos y ningún dato primario completo."
+    "P02: terminal íntegro y SHA-256 verificado, intención 5 sin resultado, fallo AssertionError sin pila/mensaje; ausencia de commit de seq 18 distinta de P01. Causa exacta desconocida y fiabilidad de custodia no acreditada; dos fallos externos y ningún dato primario completo.",
+    "Native Git custody verified on 26 fictitious remote commits, lost-response/stale-read and failed-push injections; no real subject with this backend yet. Original P01/P02 root causes remain unknown; P01/P02 NA, first block incomplete, version confound."
   ],
-  "blockers": [
-    {
-      "scope": "T08/E01",
-      "status": "suspended_recurrent_technical_failure",
-      "reason": "P02 terminó con technical_error, intención pendiente y sin entrega. Corrección de custodia previa no evitó nueva interrupción; P01/P02 preservadas.",
-      "resolution": "No replay ni P03. Comparar alternativa mínima que reduzca incertidumbre/fragilidad de persistencia; sólo continuar con integridad y proporcionalidad justificadas, o cerrar inconcluso."
-    }
-  ],
+  "blockers": [],
   "constraints": [
     "No ejecutar E01 antes de T07 y puerta M0",
     "No modificar diseñador vigente",
@@ -368,7 +371,9 @@
       "evidence/E01/P01-custody-failure-01.md",
       "evidence/E01/P01-custody-repair-01.md",
       "decisions/amendments/E01-custody-reconciliation-v4.md",
-      "evidence/E01/P02-technical-failure-01.md"
+      "evidence/E01/P02-technical-failure-01.md",
+      "evidence/E01/native-custody-check-01.md",
+      "decisions/amendments/E01-native-custody-v5.md"
     ],
     "audits": [
       "audits/design-review-2026-11-27.md"
@@ -383,10 +388,10 @@
     "observational_record": "research/emergent-methodological-observations.md"
   },
   "last_transaction": {
-    "id": "E01-P02-TECHNICAL-FAILURE-2026-12-06",
-    "parent_commit": "c43002eea9fa84bbae8b4c055ec101ef4341ea14",
-    "record": "LOG.md#e01-p02-technical-failure-2026-12-06",
-    "verification": "Public evidence/log/decisions/state exact readback; private terminal checkpoint payload SHA-256, claim, log/ACK and metering verified; no replay or P03."
+    "id": "E01-NATIVE-CUSTODY-2026-12-06",
+    "parent_commit": "64ace66cec5c52266e91923f4a010646384adfb7",
+    "record": "LOG.md#e01-native-custody-2026-12-06",
+    "verification": "Public evidence/amendment/log/decisions/state exact readback; six private source/disposition hashes and preregistration checked; technical job success verified; no P03 dispatch yet."
   },
   "partial_tasks": {},
   "reserved_bank": {
@@ -398,37 +403,41 @@
     "verification": "evidence/M0/T05-bank-seal-01.md"
   },
   "execution_authorization": {
-    "status": "suspended",
+    "status": "authorized",
     "bank_commitment_sha256": "8b90f9ba79e5e21adb37ea769869b549e2c6dbe2ad73345d8edbec0a96056f99",
     "preregistration_path": "evidence/M0/T07-preregistration-v1.md",
     "preregistration_sha256": "e9bc0563cdcb68b7268b7391d1d9e2a3b5ef10aadf2e08657aad189fab71dacb",
-    "launcher_sha256": "c77efc5929f18e3ec013c77b2d12899a39e742f6ba92a8b51f74df89460d2c76",
-    "custody_sha256": "ba0fc83f47cfd12ef351a22ea3058b7a5eeefbdbc289c7f4e1ec67ba30d88586",
+    "launcher_sha256": "2f56ae9fc23bba2f759fe43c3cb00e65b0f5d69b11cc6f990c43236e09b19deb",
+    "custody_sha256": "18c53031ecaa9e08da14484050d99f83104299145f24c0153638949aaf507d92",
     "evaluator_sha256": "c7aa43920177c77add2421fa35ae42d2661081c2bb8354386a1150e62d5351b9",
     "wrapper_sha256": "85aaea4b8f70548829dabc77244fd2d7ccc845c4c14248a72145f6967d0c580e",
     "workflow_sha256": "9236a0176b846a46f901557355a83cd356ca5af1df910e62a167edf11fb71fc9",
-    "trigger_amendment_path": "decisions/amendments/E01-custody-reconciliation-v4.md",
-    "trigger_amendment_sha256": "f16addb8e3506ddcc52d23697899eab908e285c98dee83286065007dccc2a076",
-    "authorized_position": null,
-    "request_id": "E01-P02-v4-20261206",
+    "trigger_amendment_path": "decisions/amendments/E01-native-custody-v5.md",
+    "trigger_amendment_sha256": "0e8ab43307b26c87ccb2df1f7a2b12bcdacf6b2961438e0c650aeaa34816507e",
+    "authorized_position": 3,
+    "request_id": "E01-P03-v5-20261206",
     "free_admission_basis": "user_attestation_and_nominal_conservative_reservation_actual_balance_unknown",
     "p01_external_disposition": {
       "position": 1,
       "sha256": "717ee1944f22cf0c5c517f8c46f858ccf14017cd02a3259759a619e1a778c0df"
+    },
+    "p02_external_disposition": {
+      "position": 2,
+      "sha256": "af7ac5f1964e11c06fddb87ba511f8930139bca4cc9422d97df03bb025042432"
     }
   },
   "pilot_progress": {
     "positions_total": 18,
     "positions_terminal": 1,
     "positions_claimed_confirmed": 2,
-    "next_position": null,
-    "dispatch_status": "suspended_recurrent_technical_failure",
-    "request_id": "E01-P02-v4-20261206",
+    "next_position": 3,
+    "dispatch_status": "authorized_not_yet_sent",
+    "request_id": "E01-P03-v5-20261206",
     "preclaim_failed_dispatches": 1,
     "positions_failed_external": 2,
     "complete_deliveries": 0,
     "last_position": 2,
     "pending_model_intent": true,
-    "positions_administratively_reconciled": 1
+    "positions_administratively_reconciled": 2
   }
 }

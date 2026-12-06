@@ -197,3 +197,6 @@
 
 ## E01-P02-TECHNICAL-FAILURE-2026-12-06
 - [P02: fallo técnico terminal](evidence/E01/P02-technical-failure-01.md): job success administrativo (37 s), controlador technical_error, cuatro respuestas/4338 tokens, cuatro acciones y diez ACK. Terminal secuencia 20 íntegro; intención 5 pendiente, sin entrega. P01/P02 NA, suspensión, sin replay/P03. Revisar alternativa mínima de persistencia antes de invertir más.
+
+## E01-NATIVE-CUSTODY-2026-12-06
+- [Git nativo](evidence/E01/native-custody-check-01.md) y [E01-E](decisions/amendments/E01-native-custody-v5.md): 26/26 commits remotos, job 65 s, 52.025 s confirmaciones; recuperación y negativos superados sin inferencia. P02 conciliada como fallo técnico, P01 intacta; P03 autorizada sin emitir. No ampliar infraestructura por inercia.
