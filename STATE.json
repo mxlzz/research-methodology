@@ -21,7 +21,7 @@
     "title": "E01 — normalización semántica de entregas opacas",
     "acceptance": "Anotar K/P, vínculos de evidencia y diagnósticos de 18 paquetes sin mapa ni verdad; verificar anclas y cerrar anotación antes de puntuar."
   },
-  "next_action": "T09: normalizar paquetes opacos congelados, sin revelar mapa ni verdad de caso; mantener 13 entregas completas, cuatro fallos y P18 no ejecutada como NA. Después verificación determinista y análisis emparejado por familia.",
+  "next_action": "T09: normalizar únicamente paquetes privados v1.1, 46 eventos corregidos, anclas exactas, sin oro ni mapa; cerrar anotaciones antes de verificación determinista.",
   "completed_tasks": [
     "T01",
     "T03",
@@ -576,7 +576,8 @@
       "evidence/E01/P15-terminal-reconciliation-01.md",
       "evidence/E01/P16-terminal-reconciliation-01.md",
       "evidence/E01/P17-provider-rejection-01.md",
-      "evidence/E01/T09-packet-preparation-01.md"
+      "evidence/E01/T09-packet-preparation-01.md",
+      "evidence/E01/T09-packet-correction-01.md"
     ],
     "audits": [
       "audits/design-review-2026-11-27.md"
@@ -591,10 +592,10 @@
     "observational_record": "research/emergent-methodological-observations.md"
   },
   "last_transaction": {
-    "id": "E01-T08-PARTIAL-COLLECTION-T09-PACKETS-2026-12-06",
-    "parent_commit": "90c8286526d5ed2de11ba19f15d9631db8410c6a",
-    "record": "LOG.md#e01-t08-partial-collection-t09-packets-2026-12-06",
-    "verification": "Private immutable packet/map/cost readback, identity/aggregate/accounting checks; public exact readback."
+    "id": "E01-T09-PACKET-FAMILY-CORRECTION-2026-12-06",
+    "parent_commit": "678442af4daed776cc2151fe568776cf16236ecf",
+    "record": "LOG.md#e01-t09-packet-family-correction-2026-12-06",
+    "verification": "All three corrected private files exact readback; source blob/identity, event counts/types and trajectory mapping checked; public exact readback."
   },
   "partial_tasks": {
     "T08": {
@@ -661,10 +662,12 @@
     "complete_packets": 13,
     "incomplete_packets": 4,
     "not_executed_packets": 1,
-    "scientific_events": 35,
+    "scientific_events": 46,
     "annotations_closed": false,
     "truth_opened": false,
     "arm_map_revealed_for_scoring": false,
-    "independent_evaluation": false
+    "independent_evaluation": false,
+    "packet_version": "v1.1",
+    "packet_correction": "evidence/E01/T09-packet-correction-01.md"
   }
 }

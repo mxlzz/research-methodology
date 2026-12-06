@@ -179,3 +179,5 @@
 - 2026-12-06 (E01-P17-HTTP400-RECONCILED-P18-TOOL-BLOCKED-2026-12-06): preservar segundo rechazo HTTP 400 y suspensión por control de herramienta; no eludir, no repetir, no atribuir a cuota. Si no hay vía autorizada, evaluar piloto parcial.
 
 - 2026-12-06 (E01-T08-PARTIAL-COLLECTION-T09-PACKETS-2026-12-06): cerrar E01 parcial por control real sin vía autorizada identificada, no eludir ni reabrir tras evaluación; avanzar T09 con faltantes y análisis de sensibilidad fijado. Paquetes congelados, normalización antes de verdad.
+
+- 2026-12-06 (E01-T09-PACKET-FAMILY-CORRECTION-2026-12-06): usar v1.1 corregida, sin cambiar métricas ni entregas; no interpretar 35 eventos como total de evidencia.
