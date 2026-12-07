@@ -217,3 +217,5 @@
 - 2026-12-07 (M2-T15-C4-ADMISSION-2026-12-07). Aceptar admisión C0/C4 tras desarrollo completo, sellado y [prerregistro](../evidence/M2/T15-c4-preregistration-v1.md). Mantener salida3000/proxy8400 comunes y resto de límites. Autorizar recolección serial bajo las reglas fijadas.
 
 - 2026-12-07 (M2-T16-C4-CLOSED-2026-12-07). Cerrar recolección C0/C4 completa y avanzar evaluación opaca según prerregistro. Sin nuevas posiciones ni reintentos. [Evidencia](../evidence/M2/T16-c4-collection-closed.md).
+
+- 2026-12-07 (M2-T17-C4-ANALYSIS-CLOSED-2026-12-07). Cerrar C0/C4 como resultado exploratorio sin beneficio observado del mecanismo aislado. Reservar C4, no avanzar combinación o transferencia. Conservar entrega degradada y sensibilidad exploratoria sin sustituir el primario. [Revisión](../audits/M2-C4-gate-review-2026-12-07.md).

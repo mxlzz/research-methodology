@@ -25,3 +25,7 @@ Fecha 03/12/2026; M0-REORIENTATION-2026-12-03.
 ## 06/12/2026 — Saldo declarado y parada en M2
 
 En quince entregas de M2 hubo doce declaraciones de saldo y nueve discordaron con el instrumento. Diez cierres voluntarios dejaron una acción científica viable. En los pares C3−C1 la comprobación explícita redujo este diagnóstico dos veces y lo dejó igual tres veces. La interpretación se limita a estas sesiones de calibración y a afirmaciones explícitas. La decisión de dirección conserva el saldo observado externamente como diagnóstico y reserva la instrucción de cierre para un eventual contraste directo con C0. [Análisis emparejado](../evidence/M2/T13-paired-analysis-v1.md).
+
+## 07/12/2026 — Comprobación de cierre aislada C4
+
+En ocho pares completos C4 no mejoró K y aumentó el consumo mediano 5,8%; oportunidades omitidas 4/8 frente a2/8 C0. Siete de quince saldos declarados discordaron con el instrumento. Un caso mostró evidencia certificable con entrega degradada. El mecanismo de cierre no garantizó ni uso correcto del saldo ni comunicación correcta de los hallazgos en esta cohorte. Son observaciones de cuatro casos, con causalidad general incierta. Se reserva C4 sin ampliar por inercia. [Análisis](../evidence/M2/T17-c4-paired-analysis-v1.md).

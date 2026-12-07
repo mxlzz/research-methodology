@@ -369,3 +369,7 @@
 ## M2-T17-C4-SCORING-2026-12-07
 
 - [Evaluación scoring](evidence/M2/T17-c4-scoring.md). Hito privado congelado y verificado según prerregistro.
+
+## M2-T17-C4-ANALYSIS-CLOSED-2026-12-07
+
+- [Análisis](evidence/M2/T17-c4-paired-analysis-v1.md) y [puerta](audits/M2-C4-gate-review-2026-12-07.md). 16/16 entregas, ocho pares. C4−C0 mediana K0 pp, +5,8% tokens, cinco empates y tres pérdidas. Preservar entrega degradada y sensibilidad. T17 completa; reservar C4.

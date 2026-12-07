@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "project": "research-methodology",
-  "status": "M2_C4_collection_closed_evaluation_required",
+  "status": "M2_C4_closed_exploratory_negative",
   "design_approval": {
     "date": "2026-11-27",
     "confirmed": true,
@@ -9,18 +9,18 @@
   },
   "phase": "M2",
   "gate": {
-    "id": "M2",
+    "id": "M2-C4",
     "status": "accepted_exploratory_closed",
-    "evidence": "audits/M2-gate-review-2026-12-06.md",
-    "scope": "Completed exploratory prospective comparison of C0/C1/C3; reserve C3 for a prospective direct contrast if justified."
+    "evidence": "audits/M2-C4-gate-review-2026-12-07.md",
+    "scope": "Complete C0/C4 contrast; no incremental benefit in this cohort, reserve C4."
   },
   "current_task": {
     "id": "T17",
-    "status": "in_progress",
-    "title": "Evaluación C0/C4",
-    "acceptance": "Anotaciones antes de verdad, puntajes antes de mapa, comparación emparejada y revisión."
+    "status": "completed",
+    "title": "Evaluación y cierre C0/C4",
+    "acceptance": "Ocho pares reconciliados, puntajes previos al mapa, sensibilidad y dictamen preservados."
   },
-  "next_action": "T17: abrir mapa para contraste C4−C0 sobre los ocho bloques, evaluar sensibilidad y cerrar puerta.",
+  "next_action": "C0/C4 cerrado. No repetir ni combinar C4 por inercia. El titular debe decidir la dirección de una nueva pregunta experimental antes de otra campaña.",
   "completed_tasks": [
     "T01",
     "T03",
@@ -36,7 +36,8 @@
     "T13",
     "T14",
     "T15",
-    "T16"
+    "T16",
+    "T17"
   ],
   "experiments": {
     "started": 0,
@@ -613,14 +614,16 @@
       "evidence/M2/T16-c4-p12-verified.md",
       "evidence/M2/T16-c4-collection-closed.md",
       "evidence/M2/T17-c4-normalization.md",
-      "evidence/M2/T17-c4-scoring.md"
+      "evidence/M2/T17-c4-scoring.md",
+      "evidence/M2/T17-c4-paired-analysis-v1.md"
     ],
     "audits": [
       "audits/design-review-2026-11-27.md",
       "audits/M1-gate-review-2026-12-06.md",
       "audits/M2-T11-admission-2026-12-06.md",
       "audits/M2-gate-review-2026-12-06.md",
-      "audits/M2-C4-admission-2026-12-07.md"
+      "audits/M2-C4-admission-2026-12-07.md",
+      "audits/M2-C4-gate-review-2026-12-07.md"
     ],
     "amendments": [
       "decisions/amendments/E01-backend-variation-v1.md",
@@ -632,10 +635,10 @@
     "observational_record": "research/emergent-methodological-observations.md"
   },
   "last_transaction": {
-    "id": "M2-T17-C4-SCORING-2026-12-07",
-    "parent_commit": "7d5621895fb9570cd0e1081fb750af0d0f2d01d5",
-    "record": "LOG.md#m2-t17-c4-scoring-2026-12-07",
-    "verification": "Private stage hash and exact canonical bytes readback verified."
+    "id": "M2-T17-C4-ANALYSIS-CLOSED-2026-12-07",
+    "parent_commit": "a7466f71cb59db9d7d0ab6f8bd6136ec2ffdc35b",
+    "record": "LOG.md#m2-t17-c4-analysis-closed-2026-12-07",
+    "verification": "Private paired digest and canonical analysis, review, observation, log, decisions and state exact readback."
   },
   "partial_tasks": {
     "T08": {
@@ -1095,6 +1098,52 @@
         "opportunities": 6,
         "postCoverage": 0
       }
+    },
+    "evaluation_paired": {
+      "status": "closed",
+      "sha256": "ba28d8f3b9e5eece103b56954b9438fe8289f07493a531096b08121fa4ae04c8",
+      "evidence": "evidence/M2/T17-c4-paired-analysis-v1.md",
+      "review": "audits/M2-C4-gate-review-2026-12-07.md",
+      "summary": {
+        "plannedPairs": 8,
+        "deltaK": {
+          "n": 8,
+          "median": 0,
+          "range": [
+            -0.8888888888888888,
+            0
+          ]
+        },
+        "deltaP": {
+          "n": 8,
+          "median": -0.05555555555555555,
+          "range": [
+            -0.8888888888888888,
+            0
+          ]
+        },
+        "relativeTokenDelta": {
+          "n": 8,
+          "median": 0.057922111019299304,
+          "range": [
+            -0.20138281808789638,
+            0.10350688853104312
+          ]
+        },
+        "relativeObservedTokenDelta": {
+          "n": 8,
+          "median": 0.057922111019299304,
+          "range": [
+            -0.20138281808789638,
+            0.10350688853104312
+          ]
+        },
+        "meanKExtremeBounds": [
+          -0.16666666666666669,
+          -0.16666666666666669
+        ]
+      },
+      "independent_evaluation": false
     }
   }
 }
