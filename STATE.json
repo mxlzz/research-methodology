@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "project": "research-methodology",
-  "status": "M2_C4_closed_P2_direction_proposed_review_required",
+  "status": "M2_P2_longitudinal_candidate_development_validation_pending",
   "design_approval": {
     "date": "2026-11-27",
     "confirmed": true,
@@ -15,12 +15,12 @@
     "scope": "Complete C0/C4 contrast; no incremental benefit in this cohort, reserve C4."
   },
   "current_task": {
-    "id": "T18",
-    "status": "review_required",
-    "title": "Decidir contraste focalizado de continuidad y recuperación P2",
-    "acceptance": "Aprobación de nueva dirección/comparadores H0/H1 antes de preparación operativa y prerregistro."
+    "id": "T20",
+    "status": "ready_for_development",
+    "title": "Validación de constructo longitudinal y recuperación P2",
+    "acceptance": "Fixture de recuperación con acceso igualitario, prueba de desarrollo real, validez discriminante y presupuesto común; comparadores definitivos revisados antes de banco/prerregistro/admisión."
   },
-  "next_action": "Solicitar revisión del titular de propuesta P2/H0/H1. Si se aprueba, preparar constructo mínimo y protocolo prospectivo; mantener M2-C4 cerrado y no ejecutar sin prerregistro/admisión.",
+  "next_action": "T20: validar el constructo candidato T19 con fixture y desarrollo separado desde ruta autorizada; definir comparadores y límites definitivos prospectivos. No iniciar sujetos antes de prerregistro/admisión.",
   "completed_tasks": [
     "T01",
     "T03",
@@ -37,7 +37,9 @@
     "T14",
     "T15",
     "T16",
-    "T17"
+    "T17",
+    "T18",
+    "T19"
   ],
   "experiments": {
     "started": 0,
@@ -616,7 +618,8 @@
       "evidence/M2/T17-c4-normalization.md",
       "evidence/M2/T17-c4-scoring.md",
       "evidence/M2/T17-c4-paired-analysis-v1.md",
-      "evidence/M2/T18-direction-review-v0.1.md"
+      "evidence/M2/T18-direction-review-v0.1.md",
+      "evidence/M2/T19-longitudinal-construct-v0.1.md"
     ],
     "audits": [
       "audits/design-review-2026-11-27.md",
@@ -637,10 +640,10 @@
     "observational_record": "research/emergent-methodological-observations.md"
   },
   "last_transaction": {
-    "id": "M2-T18-STRATEGIC-ALIGNMENT-REVIEW-2026-12-07",
-    "parent_commit": "9fbdf8ff0e1c00cf234884baea6d9efefc92d4fb",
-    "record": "LOG.md#m2-t18-strategic-alignment-review-2026-12-07",
-    "verification": "Mandate, plan, gate reports, E01 family counts and aggregate known costs reconciled; strategic review and log exact readback; decision file unchanged; no experimental changes."
+    "id": "M2-T19-LONGITUDINAL-CONSTRUCT-2026-12-07",
+    "parent_commit": "a553912349f4491fe78614c14601cb9b2ae1ad1a",
+    "record": "LOG.md#m2-t19-longitudinal-construct-2026-12-07",
+    "verification": "20-world development enumeration executed; amendment, candidate design, plan, log and decisions exact readback before state."
   },
   "partial_tasks": {
     "T08": {
@@ -1154,13 +1157,32 @@
     "evidence": "evidence/M2/T18-direction-review-v0.1.md",
     "hypothesis": "P2",
     "conditions": [
+      "C0-I free interrupted",
       "H0 free-form handoff",
       "H1 structured handoff"
     ],
-    "approved": false,
+    "approved": true,
     "preregistered": false,
     "authorized_to_execute": false,
     "observed_subject_runs": 0,
-    "strategic_review": "audits/M2-strategic-alignment-review-2026-12-07.md"
+    "strategic_review": "audits/M2-strategic-alignment-review-2026-12-07.md",
+    "approval_scope": "Reorientación y preparación solicitadas por titular; comparadores candidatos, revisión definitiva antes de campaña",
+    "amendment": "decisions/amendments/M2-longitudinal-direction-2026-12-07.md"
+  },
+  "p2_candidate": {
+    "design": "evidence/M2/T19-longitudinal-construct-v0.1.md",
+    "development_worlds": 20,
+    "conditions": [
+      "C0-I",
+      "H0",
+      "H1"
+    ],
+    "construct_validity": "analytical_only",
+    "technical_validation": "pending",
+    "preregistered": false,
+    "authorized_to_execute": false,
+    "observed_subject_runs": 0,
+    "observed_model_calls": 0,
+    "paid_amount_authorized": 0
   }
 }
