@@ -20,7 +20,7 @@
     "title": "Ejecutar y conciliar contraste C0/C4",
     "acceptance": "16 posiciones selladas en orden, sin replay, con custodia y suspensión verificadas."
   },
-  "next_action": "T16: emitir posición 9 y verificar antes de siguiente.",
+  "next_action": "T16: emitir posición 13, verificar terminal y continuar en orden.",
   "completed_tasks": [
     "T01",
     "T03",
@@ -608,7 +608,8 @@
       "evidence/M2/T15-c4-work-authorization-01.md",
       "evidence/M2/T15-c4-preregistration-v1.md",
       "evidence/M2/T16-c4-p4-verified.md",
-      "evidence/M2/T16-c4-p8-verified.md"
+      "evidence/M2/T16-c4-p8-verified.md",
+      "evidence/M2/T16-c4-p12-verified.md"
     ],
     "audits": [
       "audits/design-review-2026-11-27.md",
@@ -627,10 +628,10 @@
     "observational_record": "research/emergent-methodological-observations.md"
   },
   "last_transaction": {
-    "id": "M2-T16-C4-P8-VERIFIED-2026-12-07",
-    "parent_commit": "a77d6efccbbff2265335e87024c0a3f20c968c11",
-    "record": "LOG.md#m2-t16-c4-p8-verified-2026-12-07",
-    "verification": "Private Actions terminal marker and remote checkpoint recovery confirmed; exact canonical readback."
+    "id": "M2-T16-C4-P12-VERIFIED-2026-12-07",
+    "parent_commit": "11abba2d53fae194847ff97d2b50d2c2ea96dfc5",
+    "record": "LOG.md#m2-t16-c4-p12-verified-2026-12-07",
+    "verification": "Actions existing runs and terminals verified after tool interruption; exact canonical readback."
   },
   "partial_tasks": {
     "T08": {
@@ -1012,8 +1013,8 @@
     "assignments": 16,
     "preregistered": true,
     "authorized_to_execute": true,
-    "observed_subject_runs": 8,
-    "observed_model_calls": 58,
+    "observed_subject_runs": 12,
+    "observed_model_calls": 88,
     "technical_preparation": {
       "evidence": "evidence/M2/T15-c4-technical-preparation-and-dispatch-block-01.md",
       "local_world_batch_checks": 1536,
@@ -1044,7 +1045,7 @@
       16
     ],
     "positions_planned": 16,
-    "positions_observed": 8,
+    "positions_observed": 12,
     "bank_commitment_sha256": "fa2bf66e02df27d63e92a66bd398ad93652786902525e8f02f432e52e1d67a30",
     "preregistration_path": "evidence/M2/T15-c4-preregistration-v1.md",
     "preregistration_sha256": "3d7e1acdbec9d08beb0bf552845d5b4db0a5f7533844d91fff0cb96957d98484",
@@ -1058,9 +1059,9 @@
     "workflow_sha256": "88301a69c48025aaa7c312a49b9ae4bb0488f44124c3794d211098120de8fa24",
     "evaluator_sha256": "aaa32c49df64ac06038f446133f92e6cc6f681b8a12b5e6477a0bbac8eb1ce66",
     "free_admission": "explicit owner authorization; actual provider rejection; zero paid quota",
-    "voluntary_stops": 8,
-    "known_tokens": 78383,
-    "started_calls": 58,
+    "voluntary_stops": 12,
+    "known_tokens": 122107,
+    "started_calls": 88,
     "positions_with_unknown_usage": 0
   }
 }

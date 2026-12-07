@@ -352,4 +352,8 @@
 
 ## M2-T16-C4-P8-VERIFIED-2026-12-07
 
-- [Conciliación](evidence/M2/T16-c4-p8-verified.md). 8/16 terminales y 8 entregas; 78383 tokens confirmados. 
+- [Conciliación](evidence/M2/T16-c4-p8-verified.md). 8/16 terminales y 8 entregas; 78383 tokens confirmados.
+
+## M2-T16-C4-P12-VERIFIED-2026-12-07
+
+- [Conciliación](evidence/M2/T16-c4-p12-verified.md). 12/16 entregas, 122107 tokens confirmados. Continúa posición13.
