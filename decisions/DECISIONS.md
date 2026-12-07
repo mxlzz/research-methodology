@@ -227,3 +227,5 @@
 - 2026-12-07 (M2-T20-RECOVERY-FIXTURE-2026-12-07): aceptar sólo el contrato local de recuperación de [T20](../evidence/M2/T20-recovery-fixture-result-01.md); mantener C0-I/H0/H1 candidatos y T20 abierto para validar comportamiento, costo y admisión real. No fijar parámetros finales ni iniciar campaña.
 
 - 2026-12-07 (M2-T20-ADAPTIVE-RECOVERY-COST-2026-12-07): mantener cuatro créditos candidatos y acceso común al historial; no fabricar ventaja de memoria. [Resultado analítico](../evidence/M2/T20-adaptive-recovery-cost-01.md) muestra retests adaptativos como rival; aceptar prueba real de desarrollo C0-I para factibilidad antes de decidir validez de banco. No congelar tratamientos/ejecución de campaña aún.
+
+- 2026-12-07 (M2-T20-WORK-MINIMAL-HANDOFF-2026-12-07): aplicar delegación mínima por solicitud del titular: preparación/interpretación/registro en chat, Work sólo operación faltante. [T20](../evidence/M2/T20-work-handoff-and-rubric-01.md) contiene rúbrica candidata, fuentes fijadas y workflow de desarrollo único; no confundir preparación con admisión real ni autorizar campaña. Mantener métricas causales y predictivas separadas.
