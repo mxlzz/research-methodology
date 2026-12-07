@@ -379,3 +379,6 @@
 
 ## M2-T18-STRATEGIC-ALIGNMENT-REVIEW-2026-12-07
 - [Revisión estratégica](audits/M2-strategic-alignment-review-2026-12-07.md): 43/51 corridas de calibración, 13 instancias distintas, subtotal conocido de campaña/desarrollo 513792 tokens; alineación formal sustancial y científica parcial. Recomendar constructo longitudinal informativo y referencia libre interrumpida para evaluar P2, sujeto a decisión humana. No cambia la propuesta vigente ni autoriza nueva campaña.
+
+## M2-T19-LONGITUDINAL-CONSTRUCT-2026-12-07
+- [Enmienda](decisions/amendments/M2-longitudinal-direction-2026-12-07.md) y [T19](evidence/M2/T19-longitudinal-construct-v0.1.md): reorientación autorizada para preparación. Enumeración real 20 mundos: 4/20 identificables sólo con evidencia de estrés, 20/20 con dos basales, estrés combinado y estrés A; candidato de dos sesiones, no prueba de agentes. C0-I/H0/H1 candidatos, T20 validación técnica/actor de desarrollo y revisión antes de nueva cohorte. Sin nuevas corridas ni gasto.
