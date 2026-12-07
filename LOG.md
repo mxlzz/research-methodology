@@ -376,3 +376,6 @@
 
 ## M2-T18-DIRECTION-REVIEW-2026-12-07
 - [Revisión de dirección](evidence/M2/T18-direction-review-v0.1.md): 51/52 asignaciones ejecutadas y 44 entregas acumuladas, 438017 tokens conocidos de campaña; no agrupar efectos. C4 reservado. Propuesta P2 de recuperación tras interrupción común, H0 texto libre/H1 estructura mínima, pendiente aprobación de comparadores. Conciliar candidato T14 obsoleto con cierre C4. Sin nuevas corridas.
+
+## M2-T18-STRATEGIC-ALIGNMENT-REVIEW-2026-12-07
+- [Revisión estratégica](audits/M2-strategic-alignment-review-2026-12-07.md): 43/51 corridas de calibración, 13 instancias distintas, subtotal conocido de campaña/desarrollo 513792 tokens; alineación formal sustancial y científica parcial. Recomendar constructo longitudinal informativo y referencia libre interrumpida para evaluar P2, sujeto a decisión humana. No cambia la propuesta vigente ni autoriza nueva campaña.
