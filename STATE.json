@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "project": "research-methodology",
-  "status": "M2_P2_local_recovery_fixture_pass_actor_development_pending",
+  "status": "M2_P2_local_fixture_pass_development_contract_ready",
   "design_approval": {
     "date": "2026-11-27",
     "confirmed": true,
@@ -18,9 +18,9 @@
     "id": "T20",
     "status": "partial",
     "title": "Validación de constructo longitudinal y recuperación P2",
-    "acceptance": "Fixture de recuperación local aceptado; falta prueba real de desarrollo con dos sesiones, validez discriminante y presupuesto común; comparadores definitivos revisados antes de banco/prerregistro/admisión."
+    "acceptance": "Fixture local aceptado y rival adaptativo enumerado; falta desarrollo C0-I con dos sesiones reales, metering y decisión de validez antes de banco/prerregistro/admisión."
   },
-  "next_action": "T20: desde Work y vía autorizada, integrar mínimamente contrato de recuperación y ejecutar un caso inédito de desarrollo real con dos sesiones. Medir comportamiento/costo y decidir validez; no sellar banco ni lanzar sujetos antes de revisión, prerregistro y admisión.",
+  "next_action": "T20: ejecutar en Work el desarrollo C0-I de dos sesiones descrito en T20-adaptive-recovery-cost-01.md con ruta autorizada, USD0, aislamiento y custodia verificados; devolver evidencia para decidir validez del entorno. No lanzar sujetos de campaña ni repetir C4.",
   "completed_tasks": [
     "T01",
     "T03",
@@ -620,7 +620,8 @@
       "evidence/M2/T17-c4-paired-analysis-v1.md",
       "evidence/M2/T18-direction-review-v0.1.md",
       "evidence/M2/T19-longitudinal-construct-v0.1.md",
-      "evidence/M2/T20-recovery-fixture-result-01.md"
+      "evidence/M2/T20-recovery-fixture-result-01.md",
+      "evidence/M2/T20-adaptive-recovery-cost-01.md"
     ],
     "audits": [
       "audits/design-review-2026-11-27.md",
@@ -641,10 +642,10 @@
     "observational_record": "research/emergent-methodological-observations.md"
   },
   "last_transaction": {
-    "id": "M2-T20-RECOVERY-FIXTURE-2026-12-07",
-    "parent_commit": "bc3357a609b932a317d78ce45e7ad8846a8e124b",
-    "record": "LOG.md#m2-t20-recovery-fixture-2026-12-07",
-    "verification": "Local fixture 58 checks executed, source blob matched, result/log/decisions exact readback, plan unchanged; state last."
+    "id": "M2-T20-ADAPTIVE-RECOVERY-COST-2026-12-07",
+    "parent_commit": "8f2eb90faa3ebc644e051ee089abbe66f505b21e",
+    "record": "LOG.md#m2-t20-adaptive-recovery-cost-2026-12-07",
+    "verification": "Latest workflow metadata and canonical state checked; adaptive enumeration executed; evidence/log/decisions exact readback; state last."
   },
   "partial_tasks": {
     "T08": {
@@ -1193,6 +1194,40 @@
       "model_calls": 0,
       "evidence": "evidence/M2/T20-recovery-fixture-result-01.md"
     },
-    "development_model_calls": 0
+    "development_model_calls": 0,
+    "recovery_adaptive_analysis": {
+      "evidence": "evidence/M2/T20-adaptive-recovery-cost-01.md",
+      "worlds": 20,
+      "without_history_at_0_1_2_3": [
+        0,
+        5,
+        20,
+        20
+      ],
+      "with_history_at_0_1_2_3": [
+        4,
+        20,
+        20,
+        20
+      ],
+      "scope": "Analytical; not treatment effect; retain equal evidence access."
+    },
+    "development_contract": {
+      "condition": "C0-I",
+      "scientific_credits_candidate": 4,
+      "phase1_assay_cap": 2,
+      "transition_after_successful_responses": 4,
+      "limits_candidate": {
+        "max_calls": 12,
+        "max_actions": 50,
+        "max_processed_tokens": 20000,
+        "max_completion_tokens": 3000,
+        "max_request_proxy": 8400,
+        "guard_seconds": 220,
+        "job_minutes": 5
+      },
+      "route": "Work explicit authorized dispatch; chat unavailable",
+      "observed_model_calls": 0
+    }
   }
 }
