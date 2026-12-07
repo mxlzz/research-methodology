@@ -20,7 +20,7 @@
     "title": "Evaluación C0/C4",
     "acceptance": "Anotaciones antes de verdad, puntajes antes de mapa, comparación emparejada y revisión."
   },
-  "next_action": "T17: generar 16 paquetes opacos privados, congelar normalización antes de verdad y puntuación antes de mapa.",
+  "next_action": "T17: puntuar anotaciones congeladas con referencia sellada antes de abrir mapa.",
   "completed_tasks": [
     "T01",
     "T03",
@@ -611,7 +611,8 @@
       "evidence/M2/T16-c4-p4-verified.md",
       "evidence/M2/T16-c4-p8-verified.md",
       "evidence/M2/T16-c4-p12-verified.md",
-      "evidence/M2/T16-c4-collection-closed.md"
+      "evidence/M2/T16-c4-collection-closed.md",
+      "evidence/M2/T17-c4-normalization.md"
     ],
     "audits": [
       "audits/design-review-2026-11-27.md",
@@ -630,10 +631,10 @@
     "observational_record": "research/emergent-methodological-observations.md"
   },
   "last_transaction": {
-    "id": "M2-T16-C4-CLOSED-2026-12-07",
-    "parent_commit": "da3c0d416397d0d4c46fe8fed0fdd3f4f16e6283",
-    "record": "LOG.md#m2-t16-c4-closed-2026-12-07",
-    "verification": "Sixteen terminal markers and custodied recovery verified; exact canonical readback."
+    "id": "M2-T17-C4-NORMALIZATION-2026-12-07",
+    "parent_commit": "cfd44ecf9bbc6d75a5b9335534a70ca43e00ef8e",
+    "record": "LOG.md#m2-t17-c4-normalization-2026-12-07",
+    "verification": "Private stage hash and exact canonical bytes readback verified."
   },
   "partial_tasks": {
     "T08": {
@@ -1047,6 +1048,26 @@
     "voluntary_stops": 16,
     "known_tokens": 166612,
     "started_calls": 120,
-    "positions_with_unknown_usage": 0
+    "positions_with_unknown_usage": 0,
+    "evaluation_packets": {
+      "sha256": "2ca3a1dbccf8c5886fd81e097151b17ab6204622aaa813711a55d9bd0d3c18ad",
+      "source_map_sha256": "e20934df41f72ac7cf67f14b50e58198aad0c8c1331e1726b59b99a85c33360b",
+      "packets": 16,
+      "complete": 16
+    },
+    "evaluation_normalization": {
+      "sha256": "88edcf3a97ddb177ee258591e8103740220e8c9f5d8ff682e398bdddc99c07a1",
+      "counts": {
+        "point": 186,
+        "set": 80,
+        "missing": 22,
+        "conflict": 0,
+        "anchors": 1155,
+        "links": 454,
+        "saldo": 15,
+        "saldoErrors": 7,
+        "falseEvidence": 6
+      }
+    }
   }
 }

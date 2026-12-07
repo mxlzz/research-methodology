@@ -361,3 +361,7 @@
 ## M2-T16-C4-CLOSED-2026-12-07
 
 - [Recolección cerrada](evidence/M2/T16-c4-collection-closed.md). 16/16 entregas, 166612 tokens y 120 llamadas. Sigue evaluación opaca T17.
+
+## M2-T17-C4-NORMALIZATION-2026-12-07
+
+- [Evaluación normalization](evidence/M2/T17-c4-normalization.md). Hito privado congelado y verificado según prerregistro.
