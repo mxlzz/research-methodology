@@ -388,3 +388,6 @@
 
 ## M2-T20-ADAPTIVE-RECOVERY-COST-2026-12-07
 - [Enumeración adaptativa y contrato de desarrollo](evidence/M2/T20-adaptive-recovery-cost-01.md): 20 mundos, sin historia recuperada 5/20 identificables con un ensayo y 20/20 con dos; con historia 20/20 con uno. Riesgo de techo y costo de recuperar explícitos. T20 sigue parcial; siguiente paso ejecución de desarrollo real C0-I en Work, sin nuevas corridas de campaña.
+
+## M2-T20-WORK-MINIMAL-HANDOFF-2026-12-07
+- [Rúbrica y encargo mínimo](evidence/M2/T20-work-handoff-and-rubric-01.md): 10 checks analíticos; en 16/20 mundos predicción completa sin conocimiento causal completo sólo con estrés. Dominio P2 de desarrollo implementado y 14 aserciones locales verificadas; adaptación privada y workflow manual de un desarrollo C0-I preparados, todavía sin ejecución remota. Work sólo despacha; investigador recupera y analiza. Cuota Work agotada según titular. Sin nueva campaña.
