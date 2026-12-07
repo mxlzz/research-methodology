@@ -223,3 +223,5 @@
 - 2026-12-07 (M2-T18-DIRECTION-REVIEW-2026-12-07): preservar cierre C4 y priorizar como propuesta P2 continuidad/recuperación (H0 traspaso libre, H1 estructurado) sobre otra regla de parada. La nueva dirección no está aprobada ni prerregistrada; no iniciar sujetos. [Revisión](../evidence/M2/T18-direction-review-v0.1.md).
 
 - 2026-12-07 (M2-T19-LONGITUDINAL-CONSTRUCT-2026-12-07): incorporar [reorientación longitudinal](../decisions/amendments/M2-longitudinal-direction-2026-12-07.md) al plan a pedido del titular. Preparar P2 con referencia libre interrumpida y contrastes de documentación candidatos; conservar cierre C4, fases y mandato. Aceptar [T19](../evidence/M2/T19-longitudinal-construct-v0.1.md) como diseño analítico, no evidencia de efecto ni prerregistro. T20 debe resolver validez/viabilidad antes de congelación; no lanzar sujetos.
+
+- 2026-12-07 (M2-T20-RECOVERY-FIXTURE-2026-12-07): aceptar sólo el contrato local de recuperación de [T20](../evidence/M2/T20-recovery-fixture-result-01.md); mantener C0-I/H0/H1 candidatos y T20 abierto para validar comportamiento, costo y admisión real. No fijar parámetros finales ni iniciar campaña.
