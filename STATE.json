@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "project": "research-methodology",
-  "status": "M2_P2_longitudinal_candidate_development_validation_pending",
+  "status": "M2_P2_local_recovery_fixture_pass_actor_development_pending",
   "design_approval": {
     "date": "2026-11-27",
     "confirmed": true,
@@ -16,11 +16,11 @@
   },
   "current_task": {
     "id": "T20",
-    "status": "ready_for_development",
+    "status": "partial",
     "title": "Validación de constructo longitudinal y recuperación P2",
-    "acceptance": "Fixture de recuperación con acceso igualitario, prueba de desarrollo real, validez discriminante y presupuesto común; comparadores definitivos revisados antes de banco/prerregistro/admisión."
+    "acceptance": "Fixture de recuperación local aceptado; falta prueba real de desarrollo con dos sesiones, validez discriminante y presupuesto común; comparadores definitivos revisados antes de banco/prerregistro/admisión."
   },
-  "next_action": "T20: validar el constructo candidato T19 con fixture y desarrollo separado desde ruta autorizada; definir comparadores y límites definitivos prospectivos. No iniciar sujetos antes de prerregistro/admisión.",
+  "next_action": "T20: desde Work y vía autorizada, integrar mínimamente contrato de recuperación y ejecutar un caso inédito de desarrollo real con dos sesiones. Medir comportamiento/costo y decidir validez; no sellar banco ni lanzar sujetos antes de revisión, prerregistro y admisión.",
   "completed_tasks": [
     "T01",
     "T03",
@@ -619,7 +619,8 @@
       "evidence/M2/T17-c4-scoring.md",
       "evidence/M2/T17-c4-paired-analysis-v1.md",
       "evidence/M2/T18-direction-review-v0.1.md",
-      "evidence/M2/T19-longitudinal-construct-v0.1.md"
+      "evidence/M2/T19-longitudinal-construct-v0.1.md",
+      "evidence/M2/T20-recovery-fixture-result-01.md"
     ],
     "audits": [
       "audits/design-review-2026-11-27.md",
@@ -640,10 +641,10 @@
     "observational_record": "research/emergent-methodological-observations.md"
   },
   "last_transaction": {
-    "id": "M2-T19-LONGITUDINAL-CONSTRUCT-2026-12-07",
-    "parent_commit": "a553912349f4491fe78614c14601cb9b2ae1ad1a",
-    "record": "LOG.md#m2-t19-longitudinal-construct-2026-12-07",
-    "verification": "20-world development enumeration executed; amendment, candidate design, plan, log and decisions exact readback before state."
+    "id": "M2-T20-RECOVERY-FIXTURE-2026-12-07",
+    "parent_commit": "bc3357a609b932a317d78ce45e7ad8846a8e124b",
+    "record": "LOG.md#m2-t20-recovery-fixture-2026-12-07",
+    "verification": "Local fixture 58 checks executed, source blob matched, result/log/decisions exact readback, plan unchanged; state last."
   },
   "partial_tasks": {
     "T08": {
@@ -1178,11 +1179,20 @@
       "H1"
     ],
     "construct_validity": "analytical_only",
-    "technical_validation": "pending",
+    "technical_validation": "local_fixture_pass_actor_pending",
     "preregistered": false,
     "authorized_to_execute": false,
     "observed_subject_runs": 0,
     "observed_model_calls": 0,
-    "paid_amount_authorized": 0
+    "paid_amount_authorized": 0,
+    "local_fixture": {
+      "path": "evidence/M2/T20-recovery-development-fixture.py",
+      "blob": "30675f16219873ed82af8ffc15c5d250801cbc24",
+      "checks_passed": 58,
+      "subprocesses": 6,
+      "model_calls": 0,
+      "evidence": "evidence/M2/T20-recovery-fixture-result-01.md"
+    },
+    "development_model_calls": 0
   }
 }
