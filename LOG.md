@@ -337,3 +337,7 @@
 ## M2-T15-C4-DISPATCH-BLOCKED-2026-12-07
 
 - [Preparación y bloqueo](evidence/M2/T15-c4-technical-preparation-and-dispatch-block-01.md). Adaptación privada C0/C4 verificada, fixtures locales superados. Despacho remoto verify rechazado por revisión automática de autorización. Cero jobs, Groq o sujetos nuevos. T15 requiere confirmación explícita del despacho en este chat.
+
+## M2-T15-C4-WORK-AUTHORIZED-2026-12-07
+
+- [Autorización y fixture](evidence/M2/T15-c4-work-authorization-01.md). Titular autoriza operación C0/C4. Fixture remoto verificado sin Groq; desarrollo en curso, sin sujetos de campaña.

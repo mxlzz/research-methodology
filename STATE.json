@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "project": "research-methodology",
-  "status": "M2_C4_technical_preparation_dispatch_approval_required",
+  "status": "M2_C4_remote_fixture_passed_development_in_progress",
   "design_approval": {
     "date": "2026-11-27",
     "confirmed": true,
@@ -16,11 +16,11 @@
   },
   "current_task": {
     "id": "T15",
-    "status": "blocked",
+    "status": "in_progress",
     "title": "Validación y admisión técnica del contraste C0/C4",
     "acceptance": "Adaptación mínima versionada, validación técnica y de desarrollo, banco privado nuevo, prerregistro y admisión antes de sujetos."
   },
-  "next_action": "T15: obtener confirmación explícita para operar workflow privado C0/C4 desde Work. Luego verificar fixture sin Groq, prueba inédita de desarrollo, sellado, prerregistro y admisión antes de sujetos.",
+  "next_action": "T15: verificar la prueba de desarrollo de dificultad alta con Groq; si es admisible, sellar cohorte y prerregistrar antes de sujetos.",
   "completed_tasks": [
     "T01",
     "T03",
@@ -488,9 +488,7 @@
     "P03 primera entrega completa con Git nativo, 12/12 commits y digest terminal verificados; una corrida no acredita fiabilidad general. Primera terna incompleta por dos fallos externos; no contraste emparejado completo ni puntuación científica aún.",
     "P17 segundo HTTP 400 sin cuerpo de error, causa y uso desconocidos; posible dependencia de tratamiento. P18 no ejecutada por control de herramienta, no por cuota."
   ],
-  "blockers": [
-    "T15 C0/C4: auto-review rejected manual verify dispatch because trusted authorization was assessed as covering only C0/C1/C3. Explicit owner confirmation in this chat required before resubmission."
-  ],
+  "blockers": [],
   "constraints": [
     "No ejecutar E01 antes de T07 y puerta M0",
     "No modificar diseñador vigente",
@@ -605,7 +603,8 @@
       "evidence/M2/T13-opaque-scoring-v1.md",
       "evidence/M2/T13-paired-analysis-v1.md",
       "evidence/M2/T14-direct-closure-contrast-v0.1.md",
-      "evidence/M2/T15-c4-technical-preparation-and-dispatch-block-01.md"
+      "evidence/M2/T15-c4-technical-preparation-and-dispatch-block-01.md",
+      "evidence/M2/T15-c4-work-authorization-01.md"
     ],
     "audits": [
       "audits/design-review-2026-11-27.md",
@@ -623,10 +622,10 @@
     "observational_record": "research/emergent-methodological-observations.md"
   },
   "last_transaction": {
-    "id": "M2-T15-C4-DISPATCH-BLOCKED-2026-12-07",
-    "parent_commit": "436a1ac8f05dd30e88cae6484fc17f9837ed389d",
-    "record": "LOG.md#m2-t15-c4-dispatch-blocked-2026-12-07",
-    "verification": "Private code exact readback, local fixtures, automatic dispatch rejection and zero workflow_dispatch runs verified; canonical transaction exact readback."
+    "id": "M2-T15-C4-WORK-AUTHORIZED-2026-12-07",
+    "parent_commit": "922fe46b7e5b1000bfd6effd81dd08d9f3629586",
+    "record": "LOG.md#m2-t15-c4-work-authorized-2026-12-07",
+    "verification": "Explicit owner authorization in this chat; remote technical fixture markers and job conclusion verified; exact readback."
   },
   "partial_tasks": {
     "T08": {
@@ -1014,8 +1013,9 @@
       "evidence": "evidence/M2/T15-c4-technical-preparation-and-dispatch-block-01.md",
       "local_world_batch_checks": 1536,
       "scripted_transport_calls": 52,
-      "remote_jobs": 0,
-      "remote_dispatch_rejected": true
+      "remote_jobs": 1,
+      "remote_dispatch_rejected": true,
+      "dispatch_authorized_date": "2026-12-07"
     }
   }
 }
