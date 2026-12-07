@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "project": "research-methodology",
-  "status": "M2_C4_design_approved_technical_admission_pending",
+  "status": "M2_C4_technical_preparation_dispatch_approval_required",
   "design_approval": {
     "date": "2026-11-27",
     "confirmed": true,
@@ -16,11 +16,11 @@
   },
   "current_task": {
     "id": "T15",
-    "status": "ready_in_work",
+    "status": "blocked",
     "title": "Validación y admisión técnica del contraste C0/C4",
     "acceptance": "Adaptación mínima versionada, validación técnica y de desarrollo, banco privado nuevo, prerregistro y admisión antes de sujetos."
   },
-  "next_action": "T15: desde Work, reutilizar instrumentos M2 y vía workflow_dispatch autorizada; validar límites comunes y tratamiento C4, sellar cohorte inédita y prerregistrar. No iniciar sujetos hasta aceptación técnica.",
+  "next_action": "T15: obtener confirmación explícita para operar workflow privado C0/C4 desde Work. Luego verificar fixture sin Groq, prueba inédita de desarrollo, sellado, prerregistro y admisión antes de sujetos.",
   "completed_tasks": [
     "T01",
     "T03",
@@ -488,7 +488,9 @@
     "P03 primera entrega completa con Git nativo, 12/12 commits y digest terminal verificados; una corrida no acredita fiabilidad general. Primera terna incompleta por dos fallos externos; no contraste emparejado completo ni puntuación científica aún.",
     "P17 segundo HTTP 400 sin cuerpo de error, causa y uso desconocidos; posible dependencia de tratamiento. P18 no ejecutada por control de herramienta, no por cuota."
   ],
-  "blockers": [],
+  "blockers": [
+    "T15 C0/C4: auto-review rejected manual verify dispatch because trusted authorization was assessed as covering only C0/C1/C3. Explicit owner confirmation in this chat required before resubmission."
+  ],
   "constraints": [
     "No ejecutar E01 antes de T07 y puerta M0",
     "No modificar diseñador vigente",
@@ -602,7 +604,8 @@
       "evidence/M2/T13-opaque-normalization-v1.md",
       "evidence/M2/T13-opaque-scoring-v1.md",
       "evidence/M2/T13-paired-analysis-v1.md",
-      "evidence/M2/T14-direct-closure-contrast-v0.1.md"
+      "evidence/M2/T14-direct-closure-contrast-v0.1.md",
+      "evidence/M2/T15-c4-technical-preparation-and-dispatch-block-01.md"
     ],
     "audits": [
       "audits/design-review-2026-11-27.md",
@@ -620,10 +623,10 @@
     "observational_record": "research/emergent-methodological-observations.md"
   },
   "last_transaction": {
-    "id": "M2-T14-C4-DESIGN-APPROVED-2026-12-06",
-    "parent_commit": "9e477cc86871ce18d7a3a1004f7f8aa6561cc54c",
-    "record": "LOG.md#m2-t14-c4-design-approved-2026-12-06",
-    "verification": "Design approval; three checkpoint CRC/size and terminal metadata checked; public evidence, log and decision exact readback before state."
+    "id": "M2-T15-C4-DISPATCH-BLOCKED-2026-12-07",
+    "parent_commit": "436a1ac8f05dd30e88cae6484fc17f9837ed389d",
+    "record": "LOG.md#m2-t15-c4-dispatch-blocked-2026-12-07",
+    "verification": "Private code exact readback, local fixtures, automatic dispatch rejection and zero workflow_dispatch runs verified; canonical transaction exact readback."
   },
   "partial_tasks": {
     "T08": {
@@ -991,5 +994,28 @@
     "paid_amount_authorized": 0,
     "technical_route": "Work workflow_dispatch (verified for M2-v1; new cohort admission pending)",
     "chat_dispatch_available": false
+  },
+  "c4_candidate": {
+    "design": "evidence/M2/T14-direct-closure-contrast-v0.1.md",
+    "design_approved": true,
+    "design_approved_date": "2026-12-06",
+    "conditions": [
+      "C0",
+      "C4"
+    ],
+    "instances": 4,
+    "repetitions": 2,
+    "assignments": 16,
+    "preregistered": false,
+    "authorized_to_execute": false,
+    "observed_subject_runs": 0,
+    "observed_model_calls": 0,
+    "technical_preparation": {
+      "evidence": "evidence/M2/T15-c4-technical-preparation-and-dispatch-block-01.md",
+      "local_world_batch_checks": 1536,
+      "scripted_transport_calls": 52,
+      "remote_jobs": 0,
+      "remote_dispatch_rejected": true
+    }
   }
 }

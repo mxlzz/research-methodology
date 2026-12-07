@@ -333,3 +333,7 @@
 
 ## M2-T14-C4-DESIGN-APPROVED-2026-12-06
 - [T14](evidence/M2/T14-direct-closure-contrast-v0.1.md): aprobación humana C0/C4, nueva cohorte focalizada de 16 corridas candidatas. Tres checkpoints de M2 verificados: finish=length y 2000 tokens de salida en los tres, no agotamiento agregado. Proponer 3000 salida/8400 proxy, resto de caps iniciales constantes. T15 pendiente de adaptación mínima, prueba de desarrollo, sellado/prerregistro y admisión desde Work. Sin nuevos sujetos ni jobs.
+
+## M2-T15-C4-DISPATCH-BLOCKED-2026-12-07
+
+- [Preparación y bloqueo](evidence/M2/T15-c4-technical-preparation-and-dispatch-block-01.md). Adaptación privada C0/C4 verificada, fixtures locales superados. Despacho remoto verify rechazado por revisión automática de autorización. Cero jobs, Groq o sujetos nuevos. T15 requiere confirmación explícita del despacho en este chat.
