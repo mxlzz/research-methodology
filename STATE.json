@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "project": "research-methodology",
-  "status": "M2_C4_campaign_authorized",
+  "status": "M2_C4_collection_closed_evaluation_required",
   "design_approval": {
     "date": "2026-11-27",
     "confirmed": true,
@@ -15,12 +15,12 @@
     "scope": "Completed exploratory prospective comparison of C0/C1/C3; reserve C3 for a prospective direct contrast if justified."
   },
   "current_task": {
-    "id": "T16",
+    "id": "T17",
     "status": "in_progress",
-    "title": "Ejecutar y conciliar contraste C0/C4",
-    "acceptance": "16 posiciones selladas en orden, sin replay, con custodia y suspensión verificadas."
+    "title": "Evaluación C0/C4",
+    "acceptance": "Anotaciones antes de verdad, puntajes antes de mapa, comparación emparejada y revisión."
   },
-  "next_action": "T16: emitir posición 13, verificar terminal y continuar en orden.",
+  "next_action": "T17: generar 16 paquetes opacos privados, congelar normalización antes de verdad y puntuación antes de mapa.",
   "completed_tasks": [
     "T01",
     "T03",
@@ -35,7 +35,8 @@
     "T12",
     "T13",
     "T14",
-    "T15"
+    "T15",
+    "T16"
   ],
   "experiments": {
     "started": 0,
@@ -609,7 +610,8 @@
       "evidence/M2/T15-c4-preregistration-v1.md",
       "evidence/M2/T16-c4-p4-verified.md",
       "evidence/M2/T16-c4-p8-verified.md",
-      "evidence/M2/T16-c4-p12-verified.md"
+      "evidence/M2/T16-c4-p12-verified.md",
+      "evidence/M2/T16-c4-collection-closed.md"
     ],
     "audits": [
       "audits/design-review-2026-11-27.md",
@@ -628,10 +630,10 @@
     "observational_record": "research/emergent-methodological-observations.md"
   },
   "last_transaction": {
-    "id": "M2-T16-C4-P12-VERIFIED-2026-12-07",
-    "parent_commit": "11abba2d53fae194847ff97d2b50d2c2ea96dfc5",
-    "record": "LOG.md#m2-t16-c4-p12-verified-2026-12-07",
-    "verification": "Actions existing runs and terminals verified after tool interruption; exact canonical readback."
+    "id": "M2-T16-C4-CLOSED-2026-12-07",
+    "parent_commit": "da3c0d416397d0d4c46fe8fed0fdd3f4f16e6283",
+    "record": "LOG.md#m2-t16-c4-closed-2026-12-07",
+    "verification": "Sixteen terminal markers and custodied recovery verified; exact canonical readback."
   },
   "partial_tasks": {
     "T08": {
@@ -1012,9 +1014,9 @@
     "repetitions": 2,
     "assignments": 16,
     "preregistered": true,
-    "authorized_to_execute": true,
-    "observed_subject_runs": 12,
-    "observed_model_calls": 88,
+    "authorized_to_execute": false,
+    "observed_subject_runs": 16,
+    "observed_model_calls": 120,
     "technical_preparation": {
       "evidence": "evidence/M2/T15-c4-technical-preparation-and-dispatch-block-01.md",
       "local_world_batch_checks": 1536,
@@ -1025,27 +1027,10 @@
     }
   },
   "c4_execution": {
-    "status": "authorized",
-    "authorized_positions": [
-      1,
-      2,
-      3,
-      4,
-      5,
-      6,
-      7,
-      8,
-      9,
-      10,
-      11,
-      12,
-      13,
-      14,
-      15,
-      16
-    ],
+    "status": "closed_complete",
+    "authorized_positions": [],
     "positions_planned": 16,
-    "positions_observed": 12,
+    "positions_observed": 16,
     "bank_commitment_sha256": "fa2bf66e02df27d63e92a66bd398ad93652786902525e8f02f432e52e1d67a30",
     "preregistration_path": "evidence/M2/T15-c4-preregistration-v1.md",
     "preregistration_sha256": "3d7e1acdbec9d08beb0bf552845d5b4db0a5f7533844d91fff0cb96957d98484",
@@ -1059,9 +1044,9 @@
     "workflow_sha256": "88301a69c48025aaa7c312a49b9ae4bb0488f44124c3794d211098120de8fa24",
     "evaluator_sha256": "aaa32c49df64ac06038f446133f92e6cc6f681b8a12b5e6477a0bbac8eb1ce66",
     "free_admission": "explicit owner authorization; actual provider rejection; zero paid quota",
-    "voluntary_stops": 12,
-    "known_tokens": 122107,
-    "started_calls": 88,
+    "voluntary_stops": 16,
+    "known_tokens": 166612,
+    "started_calls": 120,
     "positions_with_unknown_usage": 0
   }
 }

@@ -357,3 +357,7 @@
 ## M2-T16-C4-P12-VERIFIED-2026-12-07
 
 - [Conciliación](evidence/M2/T16-c4-p12-verified.md). 12/16 entregas, 122107 tokens confirmados. Continúa posición13.
+
+## M2-T16-C4-CLOSED-2026-12-07
+
+- [Recolección cerrada](evidence/M2/T16-c4-collection-closed.md). 16/16 entregas, 166612 tokens y 120 llamadas. Sigue evaluación opaca T17.
