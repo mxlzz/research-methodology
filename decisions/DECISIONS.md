@@ -213,3 +213,5 @@
 - 2026-12-07 (M2-T15-C4-DISPATCH-BLOCKED-2026-12-07). Conservar la preparación mínima C0/C4 y el rechazo automático del despacho. Mantener la aprobación científica de T14 y solicitar la confirmación explícita que requiere el control de herramientas para operar el workflow privado. Reanudar con verify sin Groq, validar desarrollo y prerregistrar antes de sujetos. [Evidencia](../evidence/M2/T15-c4-technical-preparation-and-dispatch-block-01.md).
 
 - 2026-12-07 (M2-T15-C4-WORK-AUTHORIZED-2026-12-07). Aplicar autorización explícita del titular para operar el workflow C0/C4 desde Work. Fixture remoto aceptado; mantener desarrollo, sellado y prerregistro como requisitos antes de sujetos. [Evidencia](../evidence/M2/T15-c4-work-authorization-01.md).
+
+- 2026-12-07 (M2-T15-C4-ADMISSION-2026-12-07). Aceptar admisión C0/C4 tras desarrollo completo, sellado y [prerregistro](../evidence/M2/T15-c4-preregistration-v1.md). Mantener salida3000/proxy8400 comunes y resto de límites. Autorizar recolección serial bajo las reglas fijadas.

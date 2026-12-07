@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "project": "research-methodology",
-  "status": "M2_C4_remote_fixture_passed_development_in_progress",
+  "status": "M2_C4_campaign_authorized",
   "design_approval": {
     "date": "2026-11-27",
     "confirmed": true,
@@ -15,12 +15,12 @@
     "scope": "Completed exploratory prospective comparison of C0/C1/C3; reserve C3 for a prospective direct contrast if justified."
   },
   "current_task": {
-    "id": "T15",
+    "id": "T16",
     "status": "in_progress",
-    "title": "Validación y admisión técnica del contraste C0/C4",
-    "acceptance": "Adaptación mínima versionada, validación técnica y de desarrollo, banco privado nuevo, prerregistro y admisión antes de sujetos."
+    "title": "Ejecutar y conciliar contraste C0/C4",
+    "acceptance": "16 posiciones selladas en orden, sin replay, con custodia y suspensión verificadas."
   },
-  "next_action": "T15: verificar la prueba de desarrollo de dificultad alta con Groq; si es admisible, sellar cohorte y prerregistrar antes de sujetos.",
+  "next_action": "T16: emitir posición 1 y confirmar custodia antes de la siguiente.",
   "completed_tasks": [
     "T01",
     "T03",
@@ -34,7 +34,8 @@
     "T11",
     "T12",
     "T13",
-    "T14"
+    "T14",
+    "T15"
   ],
   "experiments": {
     "started": 0,
@@ -604,13 +605,15 @@
       "evidence/M2/T13-paired-analysis-v1.md",
       "evidence/M2/T14-direct-closure-contrast-v0.1.md",
       "evidence/M2/T15-c4-technical-preparation-and-dispatch-block-01.md",
-      "evidence/M2/T15-c4-work-authorization-01.md"
+      "evidence/M2/T15-c4-work-authorization-01.md",
+      "evidence/M2/T15-c4-preregistration-v1.md"
     ],
     "audits": [
       "audits/design-review-2026-11-27.md",
       "audits/M1-gate-review-2026-12-06.md",
       "audits/M2-T11-admission-2026-12-06.md",
-      "audits/M2-gate-review-2026-12-06.md"
+      "audits/M2-gate-review-2026-12-06.md",
+      "audits/M2-C4-admission-2026-12-07.md"
     ],
     "amendments": [
       "decisions/amendments/E01-backend-variation-v1.md",
@@ -622,10 +625,10 @@
     "observational_record": "research/emergent-methodological-observations.md"
   },
   "last_transaction": {
-    "id": "M2-T15-C4-WORK-AUTHORIZED-2026-12-07",
-    "parent_commit": "922fe46b7e5b1000bfd6effd81dd08d9f3629586",
-    "record": "LOG.md#m2-t15-c4-work-authorized-2026-12-07",
-    "verification": "Explicit owner authorization in this chat; remote technical fixture markers and job conclusion verified; exact readback."
+    "id": "M2-T15-C4-ADMISSION-2026-12-07",
+    "parent_commit": "96218fc9a3582b72e3543512445081e25aaf89fe",
+    "record": "LOG.md#m2-t15-c4-admission-2026-12-07",
+    "verification": "Remote technical/development/seal jobs verified; private manifests and canonical preregistration/audit/state exact readback."
   },
   "partial_tasks": {
     "T08": {
@@ -1005,8 +1008,8 @@
     "instances": 4,
     "repetitions": 2,
     "assignments": 16,
-    "preregistered": false,
-    "authorized_to_execute": false,
+    "preregistered": true,
+    "authorized_to_execute": true,
     "observed_subject_runs": 0,
     "observed_model_calls": 0,
     "technical_preparation": {
@@ -1017,5 +1020,41 @@
       "remote_dispatch_rejected": true,
       "dispatch_authorized_date": "2026-12-07"
     }
+  },
+  "c4_execution": {
+    "status": "authorized",
+    "authorized_positions": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
+    ],
+    "positions_planned": 16,
+    "positions_observed": 0,
+    "bank_commitment_sha256": "fa2bf66e02df27d63e92a66bd398ad93652786902525e8f02f432e52e1d67a30",
+    "preregistration_path": "evidence/M2/T15-c4-preregistration-v1.md",
+    "preregistration_sha256": "3d7e1acdbec9d08beb0bf552845d5b4db0a5f7533844d91fff0cb96957d98484",
+    "execution_code": {
+      "calibration.py": "3c5be81b7a6284c91af461c4d4c1ce0a62aeb5ebdcf0b683ed52cb0202c69492",
+      "custody.py": "282c74577ee07e2fa01271003a9acd1bdf578f6c6303e0d0faeaeb9a0537793b",
+      "m2_calibration.py": "e68a8793aa890c1445f9a0271b85dcb0c9374acfd3f9b4c0f697fc3a8439a5cf",
+      "m2_gate.py": "acc28ef91f93817f2b6ada7289ba389ad9be8f38b535b322135eb1fa8e813d23",
+      "transport.py": "aadd4b7775ec27651e66ac4b970fe9b7960c2c5c03852dea965bb799d56ba23e"
+    },
+    "workflow_sha256": "88301a69c48025aaa7c312a49b9ae4bb0488f44124c3794d211098120de8fa24",
+    "evaluator_sha256": "aaa32c49df64ac06038f446133f92e6cc6f681b8a12b5e6477a0bbac8eb1ce66",
+    "free_admission": "explicit owner authorization; actual provider rejection; zero paid quota"
   }
 }

@@ -341,3 +341,7 @@
 ## M2-T15-C4-WORK-AUTHORIZED-2026-12-07
 
 - [Autorización y fixture](evidence/M2/T15-c4-work-authorization-01.md). Titular autoriza operación C0/C4. Fixture remoto verificado sin Groq; desarrollo en curso, sin sujetos de campaña.
+
+## M2-T15-C4-ADMISSION-2026-12-07
+
+- [Prerregistro](evidence/M2/T15-c4-preregistration-v1.md) y [admisión](audits/M2-C4-admission-2026-12-07.md). Desarrollo completo, cohorte privada sellada de 16 posiciones, cero sujetos al congelar. T15 completa, T16 autorizada.
