@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "project": "research-methodology",
-  "status": "M2_P2_local_fixture_pass_development_contract_ready",
+  "status": "M2_P2_development_prepared_work_dispatch_pending",
   "design_approval": {
     "date": "2026-11-27",
     "confirmed": true,
@@ -18,9 +18,9 @@
     "id": "T20",
     "status": "partial",
     "title": "Validación de constructo longitudinal y recuperación P2",
-    "acceptance": "Fixture local aceptado y rival adaptativo enumerado; falta desarrollo C0-I con dos sesiones reales, metering y decisión de validez antes de banco/prerregistro/admisión."
+    "acceptance": "Rúbrica candidata y contrato local preparados; workflow manual de desarrollo C0-I listo para intento autorizado; falta validación real, metering y decisión de validez antes de banco/prerregistro/admisión."
   },
-  "next_action": "T20: ejecutar en Work el desarrollo C0-I de dos sesiones descrito en T20-adaptive-recovery-cost-01.md con ruta autorizada, USD0, aislamiento y custodia verificados; devolver evidencia para decidir validez del entorno. No lanzar sujetos de campaña ni repetir C4.",
+  "next_action": "T20: Work sólo debe despachar una vez «P2 — Desarrollo C0-I» en main del repositorio privado de ejecución, con canonical_revision=HEAD canónico vigente y free_admission=true si confirmado; comprobar que no exista intento previo. Devolver ID de run/aceptación. Chat investigador recupera evidencias, evalúa y actualiza estado. No ejecutar campaña.",
   "completed_tasks": [
     "T01",
     "T03",
@@ -621,7 +621,8 @@
       "evidence/M2/T18-direction-review-v0.1.md",
       "evidence/M2/T19-longitudinal-construct-v0.1.md",
       "evidence/M2/T20-recovery-fixture-result-01.md",
-      "evidence/M2/T20-adaptive-recovery-cost-01.md"
+      "evidence/M2/T20-adaptive-recovery-cost-01.md",
+      "evidence/M2/T20-work-handoff-and-rubric-01.md"
     ],
     "audits": [
       "audits/design-review-2026-11-27.md",
@@ -642,10 +643,10 @@
     "observational_record": "research/emergent-methodological-observations.md"
   },
   "last_transaction": {
-    "id": "M2-T20-ADAPTIVE-RECOVERY-COST-2026-12-07",
-    "parent_commit": "8f2eb90faa3ebc644e051ee089abbe66f505b21e",
-    "record": "LOG.md#m2-t20-adaptive-recovery-cost-2026-12-07",
-    "verification": "Latest workflow metadata and canonical state checked; adaptive enumeration executed; evidence/log/decisions exact readback; state last."
+    "id": "M2-T20-WORK-MINIMAL-HANDOFF-2026-12-07",
+    "parent_commit": "d1306922e397a5fb7582019a2a4e5a7c9723149e",
+    "record": "LOG.md#m2-t20-work-minimal-handoff-2026-12-07",
+    "verification": "Local domain test passed and source digest matched, 10 analytical rubric checks, private code and manual workflow readback, canonical evidence/agents/log/decisions exact readback before state. No remote execution."
   },
   "partial_tasks": {
     "T08": {
@@ -1228,6 +1229,33 @@
       },
       "route": "Work explicit authorized dispatch; chat unavailable",
       "observed_model_calls": 0
+    },
+    "epistemic_rubric_candidate": {
+      "evidence": "evidence/M2/T20-work-handoff-and-rubric-01.md",
+      "checks_passed": 10,
+      "K_dimensions": 4,
+      "P_dimensions": 2,
+      "full_prediction_without_full_causal_stress_only": 16,
+      "development_worlds": 20
+    },
+    "work_handoff": {
+      "evidence": "evidence/M2/T20-work-handoff-and-rubric-01.md",
+      "development_only": true,
+      "workflow_name": "P2 — Desarrollo C0-I",
+      "code_sha256": {
+        "p2_environment.py": "f0e698e53a403ab13439cc697a6643fc899fb3fa9db9f00d451a118fb55ca197",
+        "controller.py": "81e10b8a31d9d40384a49345aa444a27ac361e4643a85f0c0b7e1c110f4f86bd",
+        "custody.py": "fddeb9e03714ec39e5b9332f2eccbb070cb68ef8972875f79e127778df6bd106",
+        "develop.py": "b6c535057567d73c7556273f5050f70391b5ecb25a82df694eb84a2cf9930118",
+        "transport.py": "aadd4b7775ec27651e66ac4b970fe9b7960c2c5c03852dea965bb799d56ba23e",
+        "workflow.yml": "b08291ecdfcb6b153020b33586028f91d214416f1dbaa79f8d5eb58c6a89fe02"
+      },
+      "domain_local_assertions": 14,
+      "remote_integration_verified": false,
+      "dispatch_observed": false,
+      "quota_unavailable_reported_by_owner": true,
+      "status": "ready_for_manual_dispatch_when_available",
+      "requested_output": "run identity or dispatch acceptance only; investigator retrieves evidence"
     }
   }
 }
