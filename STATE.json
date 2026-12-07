@@ -624,7 +624,8 @@
       "audits/M2-T11-admission-2026-12-06.md",
       "audits/M2-gate-review-2026-12-06.md",
       "audits/M2-C4-admission-2026-12-07.md",
-      "audits/M2-C4-gate-review-2026-12-07.md"
+      "audits/M2-C4-gate-review-2026-12-07.md",
+      "audits/M2-strategic-alignment-review-2026-12-07.md"
     ],
     "amendments": [
       "decisions/amendments/E01-backend-variation-v1.md",
@@ -636,10 +637,10 @@
     "observational_record": "research/emergent-methodological-observations.md"
   },
   "last_transaction": {
-    "id": "M2-T18-DIRECTION-REVIEW-2026-12-07",
-    "parent_commit": "804a0a0bef6c1985e73e919b4b05fcdaf33210f7",
-    "record": "LOG.md#m2-t18-direction-review-2026-12-07",
-    "verification": "Three campaign reports and current state reconciled; public direction review, log and decision exact readback before state."
+    "id": "M2-T18-STRATEGIC-ALIGNMENT-REVIEW-2026-12-07",
+    "parent_commit": "9fbdf8ff0e1c00cf234884baea6d9efefc92d4fb",
+    "record": "LOG.md#m2-t18-strategic-alignment-review-2026-12-07",
+    "verification": "Mandate, plan, gate reports, E01 family counts and aggregate known costs reconciled; strategic review and log exact readback; decision file unchanged; no experimental changes."
   },
   "partial_tasks": {
     "T08": {
@@ -1159,6 +1160,7 @@
     "approved": false,
     "preregistered": false,
     "authorized_to_execute": false,
-    "observed_subject_runs": 0
+    "observed_subject_runs": 0,
+    "strategic_review": "audits/M2-strategic-alignment-review-2026-12-07.md"
   }
 }
