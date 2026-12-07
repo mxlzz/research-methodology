@@ -330,3 +330,6 @@
 ## M2-T13-PAIRED-ANALYSIS-CLOSED-2026-12-06
 
 - [Análisis emparejado](evidence/M2/T13-paired-analysis-v1.md) y [puerta M2](audits/M2-gate-review-2026-12-06.md). Se verificaron 18 posiciones y 15 entregas. C3−C1 obtuvo +11,1 pp K y +19,1 % tokens de mediana en cinco pares. C3−C0 obtuvo mediana cero en K en cuatro pares. T13 y M2 cierran como contraste exploratorio; C3 queda reservado.
+
+## M2-T14-C4-DESIGN-APPROVED-2026-12-06
+- [T14](evidence/M2/T14-direct-closure-contrast-v0.1.md): aprobación humana C0/C4, nueva cohorte focalizada de 16 corridas candidatas. Tres checkpoints de M2 verificados: finish=length y 2000 tokens de salida en los tres, no agotamiento agregado. Proponer 3000 salida/8400 proxy, resto de caps iniciales constantes. T15 pendiente de adaptación mínima, prueba de desarrollo, sellado/prerregistro y admisión desde Work. Sin nuevos sujetos ni jobs.
