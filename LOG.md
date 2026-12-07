@@ -345,3 +345,7 @@
 ## M2-T15-C4-ADMISSION-2026-12-07
 
 - [Prerregistro](evidence/M2/T15-c4-preregistration-v1.md) y [admisión](audits/M2-C4-admission-2026-12-07.md). Desarrollo completo, cohorte privada sellada de 16 posiciones, cero sujetos al congelar. T15 completa, T16 autorizada.
+
+## M2-T16-C4-P4-VERIFIED-2026-12-07
+
+- [Conciliación](evidence/M2/T16-c4-p4-verified.md). 4/16 terminales y 4 entregas; 42476 tokens confirmados. 
