@@ -373,3 +373,6 @@
 ## M2-T17-C4-ANALYSIS-CLOSED-2026-12-07
 
 - [Análisis](evidence/M2/T17-c4-paired-analysis-v1.md) y [puerta](audits/M2-C4-gate-review-2026-12-07.md). 16/16 entregas, ocho pares. C4−C0 mediana K0 pp, +5,8% tokens, cinco empates y tres pérdidas. Preservar entrega degradada y sensibilidad. T17 completa; reservar C4.
+
+## M2-T18-DIRECTION-REVIEW-2026-12-07
+- [Revisión de dirección](evidence/M2/T18-direction-review-v0.1.md): 51/52 asignaciones ejecutadas y 44 entregas acumuladas, 438017 tokens conocidos de campaña; no agrupar efectos. C4 reservado. Propuesta P2 de recuperación tras interrupción común, H0 texto libre/H1 estructura mínima, pendiente aprobación de comparadores. Conciliar candidato T14 obsoleto con cierre C4. Sin nuevas corridas.
