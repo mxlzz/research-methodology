@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "project": "research-methodology",
-  "status": "M2_C4_closed_exploratory_negative",
+  "status": "M2_C4_closed_P2_direction_proposed_review_required",
   "design_approval": {
     "date": "2026-11-27",
     "confirmed": true,
@@ -15,12 +15,12 @@
     "scope": "Complete C0/C4 contrast; no incremental benefit in this cohort, reserve C4."
   },
   "current_task": {
-    "id": "T17",
-    "status": "completed",
-    "title": "Evaluación y cierre C0/C4",
-    "acceptance": "Ocho pares reconciliados, puntajes previos al mapa, sensibilidad y dictamen preservados."
+    "id": "T18",
+    "status": "review_required",
+    "title": "Decidir contraste focalizado de continuidad y recuperación P2",
+    "acceptance": "Aprobación de nueva dirección/comparadores H0/H1 antes de preparación operativa y prerregistro."
   },
-  "next_action": "C0/C4 cerrado. No repetir ni combinar C4 por inercia. El titular debe decidir la dirección de una nueva pregunta experimental antes de otra campaña.",
+  "next_action": "Solicitar revisión del titular de propuesta P2/H0/H1. Si se aprueba, preparar constructo mínimo y protocolo prospectivo; mantener M2-C4 cerrado y no ejecutar sin prerregistro/admisión.",
   "completed_tasks": [
     "T01",
     "T03",
@@ -615,7 +615,8 @@
       "evidence/M2/T16-c4-collection-closed.md",
       "evidence/M2/T17-c4-normalization.md",
       "evidence/M2/T17-c4-scoring.md",
-      "evidence/M2/T17-c4-paired-analysis-v1.md"
+      "evidence/M2/T17-c4-paired-analysis-v1.md",
+      "evidence/M2/T18-direction-review-v0.1.md"
     ],
     "audits": [
       "audits/design-review-2026-11-27.md",
@@ -635,10 +636,10 @@
     "observational_record": "research/emergent-methodological-observations.md"
   },
   "last_transaction": {
-    "id": "M2-T17-C4-ANALYSIS-CLOSED-2026-12-07",
-    "parent_commit": "a7466f71cb59db9d7d0ab6f8bd6136ec2ffdc35b",
-    "record": "LOG.md#m2-t17-c4-analysis-closed-2026-12-07",
-    "verification": "Private paired digest and canonical analysis, review, observation, log, decisions and state exact readback."
+    "id": "M2-T18-DIRECTION-REVIEW-2026-12-07",
+    "parent_commit": "804a0a0bef6c1985e73e919b4b05fcdaf33210f7",
+    "record": "LOG.md#m2-t18-direction-review-2026-12-07",
+    "verification": "Three campaign reports and current state reconciled; public direction review, log and decision exact readback before state."
   },
   "partial_tasks": {
     "T08": {
@@ -999,13 +1000,15 @@
       "guard_seconds": 220,
       "job_minutes": 5
     },
-    "preregistered": false,
+    "preregistered": true,
     "authorized_to_execute": false,
-    "observed_subject_runs": 0,
-    "observed_model_calls": 0,
+    "observed_subject_runs": 16,
+    "observed_model_calls": 120,
     "paid_amount_authorized": 0,
-    "technical_route": "Work workflow_dispatch (verified for M2-v1; new cohort admission pending)",
-    "chat_dispatch_available": false
+    "technical_route": "Work workflow_dispatch verified and used; cohort closed",
+    "chat_dispatch_available": false,
+    "status": "closed_historical_design",
+    "superseded_by": "c4_candidate and c4_execution"
   },
   "c4_candidate": {
     "design": "evidence/M2/T14-direct-closure-contrast-v0.1.md",
@@ -1145,5 +1148,17 @@
       },
       "independent_evaluation": false
     }
+  },
+  "direction_proposal": {
+    "evidence": "evidence/M2/T18-direction-review-v0.1.md",
+    "hypothesis": "P2",
+    "conditions": [
+      "H0 free-form handoff",
+      "H1 structured handoff"
+    ],
+    "approved": false,
+    "preregistered": false,
+    "authorized_to_execute": false,
+    "observed_subject_runs": 0
   }
 }
