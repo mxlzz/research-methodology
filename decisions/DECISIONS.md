@@ -219,3 +219,5 @@
 - 2026-12-07 (M2-T16-C4-CLOSED-2026-12-07). Cerrar recolección C0/C4 completa y avanzar evaluación opaca según prerregistro. Sin nuevas posiciones ni reintentos. [Evidencia](../evidence/M2/T16-c4-collection-closed.md).
 
 - 2026-12-07 (M2-T17-C4-ANALYSIS-CLOSED-2026-12-07). Cerrar C0/C4 como resultado exploratorio sin beneficio observado del mecanismo aislado. Reservar C4, no avanzar combinación o transferencia. Conservar entrega degradada y sensibilidad exploratoria sin sustituir el primario. [Revisión](../audits/M2-C4-gate-review-2026-12-07.md).
+
+- 2026-12-07 (M2-T18-DIRECTION-REVIEW-2026-12-07): preservar cierre C4 y priorizar como propuesta P2 continuidad/recuperación (H0 traspaso libre, H1 estructurado) sobre otra regla de parada. La nueva dirección no está aprobada ni prerregistrada; no iniciar sujetos. [Revisión](../evidence/M2/T18-direction-review-v0.1.md).
