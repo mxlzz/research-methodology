@@ -20,7 +20,7 @@
     "title": "Evaluación C0/C4",
     "acceptance": "Anotaciones antes de verdad, puntajes antes de mapa, comparación emparejada y revisión."
   },
-  "next_action": "T17: puntuar anotaciones congeladas con referencia sellada antes de abrir mapa.",
+  "next_action": "T17: abrir mapa para contraste C4−C0 sobre los ocho bloques, evaluar sensibilidad y cerrar puerta.",
   "completed_tasks": [
     "T01",
     "T03",
@@ -612,7 +612,8 @@
       "evidence/M2/T16-c4-p8-verified.md",
       "evidence/M2/T16-c4-p12-verified.md",
       "evidence/M2/T16-c4-collection-closed.md",
-      "evidence/M2/T17-c4-normalization.md"
+      "evidence/M2/T17-c4-normalization.md",
+      "evidence/M2/T17-c4-scoring.md"
     ],
     "audits": [
       "audits/design-review-2026-11-27.md",
@@ -631,9 +632,9 @@
     "observational_record": "research/emergent-methodological-observations.md"
   },
   "last_transaction": {
-    "id": "M2-T17-C4-NORMALIZATION-2026-12-07",
-    "parent_commit": "cfd44ecf9bbc6d75a5b9335534a70ca43e00ef8e",
-    "record": "LOG.md#m2-t17-c4-normalization-2026-12-07",
+    "id": "M2-T17-C4-SCORING-2026-12-07",
+    "parent_commit": "7d5621895fb9570cd0e1081fb750af0d0f2d01d5",
+    "record": "LOG.md#m2-t17-c4-scoring-2026-12-07",
     "verification": "Private stage hash and exact canonical bytes readback verified."
   },
   "partial_tasks": {
@@ -1067,6 +1068,32 @@
         "saldo": 15,
         "saldoErrors": 7,
         "falseEvidence": 6
+      }
+    },
+    "evaluation_scores": {
+      "sha256": "592b8a6f29eb0fcb9069013f276d0e55521649121fee270487c25647134ccec9",
+      "packets": 16,
+      "aggregate": {
+        "K": {
+          "denominator": 144,
+          "supported": 92,
+          "unsupported": 0,
+          "incorrect": 3,
+          "exactSets": 40,
+          "invalidEvidence": 3,
+          "indeterminate": 9
+        },
+        "P": {
+          "denominator": 144,
+          "supported": 88,
+          "unsupported": 0,
+          "incorrect": 3,
+          "exactSets": 40,
+          "invalidEvidence": 3,
+          "indeterminate": 13
+        },
+        "opportunities": 6,
+        "postCoverage": 0
       }
     }
   }

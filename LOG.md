@@ -365,3 +365,7 @@
 ## M2-T17-C4-NORMALIZATION-2026-12-07
 
 - [Evaluación normalization](evidence/M2/T17-c4-normalization.md). Hito privado congelado y verificado según prerregistro.
+
+## M2-T17-C4-SCORING-2026-12-07
+
+- [Evaluación scoring](evidence/M2/T17-c4-scoring.md). Hito privado congelado y verificado según prerregistro.
