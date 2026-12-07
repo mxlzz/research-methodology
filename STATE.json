@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "project": "research-methodology",
-  "status": "M2_closed_exploratory_no_combination_justified",
+  "status": "M2_C4_design_approved_technical_admission_pending",
   "design_approval": {
     "date": "2026-11-27",
     "confirmed": true,
@@ -15,12 +15,12 @@
     "scope": "Completed exploratory prospective comparison of C0/C1/C3; reserve C3 for a prospective direct contrast if justified."
   },
   "current_task": {
-    "id": "T13",
-    "status": "completed",
-    "title": "Evaluación y cierre de M2",
-    "acceptance": "Puntuación congelada antes del mapa, análisis emparejado, sensibilidad y revisión de la puerta M2."
+    "id": "T15",
+    "status": "ready_in_work",
+    "title": "Validación y admisión técnica del contraste C0/C4",
+    "acceptance": "Adaptación mínima versionada, validación técnica y de desarrollo, banco privado nuevo, prerregistro y admisión antes de sujetos."
   },
-  "next_action": "M2 cerrada. No hay bloqueo técnico pendiente. Si se justifica ampliar el programa, la decisión humana es aprobar un nuevo contraste prospectivo directo frente a C0 antes de recolectar.",
+  "next_action": "T15: desde Work, reutilizar instrumentos M2 y vía workflow_dispatch autorizada; validar límites comunes y tratamiento C4, sellar cohorte inédita y prerregistrar. No iniciar sujetos hasta aceptación técnica.",
   "completed_tasks": [
     "T01",
     "T03",
@@ -33,7 +33,8 @@
     "T10",
     "T11",
     "T12",
-    "T13"
+    "T13",
+    "T14"
   ],
   "experiments": {
     "started": 0,
@@ -600,7 +601,8 @@
       "evidence/M2/T12-collection-closed.md",
       "evidence/M2/T13-opaque-normalization-v1.md",
       "evidence/M2/T13-opaque-scoring-v1.md",
-      "evidence/M2/T13-paired-analysis-v1.md"
+      "evidence/M2/T13-paired-analysis-v1.md",
+      "evidence/M2/T14-direct-closure-contrast-v0.1.md"
     ],
     "audits": [
       "audits/design-review-2026-11-27.md",
@@ -618,10 +620,10 @@
     "observational_record": "research/emergent-methodological-observations.md"
   },
   "last_transaction": {
-    "id": "M2-T13-PAIRED-ANALYSIS-CLOSED-2026-12-06",
-    "parent_commit": "84ac6a9dda4b1f39736e32f2837482a1fa6dc44c",
-    "record": "LOG.md#m2-t13-paired-analysis-closed-2026-12-06",
-    "verification": "Private paired result digest verified and scientific report, gate, decisions, observation, log and state verified by exact canonical readback."
+    "id": "M2-T14-C4-DESIGN-APPROVED-2026-12-06",
+    "parent_commit": "9e477cc86871ce18d7a3a1004f7f8aa6561cc54c",
+    "record": "LOG.md#m2-t14-c4-design-approved-2026-12-06",
+    "verification": "Design approval; three checkpoint CRC/size and terminal metadata checked; public evidence, log and decision exact readback before state."
   },
   "partial_tasks": {
     "T08": {
@@ -959,5 +961,35 @@
       },
       "review_independent": false
     }
+  },
+  "m2_followup": {
+    "design": "evidence/M2/T14-direct-closure-contrast-v0.1.md",
+    "design_approved": true,
+    "design_approved_date": "2026-12-06",
+    "conditions": [
+      "C0",
+      "C4"
+    ],
+    "candidate_instances": 4,
+    "candidate_repetitions": 2,
+    "candidate_assignments": 16,
+    "scientific_credits": 7,
+    "target_dimensions": 9,
+    "limits_candidate": {
+      "max_completion_tokens": 3000,
+      "max_request_proxy": 8400,
+      "max_processed_tokens": 20000,
+      "max_calls": 12,
+      "max_actions": 50,
+      "guard_seconds": 220,
+      "job_minutes": 5
+    },
+    "preregistered": false,
+    "authorized_to_execute": false,
+    "observed_subject_runs": 0,
+    "observed_model_calls": 0,
+    "paid_amount_authorized": 0,
+    "technical_route": "Work workflow_dispatch (verified for M2-v1; new cohort admission pending)",
+    "chat_dispatch_available": false
   }
 }
