@@ -385,3 +385,6 @@
 
 ## M2-T20-RECOVERY-FIXTURE-2026-12-07
 - [Resultado fixture](evidence/M2/T20-recovery-fixture-result-01.md): 58 comprobaciones locales, seis subprocesos, recuperación y saldo común comprobados, fuente verificada por blob. T20 parcial; falta desarrollo actor real y validez discriminante, sin nuevas llamadas a modelo ni jobs.
+
+## M2-T20-ADAPTIVE-RECOVERY-COST-2026-12-07
+- [Enumeración adaptativa y contrato de desarrollo](evidence/M2/T20-adaptive-recovery-cost-01.md): 20 mundos, sin historia recuperada 5/20 identificables con un ensayo y 20/20 con dos; con historia 20/20 con uno. Riesgo de techo y costo de recuperar explícitos. T20 sigue parcial; siguiente paso ejecución de desarrollo real C0-I en Work, sin nuevas corridas de campaña.
