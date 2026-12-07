@@ -36,3 +36,6 @@ Aplicar [enmienda de proporcionalidad M0](decisions/amendments/M0-proportionalit
 
 ## Preparación final y concurrencia selectiva — 04/12/2026
 Aplicar [enmienda](decisions/amendments/M0-final-preparation-2026-12-04.md): T05 y T06 pueden solaparse en trabajo independiente; T07 sólo se congela tras validación de requisitos. No modificar dependencias de aceptación ni iniciar E01. Evitar interferencia por cuota compartida; registrar concurrencia real y costo.
+
+## Reorientación longitudinal M2 — 07/12/2026
+Aplicar [enmienda de dirección longitudinal](decisions/amendments/M2-longitudinal-direction-2026-12-07.md), conforme [revisión estratégica](audits/M2-strategic-alignment-review-2026-12-07.md). Priorizar validez de constructo temporal y P2 antes de más corridas compactas; comparar referencia libre interrumpida con traspasos cuando corresponda. Preservar fases y puertas, no mezclar tratamientos ni avanzar M3 sin señal. El perfil de aplicabilidad y límites es el resultado buscado, no infraestructura.
