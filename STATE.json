@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "project": "research-methodology",
-  "status": "M2_P2_development_complete_compact_construct_reserved",
+  "status": "M2_P2_reserved_P1_analytical_candidate_preparation",
   "design_approval": {
     "date": "2026-11-27",
     "confirmed": true,
@@ -15,12 +15,12 @@
     "scope": "Complete C0/C4 contrast; no incremental benefit in this cohort, reserve C4."
   },
   "current_task": {
-    "id": "T21",
+    "id": "T22",
     "status": "ready_for_design",
-    "title": "Seleccionar constructo longitudinal discriminante para P2",
-    "acceptance": "Justificación de valor incremental y capacidad discriminante sobre decisiones dependientes de historia; reutilización de instrumentos, costo proporcional, acceso común y evaluación verificable. Si insuficiente, reservar P2 y reconsiderar P1/P3."
+    "title": "Preparar contraste focalizado P1 de exploración y asignación adaptativa",
+    "acceptance": "Constructo con ramas de valor demorado y perfiles no dominantes, verificación de dificultad/costo, propuesta de comparadores exactos y revisión antes de campaña; conservar P2 abierta."
   },
-  "next_action": "T21: preparar y evaluar analíticamente un constructo longitudinal con decisiones científicas relacionadas y valor tardío de evidencia, no más muestras por defecto. Comparar alternativa directa y costo; preservar T19/T20 como desarrollo validado. No iniciar sujetos ni solicitar Work antes de necesidad verificada.",
+  "next_action": "T22: desarrollar candidato P1 de T21, verificar alternativas, regímenes, rúbrica y costo sin duplicar instrumentos; definir contraste libre frente a intervención mínima de exploración. Solicitar revisión de comparadores definitivos antes de prerregistro/admisión, no ejecutar sujetos.",
   "completed_tasks": [
     "T01",
     "T03",
@@ -40,7 +40,8 @@
     "T17",
     "T18",
     "T19",
-    "T20"
+    "T20",
+    "T21"
   ],
   "experiments": {
     "started": 0,
@@ -624,7 +625,8 @@
       "evidence/M2/T20-recovery-fixture-result-01.md",
       "evidence/M2/T20-adaptive-recovery-cost-01.md",
       "evidence/M2/T20-work-handoff-and-rubric-01.md",
-      "evidence/M2/T20-development-result-01.md"
+      "evidence/M2/T20-development-result-01.md",
+      "evidence/M2/T21-longitudinal-screening-and-P1-candidate-01.md"
     ],
     "audits": [
       "audits/design-review-2026-11-27.md",
@@ -645,10 +647,10 @@
     "observational_record": "research/emergent-methodological-observations.md"
   },
   "last_transaction": {
-    "id": "M2-T20-P2-DEVELOPMENT-CLOSED-2026-12-08",
-    "parent_commit": "d76db3782fc5165d632a02f828039aa9e42bc69b",
-    "record": "LOG.md#m2-t20-p2-development-closed-2026-12-08",
-    "verification": "Manual run and job steps success checked; private terminal checkpoint gzip CRC and length verified, matching owner, sequence/cost reconciled; 20-world analysis executed, evidence/log/decisions exact readback; state last."
+    "id": "M2-T21-CONSTRUCT-SCREENING-2026-12-08",
+    "parent_commit": "b3472715223ecc6f13475e86e315a96dddcc9e52",
+    "record": "LOG.md#m2-t21-construct-screening-2026-12-08",
+    "verification": "Executed two public analytical enumerations; recorded negative P2 screening and P1 policy profiles; evidence/log/decisions exact readback; state last. No model calls or jobs."
   },
   "partial_tasks": {
     "T08": {
@@ -1182,7 +1184,7 @@
       "H0",
       "H1"
     ],
-    "construct_validity": "development_recovery_validated_compact_not_admitted_for_comparison",
+    "construct_validity": "development_recovery_validated_P2_campaign_reserved_for_construct_validity",
     "technical_validation": "real_two_session_development_pass",
     "preregistered": false,
     "authorized_to_execute": false,
@@ -1275,6 +1277,62 @@
       "redundant_assays_under_stipulated_model": 2,
       "usage_unknown": false,
       "controller_seconds": 33.87
-    }
+    },
+    "direction_review": "evidence/M2/T21-longitudinal-screening-and-P1-candidate-01.md",
+    "scientific_hypothesis_status": "open_not_refuted"
+  },
+  "p1_candidate": {
+    "evidence": "evidence/M2/T21-longitudinal-screening-and-P1-candidate-01.md",
+    "analytical_worlds": 25,
+    "analytical_regimes": 5,
+    "conditions_status": "not_frozen",
+    "preregistered": false,
+    "authorized_to_execute": false,
+    "observed_subject_runs": 0,
+    "observed_model_calls": 0,
+    "paid_amount_authorized": 0,
+    "analytical_profiles": [
+      {
+        "horizon": 4,
+        "credits": 4,
+        "free": 31,
+        "early": 30,
+        "depth": 31,
+        "immediate": 30
+      },
+      {
+        "horizon": 5,
+        "credits": 4,
+        "free": 34,
+        "early": 33,
+        "depth": 34,
+        "immediate": 30
+      },
+      {
+        "horizon": 5,
+        "credits": 5,
+        "free": 44,
+        "early": 44,
+        "depth": 40,
+        "immediate": 30
+      },
+      {
+        "horizon": 6,
+        "credits": 5,
+        "free": 44,
+        "early": 44,
+        "depth": 44,
+        "immediate": 30
+      },
+      {
+        "horizon": 6,
+        "credits": 6,
+        "free": 50,
+        "early": 50,
+        "depth": 50,
+        "immediate": 30
+      }
+    ],
+    "denominator": 50
   }
 }
