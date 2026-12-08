@@ -391,3 +391,6 @@
 
 ## M2-T20-WORK-MINIMAL-HANDOFF-2026-12-07
 - [Rúbrica y encargo mínimo](evidence/M2/T20-work-handoff-and-rubric-01.md): 10 checks analíticos; en 16/20 mundos predicción completa sin conocimiento causal completo sólo con estrés. Dominio P2 de desarrollo implementado y 14 aserciones locales verificadas; adaptación privada y workflow manual de un desarrollo C0-I preparados, todavía sin ejecución remota. Work sólo despacha; investigador recupera y analiza. Cuota Work agotada según titular. Sin nueva campaña.
+
+## M2-T20-P2-DEVELOPMENT-CLOSED-2026-12-08
+- [Desarrollo C0-I y dictamen](evidence/M2/T20-development-result-01.md): un desarrollo real completo, dos contextos, ocho llamadas, 8869 tokens, K4/4 P2/2, una recuperación y ninguna nota. Dos intentos rechazados, dos ensayos redundantes bajo ley estipulada. T20 técnica/actor aceptada, entorno compacto no admitido como cohorte P2; T21 selección de constructo más representativo. Work sólo despachó, análisis aquí.
