@@ -394,3 +394,6 @@
 
 ## M2-T20-P2-DEVELOPMENT-CLOSED-2026-12-08
 - [Desarrollo C0-I y dictamen](evidence/M2/T20-development-result-01.md): un desarrollo real completo, dos contextos, ocho llamadas, 8869 tokens, K4/4 P2/2, una recuperación y ninguna nota. Dos intentos rechazados, dos ensayos redundantes bajo ley estipulada. T20 técnica/actor aceptada, entorno compacto no admitido como cohorte P2; T21 selección de constructo más representativo. Work sólo despachó, análisis aquí.
+
+## M2-T21-CONSTRUCT-SCREENING-2026-12-08
+- [Cribado T21 y alternativa P1](evidence/M2/T21-longitudinal-screening-and-P1-candidate-01.md): candidato de intervención irreversible P2 rechazado por reducirse a un dato (24 mundos). P2 reservada por validez y costo, no refutada. Enumeración P1 de dos líneas/25 mundos, cinco regímenes: exploración temprana puede perder 2 pp, ganar 8 pp o empatar frente a profundidad estricta según recursos. Políticas analíticas, no sujetos. T22 preparación P1; sin Work ni llamadas de modelo.
