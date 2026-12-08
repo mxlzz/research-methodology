@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "project": "research-methodology",
-  "status": "M2_P2_development_prepared_work_dispatch_pending",
+  "status": "M2_P2_development_complete_compact_construct_reserved",
   "design_approval": {
     "date": "2026-11-27",
     "confirmed": true,
@@ -15,12 +15,12 @@
     "scope": "Complete C0/C4 contrast; no incremental benefit in this cohort, reserve C4."
   },
   "current_task": {
-    "id": "T20",
-    "status": "partial",
-    "title": "Validación de constructo longitudinal y recuperación P2",
-    "acceptance": "Rúbrica candidata y contrato local preparados; workflow manual de desarrollo C0-I listo para intento autorizado; falta validación real, metering y decisión de validez antes de banco/prerregistro/admisión."
+    "id": "T21",
+    "status": "ready_for_design",
+    "title": "Seleccionar constructo longitudinal discriminante para P2",
+    "acceptance": "Justificación de valor incremental y capacidad discriminante sobre decisiones dependientes de historia; reutilización de instrumentos, costo proporcional, acceso común y evaluación verificable. Si insuficiente, reservar P2 y reconsiderar P1/P3."
   },
-  "next_action": "T20: Work sólo debe despachar una vez «P2 — Desarrollo C0-I» en main del repositorio privado de ejecución, con canonical_revision=HEAD canónico vigente y free_admission=true si confirmado; comprobar que no exista intento previo. Devolver ID de run/aceptación. Chat investigador recupera evidencias, evalúa y actualiza estado. No ejecutar campaña.",
+  "next_action": "T21: preparar y evaluar analíticamente un constructo longitudinal con decisiones científicas relacionadas y valor tardío de evidencia, no más muestras por defecto. Comparar alternativa directa y costo; preservar T19/T20 como desarrollo validado. No iniciar sujetos ni solicitar Work antes de necesidad verificada.",
   "completed_tasks": [
     "T01",
     "T03",
@@ -39,7 +39,8 @@
     "T16",
     "T17",
     "T18",
-    "T19"
+    "T19",
+    "T20"
   ],
   "experiments": {
     "started": 0,
@@ -622,7 +623,8 @@
       "evidence/M2/T19-longitudinal-construct-v0.1.md",
       "evidence/M2/T20-recovery-fixture-result-01.md",
       "evidence/M2/T20-adaptive-recovery-cost-01.md",
-      "evidence/M2/T20-work-handoff-and-rubric-01.md"
+      "evidence/M2/T20-work-handoff-and-rubric-01.md",
+      "evidence/M2/T20-development-result-01.md"
     ],
     "audits": [
       "audits/design-review-2026-11-27.md",
@@ -643,10 +645,10 @@
     "observational_record": "research/emergent-methodological-observations.md"
   },
   "last_transaction": {
-    "id": "M2-T20-WORK-MINIMAL-HANDOFF-2026-12-07",
-    "parent_commit": "d1306922e397a5fb7582019a2a4e5a7c9723149e",
-    "record": "LOG.md#m2-t20-work-minimal-handoff-2026-12-07",
-    "verification": "Local domain test passed and source digest matched, 10 analytical rubric checks, private code and manual workflow readback, canonical evidence/agents/log/decisions exact readback before state. No remote execution."
+    "id": "M2-T20-P2-DEVELOPMENT-CLOSED-2026-12-08",
+    "parent_commit": "d76db3782fc5165d632a02f828039aa9e42bc69b",
+    "record": "LOG.md#m2-t20-p2-development-closed-2026-12-08",
+    "verification": "Manual run and job steps success checked; private terminal checkpoint gzip CRC and length verified, matching owner, sequence/cost reconciled; 20-world analysis executed, evidence/log/decisions exact readback; state last."
   },
   "partial_tasks": {
     "T08": {
@@ -1180,8 +1182,8 @@
       "H0",
       "H1"
     ],
-    "construct_validity": "analytical_only",
-    "technical_validation": "local_fixture_pass_actor_pending",
+    "construct_validity": "development_recovery_validated_compact_not_admitted_for_comparison",
+    "technical_validation": "real_two_session_development_pass",
     "preregistered": false,
     "authorized_to_execute": false,
     "observed_subject_runs": 0,
@@ -1195,7 +1197,7 @@
       "model_calls": 0,
       "evidence": "evidence/M2/T20-recovery-fixture-result-01.md"
     },
-    "development_model_calls": 0,
+    "development_model_calls": 8,
     "recovery_adaptive_analysis": {
       "evidence": "evidence/M2/T20-adaptive-recovery-cost-01.md",
       "worlds": 20,
@@ -1228,7 +1230,7 @@
         "job_minutes": 5
       },
       "route": "Work explicit authorized dispatch; chat unavailable",
-      "observed_model_calls": 0
+      "observed_model_calls": 8
     },
     "epistemic_rubric_candidate": {
       "evidence": "evidence/M2/T20-work-handoff-and-rubric-01.md",
@@ -1251,11 +1253,28 @@
         "workflow.yml": "b08291ecdfcb6b153020b33586028f91d214416f1dbaa79f8d5eb58c6a89fe02"
       },
       "domain_local_assertions": 14,
-      "remote_integration_verified": false,
-      "dispatch_observed": false,
-      "quota_unavailable_reported_by_owner": true,
-      "status": "ready_for_manual_dispatch_when_available",
+      "remote_integration_verified": true,
+      "dispatch_observed": true,
+      "quota_unavailable_reported_by_owner": false,
+      "status": "completed_development_only",
       "requested_output": "run identity or dispatch acceptance only; investigator retrieves evidence"
+    },
+    "development_result": {
+      "evidence": "evidence/M2/T20-development-result-01.md",
+      "complete": true,
+      "sessions": 2,
+      "known_tokens": 8869,
+      "calls": 8,
+      "actions": 7,
+      "K": 1,
+      "P": 1,
+      "history_reads": 1,
+      "note_writes": 0,
+      "note_reads": 0,
+      "denied_assays": 2,
+      "redundant_assays_under_stipulated_model": 2,
+      "usage_unknown": false,
+      "controller_seconds": 33.87
     }
   }
 }
