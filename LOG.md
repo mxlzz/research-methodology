@@ -403,3 +403,6 @@
 
 ## M2-T22-ASB-NATIVE-PASS-GROUPED-DEVELOPMENT-2026-12-09
 - [ASB nativo y desarrollo agrupado](evidence/M2/T22-ASB-native-result-and-grouped-development-01.md): control oracle 1 (14s), nop 0 (1s), logs y fuente verificados. Coercitividad candidata, 604/10/307 registros públicos disjuntos, 11 comprobaciones analíticas, acceso compacto. Workflow único de fixture + C0 real + evaluador nativo aislado preparado; no ejecutado. P1/P3 matriz prospectiva con control compartido; sin campaña. Work sólo despacha tras gratuidad y conciliación.
+
+## M2-T22-ASB-DEVELOPMENT-INCOMPLETE-CORRECTIVE-2026-12-09
+- [ASB desarrollo incompleto y corrección agrupada](evidence/M2/T22-ASB-development-negative-and-corrective-01.md): fixture parcial pasó, C0 final voluntario 4 llamadas/7017 tokens/0 de 64 mediciones, predictor nativo ausente, reward NA. OLS declarado refutado mediante cálculo sobre semillas públicas (RMSE 3,42 vs 1,71 mT). Preservar v1; una validación correctiva agrupada (fixture completo, proxy, verificador nativo y nuevo desarrollo con aclaración común) preparada, no ejecutada. No campaña, no reintentos por inercia.
