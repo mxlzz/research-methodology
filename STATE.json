@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "project": "research-methodology",
-  "status": "M2_P2_reserved_P1_analytical_candidate_preparation",
+  "status": "M2_reference_replan_approved_ASB_native_preflight_pending",
   "design_approval": {
     "date": "2026-11-27",
     "confirmed": true,
@@ -16,11 +16,11 @@
   },
   "current_task": {
     "id": "T22",
-    "status": "ready_for_design",
-    "title": "Preparar contraste focalizado P1 de exploración y asignación adaptativa",
-    "acceptance": "Constructo con ramas de valor demorado y perfiles no dominantes, verificación de dificultad/costo, propuesta de comparadores exactos y revisión antes de campaña; conservar P2 abierta."
+    "status": "partial",
+    "title": "Referencia acumulativa y factibilidad de entorno compartido",
+    "acceptance": "Referencia inicial basada en evidencia, entorno existente con controles nativos y viabilidad de acceso/costo; matriz agrupada con comparadores revisados antes de campaña, o reserva explícita por validez."
   },
-  "next_action": "T22: desarrollar candidato P1 de T21, verificar alternativas, regímenes, rúbrica y costo sin duplicar instrumentos; definir contraste libre frente a intervención mínima de exploración. Solicitar revisión de comparadores definitivos antes de prerregistro/admisión, no ejecutar sujetos.",
+  "next_action": "T22: Work únicamente despacha una vez «ASB — Preflight de referencia» (free_admission=true sólo con gratuidad confirmada), previa conciliación de ejecuciones. Recuperar resultados oracle/nop aquí; si pasa, comprobar interfaz/costo y preparar matriz agrupada. No ejecutar sujetos ni cambiar diseñador.",
   "completed_tasks": [
     "T01",
     "T03",
@@ -626,7 +626,8 @@
       "evidence/M2/T20-adaptive-recovery-cost-01.md",
       "evidence/M2/T20-work-handoff-and-rubric-01.md",
       "evidence/M2/T20-development-result-01.md",
-      "evidence/M2/T21-longitudinal-screening-and-P1-candidate-01.md"
+      "evidence/M2/T21-longitudinal-screening-and-P1-candidate-01.md",
+      "evidence/M2/T22-shared-environment-selection-01.md"
     ],
     "audits": [
       "audits/design-review-2026-11-27.md",
@@ -647,10 +648,10 @@
     "observational_record": "research/emergent-methodological-observations.md"
   },
   "last_transaction": {
-    "id": "M2-T21-CONSTRUCT-SCREENING-2026-12-08",
-    "parent_commit": "b3472715223ecc6f13475e86e315a96dddcc9e52",
-    "record": "LOG.md#m2-t21-construct-screening-2026-12-08",
-    "verification": "Executed two public analytical enumerations; recorded negative P2 screening and P1 policy profiles; evidence/log/decisions exact readback; state last. No model calls or jobs."
+    "id": "M2-REFERENCE-REPLAN-2026-12-09",
+    "parent_commit": "b7ca963d28e918d9d777e4bb5f65c65e45c3ed03",
+    "record": "LOG.md#m2-reference-replan-2026-12-09",
+    "verification": "Reconciled interrupted verification after tool-call ceiling: eight canonical document blobs verified at parent commit and readback; native preflight source readback verified. No remote runs."
   },
   "partial_tasks": {
     "T08": {
@@ -1333,6 +1334,39 @@
         "immediate": 30
       }
     ],
-    "denominator": 50
+    "denominator": 50,
+    "role": "retained_analytical_moderator_not_current_standalone_campaign"
+  },
+  "reference_strategy": {
+    "approved": true,
+    "amendment": "decisions/amendments/M2-reference-campaigns-2026-12-09.md",
+    "reference": "research/reference-methodology.md",
+    "version": "0.1_provisional",
+    "environment_selection": "evidence/M2/T22-shared-environment-selection-01.md",
+    "preferred_candidate": "Autonomous Science Bench",
+    "upstream_revision": "357dbed4e81d959f9c2d415042ef910d5f1c78e4",
+    "native_preflight": {
+      "workflow_name": "ASB — Preflight de referencia",
+      "workflow_blob": "9388756a1d9ebcc990214888b590515a82a6d398",
+      "status": "prepared_not_dispatched",
+      "no_inference": true,
+      "local_network": "DNS_resolution_failed",
+      "observed_runs": 0,
+      "paid_amount_authorized": 0
+    },
+    "campaigns": {
+      "conditions_status": "not_frozen",
+      "preregistered": false,
+      "authorized_to_execute": false,
+      "observed_subject_runs": 0
+    },
+    "hypothesis_status": {
+      "P1": "open",
+      "P2": "reserved_not_refuted",
+      "P3": "open",
+      "P4": "open",
+      "P5": "conditional",
+      "P6": "compact_closed_exploratory"
+    }
   }
 }
