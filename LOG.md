@@ -397,3 +397,6 @@
 
 ## M2-T21-CONSTRUCT-SCREENING-2026-12-08
 - [Cribado T21 y alternativa P1](evidence/M2/T21-longitudinal-screening-and-P1-candidate-01.md): candidato de intervención irreversible P2 rechazado por reducirse a un dato (24 mundos). P2 reservada por validez y costo, no refutada. Enumeración P1 de dos líneas/25 mundos, cinco regímenes: exploración temprana puede perder 2 pp, ganar 8 pp o empatar frente a profundidad estricta según recursos. Políticas analíticas, no sujetos. T22 preparación P1; sin Work ni llamadas de modelo.
+
+## M2-REFERENCE-REPLAN-2026-12-09
+- Titular aprueba replanteo integral. [Enmienda](decisions/amendments/M2-reference-campaigns-2026-12-09.md), [referencia inicial](research/reference-methodology.md) y [selección de entorno](evidence/M2/T22-shared-environment-selection-01.md): ASB candidato principal, DiscoveryWorld alternativa condicionada a viabilidad, P2 abierta. Fallo DNS local; workflow privado manual nativo oracle/nop preparado/verificado, no ejecutado. T22 agrupada; próximo único despacho gratuito en Work. Sin nuevos sujetos ni inferencias.
