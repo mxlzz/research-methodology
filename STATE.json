@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "project": "research-methodology",
-  "status": "M2_ASB_native_pass_grouped_actor_development_prepared",
+  "status": "M2_ASB_development_incomplete_corrective_grouped_prepared",
   "design_approval": {
     "date": "2026-11-27",
     "confirmed": true,
@@ -18,9 +18,9 @@
     "id": "T22",
     "status": "partial",
     "title": "Referencia acumulativa y factibilidad de entorno compartido",
-    "acceptance": "Controles nativos aprobados; falta desarrollo agrupado real de coercitividad, costo/contexto y evaluación aislada; revisión de matriz antes de campaña."
+    "acceptance": "Controles nativos y fixture parcial aprobados; v1 incompleta. Validación correctiva agrupada única: recorrido completo, proxy y evaluación nativa, actor si viable; decidir admisión o reserva antes de matriz."
   },
-  "next_action": "T22: Work sólo despacha una vez «ASB — Desarrollo agrupado de coercitividad» con canonical_revision=HEAD canónico vigente y free_admission=true si confirmado; comprobar ausencia de intento anterior. Recuperar logs/checkpoint aquí, no reintentar ni lanzar campaña. Si pasa, fijar propuesta agrupada P1/P3 para revisión.",
+  "next_action": "T22: Work únicamente despacha «ASB — Validación correctiva agrupada» una vez, canonical_revision=HEAD canónico actual y free_admission=true si confirma gratuidad y ausencia de ejecución previa. Recuperar logs/checkpoint aquí; si no acredita viabilidad, reconsiderar alcance/backend sin más variantes de prompt por defecto. No lanzar campaña.",
   "completed_tasks": [
     "T01",
     "T03",
@@ -628,7 +628,8 @@
       "evidence/M2/T20-development-result-01.md",
       "evidence/M2/T21-longitudinal-screening-and-P1-candidate-01.md",
       "evidence/M2/T22-shared-environment-selection-01.md",
-      "evidence/M2/T22-ASB-native-result-and-grouped-development-01.md"
+      "evidence/M2/T22-ASB-native-result-and-grouped-development-01.md",
+      "evidence/M2/T22-ASB-development-negative-and-corrective-01.md"
     ],
     "audits": [
       "audits/design-review-2026-11-27.md",
@@ -649,10 +650,10 @@
     "observational_record": "research/emergent-methodological-observations.md"
   },
   "last_transaction": {
-    "id": "M2-T22-ASB-NATIVE-PASS-GROUPED-DEVELOPMENT-2026-12-09",
-    "parent_commit": "135fd011c18e57816133903ec376435f226a6be9",
-    "record": "LOG.md#m2-t22-asb-native-pass-grouped-development-2026-12-09",
-    "verification": "Native run and log controls recovered, workflow blob matches; 11 public input checks executed; private development source and workflow readback; canonical evidence/log/decisions exact readback, state last. Development not executed."
+    "id": "M2-T22-ASB-DEVELOPMENT-INCOMPLETE-CORRECTIVE-2026-12-09",
+    "parent_commit": "3fd42e64407573113090bbb2325b8e92a0171077",
+    "record": "LOG.md#m2-t22-asb-development-incomplete-corrective-2026-12-09",
+    "verification": "Development workflow and six source blobs checked, logs and private terminal gzip verified, independent arithmetic on public seed inputs, v2 source readback, canonical evidence/log/decisions exact readback, state last. V2 not dispatched."
   },
   "partial_tasks": {
     "T08": {
@@ -1377,7 +1378,7 @@
       "P6": "compact_closed_exploratory"
     },
     "development": {
-      "status": "prepared_not_dispatched",
+      "status": "closed_incomplete_voluntary_final",
       "evidence": "evidence/M2/T22-ASB-native-result-and-grouped-development-01.md",
       "workflow_name": "ASB — Desarrollo agrupado de coercitividad",
       "task": "coercivity-peak-search",
@@ -1403,8 +1404,52 @@
         "scientific_measurements": 64
       },
       "catalog_checks": 11,
-      "native_adapter_fixture_executed": false,
+      "native_adapter_fixture_executed": true,
       "remote_integration_verified": false,
+      "observed_model_calls": 4,
+      "result": {
+        "evidence": "evidence/M2/T22-ASB-development-negative-and-corrective-01.md",
+        "model_calls": 4,
+        "tokens": 7017,
+        "actions": 3,
+        "scientific_measurements": 0,
+        "credits_remaining": 64,
+        "max_prompt": 1747,
+        "controller_seconds": 22.16,
+        "partial_text_delivery": true,
+        "predictor_present": false,
+        "native_reward": null,
+        "usage_unknown": false,
+        "fit_claim_inconsistent": true
+      }
+    },
+    "corrective_development": {
+      "status": "prepared_not_dispatched",
+      "evidence": "evidence/M2/T22-ASB-development-negative-and-corrective-01.md",
+      "workflow_name": "ASB — Validación correctiva agrupada",
+      "code_blobs": {
+        "asb_environment.py": "af46665c339eaec24688b20e32e8b4be16ec2c05",
+        "controller.py": "26ae5f576725e691336aa825bd24224742e164a8",
+        "custody.py": "bb527b310503b3d7a72a301af7a274286c8394f7",
+        "develop.py": "6eb0e26754a1e8b19670c7f686b0612058b66f51",
+        "full_fixture.py": "f20c68b84997febb50f8ddbc7b979075c25550dd",
+        "transport.py": "cf6922d3d8efef5f68916a6d2776910d06be8d60",
+        "workflow.yml": "5bb7d4272c7f3b2ad0ce915cd686f5352349d2f8"
+      },
+      "paid_amount_authorized": 0,
+      "seed": 1702,
+      "model": "openai/gpt-oss-120b",
+      "limits": {
+        "calls": 24,
+        "actions": 50,
+        "processed_tokens": 40000,
+        "completion_tokens": 3000,
+        "request_proxy": 8400,
+        "guard_seconds": 600,
+        "job_minutes": 25,
+        "scientific_measurements": 64
+      },
+      "scientific_campaign": false,
       "observed_model_calls": 0
     }
   }
