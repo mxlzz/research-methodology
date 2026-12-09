@@ -400,3 +400,6 @@
 
 ## M2-REFERENCE-REPLAN-2026-12-09
 - Titular aprueba replanteo integral. [Enmienda](decisions/amendments/M2-reference-campaigns-2026-12-09.md), [referencia inicial](research/reference-methodology.md) y [selección de entorno](evidence/M2/T22-shared-environment-selection-01.md): ASB candidato principal, DiscoveryWorld alternativa condicionada a viabilidad, P2 abierta. Fallo DNS local; workflow privado manual nativo oracle/nop preparado/verificado, no ejecutado. T22 agrupada; próximo único despacho gratuito en Work. Sin nuevos sujetos ni inferencias.
+
+## M2-T22-ASB-NATIVE-PASS-GROUPED-DEVELOPMENT-2026-12-09
+- [ASB nativo y desarrollo agrupado](evidence/M2/T22-ASB-native-result-and-grouped-development-01.md): control oracle 1 (14s), nop 0 (1s), logs y fuente verificados. Coercitividad candidata, 604/10/307 registros públicos disjuntos, 11 comprobaciones analíticas, acceso compacto. Workflow único de fixture + C0 real + evaluador nativo aislado preparado; no ejecutado. P1/P3 matriz prospectiva con control compartido; sin campaña. Work sólo despacha tras gratuidad y conciliación.
