@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "project": "research-methodology",
-  "status": "M2_reference_replan_approved_ASB_native_preflight_pending",
+  "status": "M2_ASB_native_pass_grouped_actor_development_prepared",
   "design_approval": {
     "date": "2026-11-27",
     "confirmed": true,
@@ -18,9 +18,9 @@
     "id": "T22",
     "status": "partial",
     "title": "Referencia acumulativa y factibilidad de entorno compartido",
-    "acceptance": "Referencia inicial basada en evidencia, entorno existente con controles nativos y viabilidad de acceso/costo; matriz agrupada con comparadores revisados antes de campaña, o reserva explícita por validez."
+    "acceptance": "Controles nativos aprobados; falta desarrollo agrupado real de coercitividad, costo/contexto y evaluación aislada; revisión de matriz antes de campaña."
   },
-  "next_action": "T22: Work únicamente despacha una vez «ASB — Preflight de referencia» (free_admission=true sólo con gratuidad confirmada), previa conciliación de ejecuciones. Recuperar resultados oracle/nop aquí; si pasa, comprobar interfaz/costo y preparar matriz agrupada. No ejecutar sujetos ni cambiar diseñador.",
+  "next_action": "T22: Work sólo despacha una vez «ASB — Desarrollo agrupado de coercitividad» con canonical_revision=HEAD canónico vigente y free_admission=true si confirmado; comprobar ausencia de intento anterior. Recuperar logs/checkpoint aquí, no reintentar ni lanzar campaña. Si pasa, fijar propuesta agrupada P1/P3 para revisión.",
   "completed_tasks": [
     "T01",
     "T03",
@@ -627,7 +627,8 @@
       "evidence/M2/T20-work-handoff-and-rubric-01.md",
       "evidence/M2/T20-development-result-01.md",
       "evidence/M2/T21-longitudinal-screening-and-P1-candidate-01.md",
-      "evidence/M2/T22-shared-environment-selection-01.md"
+      "evidence/M2/T22-shared-environment-selection-01.md",
+      "evidence/M2/T22-ASB-native-result-and-grouped-development-01.md"
     ],
     "audits": [
       "audits/design-review-2026-11-27.md",
@@ -648,10 +649,10 @@
     "observational_record": "research/emergent-methodological-observations.md"
   },
   "last_transaction": {
-    "id": "M2-REFERENCE-REPLAN-2026-12-09",
-    "parent_commit": "b7ca963d28e918d9d777e4bb5f65c65e45c3ed03",
-    "record": "LOG.md#m2-reference-replan-2026-12-09",
-    "verification": "Reconciled interrupted verification after tool-call ceiling: eight canonical document blobs verified at parent commit and readback; native preflight source readback verified. No remote runs."
+    "id": "M2-T22-ASB-NATIVE-PASS-GROUPED-DEVELOPMENT-2026-12-09",
+    "parent_commit": "135fd011c18e57816133903ec376435f226a6be9",
+    "record": "LOG.md#m2-t22-asb-native-pass-grouped-development-2026-12-09",
+    "verification": "Native run and log controls recovered, workflow blob matches; 11 public input checks executed; private development source and workflow readback; canonical evidence/log/decisions exact readback, state last. Development not executed."
   },
   "partial_tasks": {
     "T08": {
@@ -1348,17 +1349,24 @@
     "native_preflight": {
       "workflow_name": "ASB — Preflight de referencia",
       "workflow_blob": "9388756a1d9ebcc990214888b590515a82a6d398",
-      "status": "prepared_not_dispatched",
+      "status": "passed",
       "no_inference": true,
       "local_network": "DNS_resolution_failed",
-      "observed_runs": 0,
-      "paid_amount_authorized": 0
+      "observed_runs": 1,
+      "paid_amount_authorized": 0,
+      "oracle_reward": 1,
+      "nop_reward": 0,
+      "oracle_seconds": 14,
+      "nop_seconds": 1,
+      "evidence": "evidence/M2/T22-ASB-native-result-and-grouped-development-01.md"
     },
     "campaigns": {
       "conditions_status": "not_frozen",
       "preregistered": false,
       "authorized_to_execute": false,
-      "observed_subject_runs": 0
+      "observed_subject_runs": 0,
+      "prospective_matrix": "P1/P3 separate deltas, shared concurrent C0 when identical; not frozen",
+      "evidence": "evidence/M2/T22-ASB-native-result-and-grouped-development-01.md"
     },
     "hypothesis_status": {
       "P1": "open",
@@ -1367,6 +1375,37 @@
       "P4": "open",
       "P5": "conditional",
       "P6": "compact_closed_exploratory"
+    },
+    "development": {
+      "status": "prepared_not_dispatched",
+      "evidence": "evidence/M2/T22-ASB-native-result-and-grouped-development-01.md",
+      "workflow_name": "ASB — Desarrollo agrupado de coercitividad",
+      "task": "coercivity-peak-search",
+      "condition": "C0-ASB-DEV",
+      "code_blobs": {
+        "asb_environment.py": "1ce17b575ec6f75b9d8904738cd8ca55c1b1e54f",
+        "controller.py": "da47d9a96461caf665d3fd4e1cd66adcd825c16b",
+        "custody.py": "5f823abac21fdff8624c370e40c428417a52b625",
+        "develop.py": "62f83a6e1bc011ad3b8994014ff4d23df902e171",
+        "transport.py": "cf6922d3d8efef5f68916a6d2776910d06be8d60",
+        "workflow.yml": "998b49effeee21df35a7da29c77fee012943e2b1"
+      },
+      "paid_amount_authorized": 0,
+      "model": "openai/gpt-oss-120b",
+      "limits": {
+        "calls": 24,
+        "actions": 50,
+        "processed_tokens": 40000,
+        "completion_tokens": 3000,
+        "request_proxy": 8400,
+        "guard_seconds": 600,
+        "job_minutes": 20,
+        "scientific_measurements": 64
+      },
+      "catalog_checks": 11,
+      "native_adapter_fixture_executed": false,
+      "remote_integration_verified": false,
+      "observed_model_calls": 0
     }
   }
 }
