@@ -46,3 +46,7 @@ Aplicar [enmienda aprobada](decisions/amendments/M2-reference-campaigns-2026-12-
 
 ## Corrección de recursos y prioridades — 10/12/2026
 Titular aprueba [auditoría y corrección](audits/M2-strategic-methodological-operational-review-2026-12-10.md). Mantener replanteo 09/12, resolver compatibilidad de recursos/contexto/cálculo antes de campaña. [Contrato agrupado T22](evidence/M2/T22-resource-correction-and-P1-P4-campaign-01.md): conservar Groq/ASB si viabilidad, cálculo NumPy y recuperación común, límites de desarrollo justificados, único despacho de factibilidad, preservar negativos. Priorizar P1/P4 con C0 concurrente; P3 sólo ante reorientación genuina, P2 reservada. Sin comparadores definitivos ni nueva campaña hasta puerta, sin nueva plataforma. Si ruta no viable, verificar alternativa gratuita o cierre explícito; no multiplicar variantes.
+
+
+## Tres líneas complementarias — 10/12/2026
+Titular aprueba [enmienda](decisions/amendments/M2-three-lines-naturalistic-2026-12-10.md). Prioridad M2: guía operativa [v0.2](research/reference-methodology-v0.2.md), observación naturalista retrospectiva de labs [primer análisis](evidence/M2/T22-naturalistic-labs-initial-review-01.md) y experimentación controlada selectiva condicionada a viabilidad. ASB reservado; ya no es camino crítico para síntesis y observación. Mantener hipótesis, puertas, aislamiento, presupuesto y diseñador; no modificar labs ni Chat Monitor. Agrupar por decisión, no por número de tareas; nueva intervención prospectiva exige revisión específica.
