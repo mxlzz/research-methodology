@@ -422,3 +422,6 @@
 
 ## M2-T22-QWEN-ROUTE-CLOSED-LOCAL-DECISION-2026-12-10
 - [Resultado Qwen](evidence/M2/T22-qwen-grouped-route-result-01.md): doce blobs y checkpoint verificados; fixture 64/64, proxy 10793→7950, reservas 84146. Probe HTTP403 en primera solicitud, uso incierto, cero respuestas, actor no iniciado. Cerrar ruta sin repetir. Contenedor local 4 GiB cgroup, sin GPU/runtime/modelos disponibles; ruta local externa requiere decisión y comprobación de recursos reales. ASB reservado, P1/P4 no admitidas. Sin nuevas ejecuciones.
+
+## M2-T22-PRODUCT-CONVERGENCE-AUDIT-2026-12-10
+- [Auditoría de convergencia](audits/M2-product-convergence-review-2026-12-10.md): sin nuevos runs; 5 despachos ASB, 7 intenciones/5 respuestas, 8259 tokens confirmados, cero mediciones de agente. Referencia v0.1 preservada. Propuesta: guía operativa provisional v0.2 independiente de infraestructura, contrastes selectivos P1/P4 condicionados y evaluación de calidad de diseño separada; ASB reservado. Revisión del titular pendiente, sin nueva ejecución.
