@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "project": "research-methodology",
-  "status": "M2_ASB_corrective_context_blocked_resource_strategy_review_pending",
+  "status": "M2_ASB_resource_correction_approved_development_dispatch_pending",
   "design_approval": {
     "date": "2026-11-27",
     "confirmed": true,
@@ -18,9 +18,9 @@
     "id": "T22",
     "status": "partial",
     "title": "Referencia acumulativa y factibilidad de entorno compartido",
-    "acceptance": "Recorrido y evaluación nativa programados verificados; viabilidad de actor longitudinal no acreditada por guardia interna. Revisión de ruta de recursos y campaña agrupada antes de nueva admisión."
+    "acceptance": "Controles nativos y evaluación programada válidos; cálculo y proyección local aceptados como primitivas; falta integración/proxy y un desarrollo real con recursos corregidos, o decisión de reserva."
   },
-  "next_action": "Revisión crítica del titular: aprobar o ajustar corrección de recursos y prioridades propuesta en audits/M2-strategic-methodological-operational-review-2026-12-10.md. No repetir ASB ni despachar campañas; evaluar ruta gratuita con contexto/cálculo común, resolver factibilidad o cierre acotado.",
+  "next_action": "T22: Work sólo despacha una vez «ASB — Recursos y desarrollo científico», canonical_revision=HEAD canónico actual y free_admission=true únicamente con gratuidad de Groq y runner confirmada y ausencia de ejecución previa. Recuperar evidencias aquí; si viable revisar juntos comparadores P1/P4 antes de campaña; si no viable evaluar acceso real a alternativa gratuita o reservar. No iniciar sujetos de campaña.",
   "completed_tasks": [
     "T01",
     "T03",
@@ -629,7 +629,8 @@
       "evidence/M2/T21-longitudinal-screening-and-P1-candidate-01.md",
       "evidence/M2/T22-shared-environment-selection-01.md",
       "evidence/M2/T22-ASB-native-result-and-grouped-development-01.md",
-      "evidence/M2/T22-ASB-development-negative-and-corrective-01.md"
+      "evidence/M2/T22-ASB-development-negative-and-corrective-01.md",
+      "evidence/M2/T22-resource-correction-and-P1-P4-campaign-01.md"
     ],
     "audits": [
       "audits/design-review-2026-11-27.md",
@@ -651,10 +652,10 @@
     "observational_record": "research/emergent-methodological-observations.md"
   },
   "last_transaction": {
-    "id": "M2-T22-STRATEGIC-OPERATIONAL-AUDIT-2026-12-10",
-    "parent_commit": "7e10316f9aa11a864de50ec6f83b803fd2781930",
-    "record": "LOG.md#m2-t22-strategic-operational-audit-2026-12-10",
-    "verification": "Corrective job metadata and logs, seven source blobs, absent v2 claim verified; audit/reference/log/decisions exact readback; state last. No new jobs or inference."
+    "id": "M2-T22-RESOURCE-CORRECTION-APPROVED-2026-12-10",
+    "parent_commit": "c2d9c9358b5432fa1ab9faf24c71ea4651b5dfce",
+    "record": "LOG.md#m2-t22-resource-correction-approved-2026-12-10",
+    "verification": "Owner approval, current provider documentation and local capability check; 10 numeric and 7 context assertions locally executed, local blobs match private source; new private source readback; canonical evidence/plan/log/decisions exact readback; state last. No remote execution."
   },
   "partial_tasks": {
     "T08": {
@@ -1367,8 +1368,8 @@
       "preregistered": false,
       "authorized_to_execute": false,
       "observed_subject_runs": 0,
-      "prospective_matrix": "P1/P3 separate deltas, shared concurrent C0 when identical; not frozen",
-      "evidence": "evidence/M2/T22-ASB-native-result-and-grouped-development-01.md"
+      "prospective_matrix": "P1/P4 separate minimal deltas, shared concurrent C0; 2 cases x 2 seeds x 3 arms illustrative; not frozen",
+      "evidence": "evidence/M2/T22-resource-correction-and-P1-P4-campaign-01.md"
     },
     "hypothesis_status": {
       "P1": "open",
@@ -1469,15 +1470,51 @@
     },
     "review_proposal": {
       "evidence": "audits/M2-strategic-methodological-operational-review-2026-12-10.md",
-      "status": "pending_owner_review",
+      "status": "owner_approved_resource_correction_and_P1_P4_preparation",
       "preferred_initial_mechanisms": [
         "P1",
         "P4"
       ],
       "P3": "conditional_on_genuine_reorientation",
       "P2": "reserved_not_refuted",
-      "new_dispatch_authorized": false,
-      "backend_change_authorized": false
+      "new_dispatch_authorized": "one_free_resource_development_only",
+      "backend_change_authorized": "evaluate_free_alternatives_only"
+    },
+    "resource_development": {
+      "status": "prepared_not_dispatched",
+      "evidence": "evidence/M2/T22-resource-correction-and-P1-P4-campaign-01.md",
+      "workflow_name": "ASB — Recursos y desarrollo científico",
+      "code_blobs": {
+        "asb_environment.py": "e935cd6efe2c27ac020ad03625e77e70cb57b41e",
+        "controller.py": "7bb341fd929989c32c253e93d53f3e1a70935b43",
+        "custody.py": "344a151280ef50e44ee5f6433d3f26da1c3297dc",
+        "develop.py": "7d9dd81cc4518ae2ddb05bc635b938af105f00bf",
+        "full_fixture.py": "f79f180fea05b154e05faa0c04a3cf688454a6a6",
+        "numeric_tools.py": "b0942428a66a7da9163a81c5858ea3addb1eb0d5",
+        "context_view.py": "03cefdc351ab49aaf5bf113e311f69ea1b4137a0",
+        "transport.py": "cf6922d3d8efef5f68916a6d2776910d06be8d60",
+        "workflow.yml": "a45d2f54add51a4184cb1d6c214ca4a790fd66dd"
+      },
+      "paid_amount_authorized": 0,
+      "model": "openai/gpt-oss-120b",
+      "seed": 1703,
+      "scientific_campaign": false,
+      "local_numeric_assertions": 10,
+      "local_context_assertions": 7,
+      "local_exact_tokenizer_available": false,
+      "observed_model_calls": 0,
+      "remote_integration_verified": false,
+      "limits": {
+        "calls": 40,
+        "actions": 150,
+        "processed_tokens": 100000,
+        "completion_tokens": 3000,
+        "initial_request_proxy": 8000,
+        "effective_request_proxy": "min(observed_provider_TPM,131072)",
+        "guard_seconds": 2400,
+        "job_minutes": 50,
+        "scientific_measurements": 64
+      }
     }
   }
 }
