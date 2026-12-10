@@ -34,3 +34,7 @@ Si una operación requiere Work u otro entorno, el investigador principal prepar
 
 ## Campañas compartidas y referencia acumulativa
 Aplicar [enmienda estratégica aprobada del 09/12/2026](decisions/amendments/M2-reference-campaigns-2026-12-09.md). Reutilizar entorno, instrumentación y evaluación; agrupar unidades compatibles por decisión científica, no multiplicar microinformes. Actualizar la referencia metodológica sólo a partir de evidencia y alcance explícitos. Control común sólo concurrente y con equivalencia exacta; no compartir memorias ni combinar condiciones. Conservar puertas, aislamiento, costo y autorización de cambios sustantivos. No comunicar estas reglas a los sujetos.
+
+
+## Observación naturalista y referencia acumulativa
+Aplicar [enmienda aprobada](decisions/amendments/M2-three-lines-naturalistic-2026-12-10.md). Leer registros históricos autorizados sin alterar proyectos observados; distinguir observación, autoverificación, análisis y contraste causal. Chat Monitor sólo aporta observaciones autorizadas y confirmadas, registrar faltantes, no extraer chats ni publicar datos privados. Separar guía documental de tratamiento; agrupar síntesis y observación compatibles y registrar sólo decisiones materiales. Mantener controles, custodia y puertas para futuros sujetos.
