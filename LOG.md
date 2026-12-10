@@ -406,3 +406,7 @@
 
 ## M2-T22-ASB-DEVELOPMENT-INCOMPLETE-CORRECTIVE-2026-12-09
 - [ASB desarrollo incompleto y corrección agrupada](evidence/M2/T22-ASB-development-negative-and-corrective-01.md): fixture parcial pasó, C0 final voluntario 4 llamadas/7017 tokens/0 de 64 mediciones, predictor nativo ausente, reward NA. OLS declarado refutado mediante cálculo sobre semillas públicas (RMSE 3,42 vs 1,71 mT). Preservar v1; una validación correctiva agrupada (fixture completo, proxy, verificador nativo y nuevo desarrollo con aclaración común) preparada, no ejecutada. No campaña, no reintentos por inercia.
+
+
+## M2-T22-STRATEGIC-OPERATIONAL-AUDIT-2026-12-10
+- [Auditoría integral](audits/M2-strategic-methodological-operational-review-2026-12-10.md): conciliación v2 real, fixture 64/64 y verificador nativo válido reward 0, sin modelo; guardia interna 9011 vs 8400 detuvo antes de actor. Fuente ejecutada verificada, cero claims. Mantener resultados negativos y referencia, suspender nuevos despachos ASB hasta decisión de recursos. Propuesta: resolver backend/cálculo común, agrupar P1/P4 si viable, P3 condicionado, P2 reservada; no cambiar plan ni tratamientos sin aprobación. Sin nuevas ejecuciones.
