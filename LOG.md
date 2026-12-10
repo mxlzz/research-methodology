@@ -413,3 +413,6 @@
 
 ## M2-T22-RESOURCE-CORRECTION-APPROVED-2026-12-10
 - Titular aprueba corrección de recursos y prioridades. [T22](evidence/M2/T22-resource-correction-and-P1-P4-campaign-01.md): documentación actual de Groq revisada, alternativas comparadas, cálculo NumPy (10 aserciones) y proyección de contexto (7 aserciones con estimador de caracteres) probados localmente y blobs verificados. Workflow agrupado de integración/proxy y un desarrollo C0 preparado, pendiente; matriz P1/P4 prospectiva, sin sujetos. Conserva negativos y presupuesto cero. No nuevas inferencias ni jobs.
+
+## M2-T22-RESOURCE-DEVELOPMENT-RECONCILIATION-2026-12-10
+- [Resultado de recursos](evidence/M2/T22-resource-development-result-01.md): nueve blobs verificados, fixture 64/64 con cálculo 74 filas, máximo proxy 9594→7982, suma reservas 83328. Actor real 1 respuesta/2 intenciones, 1242 tokens confirmados y HTTP400 de uso incierto antes de compactación/cálculo; sin mediciones/predictor. Cerrar sin repetir. P1/P4 no admitidas; recomendar evaluar ruta Qwen gratuita con autorización y tokenizer/diagnóstico apropiados, o alternativa local/cierre. Sin nuevos jobs.
