@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "project": "research-methodology",
-  "status": "M2_ASB_resource_fixture_pass_actor_HTTP400_alternative_route_review_pending",
+  "status": "M2_ASB_Qwen_grouped_route_approved_dispatch_pending",
   "design_approval": {
     "date": "2026-11-27",
     "confirmed": true,
@@ -18,9 +18,9 @@
     "id": "T22",
     "status": "partial",
     "title": "Referencia acumulativa y factibilidad de entorno compartido",
-    "acceptance": "Recorrido, evaluación nativa, cálculo y proyección programada comprobados. Actor incompleto por HTTP400 no diagnosticado; nueva ruta gratuita requiere decisión crítica. Sin campaña admitida."
+    "acceptance": "Ruta Qwen aprobada y preparada; validar tokenizer/proxy, transporte neutral y actor C0 si procede, con evaluación nativa. Sin campaña admitida."
   },
-  "next_action": "Revisión del titular: considerar una única validación agrupada de ruta Qwen3.8-27B en Groq gratuito según evidence/M2/T22-resource-development-result-01.md (metering/tokenizer y diagnóstico de transporte antes de C0), o confirmar recursos locales/reserva de ASB. No despachar ni repetir GPT-OSS sin decisión.",
+  "next_action": "T22: Work únicamente despacha una vez «ASB — Validación agrupada Qwen», canonical_revision=HEAD canónico vigente y free_admission=true sólo si confirma gratuidad Groq y runner, ausencia de ejecución previa. Recuperar evidencias aquí; si viable revisar P1/P4 antes de campaña; si no, alternativa local comprobada o cierre acotado. No reintentar ni lanzar sujetos de campaña.",
   "completed_tasks": [
     "T01",
     "T03",
@@ -631,7 +631,8 @@
       "evidence/M2/T22-ASB-native-result-and-grouped-development-01.md",
       "evidence/M2/T22-ASB-development-negative-and-corrective-01.md",
       "evidence/M2/T22-resource-correction-and-P1-P4-campaign-01.md",
-      "evidence/M2/T22-resource-development-result-01.md"
+      "evidence/M2/T22-resource-development-result-01.md",
+      "evidence/M2/T22-qwen-grouped-route-validation-01.md"
     ],
     "audits": [
       "audits/design-review-2026-11-27.md",
@@ -653,10 +654,10 @@
     "observational_record": "research/emergent-methodological-observations.md"
   },
   "last_transaction": {
-    "id": "M2-T22-RESOURCE-DEVELOPMENT-RECONCILIATION-2026-12-10",
-    "parent_commit": "3048f4dc17acde99cbc2eb420eaeb89a81a6ad94",
-    "record": "LOG.md#m2-t22-resource-development-reconciliation-2026-12-10",
-    "verification": "Nine executed blobs checked; job logs and terminal checkpoint gzip CRC/length and owner checked; evidence/reference/log/decisions exact readback; state last. No new inference or jobs."
+    "id": "M2-T22-QWEN-GROUPED-ROUTE-APPROVED-2026-12-10",
+    "parent_commit": "d7b7bb3d18113efbbbf736dab41f639b51818f0a",
+    "record": "LOG.md#m2-t22-qwen-grouped-route-approved-2026-12-10",
+    "verification": "Owner approval; current official provider/tokenizer documentation; local diagnostic four assertions and exact blob verified; new source and workflow readback; canonical evidence/log/decisions exact readback; state last. No inference or remote run."
   },
   "partial_tasks": {
     "T08": {
@@ -1546,12 +1547,63 @@
     },
     "alternative_route_proposal": {
       "evidence": "evidence/M2/T22-resource-development-result-01.md",
-      "status": "pending_owner_review",
+      "status": "owner_approved_grouped_Qwen_development_only",
       "candidate": "qwen/qwen3.8-27b",
       "provider": "Groq",
       "purpose": "tool transport feasibility, not quota evasion",
-      "authorized_to_execute": false,
-      "paid_amount_authorized": 0
+      "authorized_to_execute": "one_free_grouped_route_validation",
+      "paid_amount_authorized": 0,
+      "approval_evidence": "evidence/M2/T22-qwen-grouped-route-validation-01.md"
+    },
+    "qwen_development": {
+      "status": "prepared_not_dispatched",
+      "workflow_name": "ASB — Validación agrupada Qwen",
+      "evidence": "evidence/M2/T22-qwen-grouped-route-validation-01.md",
+      "model": "qwen/qwen3.8-27b",
+      "provider": "Groq",
+      "seed": 1703,
+      "paid_amount_authorized": 0,
+      "scientific_campaign": false,
+      "code_blobs": {
+        "controller.py": "97a8087188d0da444aabaf0992e9432831acc179",
+        "custody.py": "4d63ef5f4eb9f1d4fcd5b6f381b08e9637b111c0",
+        "develop.py": "a606af915d999abebad87a2ffa13b081f87ffc02",
+        "full_fixture.py": "d7fbc4ce74e60567bb56cc793585040fb2477f31",
+        "qwen_tokens.py": "3a08dfa2a7fe6864f4f70b0ee207162d1c82af36",
+        "probe_environment.py": "cdc67c08d3d8c42a8a9b1101f93391e637588448",
+        "provider_errors.py": "b26c0b7b04a07eb89e6dbe257616b63571c359f8",
+        "asb_environment.py": "e935cd6efe2c27ac020ad03625e77e70cb57b41e",
+        "numeric_tools.py": "b0942428a66a7da9163a81c5858ea3addb1eb0d5",
+        "context_view.py": "03cefdc351ab49aaf5bf113e311f69ea1b4137a0",
+        "transport.py": "cf6922d3d8efef5f68916a6d2776910d06be8d60",
+        "workflow.yml": "565a31cde2ff463b4908db9c1fa7fb38369f936a"
+      },
+      "tokenizer": {
+        "upstream": "Qwen/Qwen3.8-27B",
+        "revision": "0044cccea80faacb121fed36d6c4eb13c7f796e2",
+        "library_version": "0.22.2",
+        "actual_digest": null
+      },
+      "local_diagnostic_assertions": 4,
+      "probe": {
+        "calls": 3,
+        "actions": 2,
+        "processed_tokens": 15000,
+        "observed_model_calls": 0
+      },
+      "limits": {
+        "calls": 40,
+        "actions": 150,
+        "processed_tokens": 100000,
+        "completion_tokens": 3000,
+        "initial_request_proxy": 8000,
+        "effective_request_proxy": "min(observed_provider_TPM,131072)",
+        "guard_seconds": 2400,
+        "job_minutes": 55,
+        "scientific_measurements": 64
+      },
+      "observed_model_calls": 0,
+      "remote_integration_verified": false
     }
   }
 }
