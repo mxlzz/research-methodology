@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "project": "research-methodology",
-  "status": "M2_ASB_development_incomplete_corrective_grouped_prepared",
+  "status": "M2_ASB_corrective_context_blocked_resource_strategy_review_pending",
   "design_approval": {
     "date": "2026-11-27",
     "confirmed": true,
@@ -18,9 +18,9 @@
     "id": "T22",
     "status": "partial",
     "title": "Referencia acumulativa y factibilidad de entorno compartido",
-    "acceptance": "Controles nativos y fixture parcial aprobados; v1 incompleta. Validación correctiva agrupada única: recorrido completo, proxy y evaluación nativa, actor si viable; decidir admisión o reserva antes de matriz."
+    "acceptance": "Recorrido y evaluación nativa programados verificados; viabilidad de actor longitudinal no acreditada por guardia interna. Revisión de ruta de recursos y campaña agrupada antes de nueva admisión."
   },
-  "next_action": "T22: Work únicamente despacha «ASB — Validación correctiva agrupada» una vez, canonical_revision=HEAD canónico actual y free_admission=true si confirma gratuidad y ausencia de ejecución previa. Recuperar logs/checkpoint aquí; si no acredita viabilidad, reconsiderar alcance/backend sin más variantes de prompt por defecto. No lanzar campaña.",
+  "next_action": "Revisión crítica del titular: aprobar o ajustar corrección de recursos y prioridades propuesta en audits/M2-strategic-methodological-operational-review-2026-12-10.md. No repetir ASB ni despachar campañas; evaluar ruta gratuita con contexto/cálculo común, resolver factibilidad o cierre acotado.",
   "completed_tasks": [
     "T01",
     "T03",
@@ -638,7 +638,8 @@
       "audits/M2-gate-review-2026-12-06.md",
       "audits/M2-C4-admission-2026-12-07.md",
       "audits/M2-C4-gate-review-2026-12-07.md",
-      "audits/M2-strategic-alignment-review-2026-12-07.md"
+      "audits/M2-strategic-alignment-review-2026-12-07.md",
+      "audits/M2-strategic-methodological-operational-review-2026-12-10.md"
     ],
     "amendments": [
       "decisions/amendments/E01-backend-variation-v1.md",
@@ -650,10 +651,10 @@
     "observational_record": "research/emergent-methodological-observations.md"
   },
   "last_transaction": {
-    "id": "M2-T22-ASB-DEVELOPMENT-INCOMPLETE-CORRECTIVE-2026-12-09",
-    "parent_commit": "3fd42e64407573113090bbb2325b8e92a0171077",
-    "record": "LOG.md#m2-t22-asb-development-incomplete-corrective-2026-12-09",
-    "verification": "Development workflow and six source blobs checked, logs and private terminal gzip verified, independent arithmetic on public seed inputs, v2 source readback, canonical evidence/log/decisions exact readback, state last. V2 not dispatched."
+    "id": "M2-T22-STRATEGIC-OPERATIONAL-AUDIT-2026-12-10",
+    "parent_commit": "7e10316f9aa11a864de50ec6f83b803fd2781930",
+    "record": "LOG.md#m2-t22-strategic-operational-audit-2026-12-10",
+    "verification": "Corrective job metadata and logs, seven source blobs, absent v2 claim verified; audit/reference/log/decisions exact readback; state last. No new jobs or inference."
   },
   "partial_tasks": {
     "T08": {
@@ -1424,7 +1425,7 @@
       }
     },
     "corrective_development": {
-      "status": "prepared_not_dispatched",
+      "status": "closed_pre_actor_context_guard",
       "evidence": "evidence/M2/T22-ASB-development-negative-and-corrective-01.md",
       "workflow_name": "ASB — Validación correctiva agrupada",
       "code_blobs": {
@@ -1450,7 +1451,33 @@
         "scientific_measurements": 64
       },
       "scientific_campaign": false,
-      "observed_model_calls": 0
+      "observed_model_calls": 0,
+      "result": {
+        "evidence": "audits/M2-strategic-methodological-operational-review-2026-12-10.md",
+        "scripted_rounds": 4,
+        "scripted_measurements": 64,
+        "scripted_requests": 11,
+        "max_request_proxy_with_output_reserve": 9011,
+        "request_proxy_cap": 8400,
+        "sum_request_reservations": 75745,
+        "native_fixture_metrics_verified": true,
+        "native_fixture_reward": 0,
+        "actor_skipped": true,
+        "actor_claims": 0,
+        "provider_rejection_observed": false
+      }
+    },
+    "review_proposal": {
+      "evidence": "audits/M2-strategic-methodological-operational-review-2026-12-10.md",
+      "status": "pending_owner_review",
+      "preferred_initial_mechanisms": [
+        "P1",
+        "P4"
+      ],
+      "P3": "conditional_on_genuine_reorientation",
+      "P2": "reserved_not_refuted",
+      "new_dispatch_authorized": false,
+      "backend_change_authorized": false
     }
   }
 }
