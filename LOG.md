@@ -425,3 +425,6 @@
 
 ## M2-T22-PRODUCT-CONVERGENCE-AUDIT-2026-12-10
 - [Auditoría de convergencia](audits/M2-product-convergence-review-2026-12-10.md): sin nuevos runs; 5 despachos ASB, 7 intenciones/5 respuestas, 8259 tokens confirmados, cero mediciones de agente. Referencia v0.1 preservada. Propuesta: guía operativa provisional v0.2 independiente de infraestructura, contrastes selectivos P1/P4 condicionados y evaluación de calidad de diseño separada; ASB reservado. Revisión del titular pendiente, sin nueva ejecución.
+
+## M2-T22-THREE-LINES-REFERENCE-V02-2026-12-10
+- Titular aprueba tres líneas complementarias. [Enmienda](decisions/amendments/M2-three-lines-naturalistic-2026-12-10.md), [guía operativa provisional v0.2](research/reference-methodology-v0.2.md), [análisis naturalista inicial](evidence/M2/T22-naturalistic-labs-initial-review-01.md): cinco episodios (WorldLab, NeuroLab, BodyLab, Research Methodology y Chat Monitor), fuentes públicas fijadas, cinco runs/seis jobs comprobados; evidencia de agrupación, reutilización y STOP local, sin atribución causal. Protocolo de observación y P3 candidato; Chat Monitor sin export real verificado. ASB reservado. Sin cambios a otros proyectos, nuevas inferencias experimentales o gasto.
