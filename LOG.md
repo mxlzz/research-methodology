@@ -419,3 +419,6 @@
 
 ## M2-T22-QWEN-GROUPED-ROUTE-APPROVED-2026-12-10
 - Titular aprueba ruta Qwen gratuita. [Validación agrupada](evidence/M2/T22-qwen-grouped-route-validation-01.md): tokenizador upstream fijado, diagnóstico de errores probado localmente (4 aserciones), reutilización literal de dominio/cálculo/proyección, nuevo workflow manual con probe neutral y C0 condicionado. Código verificado por lectura; ninguna inferencia ni ejecución remota observada. Sin campaña.
+
+## M2-T22-QWEN-ROUTE-CLOSED-LOCAL-DECISION-2026-12-10
+- [Resultado Qwen](evidence/M2/T22-qwen-grouped-route-result-01.md): doce blobs y checkpoint verificados; fixture 64/64, proxy 10793→7950, reservas 84146. Probe HTTP403 en primera solicitud, uso incierto, cero respuestas, actor no iniciado. Cerrar ruta sin repetir. Contenedor local 4 GiB cgroup, sin GPU/runtime/modelos disponibles; ruta local externa requiere decisión y comprobación de recursos reales. ASB reservado, P1/P4 no admitidas. Sin nuevas ejecuciones.
