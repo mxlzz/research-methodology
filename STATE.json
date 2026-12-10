@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "project": "research-methodology",
-  "status": "M2_ASB_Qwen_grouped_route_approved_dispatch_pending",
+  "status": "M2_ASB_reserved_Qwen_HTTP403_local_or_bounded_closure_review_pending",
   "design_approval": {
     "date": "2026-11-27",
     "confirmed": true,
@@ -18,9 +18,9 @@
     "id": "T22",
     "status": "partial",
     "title": "Referencia acumulativa y factibilidad de entorno compartido",
-    "acceptance": "Ruta Qwen aprobada y preparada; validar tokenizer/proxy, transporte neutral y actor C0 si procede, con evaluación nativa. Sin campaña admitida."
+    "acceptance": "Recorrido y cálculo programados verificados en dos tokenizadores, evaluación nativa programada válida; ruta GPT-OSS incompleta y Qwen rechazada antes de actor. ASB reservado hasta acreditar inferencia local comparable o cerrar alcance exploratorio."
   },
-  "next_action": "T22: Work únicamente despacha una vez «ASB — Validación agrupada Qwen», canonical_revision=HEAD canónico vigente y free_admission=true sólo si confirma gratuidad Groq y runner, ausencia de ejecución previa. Recuperar evidencias aquí; si viable revisar P1/P4 antes de campaña; si no, alternativa local comprobada o cierre acotado. No reintentar ni lanzar sujetos de campaña.",
+  "next_action": "Decisión crítica del titular: autorizar evaluación de un equipo local existente (recursos y acceso reales, sin gasto ni compras) o cierre exploratorio acotado. No despachar, reintentar Qwen ni iniciar campaña P1/P4. Ver evidence/M2/T22-qwen-grouped-route-result-01.md.",
   "completed_tasks": [
     "T01",
     "T03",
@@ -632,7 +632,8 @@
       "evidence/M2/T22-ASB-development-negative-and-corrective-01.md",
       "evidence/M2/T22-resource-correction-and-P1-P4-campaign-01.md",
       "evidence/M2/T22-resource-development-result-01.md",
-      "evidence/M2/T22-qwen-grouped-route-validation-01.md"
+      "evidence/M2/T22-qwen-grouped-route-validation-01.md",
+      "evidence/M2/T22-qwen-grouped-route-result-01.md"
     ],
     "audits": [
       "audits/design-review-2026-11-27.md",
@@ -654,10 +655,10 @@
     "observational_record": "research/emergent-methodological-observations.md"
   },
   "last_transaction": {
-    "id": "M2-T22-QWEN-GROUPED-ROUTE-APPROVED-2026-12-10",
-    "parent_commit": "d7b7bb3d18113efbbbf736dab41f639b51818f0a",
-    "record": "LOG.md#m2-t22-qwen-grouped-route-approved-2026-12-10",
-    "verification": "Owner approval; current official provider/tokenizer documentation; local diagnostic four assertions and exact blob verified; new source and workflow readback; canonical evidence/log/decisions exact readback; state last. No inference or remote run."
+    "id": "M2-T22-QWEN-ROUTE-CLOSED-LOCAL-DECISION-2026-12-10",
+    "parent_commit": "0b44f213fb93b52bccad5fbc333e97000f905e9c",
+    "record": "LOG.md#m2-t22-qwen-route-closed-local-decision-2026-12-10",
+    "verification": "Twelve executed blobs checked; job logs, one probe claim and checkpoint gzip integrity/owner verified; current local container resource inspection; canonical evidence/reference/log/decisions exact readback; state last. No new inference or job."
   },
   "partial_tasks": {
     "T08": {
@@ -1547,16 +1548,16 @@
     },
     "alternative_route_proposal": {
       "evidence": "evidence/M2/T22-resource-development-result-01.md",
-      "status": "owner_approved_grouped_Qwen_development_only",
+      "status": "closed_Qwen_access_rejected",
       "candidate": "qwen/qwen3.8-27b",
       "provider": "Groq",
       "purpose": "tool transport feasibility, not quota evasion",
-      "authorized_to_execute": "one_free_grouped_route_validation",
+      "authorized_to_execute": false,
       "paid_amount_authorized": 0,
       "approval_evidence": "evidence/M2/T22-qwen-grouped-route-validation-01.md"
     },
     "qwen_development": {
-      "status": "prepared_not_dispatched",
+      "status": "closed_probe_HTTP403_actor_not_started",
       "workflow_name": "ASB — Validación agrupada Qwen",
       "evidence": "evidence/M2/T22-qwen-grouped-route-validation-01.md",
       "model": "qwen/qwen3.8-27b",
@@ -1582,14 +1583,16 @@
         "upstream": "Qwen/Qwen3.8-27B",
         "revision": "0044cccea80faacb121fed36d6c4eb13c7f796e2",
         "library_version": "0.22.2",
-        "actual_digest": null
+        "actual_digest": "0997f410c57a1f4e53b09e4be8f4a172d90edd9564368fb0847030937229b9f3"
       },
       "local_diagnostic_assertions": 4,
       "probe": {
         "calls": 3,
         "actions": 2,
         "processed_tokens": 15000,
-        "observed_model_calls": 0
+        "observed_model_calls": 1,
+        "confirmed_responses": 0,
+        "status": "HTTP403_unknown_usage"
       },
       "limits": {
         "calls": 40,
@@ -1602,8 +1605,44 @@
         "job_minutes": 55,
         "scientific_measurements": 64
       },
-      "observed_model_calls": 0,
-      "remote_integration_verified": false
+      "observed_model_calls": 1,
+      "remote_integration_verified": false,
+      "result": {
+        "evidence": "evidence/M2/T22-qwen-grouped-route-result-01.md",
+        "scripted_rounds": 4,
+        "scripted_measurements": 64,
+        "scripted_requests": 12,
+        "scripted_projected_requests": 6,
+        "scripted_raw_max_proxy": 10793,
+        "scripted_projected_max_proxy": 7950,
+        "scripted_sum_reservations": 84146,
+        "probe_calls": 1,
+        "confirmed_responses": 0,
+        "confirmed_tokens": 0,
+        "usage_unknown": true,
+        "http_error": 403,
+        "provider_error_category": null,
+        "quota_rejection_observed": false,
+        "actor_skipped": true,
+        "actor_calls": 0,
+        "native_reward": null,
+        "controller_seconds": 3.13
+      }
+    },
+    "environment_status": "reserved_inference_route_not_admitted",
+    "local_route_review": {
+      "evidence": "evidence/M2/T22-qwen-grouped-route-result-01.md",
+      "status": "pending_owner_decision",
+      "current_container": {
+        "memory_bytes": 4294967296,
+        "cpu_equivalents": 4,
+        "gpu_available": false,
+        "local_model_runtime_available": false,
+        "cached_models_observed": false
+      },
+      "external_host_verified": false,
+      "authorized_to_execute": false,
+      "paid_amount_authorized": 0
     }
   }
 }
