@@ -20,7 +20,7 @@
     "title": "Referencia acumulativa y factibilidad de entorno compartido",
     "acceptance": "Recorrido y cálculo programados verificados en dos tokenizadores, evaluación nativa programada válida; ruta GPT-OSS incompleta y Qwen rechazada antes de actor. ASB reservado hasta acreditar inferencia local comparable o cerrar alcance exploratorio."
   },
-  "next_action": "Decisión crítica del titular: autorizar evaluación de un equipo local existente (recursos y acceso reales, sin gasto ni compras) o cierre exploratorio acotado. No despachar, reintentar Qwen ni iniciar campaña P1/P4. Ver evidence/M2/T22-qwen-grouped-route-result-01.md.",
+  "next_action": "Revisión crítica del titular: aprobar o ajustar propuesta de guía operativa provisional v0.2 (M2, no M3) independiente de factibilidad en audits/M2-product-convergence-review-2026-12-10.md; mantener ASB reservado. Evaluación de equipo local sólo con autorización y recursos comprobados; no despachar ni iniciar sujetos.",
   "completed_tasks": [
     "T01",
     "T03",
@@ -643,7 +643,8 @@
       "audits/M2-C4-admission-2026-12-07.md",
       "audits/M2-C4-gate-review-2026-12-07.md",
       "audits/M2-strategic-alignment-review-2026-12-07.md",
-      "audits/M2-strategic-methodological-operational-review-2026-12-10.md"
+      "audits/M2-strategic-methodological-operational-review-2026-12-10.md",
+      "audits/M2-product-convergence-review-2026-12-10.md"
     ],
     "amendments": [
       "decisions/amendments/E01-backend-variation-v1.md",
@@ -655,10 +656,10 @@
     "observational_record": "research/emergent-methodological-observations.md"
   },
   "last_transaction": {
-    "id": "M2-T22-QWEN-ROUTE-CLOSED-LOCAL-DECISION-2026-12-10",
-    "parent_commit": "0b44f213fb93b52bccad5fbc333e97000f905e9c",
-    "record": "LOG.md#m2-t22-qwen-route-closed-local-decision-2026-12-10",
-    "verification": "Twelve executed blobs checked; job logs, one probe claim and checkpoint gzip integrity/owner verified; current local container resource inspection; canonical evidence/reference/log/decisions exact readback; state last. No new inference or job."
+    "id": "M2-T22-PRODUCT-CONVERGENCE-AUDIT-2026-12-10",
+    "parent_commit": "b079034ddf1e40f4f65a13878f51b9eaed9d838f",
+    "record": "LOG.md#m2-t22-product-convergence-audit-2026-12-10",
+    "verification": "Canonical mandate, plan, reference, prior analyses and Qwen reconciliation reviewed; ten recent runs checked; audit/log/decisions exact readback; state last. No new execution or changes to plan/reference."
   },
   "partial_tasks": {
     "T08": {
@@ -1642,6 +1643,14 @@
       },
       "external_host_verified": false,
       "authorized_to_execute": false,
+      "paid_amount_authorized": 0
+    },
+    "product_convergence_review": {
+      "evidence": "audits/M2-product-convergence-review-2026-12-10.md",
+      "status": "pending_owner_review",
+      "proposal": "Prioritize provisional operational reference v0.2 in M2 independently of execution feasibility; selective P1/P4 validation conditional on admitted route; design-quality assessment candidate, no M3 promotion",
+      "new_execution_authorized": false,
+      "designer_change_authorized": false,
       "paid_amount_authorized": 0
     }
   }
