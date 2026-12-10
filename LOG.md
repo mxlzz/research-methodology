@@ -416,3 +416,6 @@
 
 ## M2-T22-RESOURCE-DEVELOPMENT-RECONCILIATION-2026-12-10
 - [Resultado de recursos](evidence/M2/T22-resource-development-result-01.md): nueve blobs verificados, fixture 64/64 con cálculo 74 filas, máximo proxy 9594→7982, suma reservas 83328. Actor real 1 respuesta/2 intenciones, 1242 tokens confirmados y HTTP400 de uso incierto antes de compactación/cálculo; sin mediciones/predictor. Cerrar sin repetir. P1/P4 no admitidas; recomendar evaluar ruta Qwen gratuita con autorización y tokenizer/diagnóstico apropiados, o alternativa local/cierre. Sin nuevos jobs.
+
+## M2-T22-QWEN-GROUPED-ROUTE-APPROVED-2026-12-10
+- Titular aprueba ruta Qwen gratuita. [Validación agrupada](evidence/M2/T22-qwen-grouped-route-validation-01.md): tokenizador upstream fijado, diagnóstico de errores probado localmente (4 aserciones), reutilización literal de dominio/cálculo/proyección, nuevo workflow manual con probe neutral y C0 condicionado. Código verificado por lectura; ninguna inferencia ni ejecución remota observada. Sin campaña.
