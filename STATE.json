@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "project": "research-methodology",
-  "status": "M2_ASB_reserved_Qwen_HTTP403_local_or_bounded_closure_review_pending",
+  "status": "M2_reference_v02_naturalistic_initial_review_complete_controlled_execution_reserved",
   "design_approval": {
     "date": "2026-11-27",
     "confirmed": true,
@@ -17,10 +17,10 @@
   "current_task": {
     "id": "T22",
     "status": "partial",
-    "title": "Referencia acumulativa y factibilidad de entorno compartido",
-    "acceptance": "Recorrido y cálculo programados verificados en dos tokenizadores, evaluación nativa programada válida; ruta GPT-OSS incompleta y Qwen rechazada antes de actor. ASB reservado hasta acreditar inferencia local comparable o cerrar alcance exploratorio."
+    "title": "Referencia acumulativa y observación naturalista",
+    "acceptance": "Guía v0.2 provisional y primer análisis naturalista registrados; consolidar evidencia longitudinal y contrastes que cambien guía. Ejecución controlada reservada hasta admisión, sin promoción M3."
   },
-  "next_action": "Revisión crítica del titular: aprobar o ajustar propuesta de guía operativa provisional v0.2 (M2, no M3) independiente de factibilidad en audits/M2-product-convergence-review-2026-12-10.md; mantener ASB reservado. Evaluación de equipo local sólo con autorización y recursos comprobados; no despachar ni iniciar sujetos.",
+  "next_action": "Agrupar revisión documental de aplicabilidad v0.2 en casos históricos y reconstrucción de ventanas consecutivas de los labs con regla de selección previa; priorizar incertidumbres P1/P4/P3. Verificar disponibilidad de observaciones reales de Chat Monitor sólo si aportan valor; no modificar labs/monitor ni iniciar sujetos. ASB reservado.",
   "completed_tasks": [
     "T01",
     "T03",
@@ -633,7 +633,8 @@
       "evidence/M2/T22-resource-correction-and-P1-P4-campaign-01.md",
       "evidence/M2/T22-resource-development-result-01.md",
       "evidence/M2/T22-qwen-grouped-route-validation-01.md",
-      "evidence/M2/T22-qwen-grouped-route-result-01.md"
+      "evidence/M2/T22-qwen-grouped-route-result-01.md",
+      "evidence/M2/T22-naturalistic-labs-initial-review-01.md"
     ],
     "audits": [
       "audits/design-review-2026-11-27.md",
@@ -651,15 +652,16 @@
       "decisions/amendments/M0-proportionality-2026-12-03.md",
       "decisions/amendments/M0-allocation-round-2026-12-04.md",
       "decisions/amendments/M0-final-preparation-2026-12-04.md",
-      "decisions/amendments/M0-final-preparation-proportionate-2026-12-04.md"
+      "decisions/amendments/M0-final-preparation-proportionate-2026-12-04.md",
+      "decisions/amendments/M2-three-lines-naturalistic-2026-12-10.md"
     ],
     "observational_record": "research/emergent-methodological-observations.md"
   },
   "last_transaction": {
-    "id": "M2-T22-PRODUCT-CONVERGENCE-AUDIT-2026-12-10",
-    "parent_commit": "b079034ddf1e40f4f65a13878f51b9eaed9d838f",
-    "record": "LOG.md#m2-t22-product-convergence-audit-2026-12-10",
-    "verification": "Canonical mandate, plan, reference, prior analyses and Qwen reconciliation reviewed; ten recent runs checked; audit/log/decisions exact readback; state last. No new execution or changes to plan/reference."
+    "id": "M2-T22-THREE-LINES-REFERENCE-V02-2026-12-10",
+    "parent_commit": "fc437094aeec117d02dcd2c277fd611ffe973188",
+    "record": "LOG.md#m2-t22-three-lines-reference-v02-2026-12-10",
+    "verification": "Owner approval, public lab snapshots and linked reports inspected, five CI runs/six jobs verified. Tool-call ceiling interrupted transaction verification; reconciled seven canonical document blobs at latest parent commit against readback, prior state unchanged; state updated last. No other repository writes or new execution."
   },
   "partial_tasks": {
     "T08": {
@@ -1348,8 +1350,8 @@
   "reference_strategy": {
     "approved": true,
     "amendment": "decisions/amendments/M2-reference-campaigns-2026-12-09.md",
-    "reference": "research/reference-methodology.md",
-    "version": "0.1_provisional",
+    "reference": "research/reference-methodology-v0.2.md",
+    "version": "0.2_provisional",
     "environment_selection": "evidence/M2/T22-shared-environment-selection-01.md",
     "preferred_candidate": "Autonomous Science Bench",
     "upstream_revision": "357dbed4e81d959f9c2d415042ef910d5f1c78e4",
@@ -1647,11 +1649,41 @@
     },
     "product_convergence_review": {
       "evidence": "audits/M2-product-convergence-review-2026-12-10.md",
-      "status": "pending_owner_review",
+      "status": "owner_approved_reference_v02_and_naturalistic_line",
       "proposal": "Prioritize provisional operational reference v0.2 in M2 independently of execution feasibility; selective P1/P4 validation conditional on admitted route; design-quality assessment candidate, no M3 promotion",
       "new_execution_authorized": false,
       "designer_change_authorized": false,
-      "paid_amount_authorized": 0
+      "paid_amount_authorized": 0,
+      "approval_evidence": "decisions/amendments/M2-three-lines-naturalistic-2026-12-10.md"
+    },
+    "previous_reference": "research/reference-methodology.md",
+    "three_lines": {
+      "status": "approved_active",
+      "amendment": "decisions/amendments/M2-three-lines-naturalistic-2026-12-10.md",
+      "methodology": {
+        "path": "research/reference-methodology-v0.2.md",
+        "status": "provisional_documentary_complete"
+      },
+      "naturalistic": {
+        "evidence": "evidence/M2/T22-naturalistic-labs-initial-review-01.md",
+        "status": "initial_retrospective_complete",
+        "episodes": 5,
+        "public_ci_runs_verified": 5,
+        "public_ci_jobs_verified": 6,
+        "monitor_real_export_verified": false,
+        "prospective_intervention_authorized": false
+      },
+      "controlled": {
+        "status": "reserved_execution_not_admitted",
+        "priority": [
+          "P1",
+          "P4"
+        ],
+        "conditional": [
+          "P3"
+        ],
+        "new_execution_authorized": false
+      }
     }
   }
 }
