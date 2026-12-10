@@ -410,3 +410,6 @@
 
 ## M2-T22-STRATEGIC-OPERATIONAL-AUDIT-2026-12-10
 - [Auditoría integral](audits/M2-strategic-methodological-operational-review-2026-12-10.md): conciliación v2 real, fixture 64/64 y verificador nativo válido reward 0, sin modelo; guardia interna 9011 vs 8400 detuvo antes de actor. Fuente ejecutada verificada, cero claims. Mantener resultados negativos y referencia, suspender nuevos despachos ASB hasta decisión de recursos. Propuesta: resolver backend/cálculo común, agrupar P1/P4 si viable, P3 condicionado, P2 reservada; no cambiar plan ni tratamientos sin aprobación. Sin nuevas ejecuciones.
+
+## M2-T22-RESOURCE-CORRECTION-APPROVED-2026-12-10
+- Titular aprueba corrección de recursos y prioridades. [T22](evidence/M2/T22-resource-correction-and-P1-P4-campaign-01.md): documentación actual de Groq revisada, alternativas comparadas, cálculo NumPy (10 aserciones) y proyección de contexto (7 aserciones con estimador de caracteres) probados localmente y blobs verificados. Workflow agrupado de integración/proxy y un desarrollo C0 preparado, pendiente; matriz P1/P4 prospectiva, sin sujetos. Conserva negativos y presupuesto cero. No nuevas inferencias ni jobs.
