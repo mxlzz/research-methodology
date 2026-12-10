@@ -24,3 +24,7 @@ Actualizar esta referencia al cerrar bloques científicos: evidencia nueva, comp
 
 ### Conciliación posterior de recursos — 10/12/2026
 [Desarrollo de recursos T22](../evidence/M2/T22-resource-development-result-01.md): prueba programada completó 64 mediciones y cálculo sobre 74 filas, máximo proxy reducido de 9594 a 7982. El actor real terminó por HTTP400 en segunda solicitud antes de usar cálculo o compactación, sin conocimiento experimental nuevo. No se acredita viabilidad longitudinal, ni efecto de P1/P4; se conservan herramientas y resultados negativos. Subtotal histórico confirmado actualizado: 530920 tokens, más uso incierto y costos no medidos. Revisión de ruta alternativa pendiente, recomendaciones causales intactas.
+
+
+### Validación alternativa Qwen — 10/12/2026
+[Resultado T22](../evidence/M2/T22-qwen-grouped-route-result-01.md): recorrido programado completo con tokenizer específico y proyección (proxy máximo 10793→7950); probe neutral rechazado HTTP403 antes de respuesta, actor no iniciado. No constituye evidencia contra una estrategia científica ni contra capacidad de Qwen. ASB reservado por falta de ruta de inferencia acreditada, no por fallo del laboratorio. P1/P4 no contrastadas, recomendaciones causales anteriores intactas. Subtotal confirmado 530920 tokens, más uso incierto y costos no medidos. Decisión de recursos locales o cierre acotado pendiente.
