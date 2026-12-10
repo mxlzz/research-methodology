@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "project": "research-methodology",
-  "status": "M2_ASB_resource_correction_approved_development_dispatch_pending",
+  "status": "M2_ASB_resource_fixture_pass_actor_HTTP400_alternative_route_review_pending",
   "design_approval": {
     "date": "2026-11-27",
     "confirmed": true,
@@ -18,9 +18,9 @@
     "id": "T22",
     "status": "partial",
     "title": "Referencia acumulativa y factibilidad de entorno compartido",
-    "acceptance": "Controles nativos y evaluación programada válidos; cálculo y proyección local aceptados como primitivas; falta integración/proxy y un desarrollo real con recursos corregidos, o decisión de reserva."
+    "acceptance": "Recorrido, evaluación nativa, cálculo y proyección programada comprobados. Actor incompleto por HTTP400 no diagnosticado; nueva ruta gratuita requiere decisión crítica. Sin campaña admitida."
   },
-  "next_action": "T22: Work sólo despacha una vez «ASB — Recursos y desarrollo científico», canonical_revision=HEAD canónico actual y free_admission=true únicamente con gratuidad de Groq y runner confirmada y ausencia de ejecución previa. Recuperar evidencias aquí; si viable revisar juntos comparadores P1/P4 antes de campaña; si no viable evaluar acceso real a alternativa gratuita o reservar. No iniciar sujetos de campaña.",
+  "next_action": "Revisión del titular: considerar una única validación agrupada de ruta Qwen3.8-27B en Groq gratuito según evidence/M2/T22-resource-development-result-01.md (metering/tokenizer y diagnóstico de transporte antes de C0), o confirmar recursos locales/reserva de ASB. No despachar ni repetir GPT-OSS sin decisión.",
   "completed_tasks": [
     "T01",
     "T03",
@@ -630,7 +630,8 @@
       "evidence/M2/T22-shared-environment-selection-01.md",
       "evidence/M2/T22-ASB-native-result-and-grouped-development-01.md",
       "evidence/M2/T22-ASB-development-negative-and-corrective-01.md",
-      "evidence/M2/T22-resource-correction-and-P1-P4-campaign-01.md"
+      "evidence/M2/T22-resource-correction-and-P1-P4-campaign-01.md",
+      "evidence/M2/T22-resource-development-result-01.md"
     ],
     "audits": [
       "audits/design-review-2026-11-27.md",
@@ -652,10 +653,10 @@
     "observational_record": "research/emergent-methodological-observations.md"
   },
   "last_transaction": {
-    "id": "M2-T22-RESOURCE-CORRECTION-APPROVED-2026-12-10",
-    "parent_commit": "c2d9c9358b5432fa1ab9faf24c71ea4651b5dfce",
-    "record": "LOG.md#m2-t22-resource-correction-approved-2026-12-10",
-    "verification": "Owner approval, current provider documentation and local capability check; 10 numeric and 7 context assertions locally executed, local blobs match private source; new private source readback; canonical evidence/plan/log/decisions exact readback; state last. No remote execution."
+    "id": "M2-T22-RESOURCE-DEVELOPMENT-RECONCILIATION-2026-12-10",
+    "parent_commit": "3048f4dc17acde99cbc2eb420eaeb89a81a6ad94",
+    "record": "LOG.md#m2-t22-resource-development-reconciliation-2026-12-10",
+    "verification": "Nine executed blobs checked; job logs and terminal checkpoint gzip CRC/length and owner checked; evidence/reference/log/decisions exact readback; state last. No new inference or jobs."
   },
   "partial_tasks": {
     "T08": {
@@ -1481,7 +1482,7 @@
       "backend_change_authorized": "evaluate_free_alternatives_only"
     },
     "resource_development": {
-      "status": "prepared_not_dispatched",
+      "status": "closed_provider_HTTP400_unknown_usage",
       "evidence": "evidence/M2/T22-resource-correction-and-P1-P4-campaign-01.md",
       "workflow_name": "ASB — Recursos y desarrollo científico",
       "code_blobs": {
@@ -1502,7 +1503,7 @@
       "local_numeric_assertions": 10,
       "local_context_assertions": 7,
       "local_exact_tokenizer_available": false,
-      "observed_model_calls": 0,
+      "observed_model_calls": 2,
       "remote_integration_verified": false,
       "limits": {
         "calls": 40,
@@ -1514,7 +1515,43 @@
         "guard_seconds": 2400,
         "job_minutes": 50,
         "scientific_measurements": 64
+      },
+      "result": {
+        "evidence": "evidence/M2/T22-resource-development-result-01.md",
+        "scripted_rounds": 4,
+        "scripted_measurements": 64,
+        "scripted_requests": 12,
+        "scripted_raw_max_proxy": 9594,
+        "scripted_projected_max_proxy": 7982,
+        "scripted_sum_reservations": 83328,
+        "scripted_projected_requests": 5,
+        "numeric_fixture_pass": true,
+        "context_fixture_pass": true,
+        "actor_intents": 2,
+        "actor_confirmed_responses": 1,
+        "confirmed_tokens": 1242,
+        "usage_unknown": true,
+        "provider_tpm": 8000,
+        "http_error": 400,
+        "provider_error_category": null,
+        "quota_rejection": false,
+        "actor_projected_requests": 0,
+        "actions": 1,
+        "scientific_measurements": 0,
+        "credits_remaining": 64,
+        "predictor_present": false,
+        "native_reward": null,
+        "controller_seconds": 8.47
       }
+    },
+    "alternative_route_proposal": {
+      "evidence": "evidence/M2/T22-resource-development-result-01.md",
+      "status": "pending_owner_review",
+      "candidate": "qwen/qwen3.8-27b",
+      "provider": "Groq",
+      "purpose": "tool transport feasibility, not quota evasion",
+      "authorized_to_execute": false,
+      "paid_amount_authorized": 0
     }
   }
 }
