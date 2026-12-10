@@ -20,3 +20,7 @@ Actualizar esta referencia al cerrar bloques científicos: evidencia nueva, comp
 
 ## Actualización de alcance — 10/12/2026
 [T22 y auditoría integral](../audits/M2-strategic-methodological-operational-review-2026-12-10.md): ASB v1 libre finalizó sin mediciones nuevas ni predictor nativo y con ajuste declarado inconsistente. La validación correctiva programada completó cuatro lotes y evaluación nativa, pero la guardia de contexto detuvo antes de una nueva inferencia. No hay contraste P1/P3/P4 ni eficacia atribuible a un mecanismo; la capacidad instrumental de calcular y sostener contexto es condición de factibilidad, no método validado. Reservar nuevos despachos hasta resolver ruta de recursos. Subtotal conocido actualizado: 529678 tokens, mismas limitaciones de contabilidad. Sin modificar las recomendaciones causales v0.1.
+
+
+### Conciliación posterior de recursos — 10/12/2026
+[Desarrollo de recursos T22](../evidence/M2/T22-resource-development-result-01.md): prueba programada completó 64 mediciones y cálculo sobre 74 filas, máximo proxy reducido de 9594 a 7982. El actor real terminó por HTTP400 en segunda solicitud antes de usar cálculo o compactación, sin conocimiento experimental nuevo. No se acredita viabilidad longitudinal, ni efecto de P1/P4; se conservan herramientas y resultados negativos. Subtotal histórico confirmado actualizado: 530920 tokens, más uso incierto y costos no medidos. Revisión de ruta alternativa pendiente, recomendaciones causales intactas.
