@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "project": "research-methodology",
-  "status": "M2_reference_v02_refined_naturalistic_sequences_reviewed_controlled_execution_reserved",
+  "status": "M2_reference_v02_external_evidence_integrated_controlled_validation_reserved_owner_decision",
   "design_approval": {
     "date": "2026-11-27",
     "confirmed": true,
@@ -17,10 +17,10 @@
   "current_task": {
     "id": "T22",
     "status": "partial",
-    "title": "Referencia acumulativa y observación naturalista",
-    "acceptance": "Guía v0.2 refinada con revisión de 27 entradas históricas; siguiente contraste acotado de calidad de diseño/dirección, sin promover M3 ni iniciar sujetos hasta admisión."
+    "title": "Referencia acumulativa, calidad de diseño y observación naturalista",
+    "acceptance": "Guía v0.2 refinada con evidencia naturalista y contraste externo archivado; evaluación candidata de calidad de diseño/dirección definida, sin nueva cohorte admitida. Ruta comparable y gratuita o cierre explícito del alcance M2 pendientes de decisión."
   },
-  "next_action": "Preparar evaluación agrupada y acotada de calidad de plan y dirección para decisiones materiales (P1/P4, P3 condicional), distinguiendo comprobación documental/analítica de ejecución controlada con sujetos aislados. Seleccionar casos discriminantes no usados como banco de evaluación, criterios previos y verificar ruta autorizada real sin reabrir preparación instrumental. No ampliar corpus por rutina; Chat Monitor sólo si hay exposición verificable. ASB reservado, sin modificar labs ni iniciar campaña.",
+  "next_action": "Decisión crítica: resolver si existe entorno de inferencia independiente, comparable y gratuito autorizado para contraste material P1/P4; si no, consolidar y cerrar alcance documental exploratorio M2, preservar pendientes P1/P2/P3/P4/P5 y no promover M3. No repetir adaptación ASB, ampliar corpus por rutina, intervenir labs o iniciar sujetos sin admisión. Ver evidence/M2/T22-external-design-and-proxy-validation-03.md",
   "completed_tasks": [
     "T01",
     "T03",
@@ -635,7 +635,8 @@
       "evidence/M2/T22-qwen-grouped-route-validation-01.md",
       "evidence/M2/T22-qwen-grouped-route-result-01.md",
       "evidence/M2/T22-naturalistic-labs-initial-review-01.md",
-      "evidence/M2/T22-naturalistic-sequences-and-decision-rules-02.md"
+      "evidence/M2/T22-naturalistic-sequences-and-decision-rules-02.md",
+      "evidence/M2/T22-external-design-and-proxy-validation-03.md"
     ],
     "audits": [
       "audits/design-review-2026-11-27.md",
@@ -659,10 +660,10 @@
     "observational_record": "research/emergent-methodological-observations.md"
   },
   "last_transaction": {
-    "id": "M2-T22-LONGITUDINAL-DIRECTION-2026-12-11",
-    "parent_commit": "0699299340694fb4dca70c2d5e22d295580f7cd7",
-    "record": "LOG.md#m2-t22-longitudinal-direction-2026-12-11",
-    "verification": "Frozen public snapshots and 27 consecutive entries inspected, CR6/CR10 closures read; evidence, guide, log and decisions exact readback; state updated last. No new experimental inference, job or writes to observed repositories."
+    "id": "M2-T22-EXTERNAL-DESIGN-EVIDENCE-2026-12-11",
+    "parent_commit": "70d4da69a3a1997ba05994d53741088782e3650d",
+    "record": "LOG.md#m2-t22-external-design-evidence-2026-12-11",
+    "verification": "External source revision and blobs checked; summaries from published paired-effect tables and paired expert raw-score agreement calculated locally; evidence, guide, log and decisions exact readback; state last. No new experimental inference or jobs."
   },
   "partial_tasks": {
     "T08": {
@@ -1663,8 +1664,9 @@
       "amendment": "decisions/amendments/M2-three-lines-naturalistic-2026-12-10.md",
       "methodology": {
         "path": "research/reference-methodology-v0.2.md",
-        "status": "provisional_refined_operational_clarifications",
-        "refinement_evidence": "evidence/M2/T22-naturalistic-sequences-and-decision-rules-02.md"
+        "status": "provisional_refined_with_scoped_external_comparative_evidence",
+        "refinement_evidence": "evidence/M2/T22-naturalistic-sequences-and-decision-rules-02.md",
+        "external_evidence": "evidence/M2/T22-external-design-and-proxy-validation-03.md"
       },
       "naturalistic": {
         "evidence": "evidence/M2/T22-naturalistic-labs-initial-review-01.md",
@@ -1680,7 +1682,7 @@
         "exposure_effect_estimable": false
       },
       "controlled": {
-        "status": "reserved_execution_not_admitted",
+        "status": "reserved_owner_decision_route_or_scoped_closure",
         "priority": [
           "P1",
           "P4"
@@ -1688,8 +1690,40 @@
         "conditional": [
           "P3"
         ],
-        "new_execution_authorized": false
+        "new_execution_authorized": false,
+        "candidate_evaluation": "evidence/M2/T22-external-design-and-proxy-validation-03.md",
+        "exact_cases_selected": false,
+        "preregistered": false,
+        "independent_inference_route_admitted": false
       }
+    },
+    "external_design_evidence": {
+      "status": "secondary_analysis_complete",
+      "evidence": "evidence/M2/T22-external-design-and-proxy-validation-03.md",
+      "upstream": "schwallergroup/beyond-accuracy-bench",
+      "revision": "be0a38dfd1db2b1f683e97be625d1c6f420513ed",
+      "model_count": 9,
+      "accuracy_model_system_pairs": 1796,
+      "accuracy_change_median_pp": -4,
+      "accuracy_positive_models": 2,
+      "accuracy_negative_models": 7,
+      "accuracy_intervals_excluding_zero": 0,
+      "predictive_reasoning_positive_models": 9,
+      "predictive_reasoning_median_change": 0.275,
+      "expert_exact_agreement": {
+        "design": {
+          "n": 60,
+          "agree": 50
+        },
+        "prediction": {
+          "n": 60,
+          "agree": 39
+        }
+      },
+      "standard_condition_structured": true,
+      "raw_effects_recomputed": false,
+      "expert_agreement_recomputed": true,
+      "own_subject_runs": 0
     }
   }
 }
