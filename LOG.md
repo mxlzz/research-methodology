@@ -431,3 +431,6 @@
 
 ## M2-T22-LONGITUDINAL-DIRECTION-2026-12-11
 - [Secuencias y reglas](evidence/M2/T22-naturalistic-sequences-and-decision-rules-02.md): 27 entradas consecutivas en cuatro snapshots históricos, no sujetos independientes. Refinamiento documental v0.2: oportunidad discriminante, regresión funcional del sucesor y alcance de aceptación/observabilidad. CR6/CR10 releídos; P1/P4 candidatos, P3 sin exposición verificable. Sin nuevos jobs, inferencias experimentales o cambios de labs. No repetir análisis naturalista sin pregunta material.
+
+## M2-T22-EXTERNAL-DESIGN-EVIDENCE-2026-12-11
+- [Reanálisis externo y diseño candidato](evidence/M2/T22-external-design-and-proxy-validation-03.md): Beyond Accuracy revisión fijada, 9 modelos/1796 comparaciones emparejadas de sistema-modelo, PR mejora 9/9, accuracy 2 aumentos/7 pérdidas puntuales, mediana -4 pp, intervalos incluyen cero; ambas condiciones estructuradas. Recalculado acuerdo exacto de expertos 50/60 DED,39/60 PR y Spearman/kappa. Guía refinada, rúbrica diagnóstica separada de ciencia, contraste agrupado P1/P4 candidato, no banco/admisión. No nuevos sujetos/jobs/gasto. Próxima decisión crítica de ruta o cierre acotado.
