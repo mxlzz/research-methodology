@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "project": "research-methodology",
-  "status": "M2_reference_v02_external_evidence_integrated_controlled_validation_reserved_owner_decision",
+  "status": "M2_reference_v02_external_evidence_integrated_local_feasibility_approved_pending_host_diagnostics",
   "design_approval": {
     "date": "2026-11-27",
     "confirmed": true,
@@ -20,7 +20,7 @@
     "title": "Referencia acumulativa, calidad de diseño y observación naturalista",
     "acceptance": "Guía v0.2 refinada con evidencia naturalista y contraste externo archivado; evaluación candidata de calidad de diseño/dirección definida, sin nueva cohorte admitida. Ruta comparable y gratuita o cierre explícito del alcance M2 pendientes de decisión."
   },
-  "next_action": "Decisión crítica: resolver si existe entorno de inferencia independiente, comparable y gratuito autorizado para contraste material P1/P4; si no, consolidar y cerrar alcance documental exploratorio M2, preservar pendientes P1/P2/P3/P4/P5 y no promover M3. No repetir adaptación ASB, ampliar corpus por rutina, intervenir labs o iniciar sujetos sin admisión. Ver evidence/M2/T22-external-design-and-proxy-validation-03.md",
+  "next_action": "Recibir diagnóstico de recursos del equipo local existente autorizado por titular el 11/12: RAM, VRAM, CPU, espacio y runtimes/modelos disponibles. Evaluar viabilidad y seleccionar prueba técnica mínima sólo si recursos y costo permiten; no abrir endpoints ni ejecutar sujetos, no admitir P1/P4 sin aislamiento, medición y prerregistro. Si ruta no viable, cierre exploratorio acotado M2. No repetir ASB.",
   "completed_tasks": [
     "T01",
     "T03",
@@ -660,10 +660,10 @@
     "observational_record": "research/emergent-methodological-observations.md"
   },
   "last_transaction": {
-    "id": "M2-T22-EXTERNAL-DESIGN-EVIDENCE-2026-12-11",
-    "parent_commit": "70d4da69a3a1997ba05994d53741088782e3650d",
-    "record": "LOG.md#m2-t22-external-design-evidence-2026-12-11",
-    "verification": "External source revision and blobs checked; summaries from published paired-effect tables and paired expert raw-score agreement calculated locally; evidence, guide, log and decisions exact readback; state last. No new experimental inference or jobs."
+    "id": "M2-T22-LOCAL-FEASIBILITY-APPROVED-2026-12-11",
+    "parent_commit": "014b86ddc0a7489cb6ebe0c3a2e883ab0cdede14",
+    "record": "LOG.md#m2-t22-local-feasibility-approved-2026-12-11",
+    "verification": "Atomic commit for owner decision only; host diagnostics requested, not received. No technical inference, installation, workflow or scientific execution."
   },
   "partial_tasks": {
     "T08": {
@@ -1637,7 +1637,7 @@
     "environment_status": "reserved_inference_route_not_admitted",
     "local_route_review": {
       "evidence": "evidence/M2/T22-qwen-grouped-route-result-01.md",
-      "status": "pending_owner_decision",
+      "status": "owner_approved_feasibility_pending_host_diagnostics",
       "current_container": {
         "memory_bytes": 4294967296,
         "cpu_equivalents": 4,
@@ -1647,7 +1647,12 @@
       },
       "external_host_verified": false,
       "authorized_to_execute": false,
-      "paid_amount_authorized": 0
+      "paid_amount_authorized": 0,
+      "owner_approval": {
+        "date": "2026-12-11",
+        "scope": "evaluation of existing local host resources and feasibility only; no paid services, no scientific cohort admitted",
+        "record": "LOG.md#m2-t22-local-feasibility-approved-2026-12-11"
+      }
     },
     "product_convergence_review": {
       "evidence": "audits/M2-product-convergence-review-2026-12-10.md",
@@ -1682,7 +1687,7 @@
         "exposure_effect_estimable": false
       },
       "controlled": {
-        "status": "reserved_owner_decision_route_or_scoped_closure",
+        "status": "reserved_pending_local_host_feasibility",
         "priority": [
           "P1",
           "P4"

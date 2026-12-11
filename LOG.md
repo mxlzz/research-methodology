@@ -434,3 +434,6 @@
 
 ## M2-T22-EXTERNAL-DESIGN-EVIDENCE-2026-12-11
 - [Reanálisis externo y diseño candidato](evidence/M2/T22-external-design-and-proxy-validation-03.md): Beyond Accuracy revisión fijada, 9 modelos/1796 comparaciones emparejadas de sistema-modelo, PR mejora 9/9, accuracy 2 aumentos/7 pérdidas puntuales, mediana -4 pp, intervalos incluyen cero; ambas condiciones estructuradas. Recalculado acuerdo exacto de expertos 50/60 DED,39/60 PR y Spearman/kappa. Guía refinada, rúbrica diagnóstica separada de ciencia, contraste agrupado P1/P4 candidato, no banco/admisión. No nuevos sujetos/jobs/gasto. Próxima decisión crítica de ruta o cierre acotado.
+
+## M2-T22-LOCAL-FEASIBILITY-APPROVED-2026-12-11
+- Titular autoriza evaluar recursos de un equipo local existente como alternativa a rutas remotas cerradas. Se solicita diagnóstico de sólo lectura (CPU, RAM, VRAM, espacio y runtimes/modelos); pendiente de recepción. No se acredita aún capacidad, aislamiento, costo comparable ni acceso. No instalación, descarga, inferencia, ejecución científica o cambio del diseñador. Mantener USD0, P1/P4 reservadas, ASB sin repetición y M3 no admitido.
