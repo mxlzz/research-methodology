@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "project": "research-methodology",
-  "status": "M2_reference_v02_naturalistic_initial_review_complete_controlled_execution_reserved",
+  "status": "M2_reference_v02_refined_naturalistic_sequences_reviewed_controlled_execution_reserved",
   "design_approval": {
     "date": "2026-11-27",
     "confirmed": true,
@@ -18,9 +18,9 @@
     "id": "T22",
     "status": "partial",
     "title": "Referencia acumulativa y observación naturalista",
-    "acceptance": "Guía v0.2 provisional y primer análisis naturalista registrados; consolidar evidencia longitudinal y contrastes que cambien guía. Ejecución controlada reservada hasta admisión, sin promoción M3."
+    "acceptance": "Guía v0.2 refinada con revisión de 27 entradas históricas; siguiente contraste acotado de calidad de diseño/dirección, sin promover M3 ni iniciar sujetos hasta admisión."
   },
-  "next_action": "Agrupar revisión documental de aplicabilidad v0.2 en casos históricos y reconstrucción de ventanas consecutivas de los labs con regla de selección previa; priorizar incertidumbres P1/P4/P3. Verificar disponibilidad de observaciones reales de Chat Monitor sólo si aportan valor; no modificar labs/monitor ni iniciar sujetos. ASB reservado.",
+  "next_action": "Preparar evaluación agrupada y acotada de calidad de plan y dirección para decisiones materiales (P1/P4, P3 condicional), distinguiendo comprobación documental/analítica de ejecución controlada con sujetos aislados. Seleccionar casos discriminantes no usados como banco de evaluación, criterios previos y verificar ruta autorizada real sin reabrir preparación instrumental. No ampliar corpus por rutina; Chat Monitor sólo si hay exposición verificable. ASB reservado, sin modificar labs ni iniciar campaña.",
   "completed_tasks": [
     "T01",
     "T03",
@@ -634,7 +634,8 @@
       "evidence/M2/T22-resource-development-result-01.md",
       "evidence/M2/T22-qwen-grouped-route-validation-01.md",
       "evidence/M2/T22-qwen-grouped-route-result-01.md",
-      "evidence/M2/T22-naturalistic-labs-initial-review-01.md"
+      "evidence/M2/T22-naturalistic-labs-initial-review-01.md",
+      "evidence/M2/T22-naturalistic-sequences-and-decision-rules-02.md"
     ],
     "audits": [
       "audits/design-review-2026-11-27.md",
@@ -658,10 +659,10 @@
     "observational_record": "research/emergent-methodological-observations.md"
   },
   "last_transaction": {
-    "id": "M2-T22-THREE-LINES-REFERENCE-V02-2026-12-10",
-    "parent_commit": "fc437094aeec117d02dcd2c277fd611ffe973188",
-    "record": "LOG.md#m2-t22-three-lines-reference-v02-2026-12-10",
-    "verification": "Owner approval, public lab snapshots and linked reports inspected, five CI runs/six jobs verified. Tool-call ceiling interrupted transaction verification; reconciled seven canonical document blobs at latest parent commit against readback, prior state unchanged; state updated last. No other repository writes or new execution."
+    "id": "M2-T22-LONGITUDINAL-DIRECTION-2026-12-11",
+    "parent_commit": "0699299340694fb4dca70c2d5e22d295580f7cd7",
+    "record": "LOG.md#m2-t22-longitudinal-direction-2026-12-11",
+    "verification": "Frozen public snapshots and 27 consecutive entries inspected, CR6/CR10 closures read; evidence, guide, log and decisions exact readback; state updated last. No new experimental inference, job or writes to observed repositories."
   },
   "partial_tasks": {
     "T08": {
@@ -1662,16 +1663,21 @@
       "amendment": "decisions/amendments/M2-three-lines-naturalistic-2026-12-10.md",
       "methodology": {
         "path": "research/reference-methodology-v0.2.md",
-        "status": "provisional_documentary_complete"
+        "status": "provisional_refined_operational_clarifications",
+        "refinement_evidence": "evidence/M2/T22-naturalistic-sequences-and-decision-rules-02.md"
       },
       "naturalistic": {
         "evidence": "evidence/M2/T22-naturalistic-labs-initial-review-01.md",
-        "status": "initial_retrospective_complete",
+        "status": "bounded_consecutive_window_review_complete",
         "episodes": 5,
         "public_ci_runs_verified": 5,
         "public_ci_jobs_verified": 6,
         "monitor_real_export_verified": false,
-        "prospective_intervention_authorized": false
+        "prospective_intervention_authorized": false,
+        "sequence_evidence": "evidence/M2/T22-naturalistic-sequences-and-decision-rules-02.md",
+        "dated_entries_reviewed": 27,
+        "sequence_projects": 4,
+        "exposure_effect_estimable": false
       },
       "controlled": {
         "status": "reserved_execution_not_admitted",
