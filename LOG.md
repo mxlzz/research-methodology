@@ -428,3 +428,6 @@
 
 ## M2-T22-THREE-LINES-REFERENCE-V02-2026-12-10
 - Titular aprueba tres líneas complementarias. [Enmienda](decisions/amendments/M2-three-lines-naturalistic-2026-12-10.md), [guía operativa provisional v0.2](research/reference-methodology-v0.2.md), [análisis naturalista inicial](evidence/M2/T22-naturalistic-labs-initial-review-01.md): cinco episodios (WorldLab, NeuroLab, BodyLab, Research Methodology y Chat Monitor), fuentes públicas fijadas, cinco runs/seis jobs comprobados; evidencia de agrupación, reutilización y STOP local, sin atribución causal. Protocolo de observación y P3 candidato; Chat Monitor sin export real verificado. ASB reservado. Sin cambios a otros proyectos, nuevas inferencias experimentales o gasto.
+
+## M2-T22-LONGITUDINAL-DIRECTION-2026-12-11
+- [Secuencias y reglas](evidence/M2/T22-naturalistic-sequences-and-decision-rules-02.md): 27 entradas consecutivas en cuatro snapshots históricos, no sujetos independientes. Refinamiento documental v0.2: oportunidad discriminante, regresión funcional del sucesor y alcance de aceptación/observabilidad. CR6/CR10 releídos; P1/P4 candidatos, P3 sin exposición verificable. Sin nuevos jobs, inferencias experimentales o cambios de labs. No repetir análisis naturalista sin pregunta material.
