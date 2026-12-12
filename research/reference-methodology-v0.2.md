@@ -61,3 +61,7 @@ La utilidad incremental de estas instrucciones, sus costos y pérdidas potencial
 
 ## Consolidación de alcance M2 — 12/12/2026
 [Perfil y propuesta de transferencia](M2-closure-and-designer-transfer-proposal-v1.md). Recuento conciliado: 64 posiciones asignadas, 63 iniciadas, 56 entregas, 17 instancias nominales en cuatro cohortes; 476364 tokens confirmados de cohortes, no costo total. Cierre exploratorio recomendado por valor marginal, no validación longitudinal ni aceptación de M3/M4. Mantener esta referencia como documento operativo provisional; el parche al diseñador es sólo una propuesta reversible pendiente de decisión humana.
+
+
+## Foco longitudinal aprobado — 12/12/2026
+[T23 observación de transiciones](../evidence/M2/T23-longitudinal-decision-transitions-01.md). Diagnóstico focalizado de WorldLab cambió la decisión de escala sin relajar restricciones; NeuroLab separó candidata interna de compatibilidad real; BodyLab exhibió estado CI verde pese a fallo instrumental verificable. Son observaciones, no prueba causal del método. Priorizar en decisiones materiales qué incertidumbre se reduce, qué resultado distingue fallo de instrumento de límite científico o de integración, y qué capacidad útil puede consolidarse sin exagerar alcance. Diferir trabajo auxiliar que no cambia una decisión. [Candidata textual del diseñador](designer-provisional-v0.2.md) preparada, no aplicada; [dirección aprobada](../decisions/amendments/M2-longitudinal-focus-2026-12-12.md).
