@@ -20,7 +20,7 @@
     "title": "Decisiones longitudinales materiales y transferencia provisional",
     "acceptance": "Evidencia real de decisiones y consecuencias que refine guía o justifique contraste representativo; no repetir corpus ni intervenir labs."
   },
-  "next_action": "Seguir sólo decisiones materiales posteriores a cortes T23 (W6.0, NC-C3, B5-D/GT), comparar evidencia disponible, alternativas y consecuencias; agrupar hallazgos que cambien recomendación. Si faltan novedades, otra incertidumbre longitudinal material. Diseñador candidato preparado, no instalado; no M3 ni nueva cohorte sin admisión.",
+  "next_action": "Agrupar desenlaces materiales posteriores a cortes T23 de W6.1, B5-E y NC-C3; evaluar oportunidad P3 con compromiso previo, evidencia posterior y alternativa legítima, sin intervención ni nueva cohorte admitida. Si no hay novedad útil, reservar observación puntual y evitar documentación por rutina.",
   "completed_tasks": [
     "T01",
     "T03",
@@ -666,7 +666,8 @@
       "audits/M2-post-T21-strategic-value-review-2026-12-12.md",
       "research/M2-closure-and-designer-transfer-proposal-v1.md",
       "evidence/M2/T23-longitudinal-decision-transitions-01.md",
-      "research/designer-provisional-v0.2.md"
+      "research/designer-provisional-v0.2.md",
+      "evidence/M2/T23-longitudinal-priority-and-convergence-02.md"
     ],
     "audits": [
       "audits/design-review-2026-11-27.md",
@@ -693,9 +694,9 @@
     "observational_record": "research/emergent-methodological-observations.md"
   },
   "last_transaction": {
-    "id": "M2-T23-LONGITUDINAL-FOCUS-2026-12-12",
-    "record": "LOG.md#m2-t23-longitudinal-focus-2026-12-12",
-    "verification": "Candidate and naturalistic evidence reread; source snapshots and selected job/log evidence consulted; approval/log/decisions/guide verified before STATE."
+    "id": "M2-T23-PRIORITY-CONVERGENCE-2026-12-12",
+    "record": "LOG.md#m2-t23-priority-convergence-2026-12-12",
+    "verification": "Incremental logs prefix compared; W6.0 review and BodyLab final stored verdict/job checked; evidence/log/decisions/guide reread before STATE. No new experimental calls."
   },
   "partial_tasks": {
     "T08": {
@@ -2023,19 +2024,21 @@
       "amendment": "decisions/amendments/M2-longitudinal-focus-2026-12-12.md",
       "initial_evidence": "evidence/M2/T23-longitudinal-decision-transitions-01.md",
       "cutoffs": {
-        "nilo-worldlab": "1c2fb5e883ce95bec73b7da7fea37ad291a65945",
+        "nilo-worldlab": "dbb80d7d695d17821d060e22606356af6ca9c660",
         "nilo-neurolab": "aac8226f9428ad051d1f0ce8fa6812257157b63e",
-        "nilo-bodylab": "01f75949703b8cf8f9291e382fa8d12196b295ae",
-        "chat-monitor": "d4d679a640a1803faccf9cc4ccef58ec40b5643a"
+        "nilo-bodylab": "133f74da6bc4ad0db7b9779889924b76b0db7982",
+        "chat-monitor": "1992c3206049840695cab910c294efeabeca3cfc"
       },
       "next_questions": [
-        "WorldLab W6.0 decision after W5.3",
-        "NeuroLab NC-C3 cardinality and deliverable scope",
-        "BodyLab B5-D/GT next material gap"
+        "WorldLab W6.1 outcome: discriminate new spatial formation versus preexisting structure and subsequent decision",
+        "BodyLab B5-E outcome: active shared lifecycle and measured scale, no compositional extrapolation",
+        "NeuroLab NC-C3 material decision when available",
+        "Assess opportunity for representative P3 without using known outcomes as independent cases"
       ],
       "new_cohort_admitted": false,
       "observed_new_jobs_dispatched": 0,
-      "observed_new_subject_calls": 0
+      "observed_new_subject_calls": 0,
+      "latest_evidence": "evidence/M2/T23-longitudinal-priority-and-convergence-02.md"
     }
   }
 }
