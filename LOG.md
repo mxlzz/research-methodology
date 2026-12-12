@@ -458,3 +458,6 @@
 
 ## M2-T22-GEMINI-T21-TERMINAL-CORRECTION-2026-12-12
 - [Corrección terminal T21](evidence/M2/T22-gemini-T21-terminal-correction-06.md): preserva desarrollo fallido; nueva identidad de desarrollo, cierre sin herramientas y aviso de recursos agotados, fuente privada verificada. Techo 60K tokens/USD0,09; fixture previo obligatorio. Despacho único pendiente; sin campaña admitida.
+
+## M2-T22-GEMINI-T21-TERMINAL-RESULT-2026-12-12
+- [Resultado correctivo](evidence/M2/T22-gemini-T21-terminal-result-07.md): fixture pass, seis respuestas/3412 tokens, 4 mediciones/5 turnos, entrega terminal respaldada 2/2, hashes y secuencia recalculados. Preparación tardía improductiva otra vez, sin inferencia causal. Coste estimado acumulado USD0,002228; facturación no verificada. Aceptar puerta de desarrollo y preparar banco/prerregistro P1/P4; no repetir desarrollo ni admitir campaña aún.
