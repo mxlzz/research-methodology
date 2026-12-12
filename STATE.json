@@ -20,7 +20,7 @@
     "title": "Referencia acumulativa, calidad de diseño y observación naturalista",
     "acceptance": "Guía v0.2 refinada y evaluación candidata; acreditar ruta Gemini y contraste discriminante con custodia y presupuesto autorizado o cerrar alcance M2."
   },
-  "next_action": "Despachar una sola vez workflow privado Gemini — Desarrollo científico T21, confirm=T21 y canonical_revision=HEAD canónico vigente, sólo runner gratuito y previa comprobación de ausencia de ejecución. Recuperar ID, logs y checkpoint; si pasa fixture y desarrollo, preparar banco privado, prerregistro y campaña agrupada P1/P4; no repetir probe ni ASB. No superar presupuesto USD5 ni admitir campaña sin puerta.",
+  "next_action": "Crear una sola vez solicitud privada .rm-requests/gemini-t21-development-01.json en main con HEAD canónico vigente y base privada c848b1725de665ef7ad8578c1abf4a094c1cc26e, previa ausencia de ejecución y archivo. Conciliar run push y custodia; no repetir solicitud ni modificar estado mientras corre.",
   "completed_tasks": [
     "T01",
     "T03",
@@ -673,14 +673,15 @@
       "decisions/amendments/M0-allocation-round-2026-12-04.md",
       "decisions/amendments/M0-final-preparation-2026-12-04.md",
       "decisions/amendments/M0-final-preparation-proportionate-2026-12-04.md",
-      "decisions/amendments/M2-three-lines-naturalistic-2026-12-10.md"
+      "decisions/amendments/M2-three-lines-naturalistic-2026-12-10.md",
+      "decisions/amendments/M2-gemini-create-only-dispatch-2026-12-12.md"
     ],
     "observational_record": "research/emergent-methodological-observations.md"
   },
   "last_transaction": {
-    "id": "M2-T22-GEMINI-T21-DEVELOPMENT-APPROVED-2026-12-12",
-    "record": "LOG.md#m2-t22-gemini-t21-development-approved-2026-12-12",
-    "verification": "Private source readback and canonical evidence/log/decisions readback before state; no new inference."
+    "id": "M2-T22-GEMINI-CREATE-ONLY-PUSH-APPROVED-2026-12-12",
+    "record": "LOG.md#m2-t22-gemini-create-only-push-approved-2026-12-12",
+    "verification": "Driver/workflow private readback and amendment/log/decisions verified before state; no dispatch yet."
   },
   "partial_tasks": {
     "T08": {
@@ -1789,16 +1790,20 @@
         "max_usd": 0.25,
         "max_calls": 12,
         "max_total_tokens": 100000,
-        "private_workflow_commit": "ef0929c8dfa723e65221ab34d6ce4ba32cccb244",
+        "private_workflow_commit": "c848b1725de665ef7ad8578c1abf4a094c1cc26e",
         "source_blobs": {
-          "develop.py": "8d918ee891e3fe0722e7986bf14012375d477140",
+          "develop.py": "09f23cc5a9086046611adb0dae10cf03e3d83a55",
           "custody.py": "4d63ef5f4eb9f1d4fcd5b6f381b08e9637b111c0",
           "transport.py": "cf6922d3d8efef5f68916a6d2776910d06be8d60",
-          "workflow.yml": "8847430d44546c8c45beaec1f4298214970ae229"
+          "workflow.yml": "ac42d6ea1aa47e2881146d68a8c3e1d26f2a6b31"
         },
         "observed_calls": 0,
         "fixture_executed": false,
-        "contract": "evidence/M2/T22-gemini-T21-development-contract-04.md"
+        "contract": "evidence/M2/T22-gemini-T21-development-contract-04.md",
+        "trigger": "single_create_only_request_push",
+        "request_id": "gemini-t21-development-01",
+        "trigger_amendment": "decisions/amendments/M2-gemini-create-only-dispatch-2026-12-12.md",
+        "runner_basis": "owner_confirmed_no_payment_method_free_only"
       }
     }
   }
