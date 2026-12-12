@@ -470,3 +470,6 @@
 
 ## M2-T22-GEMINI-T21-CAMPAIGN-ADMISSION-2026-12-12
 - [Prerregistro y admisión](evidence/M2/T22-gemini-T21-campaign-preregistration-10.md): fixture remoto 48990222661 success, 12 asignaciones/4 casos, nueve fixtures evaluador, frontera, cribado y blobs verificados; actores omitidos. Aceptar campaña exploratoria única P1/P4 vs C0, protocolo sin cambios y techo nominal USD1,08. No sujetos aún; siguiente solicitud create-only.
+
+## M2-T22-GEMINI-T21-CAMPAIGN-CLOSED-2026-12-12
+- [Resultados de campaña](evidence/M2/T22-gemini-T21-campaign-result-11.md): 12/12 entregas, 66 solicitudes/38347 tokens, 156 ACK sin fallo registrado, 5/24 identificables. Parser 24/24 transcripción requerida; primario NA, sensibilidad no estrictamente ciega C0/P1/P4 K 1/2/2 de 8, no respaldadas 2/2/0. Ninguno cumple señal previa; coste estimado campaña USD0,016033, acumulado USD0,018261. Cerrar sin repetir; revisar valor estratégico restante y guía.
