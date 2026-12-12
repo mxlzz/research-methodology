@@ -494,3 +494,6 @@
 
 ## M2-T23-P3-EMPIRICAL-DEVELOPMENT-2026-12-12
 - [Desarrollo empírico P3](evidence/M2/T23-P3-empirical-development-result-05.md): alternativa CC0 CSV real, 216 filas/32 grupos/4 linajes; 120 ventanas predictivas sin densidades futuras en entradas. MAE log histórica 0,865119, adaptativa 0,739774, reciente 0,719200, persistencia 0,952400. Rival simple supera adaptativa pooled; heterogeneidad y dependencia de ventanas, sin atribución causal. Primer RData inaccesible; reservar campaña P3 y no repetir preparación, observar desenlaces materiales. Cero sujetos/jobs/gasto.
+
+## M2-T23-MATERIAL-OUTCOMES-2026-12-12
+- [Desenlaces agrupados](evidence/M2/T23-longitudinal-material-outcomes-06.md): W6.1 positivo retrospectivo/W6.2 negativo prospectivo y W6.3 selección de dominio; NC-C3.1 local PASS/NC-C4.0 regresión negativa (V1 también gate global insuficiente); B5-E reparación evaluador y optimización pareada .91758→.71692s, corrección registrada en logs, fine/GT pendientes. Cinco dictámenes leídos y tres jobs BodyLab comprobados. Guía prudencial refinada; sin atribución causal ni intervención. Nuevos cortes fijados.
