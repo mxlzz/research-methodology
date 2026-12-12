@@ -491,3 +491,6 @@
 
 ## M2-T23-P3-EMPIRICAL-OPPORTUNITY-2026-12-12
 - [Cribado P3 empírico](evidence/M2/T23-P3-empirical-opportunity-screening-04.md): cuatro alternativas ecológicas reales; preferir candidato experimental multivariante con controles, repositorio/datos y código identificados. Lectura de código detecta riesgo de fuga temporal en STL y truncamiento retrospectivo; no usar productos procesados como prefijos. R/lectores ausentes y DNS local fallido, datos binarios no leídos, licencia pendiente. Cribado de acceso y discriminación antes de admitir; cero sujetos/jobs/gasto.
+
+## M2-T23-P3-EMPIRICAL-DEVELOPMENT-2026-12-12
+- [Desarrollo empírico P3](evidence/M2/T23-P3-empirical-development-result-05.md): alternativa CC0 CSV real, 216 filas/32 grupos/4 linajes; 120 ventanas predictivas sin densidades futuras en entradas. MAE log histórica 0,865119, adaptativa 0,739774, reciente 0,719200, persistencia 0,952400. Rival simple supera adaptativa pooled; heterogeneidad y dependencia de ventanas, sin atribución causal. Primer RData inaccesible; reservar campaña P3 y no repetir preparación, observar desenlaces materiales. Cero sujetos/jobs/gasto.
