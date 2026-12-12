@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "project": "research-methodology",
-  "status": "M2_reference_v02_gemini_t21_campaign_integration_prepared_fixture_pending",
+  "status": "M2_reference_v02_gemini_t21_campaign_admitted_pending_dispatch",
   "design_approval": {
     "date": "2026-11-27",
     "confirmed": true,
@@ -20,7 +20,7 @@
     "title": "Referencia acumulativa, calidad de diseño y observación naturalista",
     "acceptance": "Guía v0.2 refinada y evaluación candidata; acreditar ruta Gemini y contraste discriminante con custodia y presupuesto autorizado o cerrar alcance M2."
   },
-  "next_action": "Despachar una sola solicitud privada .rm-requests/gemini-t21-campaign-verify-01.json con HEAD canónico y base privada fijados; recuperar fixture sin inferencia. Si pasa, cerrar prerregistro, aceptar puerta y despachar campaña 12 asignaciones. Si falla, registrar causa concreta. Sin campaña admitida ni llamadas pagas.",
+  "next_action": "Crear una sola solicitud privada .rm-requests/gemini-t21-campaign-01.json con HEAD canónico vigente y base privada fijada. Conciliar run push y custodia; no modificar estado mientras corre, no repetir. Recuperar evaluación y costos, aplicar criterios prerregistrados y actualizar guía sólo por evidencia.",
   "completed_tasks": [
     "T01",
     "T03",
@@ -659,7 +659,8 @@
       "evidence/M2/T22-gemini-T21-terminal-correction-06.md",
       "evidence/M2/T22-gemini-T21-terminal-result-07.md",
       "evidence/M2/T22-gemini-T21-campaign-design-08.md",
-      "evidence/M2/T22-gemini-T21-campaign-integration-09.md"
+      "evidence/M2/T22-gemini-T21-campaign-integration-09.md",
+      "evidence/M2/T22-gemini-T21-campaign-preregistration-10.md"
     ],
     "audits": [
       "audits/design-review-2026-11-27.md",
@@ -684,9 +685,9 @@
     "observational_record": "research/emergent-methodological-observations.md"
   },
   "last_transaction": {
-    "id": "M2-T22-GEMINI-T21-CAMPAIGN-INTEGRATION-2026-12-12",
-    "record": "LOG.md#m2-t22-gemini-t21-campaign-integration-2026-12-12",
-    "verification": "Recomputed case screening in JS; exact private blobs and evidence/log/decisions reread before STATE. No remote fixture executed yet."
+    "id": "M2-T22-GEMINI-T21-CAMPAIGN-ADMISSION-2026-12-12",
+    "record": "LOG.md#m2-t22-gemini-t21-campaign-admission-2026-12-12",
+    "verification": "Observed successful offline job, actor/evaluation steps skipped; all fixture blobs match; evidence/log/decisions reread before state, no subjects."
   },
   "partial_tasks": {
     "T08": {
@@ -1754,7 +1755,7 @@
       "own_subject_runs": 0
     },
     "gemini_route": {
-      "status": "campaign_integration_prepared_fixture_pending",
+      "status": "campaign_admitted_pending_dispatch",
       "evidence": "evidence/M2/T22-gemini-transport-probe-01.md",
       "owner_reported_credit_usd": 5,
       "credit_verified": false,
@@ -1765,8 +1766,8 @@
       "estimated_probe_usd_under": 0.01,
       "observed_calls": 12,
       "paid_amount_observed": null,
-      "dispatch_authorized": false,
-      "campaign_authorized": false,
+      "dispatch_authorized": true,
+      "campaign_authorized": true,
       "failed_run": {
         "id": 48977880490,
         "job": 150643472099,
@@ -1869,9 +1870,9 @@
         "result_evidence": "evidence/M2/T22-gemini-T21-terminal-result-07.md"
       },
       "campaign": {
-        "status": "integration_prepared_fixture_pending",
+        "status": "admitted_pending_dispatch",
         "evidence": "evidence/M2/T22-gemini-T21-campaign-design-08.md",
-        "private_source_commit": "9cd80050b9ed8135e9cce411991e8a7baac4ef72",
+        "private_source_commit": "17081ad806072408d07ebea5c434530c1614fb36",
         "bank_blob": "9e6a6c9937e09a3c3e00af0e16891dce0c7beb88",
         "screen_blob": "2d9f6983323b7876b0943b47e3838a2c7831ea03",
         "evaluator_blob": "0444adbfa5c7d1091f1a5bcc916f0e0aa574da39",
@@ -1894,8 +1895,8 @@
         "max_nominal_usd": 1.08,
         "observed_jobs": 0,
         "observed_calls": 0,
-        "preregistered": false,
-        "admitted": false,
+        "preregistered": true,
+        "admitted": true,
         "source_blobs": {
           "campaign.py": "c3bc09c0808daaf85135ff0f9ebb8f3342bf445e",
           "bank.json": "9e6a6c9937e09a3c3e00af0e16891dce0c7beb88",
@@ -1910,7 +1911,14 @@
         "integration_evidence": "evidence/M2/T22-gemini-T21-campaign-integration-09.md",
         "verify_request_id": "gemini-t21-campaign-verify-01",
         "verify_request_path": ".rm-requests/gemini-t21-campaign-verify-01.json",
-        "verify_executed": false
+        "verify_executed": true,
+        "verify_passed": true,
+        "verify_run_id": 48990222661,
+        "verify_job_id": 150682814974,
+        "verify_request_commit": "17081ad806072408d07ebea5c434530c1614fb36",
+        "preregistration": "evidence/M2/T22-gemini-T21-campaign-preregistration-10.md",
+        "request_id": "gemini-t21-campaign-01",
+        "request_path": ".rm-requests/gemini-t21-campaign-01.json"
       }
     }
   }
