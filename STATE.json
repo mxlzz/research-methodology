@@ -20,7 +20,7 @@
     "title": "Decisiones longitudinales materiales y transferencia provisional",
     "acceptance": "Evidencia real de decisiones y consecuencias que refine guía o justifique contraste representativo; no repetir corpus ni intervenir labs."
   },
-  "next_action": "Cribado focalizado del candidato empírico P3: verificar acceso/licencia y capacidad de leer mediciones originales, evaluar discriminación con datos de desarrollo y comparador estadístico simple sin fuga temporal. Reutilizar ruta existente gratuita; si no es proporcionado, reservar P3 y agrupar sólo desenlaces materiales W6.1/B5-E/NC-C3.1. Sin cohorte admitida ni intervención en labs.",
+  "next_action": "Agrupar únicamente desenlaces materiales nuevos W6.1/B5-E/NC-C3.1 o exposición verificable a recordatorios, desde cortes fijados; contrastar evidencia, decisión y resultado. P3 empírica reservada: no repetir importaciones, umbrales o campañas compactas. Si no hay desenlace material, valorar suspensión longitudinal hasta nueva evidencia, sin informe redundante ni intervención en labs.",
   "completed_tasks": [
     "T01",
     "T03",
@@ -669,7 +669,8 @@
       "research/designer-provisional-v0.2.md",
       "evidence/M2/T23-longitudinal-priority-and-convergence-02.md",
       "evidence/M2/T23-reorientation-opportunity-03.md",
-      "evidence/M2/T23-P3-empirical-opportunity-screening-04.md"
+      "evidence/M2/T23-P3-empirical-opportunity-screening-04.md",
+      "evidence/M2/T23-P3-empirical-development-result-05.md"
     ],
     "audits": [
       "audits/design-review-2026-11-27.md",
@@ -696,9 +697,9 @@
     "observational_record": "research/emergent-methodological-observations.md"
   },
   "last_transaction": {
-    "id": "M2-T23-P3-EMPIRICAL-OPPORTUNITY-2026-12-12",
-    "record": "LOG.md#m2-t23-p3-empirical-opportunity-2026-12-12",
-    "verification": "Verified evidence, log and decisions by readback before STATE; source directory and cleaning script read; no subject calls or jobs."
+    "id": "M2-T23-P3-EMPIRICAL-DEVELOPMENT-2026-12-12",
+    "record": "LOG.md#m2-t23-p3-empirical-development-2026-12-12",
+    "verification": "Real CSV and README retrieved, 32 group checks/120 predictions computed; evidence, log and decisions reread before STATE; no subject calls or jobs."
   },
   "partial_tasks": {
     "T08": {
@@ -2032,15 +2033,15 @@
         "chat-monitor": "1992c3206049840695cab910c294efeabeca3cfc"
       },
       "next_questions": [
-        "Feasibility of authentic bounded P3 contrast with measurable science outcome, without new infrastructure",
         "W6.1 discriminating spatial outcome",
         "B5-E diagnosis and decision after coarse positive/scale endpoint failure",
-        "NC-C3.1 only upon material outcome"
+        "NC-C3.1 only upon material outcome",
+        "Verified exposure to reminders if available"
       ],
       "new_cohort_admitted": false,
       "observed_new_jobs_dispatched": 0,
       "observed_new_subject_calls": 0,
-      "latest_evidence": "evidence/M2/T23-P3-empirical-opportunity-screening-04.md",
+      "latest_evidence": "evidence/M2/T23-P3-empirical-development-result-05.md",
       "observed_bodylab_pending": {
         "run_id": 49001366942,
         "job_id": 150718657917,
@@ -2048,7 +2049,7 @@
         "lab_decision_observed": false
       },
       "p3_empirical_candidate": {
-        "status": "screened_not_admitted",
+        "status": "reserved_after_real_predictive_screening_no_causal_admission",
         "evidence": "evidence/M2/T23-P3-empirical-opportunity-screening-04.md",
         "source_data_blob": "5c859c176ba5f08ba076971c4de0a4d9d03a6ddb",
         "source_cleaning_blob": "cb0a244bae97422379412d95c0c3457e6170ff54",
@@ -2056,7 +2057,30 @@
         "license_verified": false,
         "temporal_leakage_risk": true,
         "observed_subject_calls": 0,
-        "observed_jobs": 0
+        "observed_jobs": 0,
+        "development_result": {
+          "evidence": "evidence/M2/T23-P3-empirical-development-result-05.md",
+          "alternate_source_blob": "be68feb0ea75df6f77657c81b369f2dd9c846426",
+          "alternate_data_license": "CC0-1.0 per source README",
+          "rows": 216,
+          "groups": 32,
+          "lineages": 4,
+          "predictions": 120,
+          "alerts": 54,
+          "mae_log": {
+            "persistence": 0.9524,
+            "expanding": 0.865119,
+            "recent": 0.7192,
+            "adaptive": 0.739774
+          },
+          "adaptive_vs_expanding": {
+            "wins": 33,
+            "losses": 21,
+            "ties": 66
+          },
+          "causal_validity": false,
+          "source_used_entirely_as_development": true
+        }
       }
     }
   }
