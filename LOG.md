@@ -497,3 +497,7 @@
 
 ## M2-T23-MATERIAL-OUTCOMES-2026-12-12
 - [Desenlaces agrupados](evidence/M2/T23-longitudinal-material-outcomes-06.md): W6.1 positivo retrospectivo/W6.2 negativo prospectivo y W6.3 selección de dominio; NC-C3.1 local PASS/NC-C4.0 regresión negativa (V1 también gate global insuficiente); B5-E reparación evaluador y optimización pareada .91758→.71692s, corrección registrada en logs, fine/GT pendientes. Cinco dictámenes leídos y tres jobs BodyLab comprobados. Guía prudencial refinada; sin atribución causal ni intervención. Nuevos cortes fijados.
+
+
+## M2-T23-CONTRAST-VALIDITY-2026-12-12
+- [Seguimiento focalizado](evidence/M2/T23-longitudinal-contrast-validity-07.md): W6.4 preflight PASS, 270/510 intentos, inconcluso por activity, sin contraste G2; archivo y fallo CI verificados. B5-E-O fine 12340 pasos/11 casos, equivalencia/refinamiento y verificación final offline PASS (49025331415). Sin aceptación GT/PC ni exposición real a recordatorios, NeuroLab sin cambio de LOG. No duplicar evidencia de velocidad; guía precisada, cero nuevos sujetos/jobs/gasto. Cortes actualizados.
