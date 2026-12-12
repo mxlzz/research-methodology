@@ -440,3 +440,6 @@
 
 ## M2-T22-GEMINI-PROBE-PREPARED-2026-12-12
 - [Comprobación Gemini preparada](evidence/M2/T22-gemini-transport-probe-01.md): titular informa nuevo proyecto API con USD5 y secreto configurado; saldo/acceso no verificados. Workflow privado manual de dos llamadas creado y releído, sin ejecución ni gasto. Despacho requiere confirmación de gasto de prueba y minutos gratuitos. No repetir ASB; PC como contingencia, P1/P4 no admitidas.
+
+## M2-T22-GEMINI-PROBE-FORMAT-CORRECTION-2026-12-12
+- [Resultado y corrección](evidence/M2/T22-gemini-probe-format-correction-02.md): run 48977880490 falló antes de solicitud por validación local restrictiva de formato. Cero llamadas; corregida sintaxis AQ. y diagnóstico HTTP seguro, código privado releído. Una ejecución manual nueva pendiente; sin cohorte ni gasto API observado.
