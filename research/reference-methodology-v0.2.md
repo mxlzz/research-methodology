@@ -68,3 +68,6 @@ La utilidad incremental de estas instrucciones, sus costos y pérdidas potencial
 
 
 [T23: prioridad y convergencia](../evidence/M2/T23-longitudinal-priority-and-convergence-02.md). Distinguir valor final de una rama, dependencias aún pendientes y próxima acción capaz de reducir una incertidumbre material. Una capacidad utilizable puede cerrarse con alcance limitado; volver al objetivo científico, reutilizando datos y controles existentes para discriminar la siguiente brecha antes de invertir en una nueva corrida. WorldLab y BodyLab muestran decisiones de este tipo; sus desenlaces nuevos aún pendientes. No demuestra efecto causal de la guía, no agregar puntuaciones ni revisiones obligatorias.
+
+
+[T23: origen de la reorientación](../evidence/M2/T23-reorientation-opportunity-03.md). Ante cambio material, distinguir requisito humano nuevo, evidencia que cuestiona hipótesis/medición, fallo instrumental y restricciones de recursos. No atribuir una decisión a supervisión si cambió el encargo; preservar evidencia positiva de alcance limitado aun cuando una fase posterior falle. Evaluar si mantener curso sigue siendo defendible. Precisión observacional/prudencial, no efecto causal P3 ni obligación de etiquetar cada acción.
