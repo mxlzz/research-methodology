@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "project": "research-methodology",
-  "status": "M2_reference_v02_gemini_probe_prepared_pending_manual_dispatch",
+  "status": "M2_reference_v02_gemini_probe_format_corrected_pending_dispatch",
   "design_approval": {
     "date": "2026-11-27",
     "confirmed": true,
@@ -20,7 +20,7 @@
     "title": "Referencia acumulativa, calidad de diseño y observación naturalista",
     "acceptance": "Guía v0.2 refinada con evidencia naturalista y contraste externo archivado; evaluación candidata de calidad de diseño/dirección definida, sin nueva cohorte admitida. Ruta comparable y gratuita o cierre explícito del alcance M2 pendientes de decisión."
   },
-  "next_action": "Verificar ausencia de ejecución previa del workflow privado Gemini — Comprobación de conexión; titular confirma minutos gratuitos y autoriza manualmente prueba neutral estimada < USD0,01 mediante PROBE. Recuperar ID y evidencia de dos llamadas; si pasa, preparar contraste agrupado P1/P4 con controlador/custodia existentes y techo de gasto expresamente autorizado, aislamiento y prerregistro. Si falla, registrar sin repetir por inercia. PC contingencia; no repetir ASB.",
+  "next_action": "Verificar ausencia de ejecución del commit privado corregido a37ebba8347bbb146d1106316bc506d927bac456. Titular despacha una vez PROBE en main si confirma minutos gratuitos y costo estimado <USD0,01. No rerun antiguo. Recuperar ID y logs, comprobar conexión, uso y herramientas antes de preparar P1/P4. Si falla, diagnosticar causa concreta; sin repetición por inercia.",
   "completed_tasks": [
     "T01",
     "T03",
@@ -637,7 +637,8 @@
       "evidence/M2/T22-naturalistic-labs-initial-review-01.md",
       "evidence/M2/T22-naturalistic-sequences-and-decision-rules-02.md",
       "evidence/M2/T22-external-design-and-proxy-validation-03.md",
-      "evidence/M2/T22-gemini-transport-probe-01.md"
+      "evidence/M2/T22-gemini-transport-probe-01.md",
+      "evidence/M2/T22-gemini-probe-format-correction-02.md"
     ],
     "audits": [
       "audits/design-review-2026-11-27.md",
@@ -661,9 +662,9 @@
     "observational_record": "research/emergent-methodological-observations.md"
   },
   "last_transaction": {
-    "id": "M2-T22-GEMINI-PROBE-PREPARED-2026-12-12",
-    "record": "LOG.md#m2-t22-gemini-probe-prepared-2026-12-12",
-    "verification": "Evidence, log and decisions written sequentially and reread before state update; private workflow readback verified; zero observed calls."
+    "id": "M2-T22-GEMINI-PROBE-FORMAT-CORRECTION-2026-12-12",
+    "record": "LOG.md#m2-t22-gemini-probe-format-correction-2026-12-12",
+    "verification": "Evidence, log, decisions and private source read back before state update; no API calls observed."
   },
   "partial_tasks": {
     "T08": {
@@ -1731,19 +1732,26 @@
       "own_subject_runs": 0
     },
     "gemini_route": {
-      "status": "prepared_not_executed",
+      "status": "pre_inference_format_failure_corrected_not_executed",
       "evidence": "evidence/M2/T22-gemini-transport-probe-01.md",
       "owner_reported_credit_usd": 5,
       "credit_verified": false,
       "secret_reported_configured": true,
       "model": "gemini-3.1-flash-lite",
-      "private_workflow_commit": "b42b9cb5e6503e1c727ddc3b44431c76b25972c7",
-      "workflow_blob": "0a7db81c6d2e4c60d7b6aa22c4df4e1b97a3a",
+      "private_workflow_commit": "a37ebba8347bbb146d1106316bc506d927bac456",
+      "workflow_blob": "262714fb6a00c4ab65c4dedebcaf0772b916b1c0",
       "estimated_probe_usd_under": 0.01,
       "observed_calls": 0,
       "paid_amount_observed": 0,
       "dispatch_authorized": false,
-      "campaign_authorized": false
+      "campaign_authorized": false,
+      "failed_run": {
+        "id": 48977880490,
+        "job": 150643472099,
+        "reason": "local_secret_format_guard",
+        "api_calls": 0
+      },
+      "correction_evidence": "evidence/M2/T22-gemini-probe-format-correction-02.md"
     }
   }
 }
