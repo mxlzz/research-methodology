@@ -449,3 +449,6 @@
 
 ## M2-T22-GEMINI-T21-DEVELOPMENT-APPROVED-2026-12-12
 - [Contrato de desarrollo](evidence/M2/T22-gemini-T21-development-contract-04.md): titular autoriza USD5 acumulados; runner gratuito, sin recarga. Preparado y releído workflow privado con fixture T21 + un C0 libre, reutiliza custodia, REST y transporte. No ejecutado ni banco/cohorte admitidos. Despacho único con SHA vigente; recuperar y decidir conforme evidencia.
+
+## M2-T22-GEMINI-CREATE-ONLY-PUSH-APPROVED-2026-12-12
+- Titular autoriza [despacho por commit único](decisions/amendments/M2-gemini-create-only-dispatch-2026-12-12.md). Se modificaron y releen workflow/driver privados; solicitud create-only con estado fijado, claim, límites y sin reruns. Sin despacho todavía, no cambiar hipótesis ni autorizar campaña. Base de gratuidad: declaración 06/12 de ausencia de medio de pago GitHub, saldo no verificado.
