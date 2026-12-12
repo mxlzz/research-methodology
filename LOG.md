@@ -479,3 +479,6 @@
 
 ## M2-T22-EXPLORATORY-CLOSURE-PROPOSAL-2026-12-12
 - [Síntesis M2 y propuesta de transferencia](research/M2-closure-and-designer-transfer-proposal-v1.md): 64 asignadas/63 iniciadas/56 entregas, 17 instancias nominales, 476364 tokens conocidos de cohortes. Perfil N1–N7/P1–P6, límites y parche reversible explícito para diseñador. Fe de erratas de recuento y media externa en revisión post-T21. Cierre exploratorio recomendado; no promoción M3/M4, no modificación ni ejecución nueva. Decisión humana pendiente.
+
+## M2-T23-LONGITUDINAL-FOCUS-2026-12-12
+- Titular aprueba [reorientación longitudinal](decisions/amendments/M2-longitudinal-focus-2026-12-12.md) y foco en avance material. T22 compacto cerrado con alcance limitado; T23 activo. [Candidata diseñador v0.2](research/designer-provisional-v0.2.md) preparada y verificada, no instalada ni cotejada con instrucciones vigentes. [Primera observación T23](evidence/M2/T23-longitudinal-decision-transitions-01.md): diagnóstico de frontera WorldLab, entrega y compatibilidad NeuroLab, veredicto fallido pese a CI verde BodyLab confirmado en log. Sin cambios en labs, nueva campaña, llamadas pagas ni inferencia causal. Próximos cortes fijados.
