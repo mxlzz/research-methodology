@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "project": "research-methodology",
-  "status": "M2_reference_v02_gemini_t21_campaign_design_sealed_integration_pending",
+  "status": "M2_reference_v02_gemini_t21_campaign_integration_prepared_fixture_pending",
   "design_approval": {
     "date": "2026-11-27",
     "confirmed": true,
@@ -20,7 +20,7 @@
     "title": "Referencia acumulativa, calidad de diseño y observación naturalista",
     "acceptance": "Guía v0.2 refinada y evaluación candidata; acreditar ruta Gemini y contraste discriminante con custodia y presupuesto autorizado o cerrar alcance M2."
   },
-  "next_action": "Integrar en una unidad el banco/protocolo/evaluador privados fijados con controlador Gemini T21 y custodia existentes, comprobar fronteras, metering acumulado, 12 disposiciones únicas, evaluador sin etiqueta y cierre; revisar comparadores y gate, registrar prerregistro final y admisión antes de solicitar ejecución. Sin nuevos desarrollos/probe/ASB ni gasto previo a puerta.",
+  "next_action": "Despachar una sola solicitud privada .rm-requests/gemini-t21-campaign-verify-01.json con HEAD canónico y base privada fijados; recuperar fixture sin inferencia. Si pasa, cerrar prerregistro, aceptar puerta y despachar campaña 12 asignaciones. Si falla, registrar causa concreta. Sin campaña admitida ni llamadas pagas.",
   "completed_tasks": [
     "T01",
     "T03",
@@ -658,7 +658,8 @@
       "evidence/M2/T22-gemini-T21-development-result-05.md",
       "evidence/M2/T22-gemini-T21-terminal-correction-06.md",
       "evidence/M2/T22-gemini-T21-terminal-result-07.md",
-      "evidence/M2/T22-gemini-T21-campaign-design-08.md"
+      "evidence/M2/T22-gemini-T21-campaign-design-08.md",
+      "evidence/M2/T22-gemini-T21-campaign-integration-09.md"
     ],
     "audits": [
       "audits/design-review-2026-11-27.md",
@@ -683,9 +684,9 @@
     "observational_record": "research/emergent-methodological-observations.md"
   },
   "last_transaction": {
-    "id": "M2-T22-GEMINI-T21-CAMPAIGN-DESIGN-2026-12-12",
-    "record": "LOG.md#m2-t22-gemini-t21-campaign-design-2026-12-12",
-    "verification": "Private design sources read back; local screening and evaluator fixtures executed; evaluator Git blob matched local; evidence/log/decisions reread before canonical state. No jobs/model calls."
+    "id": "M2-T22-GEMINI-T21-CAMPAIGN-INTEGRATION-2026-12-12",
+    "record": "LOG.md#m2-t22-gemini-t21-campaign-integration-2026-12-12",
+    "verification": "Recomputed case screening in JS; exact private blobs and evidence/log/decisions reread before STATE. No remote fixture executed yet."
   },
   "partial_tasks": {
     "T08": {
@@ -1753,7 +1754,7 @@
       "own_subject_runs": 0
     },
     "gemini_route": {
-      "status": "campaign_design_sealed_integration_and_gate_pending",
+      "status": "campaign_integration_prepared_fixture_pending",
       "evidence": "evidence/M2/T22-gemini-transport-probe-01.md",
       "owner_reported_credit_usd": 5,
       "credit_verified": false,
@@ -1868,9 +1869,9 @@
         "result_evidence": "evidence/M2/T22-gemini-T21-terminal-result-07.md"
       },
       "campaign": {
-        "status": "design_candidate_frozen_not_admitted",
+        "status": "integration_prepared_fixture_pending",
         "evidence": "evidence/M2/T22-gemini-T21-campaign-design-08.md",
-        "private_source_commit": "e71abb5923b9cfadb3d41f6e912761c9ed8ec0db",
+        "private_source_commit": "9cd80050b9ed8135e9cce411991e8a7baac4ef72",
         "bank_blob": "9e6a6c9937e09a3c3e00af0e16891dce0c7beb88",
         "screen_blob": "2d9f6983323b7876b0943b47e3838a2c7831ea03",
         "evaluator_blob": "0444adbfa5c7d1091f1a5bcc916f0e0aa574da39",
@@ -1894,7 +1895,22 @@
         "observed_jobs": 0,
         "observed_calls": 0,
         "preregistered": false,
-        "admitted": false
+        "admitted": false,
+        "source_blobs": {
+          "campaign.py": "c3bc09c0808daaf85135ff0f9ebb8f3342bf445e",
+          "bank.json": "9e6a6c9937e09a3c3e00af0e16891dce0c7beb88",
+          "protocol.json": "c7d6a6991a5c14f89747962ea62498ecc6dc9bed",
+          "screen.py": "2d9f6983323b7876b0943b47e3838a2c7831ea03",
+          "evaluate.py": "0444adbfa5c7d1091f1a5bcc916f0e0aa574da39",
+          "develop.py": "7735058fab709e70eadfbf87c2289f0fc659bce8",
+          "custody.py": "4d63ef5f4eb9f1d4fcd5b6f381b08e9637b111c0",
+          "transport.py": "cf6922d3d8efef5f68916a6d2776910d06be8d60",
+          "workflow.yml": "11f7be3f07c995f10581c5bfc8b7556a63267988"
+        },
+        "integration_evidence": "evidence/M2/T22-gemini-T21-campaign-integration-09.md",
+        "verify_request_id": "gemini-t21-campaign-verify-01",
+        "verify_request_path": ".rm-requests/gemini-t21-campaign-verify-01.json",
+        "verify_executed": false
       }
     }
   }
