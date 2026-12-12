@@ -488,3 +488,6 @@
 
 ## M2-T23-REORIENTATION-OPPORTUNITY-2026-12-12
 - [Oportunidad P3](evidence/M2/T23-reorientation-opportunity-03.md): NC-C3 responde a requisito humano, no reorientación autónoma; W6.1 sin desenlace; B5-E once casos coarse positivos y fase escala fallida por active scale endpoint (log 150718657917). No atribuir causa ni costo/efecto de supervisión. Diferenciar origen de cambio y conservar alcance; explorar contraste auténtico aislado sólo si medible, sin nueva cohorte.
+
+## M2-T23-P3-EMPIRICAL-OPPORTUNITY-2026-12-12
+- [Cribado P3 empírico](evidence/M2/T23-P3-empirical-opportunity-screening-04.md): cuatro alternativas ecológicas reales; preferir candidato experimental multivariante con controles, repositorio/datos y código identificados. Lectura de código detecta riesgo de fuga temporal en STL y truncamiento retrospectivo; no usar productos procesados como prefijos. R/lectores ausentes y DNS local fallido, datos binarios no leídos, licencia pendiente. Cribado de acceso y discriminación antes de admitir; cero sujetos/jobs/gasto.
