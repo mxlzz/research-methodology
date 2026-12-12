@@ -464,3 +464,6 @@
 
 ## M2-T22-GEMINI-T21-CAMPAIGN-DESIGN-2026-12-12
 - [Diseño agrupado y cribado](evidence/M2/T22-gemini-T21-campaign-design-08.md): 14 clases analíticas, cuatro casos inéditos privados, dos regímenes, 12 asignaciones y evaluador determinista separado (9 fixtures locales). Banco, protocolo candidato y fuentes privadas verificados. P4 discrimina respaldo y cobertura sin premiar citas; techo nominal USD1,08. No jobs ni inferencias. Pendiente integración, revisión y admisión/prerregistro final.
+
+## M2-T22-GEMINI-T21-CAMPAIGN-INTEGRATION-2026-12-12
+- [Integración y preflight](evidence/M2/T22-gemini-T21-campaign-integration-09.md): recalculado cribado de cuatro casos, fuentes privadas fijadas, 12 asignaciones con subprocesos independientes, custodia y evaluación separadas. Workflow con verify sin credenciales de inferencia y campaña condicionada a admisión. Fixture remoto pendiente; sin gasto API nuevo ni campaña iniciada.
