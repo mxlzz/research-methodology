@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "project": "research-methodology",
-  "status": "M2_exploratory_closure_and_transfer_proposal_pending_human_decision",
+  "status": "M2_T23_longitudinal_focus_active",
   "design_approval": {
     "date": "2026-11-27",
     "confirmed": true,
@@ -10,17 +10,17 @@
   "phase": "M2",
   "gate": {
     "id": "M2",
-    "status": "reviewed_not_admitted_M3_closure_proposed",
-    "evidence": "research/M2-closure-and-designer-transfer-proposal-v1.md",
-    "scope": "bounded exploratory result; no longitudinal validation; human closure and transfer decisions pending"
+    "status": "compact_exploration_closed_longitudinal_focus_active_not_M3",
+    "evidence": "decisions/amendments/M2-longitudinal-focus-2026-12-12.md",
+    "scope": "approved bounded compact closure; no confirmation; longitudinal observation continues"
   },
   "current_task": {
-    "id": "T22",
-    "status": "completed_bounded_synthesis_pending_owner_decision",
-    "title": "Referencia acumulativa, calidad de diseño y observación naturalista",
-    "acceptance": "Guía v0.2 refinada y evaluación candidata; acreditar ruta Gemini y contraste discriminante con custodia y presupuesto autorizado o cerrar alcance M2."
+    "id": "T23",
+    "status": "in_progress",
+    "title": "Decisiones longitudinales materiales y transferencia provisional",
+    "acceptance": "Evidencia real de decisiones y consecuencias que refine guía o justifique contraste representativo; no repetir corpus ni intervenir labs."
   },
-  "next_action": "Titular: decidir cierre exploratorio M2, aprobación separada del parche documental al diseñador o reapertura con oportunidad longitudinal concreta. No modificar diseñador ni labs, ni reanudar ASR sin autorización; no nueva cohorte ni M3/M4.",
+  "next_action": "Seguir sólo decisiones materiales posteriores a cortes T23 (W6.0, NC-C3, B5-D/GT), comparar evidencia disponible, alternativas y consecuencias; agrupar hallazgos que cambien recomendación. Si faltan novedades, otra incertidumbre longitudinal material. Diseñador candidato preparado, no instalado; no M3 ni nueva cohorte sin admisión.",
   "completed_tasks": [
     "T01",
     "T03",
@@ -41,7 +41,8 @@
     "T18",
     "T19",
     "T20",
-    "T21"
+    "T21",
+    "T22"
   ],
   "experiments": {
     "started": 0,
@@ -663,7 +664,9 @@
       "evidence/M2/T22-gemini-T21-campaign-preregistration-10.md",
       "evidence/M2/T22-gemini-T21-campaign-result-11.md",
       "audits/M2-post-T21-strategic-value-review-2026-12-12.md",
-      "research/M2-closure-and-designer-transfer-proposal-v1.md"
+      "research/M2-closure-and-designer-transfer-proposal-v1.md",
+      "evidence/M2/T23-longitudinal-decision-transitions-01.md",
+      "research/designer-provisional-v0.2.md"
     ],
     "audits": [
       "audits/design-review-2026-11-27.md",
@@ -684,14 +687,15 @@
       "decisions/amendments/M0-final-preparation-2026-12-04.md",
       "decisions/amendments/M0-final-preparation-proportionate-2026-12-04.md",
       "decisions/amendments/M2-three-lines-naturalistic-2026-12-10.md",
-      "decisions/amendments/M2-gemini-create-only-dispatch-2026-12-12.md"
+      "decisions/amendments/M2-gemini-create-only-dispatch-2026-12-12.md",
+      "decisions/amendments/M2-longitudinal-focus-2026-12-12.md"
     ],
     "observational_record": "research/emergent-methodological-observations.md"
   },
   "last_transaction": {
-    "id": "M2-T22-EXPLORATORY-CLOSURE-PROPOSAL-2026-12-12",
-    "record": "LOG.md#m2-t22-exploratory-closure-proposal-2026-12-12",
-    "verification": "Reconciled cohort denominators and external arithmetic errata; synthesis/log/decisions/guide reread before state; baseline read and unchanged, no new calls."
+    "id": "M2-T23-LONGITUDINAL-FOCUS-2026-12-12",
+    "record": "LOG.md#m2-t23-longitudinal-focus-2026-12-12",
+    "verification": "Candidate and naturalistic evidence reread; source snapshots and selected job/log evidence consulted; approval/log/decisions/guide verified before STATE."
   },
   "partial_tasks": {
     "T08": {
@@ -1693,17 +1697,17 @@
     },
     "previous_reference": "research/reference-methodology.md",
     "three_lines": {
-      "status": "bounded_products_consolidated_pending_closure",
+      "status": "approved_longitudinal_focus_active",
       "amendment": "decisions/amendments/M2-three-lines-naturalistic-2026-12-10.md",
       "methodology": {
         "path": "research/reference-methodology-v0.2.md",
-        "status": "provisional_refined_post_T21_and_P3_external_evidence",
+        "status": "provisional_transfer_candidate_prepared_not_applied",
         "refinement_evidence": "evidence/M2/T22-naturalistic-sequences-and-decision-rules-02.md",
         "external_evidence": "evidence/M2/T22-external-design-and-proxy-validation-03.md"
       },
       "naturalistic": {
         "evidence": "evidence/M2/T22-naturalistic-labs-initial-review-01.md",
-        "status": "bounded_consecutive_window_review_complete",
+        "status": "longitudinal_decision_followup_active",
         "episodes": 5,
         "public_ci_runs_verified": 5,
         "public_ci_jobs_verified": 6,
@@ -1712,7 +1716,8 @@
         "sequence_evidence": "evidence/M2/T22-naturalistic-sequences-and-decision-rules-02.md",
         "dated_entries_reviewed": 27,
         "sequence_projects": 4,
-        "exposure_effect_estimable": false
+        "exposure_effect_estimable": false,
+        "followup_evidence": "evidence/M2/T23-longitudinal-decision-transitions-01.md"
       },
       "controlled": {
         "status": "T21_closed_no_promotion_P3_reserved_pending_material_opportunity",
@@ -1998,7 +2003,7 @@
       "own_new_jobs": 0
     },
     "closure_proposal": {
-      "status": "pending_owner_decision",
+      "status": "compact_scope_closure_approved_longitudinal_continuation",
       "evidence": "research/M2-closure-and-designer-transfer-proposal-v1.md",
       "assigned": 64,
       "started": 63,
@@ -2007,7 +2012,30 @@
       "cohort_known_tokens": 476364,
       "transfer_applied": false,
       "designer_baseline_unchanged": true,
-      "new_campaign_authorized": false
+      "new_campaign_authorized": false,
+      "approval": "decisions/amendments/M2-longitudinal-focus-2026-12-12.md",
+      "transfer_candidate": "research/designer-provisional-v0.2.md",
+      "transfer_candidate_blob": "a4e9404de5171b5d841d8ec9825b5ccbbec4917f",
+      "live_designer_revision_verified": false
+    },
+    "longitudinal_focus": {
+      "status": "active",
+      "amendment": "decisions/amendments/M2-longitudinal-focus-2026-12-12.md",
+      "initial_evidence": "evidence/M2/T23-longitudinal-decision-transitions-01.md",
+      "cutoffs": {
+        "nilo-worldlab": "1c2fb5e883ce95bec73b7da7fea37ad291a65945",
+        "nilo-neurolab": "aac8226f9428ad051d1f0ce8fa6812257157b63e",
+        "nilo-bodylab": "01f75949703b8cf8f9291e382fa8d12196b295ae",
+        "chat-monitor": "d4d679a640a1803faccf9cc4ccef58ec40b5643a"
+      },
+      "next_questions": [
+        "WorldLab W6.0 decision after W5.3",
+        "NeuroLab NC-C3 cardinality and deliverable scope",
+        "BodyLab B5-D/GT next material gap"
+      ],
+      "new_cohort_admitted": false,
+      "observed_new_jobs_dispatched": 0,
+      "observed_new_subject_calls": 0
     }
   }
 }
