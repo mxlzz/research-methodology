@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "project": "research-methodology",
-  "status": "M2_reference_v02_strategic_review_complete_closure_synthesis_pending",
+  "status": "M2_exploratory_closure_and_transfer_proposal_pending_human_decision",
   "design_approval": {
     "date": "2026-11-27",
     "confirmed": true,
@@ -9,18 +9,18 @@
   },
   "phase": "M2",
   "gate": {
-    "id": "M2-C4",
-    "status": "accepted_exploratory_closed",
-    "evidence": "audits/M2-C4-gate-review-2026-12-07.md",
-    "scope": "Complete C0/C4 contrast; no incremental benefit in this cohort, reserve C4."
+    "id": "M2",
+    "status": "reviewed_not_admitted_M3_closure_proposed",
+    "evidence": "research/M2-closure-and-designer-transfer-proposal-v1.md",
+    "scope": "bounded exploratory result; no longitudinal validation; human closure and transfer decisions pending"
   },
   "current_task": {
     "id": "T22",
-    "status": "partial",
+    "status": "completed_bounded_synthesis_pending_owner_decision",
     "title": "Referencia acumulativa, calidad de diseño y observación naturalista",
     "acceptance": "Guía v0.2 refinada y evaluación candidata; acreditar ruta Gemini y contraste discriminante con custodia y presupuesto autorizado o cerrar alcance M2."
   },
-  "next_action": "Preparar síntesis final de alcance exploratorio M2: perfil por mecanismos y moderadores, limitaciones, recursos, artefactos reproducibles, criterios de reapertura y propuesta reversible de transferencia al diseñador para revisión humana. No M3/M4, no nueva cohorte ni modificación del diseñador. Revisar coherencia y decidir cierre explícito según plan.",
+  "next_action": "Titular: decidir cierre exploratorio M2, aprobación separada del parche documental al diseñador o reapertura con oportunidad longitudinal concreta. No modificar diseñador ni labs, ni reanudar ASR sin autorización; no nueva cohorte ni M3/M4.",
   "completed_tasks": [
     "T01",
     "T03",
@@ -662,7 +662,8 @@
       "evidence/M2/T22-gemini-T21-campaign-integration-09.md",
       "evidence/M2/T22-gemini-T21-campaign-preregistration-10.md",
       "evidence/M2/T22-gemini-T21-campaign-result-11.md",
-      "audits/M2-post-T21-strategic-value-review-2026-12-12.md"
+      "audits/M2-post-T21-strategic-value-review-2026-12-12.md",
+      "research/M2-closure-and-designer-transfer-proposal-v1.md"
     ],
     "audits": [
       "audits/design-review-2026-11-27.md",
@@ -673,7 +674,8 @@
       "audits/M2-C4-gate-review-2026-12-07.md",
       "audits/M2-strategic-alignment-review-2026-12-07.md",
       "audits/M2-strategic-methodological-operational-review-2026-12-10.md",
-      "audits/M2-product-convergence-review-2026-12-10.md"
+      "audits/M2-product-convergence-review-2026-12-10.md",
+      "audits/M2-post-T21-strategic-value-review-2026-12-12.md"
     ],
     "amendments": [
       "decisions/amendments/E01-backend-variation-v1.md",
@@ -687,9 +689,9 @@
     "observational_record": "research/emergent-methodological-observations.md"
   },
   "last_transaction": {
-    "id": "M2-T22-POST-T21-STRATEGIC-VALUE-2026-12-12",
-    "record": "LOG.md#m2-t22-post-t21-strategic-value-2026-12-12",
-    "verification": "Focused external source tables reviewed and differences calculated; canonical review/log/decisions/guide reread before state; no new experimental calls."
+    "id": "M2-T22-EXPLORATORY-CLOSURE-PROPOSAL-2026-12-12",
+    "record": "LOG.md#m2-t22-exploratory-closure-proposal-2026-12-12",
+    "verification": "Reconciled cohort denominators and external arithmetic errata; synthesis/log/decisions/guide reread before state; baseline read and unchanged, no new calls."
   },
   "partial_tasks": {
     "T08": {
@@ -1691,7 +1693,7 @@
     },
     "previous_reference": "research/reference-methodology.md",
     "three_lines": {
-      "status": "approved_active",
+      "status": "bounded_products_consolidated_pending_closure",
       "amendment": "decisions/amendments/M2-three-lines-naturalistic-2026-12-10.md",
       "methodology": {
         "path": "research/reference-methodology-v0.2.md",
@@ -1758,7 +1760,7 @@
       "own_subject_runs": 0
     },
     "gemini_route": {
-      "status": "campaign_closed_strategic_value_review_pending",
+      "status": "campaign_closed_no_further_execution_admitted",
       "evidence": "evidence/M2/T22-gemini-transport-probe-01.md",
       "owner_reported_credit_usd": 5,
       "credit_verified": false,
@@ -1994,6 +1996,18 @@
       ],
       "own_new_calls": 0,
       "own_new_jobs": 0
+    },
+    "closure_proposal": {
+      "status": "pending_owner_decision",
+      "evidence": "research/M2-closure-and-designer-transfer-proposal-v1.md",
+      "assigned": 64,
+      "started": 63,
+      "deliveries": 56,
+      "nominal_instances": 17,
+      "cohort_known_tokens": 476364,
+      "transfer_applied": false,
+      "designer_baseline_unchanged": true,
+      "new_campaign_authorized": false
     }
   }
 }
