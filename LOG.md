@@ -476,3 +476,6 @@
 
 ## M2-T22-POST-T21-STRATEGIC-VALUE-2026-12-12
 - [Revisión estratégica post-T21](audits/M2-post-T21-strategic-value-review-2026-12-12.md): contraste propio compacto insuficiente, evidencia externa focalizada sobre contraejemplos y revisión adaptativa; no se acredita cadencia superior universal ni entorno P3 longitudinal admitido. Reservar nueva cohorte hasta oportunidad material; preparar síntesis y propuesta de cierre exploratorio M2, sin M3 ni cambio diseñador.
+
+## M2-T22-EXPLORATORY-CLOSURE-PROPOSAL-2026-12-12
+- [Síntesis M2 y propuesta de transferencia](research/M2-closure-and-designer-transfer-proposal-v1.md): 64 asignadas/63 iniciadas/56 entregas, 17 instancias nominales, 476364 tokens conocidos de cohortes. Perfil N1–N7/P1–P6, límites y parche reversible explícito para diseñador. Fe de erratas de recuento y media externa en revisión post-T21. Cierre exploratorio recomendado; no promoción M3/M4, no modificación ni ejecución nueva. Decisión humana pendiente.
