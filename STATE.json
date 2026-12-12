@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "project": "research-methodology",
-  "status": "M2_reference_v02_gemini_probe_format_corrected_pending_dispatch",
+  "status": "M2_reference_v02_gemini_transport_accepted_pending_paid_scope_and_contrast",
   "design_approval": {
     "date": "2026-11-27",
     "confirmed": true,
@@ -20,7 +20,7 @@
     "title": "Referencia acumulativa, calidad de diseño y observación naturalista",
     "acceptance": "Guía v0.2 refinada con evidencia naturalista y contraste externo archivado; evaluación candidata de calidad de diseño/dirección definida, sin nueva cohorte admitida. Ruta comparable y gratuita o cierre explícito del alcance M2 pendientes de decisión."
   },
-  "next_action": "Verificar ausencia de ejecución del commit privado corregido a37ebba8347bbb146d1106316bc506d927bac456. Titular despacha una vez PROBE en main si confirma minutos gratuitos y costo estimado <USD0,01. No rerun antiguo. Recuperar ID y logs, comprobar conexión, uso y herramientas antes de preparar P1/P4. Si falla, diagnosticar causa concreta; sin repetición por inercia.",
+  "next_action": "Confirmar techo total USD5 incluyendo probe y alcance del primer contraste agrupado T21. Adaptar sólo transporte Gemini/controlador y dominio T21, agrupar fixture y único desarrollo; congelar/admitir cohorte tras revisar discriminación y costo, sin repetir ASB ni probe. No iniciar gasto adicional hasta aprobación expresa.",
   "completed_tasks": [
     "T01",
     "T03",
@@ -638,7 +638,8 @@
       "evidence/M2/T22-naturalistic-sequences-and-decision-rules-02.md",
       "evidence/M2/T22-external-design-and-proxy-validation-03.md",
       "evidence/M2/T22-gemini-transport-probe-01.md",
-      "evidence/M2/T22-gemini-probe-format-correction-02.md"
+      "evidence/M2/T22-gemini-probe-format-correction-02.md",
+      "evidence/M2/T22-gemini-result-and-first-contrast-03.md"
     ],
     "audits": [
       "audits/design-review-2026-11-27.md",
@@ -662,9 +663,9 @@
     "observational_record": "research/emergent-methodological-observations.md"
   },
   "last_transaction": {
-    "id": "M2-T22-GEMINI-PROBE-FORMAT-CORRECTION-2026-12-12",
-    "record": "LOG.md#m2-t22-gemini-probe-format-correction-2026-12-12",
-    "verification": "Evidence, log, decisions and private source read back before state update; no API calls observed."
+    "id": "M2-T22-GEMINI-TRANSPORT-ACCEPTED-2026-12-12",
+    "record": "LOG.md#m2-t22-gemini-transport-accepted-2026-12-12",
+    "verification": "Run/job logs observed; evidence, log, decisions reread before state update; no further API calls."
   },
   "partial_tasks": {
     "T08": {
@@ -1638,7 +1639,7 @@
     "environment_status": "reserved_inference_route_not_admitted",
     "local_route_review": {
       "evidence": "evidence/M2/T22-qwen-grouped-route-result-01.md",
-      "status": "contingency_pending_if_gemini_not_viable",
+      "status": "reserved_not_required_for_current_route",
       "current_container": {
         "memory_bytes": 4294967296,
         "cpu_equivalents": 4,
@@ -1732,7 +1733,7 @@
       "own_subject_runs": 0
     },
     "gemini_route": {
-      "status": "pre_inference_format_failure_corrected_not_executed",
+      "status": "transport_accepted_scientific_admission_pending",
       "evidence": "evidence/M2/T22-gemini-transport-probe-01.md",
       "owner_reported_credit_usd": 5,
       "credit_verified": false,
@@ -1741,8 +1742,8 @@
       "private_workflow_commit": "a37ebba8347bbb146d1106316bc506d927bac456",
       "workflow_blob": "262714fb6a00c4ab65c4dedebcaf0772b916b1c0",
       "estimated_probe_usd_under": 0.01,
-      "observed_calls": 0,
-      "paid_amount_observed": 0,
+      "observed_calls": 2,
+      "paid_amount_observed": null,
       "dispatch_authorized": false,
       "campaign_authorized": false,
       "failed_run": {
@@ -1751,7 +1752,21 @@
         "reason": "local_secret_format_guard",
         "api_calls": 0
       },
-      "correction_evidence": "evidence/M2/T22-gemini-probe-format-correction-02.md"
+      "correction_evidence": "evidence/M2/T22-gemini-probe-format-correction-02.md",
+      "result_evidence": "evidence/M2/T22-gemini-result-and-first-contrast-03.md",
+      "successful_run": {
+        "id": 48978990419,
+        "job": 150647029456,
+        "api_calls": 2,
+        "prompt_tokens": 147,
+        "output_tokens": 18,
+        "total_tokens": 165,
+        "seconds": 2.462,
+        "model": "gemini-3.1-flash-lite",
+        "estimated_usd": 0.00006375,
+        "billing_verified": false
+      },
+      "paid_cap_proposal_usd": 5
     }
   }
 }
