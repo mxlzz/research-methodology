@@ -455,3 +455,6 @@
 
 ## M2-T22-GEMINI-T21-DEVELOPMENT-RESULT-2026-12-12
 - [Resultado T21](evidence/M2/T22-gemini-T21-development-result-05.md): despacho push único 48986427681, fixture pass, checkpoint terminal recuperado y hashes recalculados. 4 respuestas, 2170 tokens, 4 mediciones, 5 turnos, 1/2 mecanismos identificables, sin entrega por llamada a herramienta con NONE; K NA, estimación USD0,0007075. Preservar trayectoria, corregir sólo cierre técnico común, sin nueva cohorte ni replay.
+
+## M2-T22-GEMINI-T21-TERMINAL-CORRECTION-2026-12-12
+- [Corrección terminal T21](evidence/M2/T22-gemini-T21-terminal-correction-06.md): preserva desarrollo fallido; nueva identidad de desarrollo, cierre sin herramientas y aviso de recursos agotados, fuente privada verificada. Techo 60K tokens/USD0,09; fixture previo obligatorio. Despacho único pendiente; sin campaña admitida.
