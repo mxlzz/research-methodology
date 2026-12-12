@@ -20,7 +20,7 @@
     "title": "Decisiones longitudinales materiales y transferencia provisional",
     "acceptance": "Evidencia real de decisiones y consecuencias que refine guía o justifique contraste representativo; no repetir corpus ni intervenir labs."
   },
-  "next_action": "Evaluar de forma focalizada una oportunidad P3 auténtica, aislada y con resultados científicos medibles (compromiso previo, evidencia común, alternativas y costo); preferir herramientas/datos existentes, descartar si no discrimina. Agrupar sólo desenlaces nuevos W6.1/B5-E/NC-C3.1, no sondear por rutina. Sin campaña admitida ni intervención en labs.",
+  "next_action": "Cribado focalizado del candidato empírico P3: verificar acceso/licencia y capacidad de leer mediciones originales, evaluar discriminación con datos de desarrollo y comparador estadístico simple sin fuga temporal. Reutilizar ruta existente gratuita; si no es proporcionado, reservar P3 y agrupar sólo desenlaces materiales W6.1/B5-E/NC-C3.1. Sin cohorte admitida ni intervención en labs.",
   "completed_tasks": [
     "T01",
     "T03",
@@ -668,7 +668,8 @@
       "evidence/M2/T23-longitudinal-decision-transitions-01.md",
       "research/designer-provisional-v0.2.md",
       "evidence/M2/T23-longitudinal-priority-and-convergence-02.md",
-      "evidence/M2/T23-reorientation-opportunity-03.md"
+      "evidence/M2/T23-reorientation-opportunity-03.md",
+      "evidence/M2/T23-P3-empirical-opportunity-screening-04.md"
     ],
     "audits": [
       "audits/design-review-2026-11-27.md",
@@ -695,9 +696,9 @@
     "observational_record": "research/emergent-methodological-observations.md"
   },
   "last_transaction": {
-    "id": "M2-T23-REORIENTATION-OPPORTUNITY-2026-12-12",
-    "record": "LOG.md#m2-t23-reorientation-opportunity-2026-12-12",
-    "verification": "Incremental logs compared, NC-C3 review and B5-E protocol/job/log retrieved, evidence/log/decisions/guide reread before STATE; no new subject calls."
+    "id": "M2-T23-P3-EMPIRICAL-OPPORTUNITY-2026-12-12",
+    "record": "LOG.md#m2-t23-p3-empirical-opportunity-2026-12-12",
+    "verification": "Verified evidence, log and decisions by readback before STATE; source directory and cleaning script read; no subject calls or jobs."
   },
   "partial_tasks": {
     "T08": {
@@ -2039,12 +2040,23 @@
       "new_cohort_admitted": false,
       "observed_new_jobs_dispatched": 0,
       "observed_new_subject_calls": 0,
-      "latest_evidence": "evidence/M2/T23-reorientation-opportunity-03.md",
+      "latest_evidence": "evidence/M2/T23-P3-empirical-opportunity-screening-04.md",
       "observed_bodylab_pending": {
         "run_id": 49001366942,
         "job_id": 150718657917,
         "status": "completed_failure_coarse_pass_scale_endpoint_assertion",
         "lab_decision_observed": false
+      },
+      "p3_empirical_candidate": {
+        "status": "screened_not_admitted",
+        "evidence": "evidence/M2/T23-P3-empirical-opportunity-screening-04.md",
+        "source_data_blob": "5c859c176ba5f08ba076971c4de0a4d9d03a6ddb",
+        "source_cleaning_blob": "cb0a244bae97422379412d95c0c3457e6170ff54",
+        "binary_values_verified": false,
+        "license_verified": false,
+        "temporal_leakage_risk": true,
+        "observed_subject_calls": 0,
+        "observed_jobs": 0
       }
     }
   }
