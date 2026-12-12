@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "project": "research-methodology",
-  "status": "M2_reference_v02_gemini_t21_campaign_admitted_pending_dispatch",
+  "status": "M2_reference_v02_gemini_t21_campaign_closed_strategic_value_review_pending",
   "design_approval": {
     "date": "2026-11-27",
     "confirmed": true,
@@ -20,7 +20,7 @@
     "title": "Referencia acumulativa, calidad de diseño y observación naturalista",
     "acceptance": "Guía v0.2 refinada y evaluación candidata; acreditar ruta Gemini y contraste discriminante con custodia y presupuesto autorizado o cerrar alcance M2."
   },
-  "next_action": "Crear una sola solicitud privada .rm-requests/gemini-t21-campaign-01.json con HEAD canónico vigente y base privada fijada. Conciliar run push y custodia; no modificar estado mientras corre, no repetir. Recuperar evaluación y costos, aplicar criterios prerregistrados y actualizar guía sólo por evidencia.",
+  "next_action": "Revisar estratégicamente valor científico restante y alineación: decidir si P3 tiene oportunidad de reorientación genuina y exposición verificable, o reservar P3/P2 y cerrar alcance exploratorio M2. No repetir T21/ASB ni nueva infraestructura o campaña por rutina. Integrar guía y perfil de evidencia sin promover M3 sin señal.",
   "completed_tasks": [
     "T01",
     "T03",
@@ -660,7 +660,8 @@
       "evidence/M2/T22-gemini-T21-terminal-result-07.md",
       "evidence/M2/T22-gemini-T21-campaign-design-08.md",
       "evidence/M2/T22-gemini-T21-campaign-integration-09.md",
-      "evidence/M2/T22-gemini-T21-campaign-preregistration-10.md"
+      "evidence/M2/T22-gemini-T21-campaign-preregistration-10.md",
+      "evidence/M2/T22-gemini-T21-campaign-result-11.md"
     ],
     "audits": [
       "audits/design-review-2026-11-27.md",
@@ -685,9 +686,9 @@
     "observational_record": "research/emergent-methodological-observations.md"
   },
   "last_transaction": {
-    "id": "M2-T22-GEMINI-T21-CAMPAIGN-ADMISSION-2026-12-12",
-    "record": "LOG.md#m2-t22-gemini-t21-campaign-admission-2026-12-12",
-    "verification": "Observed successful offline job, actor/evaluation steps skipped; all fixture blobs match; evidence/log/decisions reread before state, no subjects."
+    "id": "M2-T22-GEMINI-T21-CAMPAIGN-CLOSED-2026-12-12",
+    "record": "LOG.md#m2-t22-gemini-t21-campaign-closed-2026-12-12",
+    "verification": "Observed campaign logs and 12 recovered terminal checkpoints verified CRC/metadata; evidence/log/decisions/guide reread before state; no new calls."
   },
   "partial_tasks": {
     "T08": {
@@ -1755,7 +1756,7 @@
       "own_subject_runs": 0
     },
     "gemini_route": {
-      "status": "campaign_admitted_pending_dispatch",
+      "status": "campaign_closed_strategic_value_review_pending",
       "evidence": "evidence/M2/T22-gemini-transport-probe-01.md",
       "owner_reported_credit_usd": 5,
       "credit_verified": false,
@@ -1764,10 +1765,10 @@
       "private_workflow_commit": "a37ebba8347bbb146d1106316bc506d927bac456",
       "workflow_blob": "262714fb6a00c4ab65c4dedebcaf0772b916b1c0",
       "estimated_probe_usd_under": 0.01,
-      "observed_calls": 12,
+      "observed_calls": 78,
       "paid_amount_observed": null,
-      "dispatch_authorized": true,
-      "campaign_authorized": true,
+      "dispatch_authorized": false,
+      "campaign_authorized": false,
       "failed_run": {
         "id": 48977880490,
         "job": 150643472099,
@@ -1830,7 +1831,7 @@
         "delivery_present": false,
         "result_evidence": "evidence/M2/T22-gemini-T21-development-result-05.md"
       },
-      "estimated_known_total_usd": 0.002228,
+      "estimated_known_total_usd": 0.018261,
       "terminal_correction": {
         "status": "closed_pass",
         "private_workflow_commit": "71ec2a2342c24b90c9f5af67d9988662811d9154",
@@ -1870,7 +1871,7 @@
         "result_evidence": "evidence/M2/T22-gemini-T21-terminal-result-07.md"
       },
       "campaign": {
-        "status": "admitted_pending_dispatch",
+        "status": "closed_exploratory_no_promotion_primary_measurement_limited",
         "evidence": "evidence/M2/T22-gemini-T21-campaign-design-08.md",
         "private_source_commit": "17081ad806072408d07ebea5c434530c1614fb36",
         "bank_blob": "9e6a6c9937e09a3c3e00af0e16891dce0c7beb88",
@@ -1893,8 +1894,8 @@
         "max_calls": 144,
         "max_tokens": 720000,
         "max_nominal_usd": 1.08,
-        "observed_jobs": 0,
-        "observed_calls": 0,
+        "observed_jobs": 1,
+        "observed_calls": 66,
         "preregistered": true,
         "admitted": true,
         "source_blobs": {
@@ -1918,7 +1919,42 @@
         "verify_request_commit": "17081ad806072408d07ebea5c434530c1614fb36",
         "preregistration": "evidence/M2/T22-gemini-T21-campaign-preregistration-10.md",
         "request_id": "gemini-t21-campaign-01",
-        "request_path": ".rm-requests/gemini-t21-campaign-01.json"
+        "request_path": ".rm-requests/gemini-t21-campaign-01.json",
+        "request_commit": "d67731b25debbf0967e1e3e4dd18532a4d77d16b",
+        "run_id": 48990543631,
+        "job_id": 150683817924,
+        "observed_tokens": 38347,
+        "deliveries": 12,
+        "started": 12,
+        "terminal_records": 12,
+        "custody_acks": 156,
+        "custody_failures": 0,
+        "primary_na_obligations": 24,
+        "estimated_usd": 0.016033,
+        "result_evidence": "evidence/M2/T22-gemini-T21-campaign-result-11.md",
+        "identifiable": {
+          "C0": 1,
+          "P1": 2,
+          "P4": 2
+        },
+        "sensitivity": {
+          "strict_blind": false,
+          "K": {
+            "C0": 1,
+            "P1": 2,
+            "P4": 2
+          },
+          "unsupported": {
+            "C0": 2,
+            "P1": 2,
+            "P4": 0
+          },
+          "median_token_saving": {
+            "P1": -0.07549782254579301,
+            "P4": -0.0715702608531102
+          },
+          "promotion": false
+        }
       }
     }
   }
