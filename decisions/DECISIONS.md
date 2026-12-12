@@ -271,3 +271,5 @@
 - 2026-12-12 (M2-T22-GEMINI-CREATE-ONLY-PUSH-APPROVED-2026-12-12): aplicar [enmienda de despacho](../decisions/amendments/M2-gemini-create-only-dispatch-2026-12-12.md) al único desarrollo T21; trigger por solicitud explícita, sin alterar tratamiento, recursos, condiciones o custodia. No interpretar como autorización para nuevas campañas ni gasto de runner.
 
 - 2026-12-12 (M2-T22-GEMINI-T21-DEVELOPMENT-RESULT-2026-12-12): aceptar despacho autónomo y custodia verificada, no admitir campaña por [resultado T21](../evidence/M2/T22-gemini-T21-development-result-05.md) sin entrega. Corregir transición terminal común sin alterar oportunidad científica, preservar fallo y usar nueva identidad de desarrollo si se justifica; sin repetir probe ni ASB. Mantener USD5 y subtecho de desarrollo.
+
+- 2026-12-12 (M2-T22-GEMINI-T21-TERMINAL-CORRECTION-2026-12-12): aplicar [corrección focalizada](../evidence/M2/T22-gemini-T21-terminal-correction-06.md) bajo presupuesto autorizado; no replay, no cambio de tratamiento, sin ampliar horizonte ni proporcionar feedback científico. Un nuevo desarrollo acotado antes de decidir campaña; no multiplicar ajustes si falla.
