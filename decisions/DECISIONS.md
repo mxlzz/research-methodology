@@ -265,3 +265,5 @@
 - 2026-12-12 (M2-T22-GEMINI-PROBE-FORMAT-CORRECTION-2026-12-12): aceptar corrección local de [probe](../evidence/M2/T22-gemini-probe-format-correction-02.md) sin repetir inferencias (ninguna iniciada); conservar límites y requerir nuevo despacho manual único, no rerun. No modificar hipótesis ni admitir campaña.
 
 - 2026-12-12 (M2-T22-GEMINI-TRANSPORT-ACCEPTED-2026-12-12): aceptar [transporte Gemini](../evidence/M2/T22-gemini-result-and-first-contrast-03.md) sin repetir probe; proponer primer contraste agrupado T21 con límites explícitos, sin nueva integración ASB ni inferencia autorizada. Mantener P1/P4 abiertas y M2; no confundir coste estimado y facturación.
+
+- 2026-12-12 (M2-T22-GEMINI-T21-DEVELOPMENT-APPROVED-2026-12-12): conforme autorización expresa del titular, sustituir USD0 por techo total USD5 sólo para Gemini de Research Methodology, incluyendo probe, preparación y evaluación, sin recarga ni runner pago. Aceptar [contrato acotado de desarrollo T21](../evidence/M2/T22-gemini-T21-development-contract-04.md); no congelar campaña sin evidencia de recorrido/discriminación y prerregistro. Mantener demás restricciones y puertas.
