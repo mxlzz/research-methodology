@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "project": "research-methodology",
-  "status": "M2_reference_v02_gemini_t21_development_accepted_campaign_preparation_pending",
+  "status": "M2_reference_v02_gemini_t21_campaign_design_sealed_integration_pending",
   "design_approval": {
     "date": "2026-11-27",
     "confirmed": true,
@@ -20,7 +20,7 @@
     "title": "Referencia acumulativa, calidad de diseño y observación naturalista",
     "acceptance": "Guía v0.2 refinada y evaluación candidata; acreditar ruta Gemini y contraste discriminante con custodia y presupuesto autorizado o cerrar alcance M2."
   },
-  "next_action": "Preparar bloque agrupado P1/P4: cribado prospectivo de 4 instancias privadas inéditas (2 regímenes), verificar oportunidad P4 sin premiar citas, congelar banco/deltas/orden/criterios/presupuesto y evaluador separado; reutilizar transporte/custodia y cierre validado. Revisar comparadores y puerta antes de admitir campaña. No repetir desarrollo ni ASB.",
+  "next_action": "Integrar en una unidad el banco/protocolo/evaluador privados fijados con controlador Gemini T21 y custodia existentes, comprobar fronteras, metering acumulado, 12 disposiciones únicas, evaluador sin etiqueta y cierre; revisar comparadores y gate, registrar prerregistro final y admisión antes de solicitar ejecución. Sin nuevos desarrollos/probe/ASB ni gasto previo a puerta.",
   "completed_tasks": [
     "T01",
     "T03",
@@ -657,7 +657,8 @@
       "evidence/M2/T22-gemini-T21-development-contract-04.md",
       "evidence/M2/T22-gemini-T21-development-result-05.md",
       "evidence/M2/T22-gemini-T21-terminal-correction-06.md",
-      "evidence/M2/T22-gemini-T21-terminal-result-07.md"
+      "evidence/M2/T22-gemini-T21-terminal-result-07.md",
+      "evidence/M2/T22-gemini-T21-campaign-design-08.md"
     ],
     "audits": [
       "audits/design-review-2026-11-27.md",
@@ -682,9 +683,9 @@
     "observational_record": "research/emergent-methodological-observations.md"
   },
   "last_transaction": {
-    "id": "M2-T22-GEMINI-T21-TERMINAL-RESULT-2026-12-12",
-    "record": "LOG.md#m2-t22-gemini-t21-terminal-result-2026-12-12",
-    "verification": "Run logs recovered; checkpoint bytes, Git SHA1, canonical JSON SHA256, sequence, usage and terminal history verified locally; canonical evidence/log/decisions readback before state."
+    "id": "M2-T22-GEMINI-T21-CAMPAIGN-DESIGN-2026-12-12",
+    "record": "LOG.md#m2-t22-gemini-t21-campaign-design-2026-12-12",
+    "verification": "Private design sources read back; local screening and evaluator fixtures executed; evaluator Git blob matched local; evidence/log/decisions reread before canonical state. No jobs/model calls."
   },
   "partial_tasks": {
     "T08": {
@@ -1752,7 +1753,7 @@
       "own_subject_runs": 0
     },
     "gemini_route": {
-      "status": "development_accepted_campaign_preparation_pending",
+      "status": "campaign_design_sealed_integration_and_gate_pending",
       "evidence": "evidence/M2/T22-gemini-transport-probe-01.md",
       "owner_reported_credit_usd": 5,
       "credit_verified": false,
@@ -1865,6 +1866,35 @@
         "delivery_present": true,
         "backed_identifications": 2,
         "result_evidence": "evidence/M2/T22-gemini-T21-terminal-result-07.md"
+      },
+      "campaign": {
+        "status": "design_candidate_frozen_not_admitted",
+        "evidence": "evidence/M2/T22-gemini-T21-campaign-design-08.md",
+        "private_source_commit": "e71abb5923b9cfadb3d41f6e912761c9ed8ec0db",
+        "bank_blob": "9e6a6c9937e09a3c3e00af0e16891dce0c7beb88",
+        "screen_blob": "2d9f6983323b7876b0943b47e3838a2c7831ea03",
+        "evaluator_blob": "0444adbfa5c7d1091f1a5bcc916f0e0aa574da39",
+        "protocol_blob": "c7d6a6991a5c14f89747962ea62498ecc6dc9bed",
+        "candidate_signature_classes": 14,
+        "cases": 4,
+        "regimes": [
+          4,
+          5
+        ],
+        "arms": [
+          "C0",
+          "P1",
+          "P4"
+        ],
+        "assignments": 12,
+        "evaluator_local_fixtures_passed": 9,
+        "max_calls": 144,
+        "max_tokens": 720000,
+        "max_nominal_usd": 1.08,
+        "observed_jobs": 0,
+        "observed_calls": 0,
+        "preregistered": false,
+        "admitted": false
       }
     }
   }
