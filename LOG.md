@@ -473,3 +473,6 @@
 
 ## M2-T22-GEMINI-T21-CAMPAIGN-CLOSED-2026-12-12
 - [Resultados de campaña](evidence/M2/T22-gemini-T21-campaign-result-11.md): 12/12 entregas, 66 solicitudes/38347 tokens, 156 ACK sin fallo registrado, 5/24 identificables. Parser 24/24 transcripción requerida; primario NA, sensibilidad no estrictamente ciega C0/P1/P4 K 1/2/2 de 8, no respaldadas 2/2/0. Ninguno cumple señal previa; coste estimado campaña USD0,016033, acumulado USD0,018261. Cerrar sin repetir; revisar valor estratégico restante y guía.
+
+## M2-T22-POST-T21-STRATEGIC-VALUE-2026-12-12
+- [Revisión estratégica post-T21](audits/M2-post-T21-strategic-value-review-2026-12-12.md): contraste propio compacto insuficiente, evidencia externa focalizada sobre contraejemplos y revisión adaptativa; no se acredita cadencia superior universal ni entorno P3 longitudinal admitido. Reservar nueva cohorte hasta oportunidad material; preparar síntesis y propuesta de cierre exploratorio M2, sin M3 ni cambio diseñador.
