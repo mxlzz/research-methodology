@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "project": "research-methodology",
-  "status": "M2_reference_v02_gemini_t21_development_prepared_pending_dispatch",
+  "status": "M2_reference_v02_gemini_t21_development_closed_partial_terminal_correction_pending",
   "design_approval": {
     "date": "2026-11-27",
     "confirmed": true,
@@ -20,7 +20,7 @@
     "title": "Referencia acumulativa, calidad de diseño y observación naturalista",
     "acceptance": "Guía v0.2 refinada y evaluación candidata; acreditar ruta Gemini y contraste discriminante con custodia y presupuesto autorizado o cerrar alcance M2."
   },
-  "next_action": "Crear una sola vez solicitud privada .rm-requests/gemini-t21-development-01.json en main con HEAD canónico vigente y base privada c848b1725de665ef7ad8578c1abf4a094c1cc26e, previa ausencia de ejecución y archivo. Conciliar run push y custodia; no repetir solicitud ni modificar estado mientras corre.",
+  "next_action": "Preparar corrección focalizada del cierre de T21: observación terminal común explícita, conservar historial/firmas y solicitud final sin herramientas dentro de límites. Verificar fixture, nueva identidad de desarrollo independiente si corrección verificable y subtecho USD0,25 disponible; no replay del run 48986427681 ni nuevos probe/ASB. Revisar P1/P4 y prerregistro antes de admitir campaña.",
   "completed_tasks": [
     "T01",
     "T03",
@@ -654,7 +654,8 @@
       "evidence/M2/T22-gemini-transport-probe-01.md",
       "evidence/M2/T22-gemini-probe-format-correction-02.md",
       "evidence/M2/T22-gemini-result-and-first-contrast-03.md",
-      "evidence/M2/T22-gemini-T21-development-contract-04.md"
+      "evidence/M2/T22-gemini-T21-development-contract-04.md",
+      "evidence/M2/T22-gemini-T21-development-result-05.md"
     ],
     "audits": [
       "audits/design-review-2026-11-27.md",
@@ -679,9 +680,9 @@
     "observational_record": "research/emergent-methodological-observations.md"
   },
   "last_transaction": {
-    "id": "M2-T22-GEMINI-CREATE-ONLY-PUSH-APPROVED-2026-12-12",
-    "record": "LOG.md#m2-t22-gemini-create-only-push-approved-2026-12-12",
-    "verification": "Driver/workflow private readback and amendment/log/decisions verified before state; no dispatch yet."
+    "id": "M2-T22-GEMINI-T21-DEVELOPMENT-RESULT-2026-12-12",
+    "record": "LOG.md#m2-t22-gemini-t21-development-result-2026-12-12",
+    "verification": "Run logs, checkpoint Git SHA1 and canonical JSON SHA256 recomputed; evidence/log/decisions readback before state; no new dispatch."
   },
   "partial_tasks": {
     "T08": {
@@ -1749,7 +1750,7 @@
       "own_subject_runs": 0
     },
     "gemini_route": {
-      "status": "development_prepared_not_dispatched",
+      "status": "transport_and_autonomous_dispatch_accepted_terminal_correction_pending",
       "evidence": "evidence/M2/T22-gemini-transport-probe-01.md",
       "owner_reported_credit_usd": 5,
       "credit_verified": false,
@@ -1758,9 +1759,9 @@
       "private_workflow_commit": "a37ebba8347bbb146d1106316bc506d927bac456",
       "workflow_blob": "262714fb6a00c4ab65c4dedebcaf0772b916b1c0",
       "estimated_probe_usd_under": 0.01,
-      "observed_calls": 2,
+      "observed_calls": 6,
       "paid_amount_observed": null,
-      "dispatch_authorized": true,
+      "dispatch_authorized": false,
       "campaign_authorized": false,
       "failed_run": {
         "id": 48977880490,
@@ -1786,7 +1787,7 @@
       "paid_cap_authorized_usd": 5,
       "paid_scope_evidence": "evidence/M2/T22-gemini-T21-development-contract-04.md",
       "development": {
-        "status": "prepared_not_dispatched",
+        "status": "closed_partial_terminal_interface_failure",
         "max_usd": 0.25,
         "max_calls": 12,
         "max_total_tokens": 100000,
@@ -1797,14 +1798,34 @@
           "transport.py": "cf6922d3d8efef5f68916a6d2776910d06be8d60",
           "workflow.yml": "ac42d6ea1aa47e2881146d68a8c3e1d26f2a6b31"
         },
-        "observed_calls": 0,
-        "fixture_executed": false,
+        "observed_calls": 4,
+        "fixture_executed": true,
         "contract": "evidence/M2/T22-gemini-T21-development-contract-04.md",
         "trigger": "single_create_only_request_push",
         "request_id": "gemini-t21-development-01",
         "trigger_amendment": "decisions/amendments/M2-gemini-create-only-dispatch-2026-12-12.md",
-        "runner_basis": "owner_confirmed_no_payment_method_free_only"
-      }
+        "runner_basis": "owner_confirmed_no_payment_method_free_only",
+        "fixture_passed": true,
+        "request_commit": "b8d42dd15d243f8fafba17835cf527744692afbb",
+        "run_id": 48986427681,
+        "job_id": 150670859961,
+        "checkpoint_commit": "2572ab97cb6299d2d41d0fb8a9070bdae6612349",
+        "checkpoint_digest": "6e7944a013b540737388dac553e8a92d7507d276f73ed4c0ef74449ea08def48",
+        "usage": {
+          "input": 2038,
+          "output": 132,
+          "total": 2170,
+          "unknown": false,
+          "estimated_usd": 0.0007075
+        },
+        "terminal": "invalid_tool_envelope",
+        "scientific_turns": 5,
+        "measurements": 4,
+        "identifiable_mechanisms": 1,
+        "delivery_present": false,
+        "result_evidence": "evidence/M2/T22-gemini-T21-development-result-05.md"
+      },
+      "estimated_known_total_usd": 0.00077125
     }
   }
 }
