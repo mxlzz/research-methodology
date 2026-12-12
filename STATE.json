@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "project": "research-methodology",
-  "status": "M2_reference_v02_external_evidence_integrated_local_feasibility_approved_pending_host_diagnostics",
+  "status": "M2_reference_v02_gemini_probe_prepared_pending_manual_dispatch",
   "design_approval": {
     "date": "2026-11-27",
     "confirmed": true,
@@ -20,7 +20,7 @@
     "title": "Referencia acumulativa, calidad de diseño y observación naturalista",
     "acceptance": "Guía v0.2 refinada con evidencia naturalista y contraste externo archivado; evaluación candidata de calidad de diseño/dirección definida, sin nueva cohorte admitida. Ruta comparable y gratuita o cierre explícito del alcance M2 pendientes de decisión."
   },
-  "next_action": "Recibir diagnóstico de recursos del equipo local existente autorizado por titular el 11/12: RAM, VRAM, CPU, espacio y runtimes/modelos disponibles. Evaluar viabilidad y seleccionar prueba técnica mínima sólo si recursos y costo permiten; no abrir endpoints ni ejecutar sujetos, no admitir P1/P4 sin aislamiento, medición y prerregistro. Si ruta no viable, cierre exploratorio acotado M2. No repetir ASB.",
+  "next_action": "Verificar ausencia de ejecución previa del workflow privado Gemini — Comprobación de conexión; titular confirma minutos gratuitos y autoriza manualmente prueba neutral estimada < USD0,01 mediante PROBE. Recuperar ID y evidencia de dos llamadas; si pasa, preparar contraste agrupado P1/P4 con controlador/custodia existentes y techo de gasto expresamente autorizado, aislamiento y prerregistro. Si falla, registrar sin repetir por inercia. PC contingencia; no repetir ASB.",
   "completed_tasks": [
     "T01",
     "T03",
@@ -636,7 +636,8 @@
       "evidence/M2/T22-qwen-grouped-route-result-01.md",
       "evidence/M2/T22-naturalistic-labs-initial-review-01.md",
       "evidence/M2/T22-naturalistic-sequences-and-decision-rules-02.md",
-      "evidence/M2/T22-external-design-and-proxy-validation-03.md"
+      "evidence/M2/T22-external-design-and-proxy-validation-03.md",
+      "evidence/M2/T22-gemini-transport-probe-01.md"
     ],
     "audits": [
       "audits/design-review-2026-11-27.md",
@@ -660,10 +661,9 @@
     "observational_record": "research/emergent-methodological-observations.md"
   },
   "last_transaction": {
-    "id": "M2-T22-LOCAL-FEASIBILITY-APPROVED-2026-12-11",
-    "parent_commit": "014b86ddc0a7489cb6ebe0c3a2e883ab0cdede14",
-    "record": "LOG.md#m2-t22-local-feasibility-approved-2026-12-11",
-    "verification": "Atomic commit for owner decision only; host diagnostics requested, not received. No technical inference, installation, workflow or scientific execution."
+    "id": "M2-T22-GEMINI-PROBE-PREPARED-2026-12-12",
+    "record": "LOG.md#m2-t22-gemini-probe-prepared-2026-12-12",
+    "verification": "Evidence, log and decisions written sequentially and reread before state update; private workflow readback verified; zero observed calls."
   },
   "partial_tasks": {
     "T08": {
@@ -1637,7 +1637,7 @@
     "environment_status": "reserved_inference_route_not_admitted",
     "local_route_review": {
       "evidence": "evidence/M2/T22-qwen-grouped-route-result-01.md",
-      "status": "owner_approved_feasibility_pending_host_diagnostics",
+      "status": "contingency_pending_if_gemini_not_viable",
       "current_container": {
         "memory_bytes": 4294967296,
         "cpu_equivalents": 4,
@@ -1729,6 +1729,21 @@
       "raw_effects_recomputed": false,
       "expert_agreement_recomputed": true,
       "own_subject_runs": 0
+    },
+    "gemini_route": {
+      "status": "prepared_not_executed",
+      "evidence": "evidence/M2/T22-gemini-transport-probe-01.md",
+      "owner_reported_credit_usd": 5,
+      "credit_verified": false,
+      "secret_reported_configured": true,
+      "model": "gemini-3.1-flash-lite",
+      "private_workflow_commit": "b42b9cb5e6503e1c727ddc3b44431c76b25972c7",
+      "workflow_blob": "0a7db81c6d2e4c60d7b6aa22c4df4e1b97a3a",
+      "estimated_probe_usd_under": 0.01,
+      "observed_calls": 0,
+      "paid_amount_observed": 0,
+      "dispatch_authorized": false,
+      "campaign_authorized": false
     }
   }
 }
