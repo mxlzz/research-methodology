@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "project": "research-methodology",
-  "status": "M2_reference_v02_gemini_t21_campaign_closed_strategic_value_review_pending",
+  "status": "M2_reference_v02_strategic_review_complete_closure_synthesis_pending",
   "design_approval": {
     "date": "2026-11-27",
     "confirmed": true,
@@ -20,7 +20,7 @@
     "title": "Referencia acumulativa, calidad de diseño y observación naturalista",
     "acceptance": "Guía v0.2 refinada y evaluación candidata; acreditar ruta Gemini y contraste discriminante con custodia y presupuesto autorizado o cerrar alcance M2."
   },
-  "next_action": "Revisar estratégicamente valor científico restante y alineación: decidir si P3 tiene oportunidad de reorientación genuina y exposición verificable, o reservar P3/P2 y cerrar alcance exploratorio M2. No repetir T21/ASB ni nueva infraestructura o campaña por rutina. Integrar guía y perfil de evidencia sin promover M3 sin señal.",
+  "next_action": "Preparar síntesis final de alcance exploratorio M2: perfil por mecanismos y moderadores, limitaciones, recursos, artefactos reproducibles, criterios de reapertura y propuesta reversible de transferencia al diseñador para revisión humana. No M3/M4, no nueva cohorte ni modificación del diseñador. Revisar coherencia y decidir cierre explícito según plan.",
   "completed_tasks": [
     "T01",
     "T03",
@@ -661,7 +661,8 @@
       "evidence/M2/T22-gemini-T21-campaign-design-08.md",
       "evidence/M2/T22-gemini-T21-campaign-integration-09.md",
       "evidence/M2/T22-gemini-T21-campaign-preregistration-10.md",
-      "evidence/M2/T22-gemini-T21-campaign-result-11.md"
+      "evidence/M2/T22-gemini-T21-campaign-result-11.md",
+      "audits/M2-post-T21-strategic-value-review-2026-12-12.md"
     ],
     "audits": [
       "audits/design-review-2026-11-27.md",
@@ -686,9 +687,9 @@
     "observational_record": "research/emergent-methodological-observations.md"
   },
   "last_transaction": {
-    "id": "M2-T22-GEMINI-T21-CAMPAIGN-CLOSED-2026-12-12",
-    "record": "LOG.md#m2-t22-gemini-t21-campaign-closed-2026-12-12",
-    "verification": "Observed campaign logs and 12 recovered terminal checkpoints verified CRC/metadata; evidence/log/decisions/guide reread before state; no new calls."
+    "id": "M2-T22-POST-T21-STRATEGIC-VALUE-2026-12-12",
+    "record": "LOG.md#m2-t22-post-t21-strategic-value-2026-12-12",
+    "verification": "Focused external source tables reviewed and differences calculated; canonical review/log/decisions/guide reread before state; no new experimental calls."
   },
   "partial_tasks": {
     "T08": {
@@ -1405,11 +1406,11 @@
       "evidence": "evidence/M2/T22-resource-correction-and-P1-P4-campaign-01.md"
     },
     "hypothesis_status": {
-      "P1": "open",
+      "P1": "conditional_insufficient_compact_signal",
       "P2": "reserved_not_refuted",
-      "P3": "open",
-      "P4": "open",
-      "P5": "conditional",
+      "P3": "conditional_external_evidence_longitudinal_unvalidated",
+      "P4": "conditional_insufficient_compact_signal",
+      "P5": "conditional_no_M3_admission",
       "P6": "compact_closed_exploratory"
     },
     "development": {
@@ -1694,7 +1695,7 @@
       "amendment": "decisions/amendments/M2-three-lines-naturalistic-2026-12-10.md",
       "methodology": {
         "path": "research/reference-methodology-v0.2.md",
-        "status": "provisional_refined_with_scoped_external_comparative_evidence",
+        "status": "provisional_refined_post_T21_and_P3_external_evidence",
         "refinement_evidence": "evidence/M2/T22-naturalistic-sequences-and-decision-rules-02.md",
         "external_evidence": "evidence/M2/T22-external-design-and-proxy-validation-03.md"
       },
@@ -1712,7 +1713,7 @@
         "exposure_effect_estimable": false
       },
       "controlled": {
-        "status": "reserved_pending_local_host_feasibility",
+        "status": "T21_closed_no_promotion_P3_reserved_pending_material_opportunity",
         "priority": [
           "P1",
           "P4"
@@ -1722,9 +1723,10 @@
         ],
         "new_execution_authorized": false,
         "candidate_evaluation": "evidence/M2/T22-external-design-and-proxy-validation-03.md",
-        "exact_cases_selected": false,
-        "preregistered": false,
-        "independent_inference_route_admitted": false
+        "exact_cases_selected": true,
+        "preregistered": true,
+        "independent_inference_route_admitted": true,
+        "last_cohort": "evidence/M2/T22-gemini-T21-campaign-result-11.md"
       }
     },
     "external_design_evidence": {
@@ -1956,6 +1958,42 @@
           "promotion": false
         }
       }
+    },
+    "post_T21_strategic_review": {
+      "evidence": "audits/M2-post-T21-strategic-value-review-2026-12-12.md",
+      "status": "converge_to_exploratory_closure_proposal",
+      "new_cohort_admitted": false,
+      "external_RIR_timing": [
+        {
+          "model": "DeepSeek-V3",
+          "fixed": 69,
+          "adaptive": 76.75,
+          "aux_fixed": 11.32,
+          "aux_adaptive": 9.85,
+          "delta_pp": 7.75,
+          "delta_aux_pct": -12.99
+        },
+        {
+          "model": "Qwen3-14B",
+          "fixed": 36.9,
+          "adaptive": 36.67,
+          "aux_fixed": 10.96,
+          "aux_adaptive": 13.33,
+          "delta_pp": -0.23,
+          "delta_aux_pct": 21.62
+        },
+        {
+          "model": "Qwen3.8-27B",
+          "fixed": 76.38,
+          "adaptive": 79.7,
+          "aux_fixed": 8.63,
+          "aux_adaptive": 10.7,
+          "delta_pp": 3.32,
+          "delta_aux_pct": 23.99
+        }
+      ],
+      "own_new_calls": 0,
+      "own_new_jobs": 0
     }
   }
 }
