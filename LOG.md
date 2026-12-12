@@ -437,3 +437,6 @@
 
 ## M2-T22-LOCAL-FEASIBILITY-APPROVED-2026-12-11
 - Titular autoriza evaluar recursos de un equipo local existente como alternativa a rutas remotas cerradas. Se solicita diagnóstico de sólo lectura (CPU, RAM, VRAM, espacio y runtimes/modelos); pendiente de recepción. No se acredita aún capacidad, aislamiento, costo comparable ni acceso. No instalación, descarga, inferencia, ejecución científica o cambio del diseñador. Mantener USD0, P1/P4 reservadas, ASB sin repetición y M3 no admitido.
+
+## M2-T22-GEMINI-PROBE-PREPARED-2026-12-12
+- [Comprobación Gemini preparada](evidence/M2/T22-gemini-transport-probe-01.md): titular informa nuevo proyecto API con USD5 y secreto configurado; saldo/acceso no verificados. Workflow privado manual de dos llamadas creado y releído, sin ejecución ni gasto. Despacho requiere confirmación de gasto de prueba y minutos gratuitos. No repetir ASB; PC como contingencia, P1/P4 no admitidas.
