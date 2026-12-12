@@ -446,3 +446,6 @@
 
 ## M2-T22-GEMINI-TRANSPORT-ACCEPTED-2026-12-12
 - [Resultado y contraste candidato](evidence/M2/T22-gemini-result-and-first-contrast-03.md): run 48978990419, dos respuestas, 165 tokens y 2,462 s, herramienta y retorno correctos. Estimación USD0,00006375; facturación no verificada. Aceptar transporte y cerrar búsqueda de infraestructura. Primer contraste acotado T21, 2 regímenes × 2 instancias × 3 brazos candidato, no congelado ni admitido; presupuesto total USD5 pendiente confirmación expresa.
+
+## M2-T22-GEMINI-T21-DEVELOPMENT-APPROVED-2026-12-12
+- [Contrato de desarrollo](evidence/M2/T22-gemini-T21-development-contract-04.md): titular autoriza USD5 acumulados; runner gratuito, sin recarga. Preparado y releído workflow privado con fixture T21 + un C0 libre, reutiliza custodia, REST y transporte. No ejecutado ni banco/cohorte admitidos. Despacho único con SHA vigente; recuperar y decidir conforme evidencia.
