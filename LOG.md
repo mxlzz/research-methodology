@@ -461,3 +461,6 @@
 
 ## M2-T22-GEMINI-T21-TERMINAL-RESULT-2026-12-12
 - [Resultado correctivo](evidence/M2/T22-gemini-T21-terminal-result-07.md): fixture pass, seis respuestas/3412 tokens, 4 mediciones/5 turnos, entrega terminal respaldada 2/2, hashes y secuencia recalculados. Preparación tardía improductiva otra vez, sin inferencia causal. Coste estimado acumulado USD0,002228; facturación no verificada. Aceptar puerta de desarrollo y preparar banco/prerregistro P1/P4; no repetir desarrollo ni admitir campaña aún.
+
+## M2-T22-GEMINI-T21-CAMPAIGN-DESIGN-2026-12-12
+- [Diseño agrupado y cribado](evidence/M2/T22-gemini-T21-campaign-design-08.md): 14 clases analíticas, cuatro casos inéditos privados, dos regímenes, 12 asignaciones y evaluador determinista separado (9 fixtures locales). Banco, protocolo candidato y fuentes privadas verificados. P4 discrimina respaldo y cobertura sin premiar citas; techo nominal USD1,08. No jobs ni inferencias. Pendiente integración, revisión y admisión/prerregistro final.
