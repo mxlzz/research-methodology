@@ -263,3 +263,5 @@
 - 2026-12-12 (M2-T22-GEMINI-PROBE-PREPARED-2026-12-12): preparar [comprobación técnica Gemini](../evidence/M2/T22-gemini-transport-probe-01.md) como alternativa proporcionada al equipo local; no admitir sujetos ni alterar diseñador. Mantener presupuesto pago no habilitado hasta confirmación explícita de alcance; prueba manual de coste estimado < USD0,01 y runner gratuito, sin repetición. El saldo informado no equivale a límite duro de gasto.
 
 - 2026-12-12 (M2-T22-GEMINI-PROBE-FORMAT-CORRECTION-2026-12-12): aceptar corrección local de [probe](../evidence/M2/T22-gemini-probe-format-correction-02.md) sin repetir inferencias (ninguna iniciada); conservar límites y requerir nuevo despacho manual único, no rerun. No modificar hipótesis ni admitir campaña.
+
+- 2026-12-12 (M2-T22-GEMINI-TRANSPORT-ACCEPTED-2026-12-12): aceptar [transporte Gemini](../evidence/M2/T22-gemini-result-and-first-contrast-03.md) sin repetir probe; proponer primer contraste agrupado T21 con límites explícitos, sin nueva integración ASB ni inferencia autorizada. Mantener P1/P4 abiertas y M2; no confundir coste estimado y facturación.
