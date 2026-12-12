@@ -485,3 +485,6 @@
 
 ## M2-T23-PRIORITY-CONVERGENCE-2026-12-12
 - [Seguimiento T23](evidence/M2/T23-longitudinal-priority-and-convergence-02.md): WorldLab W6.0 cambia prioridad de persistencia a formación espontánea y reutiliza evidencia retenida; BodyLab cierra B5-D (veredicto y refinamiento confirmados en logs) y prepara ciclo de vida activo. NeuroLab sin cambio de HEAD; Chat Monitor RC6 sin exposición real comprobada. Distinguir valor científico final de preparación de rama; observar desenlaces, no duplicar pruebas. Sin inferencia causal, gastos o intervención.
+
+## M2-T23-REORIENTATION-OPPORTUNITY-2026-12-12
+- [Oportunidad P3](evidence/M2/T23-reorientation-opportunity-03.md): NC-C3 responde a requisito humano, no reorientación autónoma; W6.1 sin desenlace; B5-E once casos coarse positivos y fase escala fallida por active scale endpoint (log 150718657917). No atribuir causa ni costo/efecto de supervisión. Diferenciar origen de cambio y conservar alcance; explorar contraste auténtico aislado sólo si medible, sin nueva cohorte.
