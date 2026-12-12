@@ -20,7 +20,7 @@
     "title": "Decisiones longitudinales materiales y transferencia provisional",
     "acceptance": "Evidencia real de decisiones y consecuencias que refine guía o justifique contraste representativo; no repetir corpus ni intervenir labs."
   },
-  "next_action": "Agrupar desenlaces materiales posteriores a cortes T23 de W6.1, B5-E y NC-C3; evaluar oportunidad P3 con compromiso previo, evidencia posterior y alternativa legítima, sin intervención ni nueva cohorte admitida. Si no hay novedad útil, reservar observación puntual y evitar documentación por rutina.",
+  "next_action": "Evaluar de forma focalizada una oportunidad P3 auténtica, aislada y con resultados científicos medibles (compromiso previo, evidencia común, alternativas y costo); preferir herramientas/datos existentes, descartar si no discrimina. Agrupar sólo desenlaces nuevos W6.1/B5-E/NC-C3.1, no sondear por rutina. Sin campaña admitida ni intervención en labs.",
   "completed_tasks": [
     "T01",
     "T03",
@@ -667,7 +667,8 @@
       "research/M2-closure-and-designer-transfer-proposal-v1.md",
       "evidence/M2/T23-longitudinal-decision-transitions-01.md",
       "research/designer-provisional-v0.2.md",
-      "evidence/M2/T23-longitudinal-priority-and-convergence-02.md"
+      "evidence/M2/T23-longitudinal-priority-and-convergence-02.md",
+      "evidence/M2/T23-reorientation-opportunity-03.md"
     ],
     "audits": [
       "audits/design-review-2026-11-27.md",
@@ -694,9 +695,9 @@
     "observational_record": "research/emergent-methodological-observations.md"
   },
   "last_transaction": {
-    "id": "M2-T23-PRIORITY-CONVERGENCE-2026-12-12",
-    "record": "LOG.md#m2-t23-priority-convergence-2026-12-12",
-    "verification": "Incremental logs prefix compared; W6.0 review and BodyLab final stored verdict/job checked; evidence/log/decisions/guide reread before STATE. No new experimental calls."
+    "id": "M2-T23-REORIENTATION-OPPORTUNITY-2026-12-12",
+    "record": "LOG.md#m2-t23-reorientation-opportunity-2026-12-12",
+    "verification": "Incremental logs compared, NC-C3 review and B5-E protocol/job/log retrieved, evidence/log/decisions/guide reread before STATE; no new subject calls."
   },
   "partial_tasks": {
     "T08": {
@@ -2024,21 +2025,27 @@
       "amendment": "decisions/amendments/M2-longitudinal-focus-2026-12-12.md",
       "initial_evidence": "evidence/M2/T23-longitudinal-decision-transitions-01.md",
       "cutoffs": {
-        "nilo-worldlab": "dbb80d7d695d17821d060e22606356af6ca9c660",
-        "nilo-neurolab": "aac8226f9428ad051d1f0ce8fa6812257157b63e",
-        "nilo-bodylab": "133f74da6bc4ad0db7b9779889924b76b0db7982",
+        "nilo-worldlab": "1d4ac14cd657fb230ad6892bb64cae5bf0e9c32c",
+        "nilo-neurolab": "0b8367b71bf0a49181df9201d9a2bb545342c862",
+        "nilo-bodylab": "ea544fdbfd4f27101fd141aa84a09ce1fea94d41",
         "chat-monitor": "1992c3206049840695cab910c294efeabeca3cfc"
       },
       "next_questions": [
-        "WorldLab W6.1 outcome: discriminate new spatial formation versus preexisting structure and subsequent decision",
-        "BodyLab B5-E outcome: active shared lifecycle and measured scale, no compositional extrapolation",
-        "NeuroLab NC-C3 material decision when available",
-        "Assess opportunity for representative P3 without using known outcomes as independent cases"
+        "Feasibility of authentic bounded P3 contrast with measurable science outcome, without new infrastructure",
+        "W6.1 discriminating spatial outcome",
+        "B5-E diagnosis and decision after coarse positive/scale endpoint failure",
+        "NC-C3.1 only upon material outcome"
       ],
       "new_cohort_admitted": false,
       "observed_new_jobs_dispatched": 0,
       "observed_new_subject_calls": 0,
-      "latest_evidence": "evidence/M2/T23-longitudinal-priority-and-convergence-02.md"
+      "latest_evidence": "evidence/M2/T23-reorientation-opportunity-03.md",
+      "observed_bodylab_pending": {
+        "run_id": 49001366942,
+        "job_id": 150718657917,
+        "status": "completed_failure_coarse_pass_scale_endpoint_assertion",
+        "lab_decision_observed": false
+      }
     }
   }
 }
