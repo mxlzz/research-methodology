@@ -467,3 +467,6 @@
 
 ## M2-T22-GEMINI-T21-CAMPAIGN-INTEGRATION-2026-12-12
 - [Integración y preflight](evidence/M2/T22-gemini-T21-campaign-integration-09.md): recalculado cribado de cuatro casos, fuentes privadas fijadas, 12 asignaciones con subprocesos independientes, custodia y evaluación separadas. Workflow con verify sin credenciales de inferencia y campaña condicionada a admisión. Fixture remoto pendiente; sin gasto API nuevo ni campaña iniciada.
+
+## M2-T22-GEMINI-T21-CAMPAIGN-ADMISSION-2026-12-12
+- [Prerregistro y admisión](evidence/M2/T22-gemini-T21-campaign-preregistration-10.md): fixture remoto 48990222661 success, 12 asignaciones/4 casos, nueve fixtures evaluador, frontera, cribado y blobs verificados; actores omitidos. Aceptar campaña exploratoria única P1/P4 vs C0, protocolo sin cambios y techo nominal USD1,08. No sujetos aún; siguiente solicitud create-only.
