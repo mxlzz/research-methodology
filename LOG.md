@@ -482,3 +482,6 @@
 
 ## M2-T23-LONGITUDINAL-FOCUS-2026-12-12
 - Titular aprueba [reorientación longitudinal](decisions/amendments/M2-longitudinal-focus-2026-12-12.md) y foco en avance material. T22 compacto cerrado con alcance limitado; T23 activo. [Candidata diseñador v0.2](research/designer-provisional-v0.2.md) preparada y verificada, no instalada ni cotejada con instrucciones vigentes. [Primera observación T23](evidence/M2/T23-longitudinal-decision-transitions-01.md): diagnóstico de frontera WorldLab, entrega y compatibilidad NeuroLab, veredicto fallido pese a CI verde BodyLab confirmado en log. Sin cambios en labs, nueva campaña, llamadas pagas ni inferencia causal. Próximos cortes fijados.
+
+## M2-T23-PRIORITY-CONVERGENCE-2026-12-12
+- [Seguimiento T23](evidence/M2/T23-longitudinal-priority-and-convergence-02.md): WorldLab W6.0 cambia prioridad de persistencia a formación espontánea y reutiliza evidencia retenida; BodyLab cierra B5-D (veredicto y refinamiento confirmados en logs) y prepara ciclo de vida activo. NeuroLab sin cambio de HEAD; Chat Monitor RC6 sin exposición real comprobada. Distinguir valor científico final de preparación de rama; observar desenlaces, no duplicar pruebas. Sin inferencia causal, gastos o intervención.
