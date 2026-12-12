@@ -20,7 +20,7 @@
     "title": "Decisiones longitudinales materiales y transferencia provisional",
     "acceptance": "Evidencia real de decisiones y consecuencias que refine guía o justifique contraste representativo; no repetir corpus ni intervenir labs."
   },
-  "next_action": "Observar sólo desenlaces materiales nuevos W6.4 (régimen constitutivo), NC-C4.1 (si autorizado: paridad y regresión), B5-E regresión final/GT o exposición verificable a recordatorios desde nuevos cortes; si no hay novedad, suspender seguimiento activo hasta nueva evidencia sin informes repetitivos. P3 reservada, sin cohorte ni intervención en labs.",
+  "next_action": "Observar sólo dictamen material W6.4 (inconcluso activity), NC-C4.1 si autorizado, aceptación B5-E-O/GT/PC o exposición verificable a recordatorios; suspender seguimiento activo si no hay nueva evidencia. P3 reservada, sin cohorte ni intervención.",
   "completed_tasks": [
     "T01",
     "T03",
@@ -671,7 +671,8 @@
       "evidence/M2/T23-reorientation-opportunity-03.md",
       "evidence/M2/T23-P3-empirical-opportunity-screening-04.md",
       "evidence/M2/T23-P3-empirical-development-result-05.md",
-      "evidence/M2/T23-longitudinal-material-outcomes-06.md"
+      "evidence/M2/T23-longitudinal-material-outcomes-06.md",
+      "evidence/M2/T23-longitudinal-contrast-validity-07.md"
     ],
     "audits": [
       "audits/design-review-2026-11-27.md",
@@ -698,9 +699,9 @@
     "observational_record": "research/emergent-methodological-observations.md"
   },
   "last_transaction": {
-    "id": "M2-T23-MATERIAL-OUTCOMES-2026-12-12",
-    "record": "LOG.md#m2-t23-material-outcomes-2026-12-12",
-    "verification": "Exact LOG increments, five WorldLab/NeuroLab reports and three BodyLab job logs read; evidence/guide/log/decisions reread before STATE."
+    "id": "M2-T23-CONTRAST-VALIDITY-2026-12-12",
+    "record": "LOG.md#m2-t23-contrast-validity-2026-12-12",
+    "verification": "Evidence and guide, LOG and decisions exact readback before STATE; two BodyLab and one WorldLab job logs, archived WorldLab results, pinned LOG increments. Local state path error before write reconciled without repeating observations."
   },
   "partial_tasks": {
     "T08": {
@@ -2028,27 +2029,29 @@
       "amendment": "decisions/amendments/M2-longitudinal-focus-2026-12-12.md",
       "initial_evidence": "evidence/M2/T23-longitudinal-decision-transitions-01.md",
       "cutoffs": {
-        "nilo-worldlab": "f11a30b8d304d9fc3dfdc1c999aa1dfa743b618d",
+        "nilo-worldlab": "f80a08179eb927d5b1ee09f62e6e53679ba02519",
         "nilo-neurolab": "af024f419cbfd40f3bb6d10473bea0f72c39a67b",
-        "nilo-bodylab": "0e69d489b8996573117f795bab402dcc274ef6a0",
-        "chat-monitor": "1992c3206049840695cab910c294efeabeca3cfc"
+        "nilo-bodylab": "bba6bece85f7d5d454652a144bc3c562c72df5ab",
+        "chat-monitor": "8aa8552637d275c9ccea8df0c21146308324f68c"
       },
       "next_questions": [
-        "W6.4 material regime outcome",
+        "W6.4 lab disposition",
         "NC-C4.1 parity and regression if authorized",
-        "B5-E optimized fine regression and GT",
+        "B5-E-O acceptance/GT/PC",
         "Verified exposure to reminders if available"
       ],
       "new_cohort_admitted": false,
       "observed_new_jobs_dispatched": 0,
       "observed_new_subject_calls": 0,
-      "latest_evidence": "evidence/M2/T23-longitudinal-material-outcomes-06.md",
+      "latest_evidence": "evidence/M2/T23-longitudinal-contrast-validity-07.md",
       "observed_bodylab_pending": {
         "run_id": 49004078808,
         "job_id": 150727411963,
-        "status": "paired_optimization_correctness_performance_pass_fine_GT_pending",
+        "status": "fine_and_final_stored_PASS_acceptance_GT_PC_pending",
         "lab_decision_observed": true,
-        "initial_failure_disposition": "instrument_endpoint_correction_on_retained_data"
+        "initial_failure_disposition": "instrument_endpoint_correction_on_retained_data",
+        "final_run_id": 49025331415,
+        "final_job_id": 150796410584
       },
       "p3_empirical_candidate": {
         "status": "reserved_after_real_predictive_screening_no_causal_admission",
@@ -2083,6 +2086,13 @@
           "causal_validity": false,
           "source_used_entirely_as_development": true
         }
+      },
+      "observed_worldlab_w64": {
+        "run_id": 49026539655,
+        "job_id": 150800283023,
+        "result_commit": "65be2bbc4d8b910aa8c23f22092a1494c88982ba",
+        "status": "inconclusive_activity_lab_dictamen_pending",
+        "attempts": 270
       }
     }
   }
