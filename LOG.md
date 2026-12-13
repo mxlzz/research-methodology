@@ -585,3 +585,7 @@
 
 ## M2-T23-P2-RECOVERY-SCOPE-2026-12-13
 - [Recuperación P2](evidence/M2/T23-P2-context-recovery-scope-25.md): STATE 83897→15866 bytes, núcleo −74.40%, respaldo exacto y decisión de autorización recuperada; distinguir lectura selectiva hipotética y LOG completo real. W6.10 inconcluso, NC-B1 runner congelado. Cerrar cribado P2 sin promoción; siguiente P1/P3 oportunidad discriminante.
+
+
+## M2-T23-P1-P3-DECISION-OPPORTUNITY-2026-12-13
+- [Oportunidad de decisión P1/P3](evidence/M2/T23-P1-P3-decision-opportunity-26.md): W6.10A identifica actividad gw insuficiente ambos brazos sin nueva física; B5-C coarse PASS preliminar. Contrastar rival simple, criterios de admisión no satisfechos, próximo examen focalizado de trazas externas retenidas. Sin cohorte ni gasto.

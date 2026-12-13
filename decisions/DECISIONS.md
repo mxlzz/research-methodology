@@ -356,3 +356,6 @@
 
 
 - 2026-12-13 (M2-T23-P2-RECOVERY-SCOPE-2026-12-13): conservar reducción documental medible y límites de herramienta, no extrapolar a tokens ni eficacia; cerrar cribado P2, mantener recuperación proporcional. [Evidencia](../evidence/M2/T23-P2-context-recovery-scope-25.md). Sin nueva campaña, gasto o cambio de diseñador.
+
+
+- 2026-12-13 (M2-T23-P1-P3-DECISION-OPPORTUNITY-2026-12-13): no confundir inconcluso por oportunidad con defecto instrumental; no atribuir ventaja a supervisión cuando rival simple puede elegir igual. Mantener P3 reservada y examinar oportunidad de trazas retenidas sin nueva campaña. [Evidencia](../evidence/M2/T23-P1-P3-decision-opportunity-26.md).

@@ -20,7 +20,7 @@
     "title": "Decisiones longitudinales materiales y transferencia provisional",
     "acceptance": "Evidencia real de decisiones y consecuencias que refine guía o justifique contraste representativo; no repetir corpus ni intervenir labs."
   },
-  "next_action": "P1/P3: evaluar oportunidad discriminante de decisiones ante negativo válido vs inconcluso instrumental (W6.7/W6.10A), con rival simple y costos; preparar criterios de admisión sin sujetos ni campaña, reservar P3 si exposición no verificable. Observar W6.10A, NC-B1, B5-C/GT y exposición. Sin repetir corpus ni optimización P2.",
+  "next_action": "P1/P3: comprobar si trazas públicas retenidas de Beyond Accuracy (fuente ya identificada T22) permiten reconstruir decisión antes/después, opciones, resultado y coste frente a rival simple. Sólo esquema y muestra acotada, sin sujetos, sin repetir agregado ni infraestructura; cerrar si no discrimina. Observar dictamen W6.10A, B5-C coarse/fine, NC-B1 y exposición selectivamente.",
   "completed_tasks": [
     "T01",
     "T03",
@@ -107,6 +107,10 @@
           "evidence": "evidence/M2/T23-P2-context-recovery-scope-25.md",
           "prior_state_bytes": 83897,
           "current_measured_state_bytes": 15866
+        },
+        "p1_p3_opportunity": {
+          "status": "admission_criteria_defined_no_new_cohort",
+          "evidence": "evidence/M2/T23-P1-P3-decision-opportunity-26.md"
         }
       },
       "naturalistic": {
@@ -161,9 +165,9 @@
       "amendment": "decisions/amendments/M2-longitudinal-focus-2026-12-12.md",
       "initial_evidence": "evidence/M2/T23-longitudinal-decision-transitions-01.md",
       "cutoffs": {
-        "nilo-worldlab": "6e7ef67667c7df013261e20ff1282b6beb3e8abb",
+        "nilo-worldlab": "790f83b9ae2602b742a6643c14cb39d82d3fc9d3",
         "nilo-neurolab": "5dadc70a3dda72ba2305b761dfee93bba092c5bf",
-        "nilo-bodylab": "740c7c81ab85c64452d4af671f9221b38ab1c195",
+        "nilo-bodylab": "f5290d62fb9b9d6dfc94085c74ad08c5aed5aee2",
         "chat-monitor": "c452efa6c12c2ddcd554f2754918641e9b2efbef"
       },
       "next_questions": [
@@ -175,7 +179,7 @@
       "new_cohort_admitted": false,
       "observed_new_jobs_dispatched": 0,
       "observed_new_subject_calls": 0,
-      "latest_evidence": "evidence/M2/T23-P2-context-recovery-scope-25.md",
+      "latest_evidence": "evidence/M2/T23-P1-P3-decision-opportunity-26.md",
       "observed_bodylab_pending": {
         "run_id": 49004078808,
         "job_id": 150727411963,
@@ -227,9 +231,15 @@
           "audit_blob": "62a12a57211ddc1aa9269c83bdbd1b651c3445db"
         },
         "composition": {
-          "status": "B5_C_preregistered_no_execution_verified",
+          "status": "B5_C_coarse_evaluator_PASS_archive_review_fine_pending",
           "protocol_blob": "19402b91900cfd434e41f02aafb2e4237171dab7",
-          "planned_steps": 12165
+          "planned_steps": 12165,
+          "run_id": 49133680990,
+          "job_id": 151142431341,
+          "steps": 4055,
+          "negatives": 35,
+          "restores": 9,
+          "artifact_id": 16683589413
         }
       },
       "p3_empirical_candidate": {
@@ -314,8 +324,8 @@
         "main_heads_unchanged": false,
         "new_material_evidence": true,
         "local_activity_unknown": true,
-        "ci_scope": "W6.10 failure verified, lab partial dictamen and NC-B1 runner freeze; no new scientific replication",
-        "record": "evidence/M2/T23-P2-context-recovery-scope-25.md"
+        "ci_scope": "W6.10A result and branch readback, B5-C coarse logs; no independent artifact reconstruction",
+        "record": "evidence/M2/T23-P1-P3-decision-opportunity-26.md"
       },
       "observed_worldlab_w65": {
         "status": "lab_pass_limited_reversible_closed_W6_6_gap_review",
@@ -340,11 +350,19 @@
         "dictamen_blob": "f102627e46bc91b96d25d31a3db70c1e00a6c7ed"
       },
       "observed_worldlab_w610": {
-        "status": "job_failure_lab_inconclusive_activity_terminal_audit_preregistered",
+        "status": "inconclusive_preserved_readonly_audit_complete_gw_both_fail_dictamen_pending",
         "protocol_blob": "84190adcb20b7448826d4c7d11d958aa4ab9bee2",
         "run_id": 49133187602,
         "job_id": 151140856288,
-        "dictamen_blob": "32e696692d1facdb8df83d5a0b076d6ab2850e5d"
+        "dictamen_blob": "32e696692d1facdb8df83d5a0b076d6ab2850e5d",
+        "audit": {
+          "run_id": 49133699758,
+          "job_id": 151142491928,
+          "archive_commit": "a7a161f66124d2cbf352fc4797cc9616d0d92bbb",
+          "result_blob": "1749271a3deb29d9b8085445cd5c59281b45dca1",
+          "physical_advances": 0,
+          "wall_s": 10.432109667
+        }
       }
     }
   },
@@ -365,7 +383,7 @@
       "decisions/amendments/M2-longitudinal-focus-2026-12-12.md"
     ],
     "active_evidence": [
-      "evidence/M2/T23-P2-context-recovery-scope-25.md"
+      "evidence/M2/T23-P1-P3-decision-opportunity-26.md"
     ],
     "reference": "research/reference-methodology-v0.2.md"
   },
@@ -377,10 +395,10 @@
     "meaning": "Instantánea inmutable anterior a la migración: campos y valores íntegros, incluso pendientes históricos, consumos y autorizaciones anteriores. No es estado operativo ni permiso de reejecución. Recuperar sólo campo necesario; las decisiones/enmiendas y el registro histórico conservan precedencia científica."
   },
   "last_transaction": {
-    "id": "M2-T23-P2-RECOVERY-SCOPE-2026-12-13",
-    "record": "LOG.md#m2-t23-p2-recovery-scope-2026-12-13",
-    "evidence": "evidence/M2/T23-P2-context-recovery-scope-25.md",
-    "previous_id": "M2-T23-MATURITY-SYNTHESIS-2026-12-13",
-    "verification": "Bytes UTF8 de revisiones exactas, backup SHA y ancla verificados, una decisión recuperada; HEAD labs y job W6.10. No evaluación causal."
+    "id": "M2-T23-P1-P3-DECISION-OPPORTUNITY-2026-12-13",
+    "record": "LOG.md#m2-t23-p1-p3-decision-opportunity-2026-12-13",
+    "evidence": "evidence/M2/T23-P1-P3-decision-opportunity-26.md",
+    "previous_id": "M2-T23-P2-RECOVERY-SCOPE-2026-12-13",
+    "verification": "HEAD cuatro repos, dos jobs/logs, resultado W6.10A archivado; comparación documental y criterios de admisión, no réplica independiente."
   }
 }
