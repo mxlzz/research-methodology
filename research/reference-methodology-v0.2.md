@@ -82,3 +82,6 @@ La utilidad incremental de estas instrucciones, sus costos y pérdidas potencial
 
 
 [T23: cobertura y recuperación](../evidence/M2/T23-coverage-and-recovery-09.md). Distinguir oportunidad estructural, cobertura efectiva y desempeño observado; un fallo de cobertura no equivale a error predictivo. Reconciliar evidencia durable antes de repetir; no inventar coste faltante. Valorar mejoras parciales frente al requisito conjunto. Evidencia observacional, no causal. Fe de erratas T23-08: GDP >1e-8 m³; conclusión inconclusa intacta.
+
+
+[T23: cribado analítico de oportunidad](../evidence/M2/T23-analytic-opportunity-screen-10.md). Ante falta de oportunidad conjunta, un balance analítico barato con entradas reales puede discriminar un régimen candidato antes de ejecutar; conservar criterios y verificar posteriormente dinámica y acople. No equivale a prueba de factibilidad ni se exige por rutina. Recálculo coincidente de un caso observado, no evidencia causal de utilidad.

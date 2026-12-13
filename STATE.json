@@ -20,7 +20,7 @@
     "title": "Decisiones longitudinales materiales y transferencia provisional",
     "acceptance": "Evidencia real de decisiones y consecuencias que refine guía o justifique contraste representativo; no repetir corpus ni intervenir labs."
   },
-  "next_action": "Observar sólo W6.4-S si diseño/resultado discriminante, decisión estratégica NC-C4, aceptación B5-E/GT/PC o exposición verificable; suspender seguimiento activo si sin evidencia nueva. P3 reservada.",
+  "next_action": "Observar sólo desenlace material W6.4-S, decisión estratégica NC-C4, aceptación B5-E/GT/PC o exposición verificable; suspender seguimiento activo si no hay nueva evidencia. P3 reservada.",
   "completed_tasks": [
     "T01",
     "T03",
@@ -674,7 +674,8 @@
       "evidence/M2/T23-longitudinal-material-outcomes-06.md",
       "evidence/M2/T23-longitudinal-contrast-validity-07.md",
       "evidence/M2/T23-joint-validity-and-diagnostic-reuse-08.md",
-      "evidence/M2/T23-coverage-and-recovery-09.md"
+      "evidence/M2/T23-coverage-and-recovery-09.md",
+      "evidence/M2/T23-analytic-opportunity-screen-10.md"
     ],
     "audits": [
       "audits/design-review-2026-11-27.md",
@@ -701,9 +702,9 @@
     "observational_record": "research/emergent-methodological-observations.md"
   },
   "last_transaction": {
-    "id": "M2-T23-COVERAGE-2026-12-13",
-    "record": "LOG.md#m2-t23-coverage-2026-12-13",
-    "verification": "Commit atómico, cinco archivos; fuentes públicas fijadas, lectura de dictámenes, no verificación binaria independiente."
+    "id": "M2-T23-ANALYTIC-SCREEN-2026-12-13",
+    "record": "LOG.md#m2-t23-analytic-screen-2026-12-13",
+    "verification": "Commit atómico con cinco archivos; cálculo JS desde CP0 público fijado, no solver ni evaluación independiente."
   },
   "partial_tasks": {
     "T08": {
@@ -2031,13 +2032,13 @@
       "amendment": "decisions/amendments/M2-longitudinal-focus-2026-12-12.md",
       "initial_evidence": "evidence/M2/T23-longitudinal-decision-transitions-01.md",
       "cutoffs": {
-        "nilo-worldlab": "70780fe24e73bf0dfba6347cb593a6345161c9f2",
+        "nilo-worldlab": "d05cadc22f480e6f6bd038bcfd1b3d8a39ff3632",
         "nilo-neurolab": "1af678555f4eb187560186f43f3e2f423322c5ec",
         "nilo-bodylab": "bba6bece85f7d5d454652a144bc3c562c72df5ab",
         "chat-monitor": "785253f10eab72466d50f646abba5e0e735c9cbb"
       },
       "next_questions": [
-        "W6.4-S discriminating design/outcome",
+        "W6.4-S material outcome",
         "NC-C4 strategic decision",
         "B5-E-O acceptance/GT/PC",
         "Verified exposure to reminders"
@@ -2045,7 +2046,7 @@
       "new_cohort_admitted": false,
       "observed_new_jobs_dispatched": 0,
       "observed_new_subject_calls": 0,
-      "latest_evidence": "evidence/M2/T23-coverage-and-recovery-09.md",
+      "latest_evidence": "evidence/M2/T23-analytic-opportunity-screen-10.md",
       "observed_bodylab_pending": {
         "run_id": 49004078808,
         "job_id": 150727411963,
@@ -2108,6 +2109,14 @@
         "joint_gate": "0/4",
         "diagnostic_seconds": 11.19,
         "c43_status": "recovered_joint_negative_partial_improvement"
+      },
+      "observed_worldlab_w64s": {
+        "status": "preregistered_analytic_screen_recalculated_no_solver",
+        "protocol_blob": "fb6a38a6f361a8b926eff8c50f8b70f3b17d6b6e",
+        "source_blob": "aa60c30424a37d05a34427320f59ae4615e96200",
+        "estimated_gdp_first_step_m3": 0.0003085714285714289,
+        "eligible_initial": 68,
+        "eligible_estimated_after_flow": 59
       }
     }
   }

@@ -509,3 +509,7 @@
 
 ## M2-T23-COVERAGE-2026-12-13
 - [Cobertura y recuperación](evidence/M2/T23-coverage-and-recovery-09.md): W6.4-R GDP insuficiente en ambos brazos; fe de erratas 1e-8 m³. NC-C4.3 negativo conjunto J1/4, dos fallos de cobertura con predicciones correctas; recuperación sin reentrenamiento. Guía precisada, sin nuevo gasto ni intervención.
+
+
+## M2-T23-ANALYTIC-SCREEN-2026-12-13
+- [Cribado analítico](evidence/M2/T23-analytic-opportunity-screen-10.md): W6.4-S nuevo prerregistro, recálculo desde CP0 reproduce stock57.6 m³, GDP estimado .000308571 m³ y elegibles68→59; sin solver ni nueva evidencia física. Otros tres HEAD sin cambio. Guía precisada, sin gasto ni intervención.
