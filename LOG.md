@@ -525,3 +525,7 @@
 
 ## M2-T23-OPERATIONAL-TRANSFER-2026-12-13
 - [Transferencia operacional](evidence/M2/T23-operational-transfer-12.md): W6.4-S dictamen candidato limitado y W6.5 diseño de wrapper, sin nueva física; B5-F 3200 pasos/3 casos/3 restores/24 negativos, CI final stored exacto verificado, aceptación formal y PC/GT pendientes. Otros dos cortes sin cambio. Guía precisada, sin gasto ni intervención.
+
+
+## M2-T23-TRANSFER-OBSERVATION-PAUSE-2026-12-13
+- Cuatro HEAD sin cambios desde T23-12; últimos cinco runs por repositorio terminales, IDs más recientes 49115484228/47658023783/49116022191/49115787872. Sin evidencia nueva; se aplica la decisión M2-T23-OBSERVATION-PAUSE-2026-12-13 ya registrada. Pausa operativa, no cierre ni modificación de guía. Actividad local desconocida. Cero gasto, sujetos, jobs propios e intervención; sin informe redundante.
