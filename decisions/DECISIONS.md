@@ -395,3 +395,6 @@
 
 
 - 2026-12-13 (M2-T23-STRATEGIC-REVIEW-P2R-2026-12-13): conservar mandato y puerta M2, no repetir H1/P4, cerrar incertidumbre H0-C0I con una campaña focalizada condicionada a fixture automático, priorizar dirección y descubrimiento después. [Decisión/prerregistro](../evidence/M2/T23-strategic-review-and-targeted-handoff-38.md).
+
+
+- 2026-12-13 (M2-T23-P2R-RESULT-2026-12-13): P2-H0 supera criterio exploratorio con rival libre y protección predictiva. Candidato futuro, no confirmación ni modificación del diseñador. No repetir P2; priorizar P3 dirección y descubrimiento P1, M2 activa. [Evidencia](../evidence/M2/T23-P2R-targeted-handoff-result-39.md).

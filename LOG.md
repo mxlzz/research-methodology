@@ -637,3 +637,7 @@
 
 ## M2-T23-STRATEGIC-REVIEW-P2R-2026-12-13
 - [Revisión estratégica y P2R](evidence/M2/T23-strategic-review-and-targeted-handoff-38.md): avances reales, déficit de dirección/descubrimiento, perfil central actualizado. Una comparación focalizada de 16 posiciones, fixture+ejecución agrupados y guardarraíl prospectivo, reserva USD2.75; después P3/P1. Sin llamadas de inferencia.
+
+
+## M2-T23-P2R-RESULT-2026-12-13
+- [Resultado P2R](evidence/M2/T23-P2R-targeted-handoff-result-39.md): 16/16 evaluables, 32 resets, K libre/H0 34/38 de48, errores11/6, 4/3/1 bloques, guardarraíl predicción PASS, mediana tokens -3.96%. Señal exploratoria positiva, cerrar P2 y priorizar P3/P1. 330 llamadas/464109 tokens, USD0.1392985 estimados.
