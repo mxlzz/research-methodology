@@ -398,3 +398,6 @@
 
 
 - 2026-12-13 (M2-T23-P2R-RESULT-2026-12-13): P2-H0 supera criterio exploratorio con rival libre y protección predictiva. Candidato futuro, no confirmación ni modificación del diseñador. No repetir P2; priorizar P3 dirección y descubrimiento P1, M2 activa. [Evidencia](../evidence/M2/T23-P2R-targeted-handoff-result-39.md).
+
+
+- 2026-12-13 (M2-T23-P3-DIRECTION-ADMISSION-2026-12-13): admitir P3 condicionada a fixture; comparar recordatorio fijo/contingente frente a libertad tras compromiso científico, disparador exclusivamente observacional, no mezclar H0 ni promover por score proxy. [Prerregistro](../evidence/M2/T23-P3-direction-opportunity-and-admission-40.md).

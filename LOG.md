@@ -641,3 +641,7 @@
 
 ## M2-T23-P2R-RESULT-2026-12-13
 - [Resultado P2R](evidence/M2/T23-P2R-targeted-handoff-result-39.md): 16/16 evaluables, 32 resets, K libre/H0 34/38 de48, errores11/6, 4/3/1 bloques, guardarraíl predicción PASS, mediana tokens -3.96%. Señal exploratoria positiva, cerrar P2 y priorizar P3/P1. 330 llamadas/464109 tokens, USD0.1392985 estimados.
+
+
+## M2-T23-P3-DIRECTION-ADMISSION-2026-12-13
+- [P3 oportunidad y admisión](evidence/M2/T23-P3-direction-opportunity-and-admission-40.md): descartar dos diseños con fricción de cambio, adaptar compromiso por ensayo real. Dos de cuatro regímenes con oportunidades de cambio y mantenimiento. Seis bloques, 18 posiciones C0/F3/A3, exposición y guardarraíl previos; fixture+ejecución agrupados. Reserva USD2.45, cero inferencia de desarrollo.

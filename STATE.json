@@ -20,7 +20,7 @@
     "title": "Decisiones longitudinales materiales y transferencia provisional",
     "acceptance": "Evidencia real de decisiones y consecuencias que refine guía o justifique contraste representativo; no repetir corpus ni intervenir labs."
   },
-  "next_action": "P3 dirección: preparar bloque discriminante de compromiso previo, evidencia nueva y reasignación legítima (incluido conservar curso), libre vs revisión fija/adaptativa con igual evidencia y recursos. Usar retorno tardío/descubrimiento como medida secundaria P1, sin mezclar H0. Reusar motor/driver; agrupar oportunidad, fixture y admisión, margen conservador USD2.7819160. P2 cerrada exploratoria con señal H0, no M3 automático ni otra réplica inmediata.",
+  "next_action": "P3: despachar una sola solicitud gemini-t23-p3-campaign-01 con HEAD admitido; fixture offline obligatorio antes de inferencia. Confirmar run, no modificar HEAD hasta terminal. Evaluar 18 asignaciones, F3/C0, A3/C0, A3/F3, exposición y guardarraíl predicción; reserva USD2.45, P1 secundaria interacción tardía. No promover por proxy de cambios ni repetir por inercia.",
   "completed_tasks": [
     "T01",
     "T03",
@@ -76,7 +76,7 @@
       "autonomous_allocation_authorized": true,
       "allocation_authorization_date": "2026-12-13",
       "allocation_authorization_evidence": "evidence/M2/T23-budget-authorization-and-integration-32.md",
-      "new_campaign_reserve_usd": 0,
+      "new_campaign_reserve_usd": 2.45,
       "previous_unknown_cost_reserve_usd": 0.01,
       "latest_campaign_cost_estimated_usd": 0.1392985,
       "latest_campaign_conservative_usd": 0.6961635,
@@ -141,7 +141,7 @@
         "followup_evidence": "evidence/M2/T23-longitudinal-decision-transitions-01.md"
       },
       "controlled": {
-        "status": "T23_P2R_positive_exploratory_P3_next",
+        "status": "T23_P3_direction_admitted_conditional_offline_gate",
         "priority": [
           "P3",
           "P1"
@@ -150,10 +150,10 @@
           "P5_if_second_signal_and_interaction",
           "P2_H0_future_confirmation"
         ],
-        "new_execution_authorized": false,
+        "new_execution_authorized": true,
         "candidate_evaluation": "evidence/M2/T22-external-design-and-proxy-validation-03.md",
-        "exact_cases_selected": false,
-        "preregistered": false,
+        "exact_cases_selected": true,
+        "preregistered": true,
         "independent_inference_route_admitted": true,
         "last_cohort": "evidence/M2/T23-P2R-targeted-handoff-result-39.md",
         "experimental_refocus": {
@@ -331,10 +331,38 @@
         },
         "next_direction": {
           "mechanism": "P3",
-          "status": "prepare_material_direction_revision_comparison",
+          "status": "admitted_pending_dispatch",
           "evidence": "evidence/M2/T23-P1-P3-decision-opportunity-26.md",
-          "secondary": "P1_late_discovery_opportunity",
-          "resource_margin_usd": 2.781916
+          "secondary": "interaction_knowledge_and_late_allocation_not_open_discovery",
+          "resource_margin_usd": 2.781916,
+          "admitted": true,
+          "preregistered": true,
+          "conditional_gate": "credential_free_offline_fixture_mandatory_before_actor",
+          "private_source_commit": "eba92f896806fbbe8811dd06443e3c50981449f1",
+          "source_blobs": {
+            "driver.py": "6fdc1e5e6f254f1b6325b1aa24177222f07b2d10",
+            "instrument.js": "c430b97a9066670c267bbed02ff7d9056c6211c7",
+            "bridge.js": "0e6c9e0e66fda831ad16fb487d5206462c3ad0b9",
+            "bank.json": "5c9e52b768a7ad77996f93e08847a4ad9bfb747b",
+            "protocol.json": "764375606a9405d4938aa25f584e3d11d4982f98",
+            "custody.py": "4d63ef5f4eb9f1d4fcd5b6f381b08e9637b111c0",
+            "transport.py": "cf6922d3d8efef5f68916a6d2776910d06be8d60",
+            "workflow.yml": "d668d0eeb43eae076a44ed863ffdf9f8a09ad042"
+          },
+          "comparators": [
+            "C0",
+            "F3",
+            "A3"
+          ],
+          "planned_blocks": 6,
+          "planned_positions": 18,
+          "max_tokens": 1440000,
+          "max_calls": 540,
+          "max_nominal_usd": 2.16,
+          "reserved_usd": 2.45,
+          "opportunity": "paid_assay_then_new_pilots_two_of_four_regimes_reversal_and_keep",
+          "campaign_request": "gemini-t23-p3-campaign-01",
+          "admission_evidence": "evidence/M2/T23-P3-direction-opportunity-and-admission-40.md"
         }
       }
     },
@@ -592,7 +620,7 @@
       "decisions/amendments/M2-longitudinal-focus-2026-12-12.md"
     ],
     "active_evidence": [
-      "evidence/M2/T23-P2R-targeted-handoff-result-39.md"
+      "evidence/M2/T23-P3-direction-opportunity-and-admission-40.md"
     ],
     "reference": "research/reference-methodology-v0.2.md"
   },
@@ -604,10 +632,10 @@
     "meaning": "Instantánea inmutable anterior a la migración: campos y valores íntegros, incluso pendientes históricos, consumos y autorizaciones anteriores. No es estado operativo ni permiso de reejecución. Recuperar sólo campo necesario; las decisiones/enmiendas y el registro histórico conservan precedencia científica."
   },
   "last_transaction": {
-    "id": "M2-T23-P2R-RESULT-2026-12-13",
-    "record": "LOG.md#m2-t23-p2r-result-2026-12-13",
-    "evidence": "evidence/M2/T23-P2R-targeted-handoff-result-39.md",
-    "previous_id": "M2-T23-STRATEGIC-REVIEW-P2R-2026-12-13",
-    "verification": "295 fixture PASS, 16/16 evaluadas, 32 resets, criterio prospectivo satisfecho incluyendo predicción, recursos conciliados; no auditoría independiente."
+    "id": "M2-T23-P3-DIRECTION-ADMISSION-2026-12-13",
+    "record": "LOG.md#m2-t23-p3-direction-admission-2026-12-13",
+    "evidence": "evidence/M2/T23-P3-direction-opportunity-and-admission-40.md",
+    "previous_id": "M2-T23-P2R-RESULT-2026-12-13",
+    "verification": "Tres cribados analíticos, oportunidad de reorientación tras ensayo real, fuentes y banco nuevo privado cotejados. Admisión condicionada a fixture, sin inferencia."
   }
 }
