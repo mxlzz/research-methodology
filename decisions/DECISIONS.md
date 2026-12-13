@@ -392,3 +392,6 @@
 
 
 - 2026-12-13 (M2-T23-P2-CAMPAIGN-RESULT-2026-12-13): cerrar cohorte P2 inconclusa, no imponer notas ni estructura. Explorar sólo incertidumbre discriminante H0-C0I con banco nuevo, guardarraíl de predicción y holgura técnica comparable si admisible. [Evidencia](../evidence/M2/T23-P2-campaign-result-37.md).
+
+
+- 2026-12-13 (M2-T23-STRATEGIC-REVIEW-P2R-2026-12-13): conservar mandato y puerta M2, no repetir H1/P4, cerrar incertidumbre H0-C0I con una campaña focalizada condicionada a fixture automático, priorizar dirección y descubrimiento después. [Decisión/prerregistro](../evidence/M2/T23-strategic-review-and-targeted-handoff-38.md).

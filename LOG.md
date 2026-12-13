@@ -633,3 +633,7 @@
 
 ## M2-T23-P2-CAMPAIGN-RESULT-2026-12-13
 - [Resultado P2](evidence/M2/T23-P2-campaign-result-37.md): 22/24 evaluables, 47 resets; K C0I/H0/H1 30/38/36 observados, H0-C0I +2..+8 bajo faltantes, H1-H0 -2..+4. Ninguna primaria supera criterio robusto; 485 llamadas/727164 tokens, USD0.22453975 estimados. H0 contraste focalizado candidato; H1 reservado.
+
+
+## M2-T23-STRATEGIC-REVIEW-P2R-2026-12-13
+- [Revisión estratégica y P2R](evidence/M2/T23-strategic-review-and-targeted-handoff-38.md): avances reales, déficit de dirección/descubrimiento, perfil central actualizado. Una comparación focalizada de 16 posiciones, fixture+ejecución agrupados y guardarraíl prospectivo, reserva USD2.75; después P3/P1. Sin llamadas de inferencia.
