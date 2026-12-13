@@ -597,3 +597,7 @@
 
 ## M2-T23-EMPIRICAL-MATRIX-SCREEN-2026-12-13
 - [Matriz experimental](evidence/M2/T23-empirical-matrix-screen-28.md): Fe-Co-Ni ya contrastada en optimización, licencia/tabla no verificadas y constructo de dirección no acreditado. Cerrar cribado externo, W7.1 oportunidad prospectiva acotada. Sin cohorte ni gasto.
+
+
+## M2-T23-STRATEGIC-CONSOLIDATION-2026-12-13
+- [Consolidación estratégica](evidence/M2/T23-strategic-consolidation-29.md): alineación parcial, fragmentación reciente y retorno decreciente; cerrar cribados y agrupar decisiones. NC-B1 PASS condicional con rival T equivalente; W7.1/B5-C activos, predicción acotada. Ajustar AGENTS sin cambiar mandato. Sin gasto/cohorte.

@@ -365,3 +365,6 @@
 
 
 - 2026-12-13 (M2-T23-EMPIRICAL-MATRIX-SCREEN-2026-12-13): reservar fuente de alternativas medidas sin duplicar optimización publicada ni atribuir causalidad metodológica. Priorizar oportunidad prospectiva de decisión real W7.1. [Evidencia](../evidence/M2/T23-empirical-matrix-screen-28.md).
+
+
+- 2026-12-13 (M2-T23-STRATEGIC-CONSOLIDATION-2026-12-13): por revisión solicitada por titular, cerrar refinamientos marginales y agrupar por desenlace material; sostener gates y no forzar actividad por CONTINUAR. [Evidencia y próxima ventana](../evidence/M2/T23-strategic-consolidation-29.md).

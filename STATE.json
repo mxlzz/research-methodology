@@ -20,7 +20,7 @@
     "title": "Decisiones longitudinales materiales y transferencia provisional",
     "acceptance": "Evidencia real de decisiones y consecuencias que refine guía o justifique contraste representativo; no repetir corpus ni intervenir labs."
   },
-  "next_action": "Cerrar cribados externos. P1: comprobar dimensionalmente oportunidad de W7.1 antes de leer resultados, fijar predicción acotada y distinguir límite analítico de contraste acoplado, sin intervenir ni simular física. Agrupar desenlaces nuevos NC-B1/B5-C si disponibles; no repetir corpus ni auditorías sin valor.",
+  "next_action": "Agrupar desenlaces W7.1 run49134687223 y B5-C run49134655008, y decisión NC-B2 si material. Contrastar oportunidad/criterio/rival simple según T23-29; consultar status y dictamen, no registrar cada preflight. No otro cribado, síntesis ni auditoría rutinaria; WAITING sólo si ambos sin desenlace y ninguna línea viable. No nueva cohorte ni cambio de diseñador.",
   "completed_tasks": [
     "T01",
     "T03",
@@ -112,6 +112,10 @@
           "status": "matrix_screen_closed_no_incremental_construct_or_admission",
           "evidence": "evidence/M2/T23-empirical-matrix-screen-28.md",
           "previous_evidence": "evidence/M2/T23-retained-trace-feasibility-27.md"
+        },
+        "strategic_consolidation": {
+          "status": "screens_closed_group_by_material_decisions",
+          "evidence": "evidence/M2/T23-strategic-consolidation-29.md"
         }
       },
       "naturalistic": {
@@ -167,20 +171,20 @@
       "initial_evidence": "evidence/M2/T23-longitudinal-decision-transitions-01.md",
       "cutoffs": {
         "nilo-worldlab": "ea8fb23da028554cf00606e50f8def3b71d194dc",
-        "nilo-neurolab": "5dadc70a3dda72ba2305b761dfee93bba092c5bf",
-        "nilo-bodylab": "7386c6066fe1576c8132c1b7d0b6716bc94fb20c",
+        "nilo-neurolab": "c802c85da872e46aef388bad9058ba6837aad749",
+        "nilo-bodylab": "772885a30f8405f0508487369a7b505360bce450",
         "chat-monitor": "c452efa6c12c2ddcd554f2754918641e9b2efbef"
       },
       "next_questions": [
-        "W7.1 thermal coupling opportunity/outcome",
-        "B5-C durable coarse/fine and GT/PC",
-        "NC-B1 scientific outcome",
+        "W7.1 final scientific scope and decision",
+        "B5-C final archive/refinement and composition acceptance",
+        "NC-B2 material decision after T parity",
         "Verified exposure to reminders"
       ],
       "new_cohort_admitted": false,
       "observed_new_jobs_dispatched": 0,
       "observed_new_subject_calls": 0,
-      "latest_evidence": "evidence/M2/T23-empirical-matrix-screen-28.md",
+      "latest_evidence": "evidence/M2/T23-strategic-consolidation-29.md",
       "observed_bodylab_pending": {
         "run_id": 49004078808,
         "job_id": 150727411963,
@@ -232,7 +236,7 @@
           "audit_blob": "62a12a57211ddc1aa9269c83bdbd1b651c3445db"
         },
         "composition": {
-          "status": "B5_C_coarse_relay_stored_PASS_durable_fine_pending",
+          "status": "permanent_coarse_gate_fine_run_in_progress_verified",
           "protocol_blob": "19402b91900cfd434e41f02aafb2e4237171dab7",
           "planned_steps": 12165,
           "run_id": 49133680990,
@@ -245,7 +249,8 @@
             "run_id": 49133926309,
             "job_id": 151143212296,
             "pass": true
-          }
+          },
+          "fine_run_id": 49134655008
         }
       },
       "p3_empirical_candidate": {
@@ -308,9 +313,10 @@
         "route_a_fixture_blob": "230ec3cc0d38228dc32f29d362248b16fb249a81",
         "route_a_closure_blob": "79ede593571ad20c047c59cabe14180ba042ba77",
         "route_b": {
-          "status": "runner_frozen_full_fixture_pending_no_data_reported",
+          "status": "NC_B1_lab_PASS_conditional_T_equal_NC_B2_review",
           "protocol_blob": "c22eb00711a59dc9d0c0592a7442d3a8eb1bc2c6",
-          "preflight_blob": "041ab2ec2060a7939f86e4744ecdd4d3868ddd45"
+          "preflight_blob": "041ab2ec2060a7939f86e4744ecdd4d3868ddd45",
+          "closure_blob": "518f01098ee85587deea48e171bdbb05016e693b"
         }
       },
       "observed_worldlab_w64s": {
@@ -330,8 +336,8 @@
         "main_heads_unchanged": false,
         "new_material_evidence": true,
         "local_activity_unknown": true,
-        "ci_scope": "W7.1 protocol; BodyLab relay unchanged; external source screen no dataset replay",
-        "record": "evidence/M2/T23-empirical-matrix-screen-28.md"
+        "ci_scope": "NC-B1 closure report; W7.1 and B5-C active runs verified, no outcomes read",
+        "record": "evidence/M2/T23-strategic-consolidation-29.md"
       },
       "observed_worldlab_w65": {
         "status": "lab_pass_limited_reversible_closed_W6_6_gap_review",
@@ -372,9 +378,11 @@
         "final_dictamen_blob": "c4322001e780e561f1a0e9c72320f891657923df"
       },
       "observed_worldlab_w71": {
-        "status": "thermal_coupling_protocol_observed_no_execution_verified",
+        "status": "run_in_progress_verified_analytic_opportunity_not_outcome",
         "protocol_blob": "ec9b801fab7f2d95b64df08665daa676b758101c",
-        "planned_attempts_max": 750
+        "planned_attempts_max": 750,
+        "run_id": 49134687223,
+        "branch_head": "bacdc69bf0d8e83235e356c5425d629060a238c2"
       }
     }
   },
@@ -395,7 +403,7 @@
       "decisions/amendments/M2-longitudinal-focus-2026-12-12.md"
     ],
     "active_evidence": [
-      "evidence/M2/T23-empirical-matrix-screen-28.md"
+      "evidence/M2/T23-strategic-consolidation-29.md"
     ],
     "reference": "research/reference-methodology-v0.2.md"
   },
@@ -407,10 +415,10 @@
     "meaning": "Instantánea inmutable anterior a la migración: campos y valores íntegros, incluso pendientes históricos, consumos y autorizaciones anteriores. No es estado operativo ni permiso de reejecución. Recuperar sólo campo necesario; las decisiones/enmiendas y el registro histórico conservan precedencia científica."
   },
   "last_transaction": {
-    "id": "M2-T23-EMPIRICAL-MATRIX-SCREEN-2026-12-13",
-    "record": "LOG.md#m2-t23-empirical-matrix-screen-2026-12-13",
-    "evidence": "evidence/M2/T23-empirical-matrix-screen-28.md",
-    "previous_id": "M2-T23-RETAINED-TRACE-FEASIBILITY-2026-12-13",
-    "verification": "Fuentes públicas primarias, ref REMI y fallos acceso registrados, W7.1 protocolo y HEAD cuatro labs. No replay ni causalidad."
+    "id": "M2-T23-STRATEGIC-CONSOLIDATION-2026-12-13",
+    "record": "LOG.md#m2-t23-strategic-consolidation-2026-12-13",
+    "evidence": "evidence/M2/T23-strategic-consolidation-29.md",
+    "previous_id": "M2-T23-EMPIRICAL-MATRIX-SCREEN-2026-12-13",
+    "verification": "Mandato/enmienda/gates y LOG, NC-B1 dictamen, recálculo W7.1, dos runs activos; autoevaluación sin nuevo experimento."
   }
 }
