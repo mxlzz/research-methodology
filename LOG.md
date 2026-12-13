@@ -629,3 +629,7 @@
 
 ## M2-T23-P2-CAMPAIGN-ADMISSION-2026-12-13
 - [Admisión P2](evidence/M2/T23-P2-campaign-admission-36.md): fixture 49157949091 PASS, 295 checks, 24 posiciones, criterio y banco congelados. Comparaciones H0-C0I y H1-H0, reserva USD3.30. Despacho único siguiente.
+
+
+## M2-T23-P2-CAMPAIGN-RESULT-2026-12-13
+- [Resultado P2](evidence/M2/T23-P2-campaign-result-37.md): 22/24 evaluables, 47 resets; K C0I/H0/H1 30/38/36 observados, H0-C0I +2..+8 bajo faltantes, H1-H0 -2..+4. Ninguna primaria supera criterio robusto; 485 llamadas/727164 tokens, USD0.22453975 estimados. H0 contraste focalizado candidato; H1 reservado.

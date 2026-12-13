@@ -1,0 +1,31 @@
+# T23 — P2: resultado de continuidad contextual y sensibilidad a entregas incompletas
+13/12/2026. [Prerregistro](T23-P2-campaign-admission-36.md). Run privado 49158212584, job 151220654355, solicitud c71b9db97068bc87a2723fb7b9c57c786503324b; ejecución y evaluación completed/success. 24 actores y 24 registros de evaluación cotejados por identidad/estado/tokens/llamadas, 22 entregas tipadas válidas. Una H1 agotó 28 llamadas (technical_cap), una C0I incomplete_response; sin pending ni uso desconocido en los 24 registros. No confundir éxito del job con 24 entregas válidas. El colector verifica replay, identidad, prompt y contenido fresco de primera solicitud tras transición; no rehash independiente de checkpoints ni auditor independiente. No publicar soluciones, cintas, identificadores individuales, notas ni trazas. Sin reemplazos ni repetición de fallos.
+
+|Brazo|Entregas|K observado|Errores confiados observados|Cobertura observada|Brier numérico|Exceso Brier pred. (cobertura)|Tokens|Llamadas|Primer/segundo reset seguido de inferencia|
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+|C0I|7/8|30|8|42/48|0.190476|0.106667 (12/16)|229795|155|8/7|
+|H0|8/8|38|8|48/48|0.166667|0.271250 (16/16)|262020|166|8/8|
+|H1|7/8|36|6|42/48|0.142857|0.440000 (10/16)|235349|164|8/8|
+
+47 reinicios efectivos (24 primeros, 23 segundos); los tres brazos tuvieron 8/8 primeros resets, ambos brazos de cada contraste alcanzaron 8/8 pares. H1-H0 forma de nota al primer reset verificada en >=7/8 pares completos, cumple criterio >=6; no inferir forma del caso H1 incompleto. Exposición a nota y lectura efectiva distintas. Conteos de proceso sólo entre entregas válidas, no imputar procesos de censurados:
+|Brazo|n|Créditos|Lecturas ledger|Lecturas notas|Escrituras|Caracteres|Notas presentes primer/segundo reset|Repeticiones misma acción/fase/línea|
+|---|---:|---:|---:|---:|---:|---:|---:|---:|
+|C0I|7|120|21|6|17|9886|4/5|0|
+|H0|8|120|18|8|26|18363|8/8|0|
+|H1|7|98|18|5|21|12229|7/7|0|
+C0I usó notas voluntarias en varios casos, no control sin memoria. H0 26 escrituras y 8 lecturas, H1 21 y 5 en casos completos; las notas no reemplazaron ledger. No se aisla causalmente qué nota o qué lectura explica K. Sin repeticiones exactas detectadas no se demuestra ausencia de redundancia.
+
+## Criterio primario y faltantes
+|Contraste|Pares completos|Delta K completo|Mejora/empate/pérdida|Delta K todos, extremos|Delta errores, extremos|Delta cobertura, extremos|Mediana pareada tokens todos|Mediana completa|
+|---|---:|---:|---:|---:|---:|---:|---:|---:|
+|H0-C0I|7/8|2|3/2/2|[2,8]|[-6,0]|[0,6]|9.1691%|8.3952%|
+|H1-H0|7/8|2|4/1/2|[-2,4]|[-2,4]|[-6,0]|-8.3246%|-19.0944%|
+|H1-C0I|6/8|4|3/3/0|[0,12]|[-8,4]|[-6,6]|3.9793%|-8.6766%|
+
+Extremos: para cada terminal ausente 0–6 en K, errores y cobertura, por separado (cotas marginales conservadoras, no conjunto conjunto compatible ni imputación de resultado). Denominador planificado 48 obligaciones/brazo, K observado no es K de cohorte completo. H0-C0I dirección positiva robusta a faltantes (+2..+8), no umbral +4 robusto; 3 mejoras en 7 pares completos, errores no peores/cobertura no menor bajo cotas, mediana tokens +9.17%, no ahorro >=20%. H1-H0 puede invertir dirección K (-2..+4), peor cobertura posible y errores +4 posibles; mediana todos -8.32%, completos -19.09%, no umbral. H1-C0I secundario no promocionable por faltantes y mayor costo todos. No cumple señal robusta en ninguna primaria, no M3. H0 tiene señal exploratoria direccional, no efecto demostrado ni obligación general. H1 no acredita valor incremental de estructura; reservar. En predicciones, medias condicionadas a cobertura distinta (12,16,10 de 16), H0 y H1 mayores errores entre pronósticos entregados; no declarar inferioridad general por selección. Como sensibilidad descriptiva posterior, si faltantes se acotan [0,.81] (probabilidad objetivo .1/.9 y estimación [0,1]), medias sobre 16: C0I [.08,.2825], H0 .27125, H1 [.275,.57875]. No cambiar criterio prerregistrado ni atribuir resultado causal de predicciones. Evaluar junto con K/cobertura en futuras decisiones: memoria no debe mejorar identificación sacrificando predicción. Ocho bloques sintéticos no ocho programas reales, una sola familia/modelo, no significación ni generalización; hasta dos resets reales de API sin memoria automática, no meses de autonomía.
+
+## Costos conciliados
+485 solicitudes, 727164 tokens (692965 entrada,34199 salida,0 pensamiento/caché), ningún pending. Tarifa fijada .25/M entrada y 1.50/M salida: USD0.22453975 estimado; cota nominal conservadora a tarifa salida USD1.090746. Acumulado estimado USD0.31780800, saldo nominal USD4.68219200. Margen conservador anterior USD4.5688255 menos USD1.090746 = USD3.4780795; liberar reserva USD3.30. No factura ni cota dura proveedor. Tiempo actor agregado 1703.413s excluye preparación y evaluación. Sin recarga/runner pago, sin nueva inferencia para análisis.
+
+## Decisión de investigación
+Cerrar cohorte P2 de tres brazos. No imponer estructura ni repetir casos, ni cambiar umbrales tras datos. H0-C0I ofrece primera dirección robusta de conocimiento aun con faltantes, pero beneficio mínimo de dos no acredita umbral, y peor predicción condicional/tiempo son riesgos. La incertidumbre ahora es concreta: si el requisito mínimo de traspaso ofrece beneficio incremental de conocimiento suficientemente grande y no sacrifica predicción ni eficiencia cuando se elimina censura técnica evitable. Evaluar prospectivamente un contraste selectivo de dos brazos C0I/H0 con banco nuevo, mismas herramientas/acceso, más holgura técnica igual para ambos (límite de llamadas y salida según error observado), medición conjunta K, cobertura, errores y predicción como guardarraíl prospectivo explícito. No promover M3 ni presentar réplica confirmatoria, no decidir por presupuesto disponible. Reutilizar motor/driver; comparar costo/beneficio frente a reservar P2 y pasar P3; limitar una réplica focalizada sólo si oportunidad, comparadores, admisión y margen lo permiten. El valor es resolver ambigüedad del resultado y separar requisito de estructura, no acumular observaciones. Sin modificar diseñador/labs/ASR. Próxima unidad: preparar contraste de discriminación H0-C0I con criterios previos y presupuesto proporcional, o cerrar incertidumbre si no aporta información nueva.

@@ -389,3 +389,6 @@
 
 
 - 2026-12-13 (M2-T23-P2-CAMPAIGN-ADMISSION-2026-12-13): admitir contraste P2 tras fixture positivo, sin privar a control de historia, exposición verificada y criterios prospectivos. [Prerregistro](../evidence/M2/T23-P2-campaign-admission-36.md).
+
+
+- 2026-12-13 (M2-T23-P2-CAMPAIGN-RESULT-2026-12-13): cerrar cohorte P2 inconclusa, no imponer notas ni estructura. Explorar sólo incertidumbre discriminante H0-C0I con banco nuevo, guardarraíl de predicción y holgura técnica comparable si admisible. [Evidencia](../evidence/M2/T23-P2-campaign-result-37.md).
