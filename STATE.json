@@ -20,7 +20,7 @@
     "title": "Decisiones longitudinales materiales y transferencia provisional",
     "acceptance": "Evidencia real de decisiones y consecuencias que refine guía o justifique contraste representativo; no repetir corpus ni intervenir labs."
   },
-  "next_action": "Observar sólo dictamen W6.4-S, decisión estratégica NC-C4, desenlace material B5-F/GT/PC o exposición verificable a recordatorios; suspender seguimiento activo si sin novedad. P3 reservada.",
+  "next_action": "Observar sólo W6.5 decisión/desenlace discriminante, NC-C4 estratégica, B5-F aceptación/PC/GT o exposición verificable; suspender seguimiento activo si sin novedad. P3 reservada.",
   "completed_tasks": [
     "T01",
     "T03",
@@ -676,7 +676,8 @@
       "evidence/M2/T23-joint-validity-and-diagnostic-reuse-08.md",
       "evidence/M2/T23-coverage-and-recovery-09.md",
       "evidence/M2/T23-analytic-opportunity-screen-10.md",
-      "evidence/M2/T23-bounded-acceptance-11.md"
+      "evidence/M2/T23-bounded-acceptance-11.md",
+      "evidence/M2/T23-operational-transfer-12.md"
     ],
     "audits": [
       "audits/design-review-2026-11-27.md",
@@ -703,9 +704,9 @@
     "observational_record": "research/emergent-methodological-observations.md"
   },
   "last_transaction": {
-    "id": "M2-T23-BOUNDED-ACCEPTANCE-2026-12-13",
-    "record": "LOG.md#m2-t23-bounded-acceptance-2026-12-13",
-    "verification": "Atomic five-file commit; WorldLab job/log and archived result, BodyLab acceptance report and state read; no independent binary rerun."
+    "id": "M2-T23-OPERATIONAL-TRANSFER-2026-12-13",
+    "record": "LOG.md#m2-t23-operational-transfer-2026-12-13",
+    "verification": "Commit atómico cinco archivos; dictamen W6.4-S y B5-F review, estado y log final consultados; no réplica binaria independiente."
   },
   "partial_tasks": {
     "T08": {
@@ -2033,29 +2034,31 @@
       "amendment": "decisions/amendments/M2-longitudinal-focus-2026-12-12.md",
       "initial_evidence": "evidence/M2/T23-longitudinal-decision-transitions-01.md",
       "cutoffs": {
-        "nilo-worldlab": "52dfd4c38796d3520f3f1ec8c94cae804f6f2f79",
+        "nilo-worldlab": "2122940733e2d1e178307cf5cd4d85090e60ba23",
         "nilo-neurolab": "1af678555f4eb187560186f43f3e2f423322c5ec",
-        "nilo-bodylab": "564ff0392b8ebf4c098acb1835af0399742e1563",
+        "nilo-bodylab": "cb8cab6043a11915ea5007e705e85ed1e543853d",
         "chat-monitor": "247cb7f53c7d1a5054d898ae6d3274455b504994"
       },
       "next_questions": [
-        "W6.4-S lab disposition",
+        "W6.5 discriminating operational decision/outcome",
         "NC-C4 strategic decision",
-        "B5-F/GT/PC material outcome",
+        "B5-F formal acceptance/PC/GT",
         "Verified exposure to reminders"
       ],
       "new_cohort_admitted": false,
       "observed_new_jobs_dispatched": 0,
       "observed_new_subject_calls": 0,
-      "latest_evidence": "evidence/M2/T23-bounded-acceptance-11.md",
+      "latest_evidence": "evidence/M2/T23-operational-transfer-12.md",
       "observed_bodylab_pending": {
         "run_id": 49004078808,
         "job_id": 150727411963,
-        "status": "B5_E_O_accepted_restricted_B5_F_preregistered_GT_PC_pending",
+        "status": "B5_F_runner_and_final_stored_PASS_formal_acceptance_PC_GT_pending",
         "lab_decision_observed": true,
         "initial_failure_disposition": "instrument_endpoint_correction_on_retained_data",
         "final_run_id": 49025331415,
-        "final_job_id": 150796410584
+        "final_job_id": 150796410584,
+        "b5f_run_id": 49115850788,
+        "b5f_final_run_id": 49116022191
       },
       "p3_empirical_candidate": {
         "status": "reserved_after_real_predictive_screening_no_causal_admission",
@@ -2112,7 +2115,7 @@
         "c43_status": "recovered_joint_negative_partial_improvement"
       },
       "observed_worldlab_w64s": {
-        "status": "supported_limited_run_verified_dictamen_pending",
+        "status": "supported_limited_lab_dictamen_observed_W6_5_design",
         "protocol_blob": "fb6a38a6f361a8b926eff8c50f8b70f3b17d6b6e",
         "source_blob": "aa60c30424a37d05a34427320f59ae4615e96200",
         "estimated_gdp_first_step_m3": 0.0003085714285714289,

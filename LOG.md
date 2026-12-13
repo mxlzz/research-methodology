@@ -521,3 +521,7 @@
 
 ## M2-T23-BOUNDED-ACCEPTANCE-2026-12-13
 - [Aceptación acotada](evidence/M2/T23-bounded-acceptance-11.md): reanudación por W6.4-S supported_limited (510 intentos, primera fila reproduce cribado, ambos G1 y G2 positivos) y aceptación formal B5-E-O restringida, sin recontar ensayos previos. Chat Monitor sin exposición verificable, NC sin cambios. Guía prudencial refinada, cero gasto o intervención.
+
+
+## M2-T23-OPERATIONAL-TRANSFER-2026-12-13
+- [Transferencia operacional](evidence/M2/T23-operational-transfer-12.md): W6.4-S dictamen candidato limitado y W6.5 diseño de wrapper, sin nueva física; B5-F 3200 pasos/3 casos/3 restores/24 negativos, CI final stored exacto verificado, aceptación formal y PC/GT pendientes. Otros dos cortes sin cambio. Guía precisada, sin gasto ni intervención.

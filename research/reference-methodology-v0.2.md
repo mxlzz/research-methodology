@@ -88,3 +88,6 @@ La utilidad incremental de estas instrucciones, sus costos y pérdidas potencial
 
 
 [T23: aceptación acotada](../evidence/M2/T23-bounded-acceptance-11.md). Aceptar capacidades acotadas cuando satisfacen criterios previos bajo oportunidad efectiva, conservar negativos y límites; detener optimización al satisfacer necesidad medida, pasar a integración sólo si resuelve necesidad real. La secuencia diagnóstico–cribado–contraste válido es evidencia observacional útil, no validación causal de la guía.
+
+
+[T23: transferencia operacional](../evidence/M2/T23-operational-transfer-12.md). Separar evidencia científica de equivalencia operacional y aptitud en entorno destino. Validar las propiedades nuevas en la frontera modificada, reutilizar controles previos si el riesgo no cambió, preservar versiones; no repetir toda la física ni extrapolar CI a PC real. Observación prudencial, no efecto causal probado.
