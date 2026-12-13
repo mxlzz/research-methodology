@@ -533,3 +533,7 @@
 
 ## M2-T23-CONTEMPORARY-PARITY-2026-12-13
 - [Paridad contemporánea](evidence/M2/T23-contemporary-parity-13.md): W6.5 prerregistro operativo, comparador mismo host y no repetir crash sin nuevo riesgo; B5-F aceptación formal y nuevo smoke hospedado 7700 pasos PASS, mediana .72476s, archivo en log pendiente de reconstrucción. PC real/GT abiertos. Guía precisada, cero gasto ni intervención.
+
+
+## OPS-CONTINUITY-2026-12-13
+- [Optimización operativa](evidence/operations/continuity-optimization-2026-12-13.md): autonomía de decisiones rutinarias, recuperación progresiva, estado schema 2; instantánea histórica íntegra del padre 55e376948abe79bb0d3a547fc374320d9172359b. Preflight de invariantes y referencias PASS; 121731→18479 bytes de arranque mínimo. M2/T23 y cortes/criterios intactos. Sin nuevo experimento, gasto ni intervención en labs. Handoff a verificar por lectura posterior; no afirmar prueba independiente.

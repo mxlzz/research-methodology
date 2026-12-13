@@ -317,3 +317,6 @@
 - 2026-12-13 (M2-T23-TRANSFER-OBSERVATION-PAUSE-2026-12-13): reaplicar criterio de pausa longitudinal tras T23-12; conservar entregable y límites. Reanudar al verificar nueva evidencia, sin nuevas escrituras si no hay cambios. Sin cambio de alcance ni de puertas.
 
 - 2026-12-13 (M2-T23-CONTEMPORARY-PARITY-2026-12-13): En cambios operacionales, distinguir identidad histórica de fuentes y paridad contemporánea bajo entorno común cuando cambios de host pueden confundir resultados; no convertir igualdad histórica entre plataformas en requisito sin fundamento. Un smoke hospedado no prueba aptitud en PC destino. Reutilizar pruebas sólo si riesgo y contrato relevantes permanecen intactos. [Evidencia](../evidence/M2/T23-contemporary-parity-13.md). Sin nueva cohorte ni cambio de diseñador/labs.
+
+
+- 2026-12-13 (OPS-CONTINUITY-2026-12-13): el titular autoriza optimización operativa sin cambio científico. AGENTS.md consolida autonomía rutinaria y recuperación selectiva; STATE.json único estado dinámico, schema 2; conservar historia íntegra como instantánea no operativa. Mantener puertas, autorizaciones críticas y restricciones. No nueva cohorte ni intervención. [Registro](../evidence/operations/continuity-optimization-2026-12-13.md).

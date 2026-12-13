@@ -30,5 +30,5 @@ El resultado buscado es conocimiento metodológico reutilizable y, posteriorment
 
 - Este repositorio es la fuente canónica de antecedentes, hipótesis, protocolos y evidencias técnicas; Notion conserva dirección estratégica y coordinación. No publicar enlaces privados ni datos personales.
 - Diferenciar decisiones confirmadas, hallazgos documentales, analogías, hipótesis, propuestas y resultados experimentales.
-- Consultar STATE.md y los antecedentes antes de iniciar una línea. Evitar repetir búsquedas o profundizar en componentes que no afectan decisiones relevantes.
+- Iniciar con AGENTS.md y STATE.json del mismo HEAD. Recuperar antecedentes, criterios y evidencia sólo según la decisión vigente; no repetir búsquedas ni leer historial completo por rutina.
 - Diseño experimental aprobado el 27/11/2026; no asumir arquitectura definitiva ni resultados validados. Consultar STATE.json para el progreso actual.

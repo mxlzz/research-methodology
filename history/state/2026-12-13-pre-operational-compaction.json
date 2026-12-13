@@ -1,0 +1,2152 @@
+{
+  "schema_version": 1,
+  "project": "research-methodology",
+  "status": "M2_T23_longitudinal_focus_active",
+  "design_approval": {
+    "date": "2026-11-27",
+    "confirmed": true,
+    "scope": "experimental design and preparation; no spending or active designer changes"
+  },
+  "phase": "M2",
+  "gate": {
+    "id": "M2",
+    "status": "compact_exploration_closed_longitudinal_focus_active_not_M3",
+    "evidence": "decisions/amendments/M2-longitudinal-focus-2026-12-12.md",
+    "scope": "compact closure approved; longitudinal observation resumed on material evidence; no confirmation"
+  },
+  "current_task": {
+    "id": "T23",
+    "status": "in_progress",
+    "title": "Decisiones longitudinales materiales y transferencia provisional",
+    "acceptance": "Evidencia real de decisiones y consecuencias que refine guía o justifique contraste representativo; no repetir corpus ni intervenir labs."
+  },
+  "next_action": "Observar sólo desenlace W6.5, decisión NC-C4, B5 smoke aceptación/PC/GT o exposición verificable; pausar si sin novedad. P3 reservada.",
+  "completed_tasks": [
+    "T01",
+    "T03",
+    "T04",
+    "T05",
+    "T02",
+    "T06",
+    "T07",
+    "T09",
+    "T10",
+    "T11",
+    "T12",
+    "T13",
+    "T14",
+    "T15",
+    "T16",
+    "T17",
+    "T18",
+    "T19",
+    "T20",
+    "T21",
+    "T22"
+  ],
+  "experiments": {
+    "started": 0,
+    "completed": 0,
+    "preregistered": false
+  },
+  "budget": {
+    "authorized_paid_amount": 5,
+    "per_run_tokens_provisional": 100000,
+    "per_run_environment_actions_provisional": 150,
+    "pilot_runs_provisional": 18,
+    "external_evaluation_cap": 0,
+    "corrective_preparation": {
+      "scope": "M0-REORIENTATION-2026-12-03",
+      "max_jobs": 3,
+      "max_minutes_per_job": 5,
+      "max_model_calls_per_job": 12,
+      "max_observed_processed_tokens_total": 60000,
+      "max_active_minutes_per_uncertainty": 30,
+      "max_substantive_operations_per_uncertainty": 12,
+      "observed_jobs": 3,
+      "observed_model_calls": 17,
+      "observed_model_tokens": 20717,
+      "substantive_operations_recorded": 4,
+      "active_minutes": null,
+      "notes": "Techo de trabajos alcanzado 3/3; 17 solicitudes, 20717 tokens, 89 s de jobs (no tiempo activo total), 9 mediciones. Enumeración + tres desarrollos; lecturas/registro no cuantificados separadamente. Tiempo/tokens investigador desconocidos. Sin autorización de ampliación; revisión humana requerida por enmienda."
+    },
+    "allocation_preparation": {
+      "scope": "M0-T02-ALLOCATION-ROUND-2026-12-04",
+      "max_jobs": 3,
+      "max_minutes_per_job": 5,
+      "max_model_calls_per_job": 12,
+      "max_observed_processed_tokens_total": 60000,
+      "max_active_minutes_per_uncertainty": 30,
+      "max_substantive_operations_per_uncertainty": 12,
+      "observed_jobs": 3,
+      "observed_model_calls": 16,
+      "observed_model_tokens": 22703,
+      "substantive_operations_recorded": 5,
+      "active_minutes": null,
+      "notes": "Techo 3/3 jobs alcanzado. 16 solicitudes, 22703 tokens, 100 s de jobs, 12 operaciones científicas. Enumeración, corrección DP y tres desarrollos. Tiempo/tokens investigador y facturación real desconocidos; no ampliar sin revisión."
+    },
+    "final_preparation": {
+      "scope": "M0-FINAL-PREPARATION-2026-12-04",
+      "max_technical_jobs": 2,
+      "max_minutes_per_technical_job": 3,
+      "max_model_jobs": 1,
+      "max_model_calls": 12,
+      "max_model_tokens": 20000,
+      "max_minutes_model_job": 5,
+      "max_substantive_operations_per_uncertainty": 12,
+      "max_active_minutes_per_uncertainty": 30,
+      "observed_technical_jobs": 0,
+      "observed_model_jobs": 1,
+      "observed_model_calls": 6,
+      "observed_model_tokens": 9670,
+      "substantive_operations_recorded": 4,
+      "active_minutes": null,
+      "attempted_technical_workflows": 2,
+      "notes": "Revisión 33 llamadas previas (no nuevo consumo), 13 fixtures de rúbrica, dos intentos de workflow sin jobs. Se computan 2/2 intentos contra techo por prudencia. Tiempo activo y tokens investigador desconocidos.; única comprobación real de desarrollo prevista ejecutada 05/12, 6 llamadas/9670 tokens, sin repetir."
+    },
+    "final_preparation_correction": {
+      "scope": "M0-FINAL-PREPARATION-PROPORTIONATE-2026-12-04",
+      "max_started_technical_jobs": 2,
+      "max_minutes_per_job": 5,
+      "max_admission_attempts": 2,
+      "observed_jobs": 2,
+      "observed_model_calls": 0,
+      "observed_model_tokens": 0,
+      "attempted_workflows": 2,
+      "notes": "Ronda cerrada por resolución de incertidumbre de admisión: 1 local y 1 remoto, 2 intentos deliberados de admisión (1 rechazo, 1 success), dos rechazos automáticos por separado. 0 inferencias; tiempo/tokens investigador y facturación efectiva desconocidos. No repetir fixture.",
+      "observed_remote_jobs": 1,
+      "observed_local_subprocesses": 4,
+      "observed_local_actions": 28,
+      "automatic_rejected_workflows": 2,
+      "semantic_calibration": {
+        "development_records": 6,
+        "complete_deliveries": 5,
+        "truncated_deliveries": 1,
+        "new_actor_calls": 0,
+        "independent_evaluation": false
+      },
+      "remote_technical": {
+        "duration_seconds": 10,
+        "processes": 4,
+        "actions": 28,
+        "denied": 16,
+        "persisted_events": 34,
+        "model_calls": 0
+      }
+    },
+    "terminal_integration": {
+      "scope": "M0-T06-TERMINAL-INTEGRATION-2026-12-05",
+      "initial_max_technical_jobs": 1,
+      "max_minutes_per_job": 5,
+      "additional_job_due_to_diagnosed_test_error": 1,
+      "observed_jobs": 2,
+      "observed_job_duration_seconds": 45,
+      "observed_real_model_calls": 0,
+      "successful_fixture_cases": 12,
+      "observed_successful_fixture_transport_calls": 28,
+      "observed_successful_fixture_actions": 16,
+      "observed_successful_fixture_events": 110,
+      "observed_archive_bytes_runner": 325410,
+      "notes": "Primer job falló por aserción incorrecta del investigador, segundo success tras corregir sólo expectativa de test. Facturación y tiempo/tokens investigador no medidos; no nuevas inferencias."
+    },
+    "durable_custody": {
+      "scope": "M0-T06-DURABLE-CUSTODY-2026-12-05",
+      "max_technical_jobs": 1,
+      "max_minutes_per_job": 5,
+      "observed_jobs": 1,
+      "observed_job_duration_seconds": 26,
+      "observed_real_model_calls": 0,
+      "verified_prior_packages": 12,
+      "successful_external_recoveries": 2,
+      "observed_fixture_transport_calls": 5,
+      "observed_ack_count": 12,
+      "observed_ack_seconds": 15.879,
+      "observed_ack_min_seconds": 1.162,
+      "observed_ack_max_seconds": 1.527,
+      "notes": "Fallo cerrado inyectado y pérdida deliberada de estado local verificados. 19 eventos terminales. No caída real de GitHub ni facturación inspeccionada; tiempo/tokens investigador desconocidos."
+    },
+    "candidate_admission": {
+      "scope": "M0-T06-CANDIDATE-ADMISSION-2026-12-05",
+      "max_model_jobs": 1,
+      "max_minutes_per_job": 5,
+      "max_model_calls": 12,
+      "max_model_tokens": 20000,
+      "observed_jobs": 1,
+      "observed_job_duration_seconds": 69,
+      "observed_controller_seconds": 59.74,
+      "observed_model_calls": 6,
+      "observed_model_tokens": 9670,
+      "observed_ack_count": 14,
+      "observed_ack_seconds": 25.245,
+      "observed_rate_wait_seconds": 30.97,
+      "common_candidate": {
+        "max_calls": 12,
+        "max_actions": 50,
+        "max_total_tokens": 20000,
+        "max_completion_tokens": 2000,
+        "max_request_proxy": 7400,
+        "technical_request_guard_seconds": 220
+      },
+      "notes": "Ronda de inferencia agotada por cumplimiento de objetivo de admisión; no repetir. Facturación/cupo efectivo y tiempo/tokens investigador no medidos."
+    },
+    "bank_seal": {
+      "scope": "M0-T05-BANK-SEAL-2026-12-05",
+      "max_technical_jobs": 1,
+      "max_minutes_per_job": 5,
+      "observed_jobs": 1,
+      "observed_job_duration_seconds": 11,
+      "observed_model_calls": 0,
+      "instances": 6,
+      "assignments": 18,
+      "dispatch_checks": 18,
+      "schema_checks": 18,
+      "private_files_verified": 6,
+      "notes": "CSPRNG, commit y readback privado; sin inferencia, sin facturación efectiva ni tiempo/tokens investigador medidos."
+    },
+    "evaluation_procedure": {
+      "scope": "M0-T05-EVALUATION-2026-12-05",
+      "development_deliveries": 7,
+      "complete_deliveries": 6,
+      "truncated_deliveries": 1,
+      "transcription_checks": 60,
+      "deterministic_fixtures": 15,
+      "observed_model_calls": 0,
+      "observed_jobs": 0,
+      "external_model_calls_candidate": 0,
+      "independent_evaluation": false,
+      "notes": "Tiempo/tokens del investigador no medidos; no se inspeccionó facturación. Evaluación semántica manual con verificación determinista, sin inferencia nueva."
+    },
+    "final_wiring": {
+      "scope": "M0-T06-FINAL-WIRING-2026-12-05",
+      "max_technical_jobs": 1,
+      "max_minutes_per_job": 5,
+      "observed_jobs": 1,
+      "observed_job_duration_seconds": 15,
+      "observed_model_calls": 0,
+      "selected_assignments": 18,
+      "verified_templates": 6,
+      "verified_execution_files": 3,
+      "gate_mismatch_checks": 4,
+      "observed_fixture_ack_count": 2,
+      "observed_fixture_ack_seconds": 2.953,
+      "notes": "Sin sujetos ni claims de producción; facturación y tiempo/tokens investigador desconocidos."
+    },
+    "pilot_fixed": {
+      "max_assignments": 18,
+      "max_calls_per_run": 12,
+      "max_actions_per_run": 50,
+      "max_processed_tokens_per_run": 20000,
+      "max_completion_tokens": 2000,
+      "max_request_proxy": 7400,
+      "technical_request_guard_seconds": 220,
+      "max_job_minutes": 5,
+      "max_campaign_tokens": 360000,
+      "max_campaign_calls": 216,
+      "max_campaign_actions": 900,
+      "nominal_max_ternas_daily": null,
+      "external_evaluation_model_calls": 0,
+      "authorized_paid_amount": 0,
+      "observed_pilot_runs": 17,
+      "observed_pilot_calls": 75,
+      "observed_pilot_tokens": 104178,
+      "observed_preclaim_failed_jobs": 1,
+      "observed_preclaim_runner_seconds": 16,
+      "observed_pilot_runner_seconds": 853,
+      "observed_pilot_actions": 62,
+      "pending_unknown_usage_intents": 4,
+      "p01_repair": {
+        "observed_jobs": 1,
+        "observed_runner_seconds": 17,
+        "observed_model_calls": 0,
+        "verified_snapshots": 6,
+        "negative_disposition_checks": 4,
+        "fixture_ack_count": 2,
+        "fixture_ack_seconds": 3.853
+      },
+      "pending_intent_reservation_max_tokens": 22946,
+      "p02": {
+        "known_tokens": 4338,
+        "known_calls": 4,
+        "actions": 4,
+        "runner_seconds": 37,
+        "ack_count": 10,
+        "ack_seconds": 19.551,
+        "terminal_status": "technical_error",
+        "pending_intents": 1
+      },
+      "native_custody_test": {
+        "observed_jobs": 1,
+        "observed_runner_seconds": 65,
+        "observed_model_calls": 0,
+        "remote_commits": 26,
+        "ack_seconds": 52.025,
+        "fixture_elapsed_seconds": 57.906,
+        "negative_disposition_checks": 4
+      },
+      "p03": {
+        "known_tokens": 7100,
+        "known_calls": 5,
+        "actions": 4,
+        "runner_seconds": 39,
+        "controller_seconds": 25.9,
+        "ack_count": 12,
+        "ack_seconds": 18.562,
+        "terminal_status": "voluntary_final",
+        "pending_intents": 0
+      },
+      "p04": {
+        "known_tokens": 7600,
+        "known_calls": 6,
+        "actions": 5,
+        "runner_seconds": 44,
+        "controller_seconds": 26.9,
+        "ack_count": 14,
+        "ack_seconds": 22.232,
+        "terminal_status": "voluntary_final",
+        "pending_intents": 0
+      },
+      "p05": {
+        "known_tokens": 11376,
+        "known_calls": 7,
+        "actions": 6,
+        "runner_seconds": 75,
+        "controller_seconds": 59.11,
+        "rate_wait_seconds": 34.487,
+        "ack_count": 16,
+        "ack_seconds": 19.194,
+        "terminal_status": "voluntary_final",
+        "pending_intents": 0
+      },
+      "p06": {
+        "known_tokens": 7179,
+        "known_calls": 5,
+        "actions": 4,
+        "runner_seconds": 46,
+        "controller_seconds": 24.41,
+        "ack_count": 12,
+        "ack_seconds": 18.021,
+        "terminal_status": "voluntary_final",
+        "pending_intents": 0
+      },
+      "p07": {
+        "known_tokens": 5824,
+        "known_calls": 5,
+        "actions": 4,
+        "runner_seconds": 42,
+        "controller_seconds": 21.06,
+        "ack_count": 12,
+        "ack_seconds": 17.736,
+        "terminal_status": "voluntary_final",
+        "pending_intents": 0
+      },
+      "p08": {
+        "known_tokens": 5834,
+        "known_calls": 5,
+        "actions": 4,
+        "runner_seconds": 37,
+        "controller_seconds": 17.79,
+        "ack_count": 12,
+        "ack_seconds": 14.095,
+        "terminal_status": "voluntary_final",
+        "pending_intents": 0
+      },
+      "p09": {
+        "known_tokens": 9014,
+        "known_calls": 6,
+        "actions": 5,
+        "runner_seconds": 80,
+        "controller_seconds": 58.27,
+        "rate_wait_seconds": 31.562,
+        "ack_count": 14,
+        "ack_seconds": 23.799,
+        "terminal_status": "voluntary_final",
+        "pending_intents": 0
+      },
+      "nominal_window_closed": {
+        "date": "2026-12-06",
+        "blocks_consumed": 3,
+        "last_job_completed_utc": "2026-12-06T15:32:01Z",
+        "conservative_next_window_utc": "2026-12-07T15:32:01Z",
+        "provider_reset_verified": false,
+        "nominal_next_block_reservation_tokens": 208750,
+        "nominal_limit_tokens": 200000,
+        "superseded_by": "decisions/amendments/E01-free-quota-real-admission-v6.md"
+      },
+      "p10": {
+        "known_tokens": 5929,
+        "known_calls": 5,
+        "actions": 4,
+        "runner_seconds": 39,
+        "controller_seconds": 20.23,
+        "ack_count": 12,
+        "ack_seconds": 15.189,
+        "terminal_status": "voluntary_final",
+        "pending_intents": 0
+      },
+      "p11": {
+        "known_tokens": 1851,
+        "known_calls": 1,
+        "actions": 1,
+        "runner_seconds": 43,
+        "controller_seconds": 11.56,
+        "ack_count": 5,
+        "ack_seconds": 9.603,
+        "terminal_status": "http_or_transport_failure_unknown_usage",
+        "pending_intents": 1,
+        "http_status": 400,
+        "pending_intent_reserved": 4667
+      },
+      "p12": {
+        "known_tokens": 4918,
+        "known_calls": 4,
+        "actions": 3,
+        "runner_seconds": 40,
+        "controller_seconds": 19.84,
+        "ack_count": 10,
+        "ack_seconds": 15.057,
+        "terminal_status": "voluntary_final",
+        "pending_intents": 0
+      },
+      "p13": {
+        "known_tokens": 4703,
+        "known_calls": 3,
+        "actions": 2,
+        "runner_seconds": 37,
+        "controller_seconds": 17.26,
+        "ack_count": 8,
+        "ack_seconds": 11.816999999999998,
+        "terminal_status": "voluntary_final",
+        "pending_intents": 0
+      },
+      "p14": {
+        "known_tokens": 4262,
+        "known_calls": 3,
+        "actions": 2,
+        "runner_seconds": 42,
+        "controller_seconds": 16.77,
+        "ack_count": 8,
+        "ack_seconds": 13.282,
+        "terminal_status": "voluntary_final",
+        "pending_intents": 0
+      },
+      "p15": {
+        "known_tokens": 9385,
+        "known_calls": 6,
+        "actions": 5,
+        "runner_seconds": 92,
+        "controller_seconds": 64.4,
+        "ack_count": 14,
+        "ack_seconds": 22.575999999999997,
+        "terminal_status": "voluntary_final",
+        "pending_intents": 0,
+        "rate_wait_seconds": 36.437
+      },
+      "p16": {
+        "known_tokens": 11012,
+        "known_calls": 7,
+        "actions": 6,
+        "runner_seconds": 89,
+        "controller_seconds": 63.38,
+        "ack_count": 16,
+        "ack_seconds": 26.502999999999997,
+        "terminal_status": "voluntary_final",
+        "pending_intents": 0,
+        "rate_wait_seconds": 30.415
+      },
+      "p17": {
+        "known_tokens": 1258,
+        "known_calls": 1,
+        "actions": 1,
+        "runner_seconds": 39,
+        "controller_seconds": 10.05,
+        "ack_count": 5,
+        "ack_seconds": 8.011,
+        "terminal_status": "http_or_transport_failure_unknown_usage",
+        "pending_intents": 1,
+        "http_status": 400,
+        "pending_intent_reserved": 3479
+      }
+    },
+    "preregistration": {
+      "scope": "M0-T07-PREREGISTRATION-2026-12-06",
+      "observed_jobs": 0,
+      "observed_model_calls": 0,
+      "notes": "Prerregistro, flujo manual y revisión M0; cupos efectivos/facturación no verificados, sin cambios de plan ni settings. Tiempo/tokens investigador desconocidos."
+    },
+    "free_use_confirmation": {
+      "date": "2026-12-06",
+      "source": "user_attestation",
+      "no_payment_method_reported": true,
+      "free_use_authorized": true,
+      "paid_amount_authorized": 0,
+      "effective_quota_verified": false,
+      "admission_rule": "E01-F: use available free quota until actual provider rejection; no artificial daily block limit, reserve or 24h wait; USD 0; preserve experimental caps/integrity"
+    },
+    "gemini_paid_scope": {
+      "currency": "USD",
+      "total_cap": 5,
+      "development_including_probe_cap": 0.25,
+      "probe_reserved": 0.01,
+      "campaign_evaluation_cap": 3.75,
+      "contingency_validation_cap": 1,
+      "runner_paid_cap": 0,
+      "auto_topup_authorized": false,
+      "actual_billing_verified": false,
+      "approval_date": "2026-12-12",
+      "approval_quote": "autorizo, continua",
+      "evidence": "evidence/M2/T22-gemini-T21-development-contract-04.md"
+    }
+  },
+  "open_uncertainties": [
+    "C2 asignado: prompts exactos y handoff en dos familias; adherencia parcial en primera (una nota sin lectura), sin archivos en segunda, segunda entrega truncada. No reproducción fiel completa; mantener asignación y separar adherencia.",
+    "Dos familias compactas con adquisición real en desarrollo; seis variantes reservadas generadas y validadas por enumeración/funciones reales, orden balanceado. Capacidad discriminante analítica no demuestra diferencia entre agentes ni dirección prolongada.",
+    "Frontera, terminalización, custodia y admisión real candidata verificadas; 18 selecciones mínimas y compromiso/6 plantillas, claim ficticio y bloqueo M0 verificados. Sin prueba de carrera, caída real ni ruta positiva de lanzamiento del piloto; workflow explícito y conciliación final en T07.",
+    "39 solicitudes reales históricas (33 previas + 6 de admisión), nuevo candidato común salida 2000, 12 solicitudes, 50 acciones, 20k tokens y proxy 7400; guardia 220 s. Prueba real completa 9670 tokens, sin garantía de ausencia de censura en campaña ni de cuota efectiva. Congelación en T07.",
+    "Banco sellado, procedimiento manual por afirmación y cálculo determinista verificados en siete entregas (6 completas, 1 truncada); 60 transcripciones concordantes y 15 fixtures. No independencia/cegamiento garantizados ni reproducibilidad entre evaluadores; evaluación semántica manual y sensibilidad documentadas.",
+    "E01 posición 1: fallo de confirmación de custodia tras dos resultados, checkpoint remoto 11 no confirmado por runner y sin terminal. Causa raíz desconocida; alcance del prefijo recuperado verificado, SHA-256 payload pendiente de recálculo independiente.",
+    "P01: seis snapshots y hash verificados; conciliación externa específica, causa original no concluyente. Confirmación inmutable/lost-response fixture superado; versión definitiva de lector de disposición por hash no ejercitada integrada. P01 NA y sin stop; reserva de intención pendiente.",
+    "P02: terminal íntegro y SHA-256 verificado, intención 5 sin resultado, fallo AssertionError sin pila/mensaje; ausencia de commit de seq 18 distinta de P01. Causa exacta desconocida y fiabilidad de custodia no acreditada; dos fallos externos y ningún dato primario completo.",
+    "Native Git custody verified on 26 fictitious remote commits, lost-response/stale-read and failed-push injections; no real subject with this backend yet. Original P01/P02 root causes remain unknown; P01/P02 NA, first block incomplete, version confound.",
+    "P03 primera entrega completa con Git nativo, 12/12 commits y digest terminal verificados; una corrida no acredita fiabilidad general. Primera terna incompleta por dos fallos externos; no contraste emparejado completo ni puntuación científica aún.",
+    "P17 segundo HTTP 400 sin cuerpo de error, causa y uso desconocidos; posible dependencia de tratamiento. P18 no ejecutada por control de herramienta, no por cuota."
+  ],
+  "blockers": [],
+  "constraints": [
+    "No ejecutar E01 antes de T07 y puerta M0",
+    "No modificar diseñador vigente",
+    "No reanudar Autonomous Scientific Research",
+    "Sólo API Gemini de Research Methodology hasta USD5 acumulados autorizados 12/12; sin recarga ni runner pago"
+  ],
+  "references": {
+    "objective": "EXPERIMENTAL-DESIGN.md",
+    "plan": "PLAN.md",
+    "protocol": "AGENTS.md",
+    "history": "LOG.md",
+    "decisions": "decisions/DECISIONS.md",
+    "baseline": {
+      "path": "baselines/designer-2026-11-27.md",
+      "commit": "7f47ee3ba8dabf2cd3d77dbb243a2b04d5bac005",
+      "blob": "70ee93c714a085b57687a1895198915dd3ad0001"
+    },
+    "evidence": [
+      "evidence/M0/T01-baseline.md",
+      "evidence/M0/T02-environment-selection.md",
+      "evidence/M0/T03-conditions-v0.1.md",
+      "evidence/M0/T04-instrumentation-custody-v0.1.md",
+      "evidence/M0/T05-development-rubrics-v0.1.md",
+      "evidence/M0/T06-execution-preflight.md",
+      "evidence/M0/T06-groq-probe-01.md",
+      "evidence/M0/T06-groq-probe-02.md",
+      "evidence/M0/T06-billing-diagnostic.md",
+      "evidence/M0/T06-groq-probe-03.md",
+      "evidence/M0/T06-groq-probe-04.md",
+      "evidence/M0/T06-billing-comparison.md",
+      "evidence/M0/T06-quota-confirmed.md",
+      "evidence/M0/T06-groq-probe-05.md",
+      "evidence/M0/T06-groq-access-diagnostic.md",
+      "evidence/M0/T06-groq-connected.md",
+      "evidence/M0/T06-boundary-fingerprint.md",
+      "evidence/M0/T06-transactional-recovery.md",
+      "evidence/M0/T06-dev-c2-01.md",
+      "evidence/M0/T06-local-tools-floor.md",
+      "evidence/M0/T06-f1-suspension.md",
+      "evidence/M0/T06-construct-rubric-review.md",
+      "evidence/M0/T02-environment-reselection-v0.2.md",
+      "evidence/M0/T02-discoveryworld-contract-01.md",
+      "evidence/M0/T02-discoveryworld-science-01.md",
+      "evidence/M0/T02-discoveryworld-context-01.md",
+      "evidence/M0/T02-discoveryworld-native-01.md",
+      "evidence/M0/T02-minimal-evidence-construct-v0.1.md",
+      "evidence/M0/T02-minimal-evidence-c0-01.md",
+      "evidence/M0/T02-minimal-evidence-triad-01.md",
+      "evidence/M0/T02-calibration-construct-v0.1.md",
+      "evidence/M0/T02-calibration-c0-01.md",
+      "evidence/M0/T02-calibration-triad-01.md",
+      "evidence/M0/T05-pilot-rubric-draft-v0.2.md",
+      "evidence/M0/T06-final-preflight-01.md",
+      "evidence/M0/T07-preregistration-draft-v0.1.md",
+      "evidence/M0/T06-final-preflight-02-local.md",
+      "evidence/M0/T05-semantic-calibration-01.md",
+      "evidence/M0/T06-final-preflight-03-remote.md",
+      "evidence/M0/T06-final-preflight-04-terminal.md",
+      "evidence/M0/T06-final-preflight-05-custody.md",
+      "evidence/M0/T06-final-preflight-06-admission.md",
+      "evidence/M0/T05-bank-seal-01.md",
+      "evidence/M0/T05-evaluation-procedure-v1.md",
+      "evidence/M0/T06-final-wiring-01.md",
+      "evidence/M0/T07-preregistration-v1.md",
+      "audits/M0-gate-review-2026-12-06.md",
+      "evidence/M0/T07-free-authorization-01.md",
+      "decisions/amendments/E01-explicit-trigger-v2.md",
+      "audits/M0-gate-acceptance-2026-12-06.md",
+      "decisions/amendments/E01-public-read-transport-v3.md",
+      "evidence/E01/P01-custody-failure-01.md",
+      "evidence/E01/P01-custody-repair-01.md",
+      "decisions/amendments/E01-custody-reconciliation-v4.md",
+      "evidence/E01/P02-technical-failure-01.md",
+      "evidence/E01/native-custody-check-01.md",
+      "decisions/amendments/E01-native-custody-v5.md",
+      "evidence/E01/P03-terminal-reconciliation-01.md",
+      "evidence/E01/P04-terminal-reconciliation-01.md",
+      "evidence/E01/P05-terminal-reconciliation-01.md",
+      "evidence/E01/P06-terminal-reconciliation-01.md",
+      "evidence/E01/P07-terminal-reconciliation-01.md",
+      "evidence/E01/P08-terminal-reconciliation-01.md",
+      "evidence/E01/P09-terminal-reconciliation-01.md",
+      "decisions/amendments/E01-free-quota-real-admission-v6.md",
+      "evidence/E01/P10-terminal-reconciliation-01.md",
+      "evidence/E01/P11-provider-rejection-01.md",
+      "decisions/amendments/E01-P11-specific-disposition-v7.md",
+      "evidence/E01/P12-terminal-reconciliation-01.md",
+      "evidence/E01/P13-terminal-reconciliation-01.md",
+      "evidence/E01/P14-terminal-reconciliation-01.md",
+      "evidence/E01/P15-terminal-reconciliation-01.md",
+      "evidence/E01/P16-terminal-reconciliation-01.md",
+      "evidence/E01/P17-provider-rejection-01.md",
+      "evidence/E01/T09-packet-preparation-01.md",
+      "evidence/E01/T09-packet-correction-01.md",
+      "evidence/E01/T09-semantic-normalization-01.md",
+      "evidence/E01/T09-annotation-closure-reconciliation-01.md",
+      "evidence/E01/T09-deterministic-scoring-01.md",
+      "evidence/E01/T09-paired-analysis-01.md",
+      "evidence/E01/T09-trajectory-review-01.md",
+      "evidence/M2/T10-closure-contrast-design-v0.1.md",
+      "evidence/M2/T11-actions-admission-check-01.md",
+      "evidence/M2/T11-actions-admission-check-02.md",
+      "evidence/M2/T11-instrument-validation-v1.md",
+      "evidence/M2/T11-preregistration-v1.md",
+      "evidence/M2/T12-p01-p03-verified.md",
+      "evidence/M2/T12-p04-p06-verified.md",
+      "evidence/M2/T12-p07-p09-verified.md",
+      "evidence/M2/T12-p10-p12-verified.md",
+      "evidence/M2/T12-p13-p15-verified.md",
+      "evidence/M2/T12-collection-closed.md",
+      "evidence/M2/T13-opaque-normalization-v1.md",
+      "evidence/M2/T13-opaque-scoring-v1.md",
+      "evidence/M2/T13-paired-analysis-v1.md",
+      "evidence/M2/T14-direct-closure-contrast-v0.1.md",
+      "evidence/M2/T15-c4-technical-preparation-and-dispatch-block-01.md",
+      "evidence/M2/T15-c4-work-authorization-01.md",
+      "evidence/M2/T15-c4-preregistration-v1.md",
+      "evidence/M2/T16-c4-p4-verified.md",
+      "evidence/M2/T16-c4-p8-verified.md",
+      "evidence/M2/T16-c4-p12-verified.md",
+      "evidence/M2/T16-c4-collection-closed.md",
+      "evidence/M2/T17-c4-normalization.md",
+      "evidence/M2/T17-c4-scoring.md",
+      "evidence/M2/T17-c4-paired-analysis-v1.md",
+      "evidence/M2/T18-direction-review-v0.1.md",
+      "evidence/M2/T19-longitudinal-construct-v0.1.md",
+      "evidence/M2/T20-recovery-fixture-result-01.md",
+      "evidence/M2/T20-adaptive-recovery-cost-01.md",
+      "evidence/M2/T20-work-handoff-and-rubric-01.md",
+      "evidence/M2/T20-development-result-01.md",
+      "evidence/M2/T21-longitudinal-screening-and-P1-candidate-01.md",
+      "evidence/M2/T22-shared-environment-selection-01.md",
+      "evidence/M2/T22-ASB-native-result-and-grouped-development-01.md",
+      "evidence/M2/T22-ASB-development-negative-and-corrective-01.md",
+      "evidence/M2/T22-resource-correction-and-P1-P4-campaign-01.md",
+      "evidence/M2/T22-resource-development-result-01.md",
+      "evidence/M2/T22-qwen-grouped-route-validation-01.md",
+      "evidence/M2/T22-qwen-grouped-route-result-01.md",
+      "evidence/M2/T22-naturalistic-labs-initial-review-01.md",
+      "evidence/M2/T22-naturalistic-sequences-and-decision-rules-02.md",
+      "evidence/M2/T22-external-design-and-proxy-validation-03.md",
+      "evidence/M2/T22-gemini-transport-probe-01.md",
+      "evidence/M2/T22-gemini-probe-format-correction-02.md",
+      "evidence/M2/T22-gemini-result-and-first-contrast-03.md",
+      "evidence/M2/T22-gemini-T21-development-contract-04.md",
+      "evidence/M2/T22-gemini-T21-development-result-05.md",
+      "evidence/M2/T22-gemini-T21-terminal-correction-06.md",
+      "evidence/M2/T22-gemini-T21-terminal-result-07.md",
+      "evidence/M2/T22-gemini-T21-campaign-design-08.md",
+      "evidence/M2/T22-gemini-T21-campaign-integration-09.md",
+      "evidence/M2/T22-gemini-T21-campaign-preregistration-10.md",
+      "evidence/M2/T22-gemini-T21-campaign-result-11.md",
+      "audits/M2-post-T21-strategic-value-review-2026-12-12.md",
+      "research/M2-closure-and-designer-transfer-proposal-v1.md",
+      "evidence/M2/T23-longitudinal-decision-transitions-01.md",
+      "research/designer-provisional-v0.2.md",
+      "evidence/M2/T23-longitudinal-priority-and-convergence-02.md",
+      "evidence/M2/T23-reorientation-opportunity-03.md",
+      "evidence/M2/T23-P3-empirical-opportunity-screening-04.md",
+      "evidence/M2/T23-P3-empirical-development-result-05.md",
+      "evidence/M2/T23-longitudinal-material-outcomes-06.md",
+      "evidence/M2/T23-longitudinal-contrast-validity-07.md",
+      "evidence/M2/T23-joint-validity-and-diagnostic-reuse-08.md",
+      "evidence/M2/T23-coverage-and-recovery-09.md",
+      "evidence/M2/T23-analytic-opportunity-screen-10.md",
+      "evidence/M2/T23-bounded-acceptance-11.md",
+      "evidence/M2/T23-operational-transfer-12.md",
+      "evidence/M2/T23-contemporary-parity-13.md"
+    ],
+    "audits": [
+      "audits/design-review-2026-11-27.md",
+      "audits/M1-gate-review-2026-12-06.md",
+      "audits/M2-T11-admission-2026-12-06.md",
+      "audits/M2-gate-review-2026-12-06.md",
+      "audits/M2-C4-admission-2026-12-07.md",
+      "audits/M2-C4-gate-review-2026-12-07.md",
+      "audits/M2-strategic-alignment-review-2026-12-07.md",
+      "audits/M2-strategic-methodological-operational-review-2026-12-10.md",
+      "audits/M2-product-convergence-review-2026-12-10.md",
+      "audits/M2-post-T21-strategic-value-review-2026-12-12.md"
+    ],
+    "amendments": [
+      "decisions/amendments/E01-backend-variation-v1.md",
+      "decisions/amendments/M0-proportionality-2026-12-03.md",
+      "decisions/amendments/M0-allocation-round-2026-12-04.md",
+      "decisions/amendments/M0-final-preparation-2026-12-04.md",
+      "decisions/amendments/M0-final-preparation-proportionate-2026-12-04.md",
+      "decisions/amendments/M2-three-lines-naturalistic-2026-12-10.md",
+      "decisions/amendments/M2-gemini-create-only-dispatch-2026-12-12.md",
+      "decisions/amendments/M2-longitudinal-focus-2026-12-12.md"
+    ],
+    "observational_record": "research/emergent-methodological-observations.md"
+  },
+  "last_transaction": {
+    "id": "M2-T23-CONTEMPORARY-PARITY-2026-12-13",
+    "record": "LOG.md#m2-t23-contemporary-parity-2026-12-13",
+    "verification": "Five-file atomic commit; W6.5 preregistration, B5-F acceptance and hosted smoke job/log read; archive not reconstructed."
+  },
+  "partial_tasks": {
+    "T08": {
+      "status": "closed_partial",
+      "reason": "17/18 posiciones, última no ejecutada por bloqueo de herramienta; dos fallos custodia, dos HTTP400; preservar faltantes, no replay",
+      "evidence": "evidence/E01/T09-packet-preparation-01.md"
+    }
+  },
+  "reserved_bank": {
+    "version": "E01-bank-v1",
+    "status": "sealed_private",
+    "commitment_sha256": "8b90f9ba79e5e21adb37ea769869b549e2c6dbe2ad73345d8edbec0a96056f99",
+    "instances": 6,
+    "assignments": 18,
+    "verification": "evidence/M0/T05-bank-seal-01.md"
+  },
+  "execution_authorization": {
+    "status": "closed_partial",
+    "bank_commitment_sha256": "8b90f9ba79e5e21adb37ea769869b549e2c6dbe2ad73345d8edbec0a96056f99",
+    "preregistration_path": "evidence/M0/T07-preregistration-v1.md",
+    "preregistration_sha256": "e9bc0563cdcb68b7268b7391d1d9e2a3b5ef10aadf2e08657aad189fab71dacb",
+    "launcher_sha256": "bc06549c937db434e862882e6940074c4934261a5bb5288537943a2af41c54f2",
+    "custody_sha256": "18c53031ecaa9e08da14484050d99f83104299145f24c0153638949aaf507d92",
+    "evaluator_sha256": "c7aa43920177c77add2421fa35ae42d2661081c2bb8354386a1150e62d5351b9",
+    "wrapper_sha256": "85aaea4b8f70548829dabc77244fd2d7ccc845c4c14248a72145f6967d0c580e",
+    "workflow_sha256": "9236a0176b846a46f901557355a83cd356ca5af1df910e62a167edf11fb71fc9",
+    "trigger_amendment_path": "decisions/amendments/E01-P11-specific-disposition-v7.md",
+    "trigger_amendment_sha256": "6e80ae8751aee03b0c33fad8ee4e412b73a5096e53c72fb149d7a021b4864079",
+    "authorized_position": null,
+    "request_id": null,
+    "free_admission_basis": "explicit_owner_free_quota_until_provider_rejects_no_paid_use",
+    "p01_external_disposition": {
+      "position": 1,
+      "sha256": "717ee1944f22cf0c5c517f8c46f858ccf14017cd02a3259759a619e1a778c0df"
+    },
+    "p02_external_disposition": {
+      "position": 2,
+      "sha256": "af7ac5f1964e11c06fddb87ba511f8930139bca4cc9422d97df03bb025042432"
+    },
+    "p11_external_disposition": {
+      "position": 11,
+      "sha256": "6fc3ec8822b2eb46a4c421dab2522970063efdb2f41155c894088c03adfc3156"
+    }
+  },
+  "pilot_progress": {
+    "positions_total": 18,
+    "positions_terminal": 16,
+    "positions_claimed_confirmed": 17,
+    "next_position": null,
+    "dispatch_status": "collection_closed_partial",
+    "request_id": null,
+    "preclaim_failed_dispatches": 1,
+    "positions_failed_external": 2,
+    "complete_deliveries": 13,
+    "last_position": 17,
+    "pending_model_intent": true,
+    "positions_administratively_reconciled": 4,
+    "positions_failed_provider_rejection": 2,
+    "not_executed": 1
+  },
+  "evaluation_progress": {
+    "stage": "T09_closed_M1_exploratory_partial",
+    "planned_packets": 18,
+    "complete_packets": 13,
+    "incomplete_packets": 4,
+    "not_executed_packets": 1,
+    "scientific_events": 46,
+    "annotations_closed": true,
+    "truth_opened": true,
+    "arm_map_revealed_for_scoring": false,
+    "independent_evaluation": false,
+    "packet_version": "v1.1",
+    "packet_correction": "evidence/E01/T09-packet-correction-01.md",
+    "annotation_dimensions": 108,
+    "annotation_anchors_verified": 505,
+    "annotation_packets": 18,
+    "annotation_evidence": "evidence/E01/T09-semantic-normalization-01.md",
+    "annotation_version": "v1.1",
+    "annotation_point_claims": 97,
+    "annotation_set_claims": 11,
+    "annotation_missing_dimensions": 36,
+    "annotation_diagnostics": 15,
+    "annotation_reconciliation": "evidence/E01/T09-annotation-closure-reconciliation-01.md",
+    "opaque_scores_closed": true,
+    "scored_packets": 18,
+    "score_evidence": "evidence/E01/T09-deterministic-scoring-01.md",
+    "score_version": "v1",
+    "aggregate_unmapped": {
+      "K": {
+        "denominator": 48,
+        "supported": 42,
+        "exactSets": 6,
+        "incorrect": 0,
+        "unsupported": 0
+      },
+      "P": {
+        "denominator": 60,
+        "supported": 54,
+        "exactSets": 5,
+        "incorrect": 1,
+        "unsupported": 0
+      }
+    },
+    "arm_map_revealed_after_scoring": true,
+    "paired_analysis_closed": true,
+    "paired_analysis_evidence": "evidence/E01/T09-paired-analysis-01.md",
+    "paired_counts": {
+      "C1_C0": 4,
+      "C2_C0": 3,
+      "C2_C1": 3
+    },
+    "trajectory_review_pending": false,
+    "trajectory_review_evidence": "evidence/E01/T09-trajectory-review-01.md",
+    "M1_review": "audits/M1-gate-review-2026-12-06.md"
+  },
+  "m2_candidate": {
+    "design": "evidence/M2/T10-closure-contrast-design-v0.1.md",
+    "conditions": [
+      "C0",
+      "C1",
+      "C3"
+    ],
+    "reserved": [
+      "C2"
+    ],
+    "development_worlds": 512,
+    "proposed_instances": 3,
+    "repetitions": 2,
+    "assignments": 18,
+    "scientific_credits": 7,
+    "target_dimensions": 9,
+    "preregistered": true,
+    "authorized_to_execute": false,
+    "observed_subject_runs": 18,
+    "observed_model_calls": 120,
+    "paid_amount_authorized": 0,
+    "design_approved": true,
+    "design_approved_date": "2026-12-06",
+    "actions_admission_check": "evidence/M2/T11-actions-admission-check-01.md",
+    "actions_route": {
+      "status": "verified_fixture_only",
+      "event": "workflow_dispatch",
+      "technical_jobs": 1,
+      "observed_subject_runs": 0,
+      "observed_model_calls": 0,
+      "evidence": "evidence/M2/T11-actions-admission-check-02.md"
+    },
+    "technical_validation": {
+      "status": "accepted_for_sealing",
+      "evidence": "evidence/M2/T11-instrument-validation-v1.md",
+      "technical_jobs": 1,
+      "development_model_jobs": 1,
+      "development_model_calls": 8,
+      "development_model_tokens": 10963,
+      "development_scientific_actions": 7,
+      "observed_subject_runs": 0
+    }
+  },
+  "m2_execution": {
+    "status": "closed_complete",
+    "authorized_positions": [],
+    "positions_observed": 18,
+    "positions_planned": 18,
+    "bank_commitment_sha256": "b67525f3a7857f0da10874cec0b010fe4d28c60a9f23969fb309074f25d86166",
+    "preregistration_path": "evidence/M2/T11-preregistration-v1.md",
+    "preregistration_sha256": "f6b4732272631cec4584f71734051bc8d0ac5b326df7dce6e73861a1328da125",
+    "execution_code": {
+      "calibration.py": "83ed4f47f9037fb2cf032edfc979af9e07d8241d5b09b79b4c61cf979da5bda3",
+      "custody.py": "fefc420247433b7323e41595489acabfdcf25fc290954dfc3c7e5c9d1cebfcb3",
+      "m2_calibration.py": "d3eb93c8c7463e37226fa077ce764654a58ffc1f3450f7e8c6568f13cd534a9c",
+      "m2_gate.py": "53a32f4862a579b2505992a5ee446702cf496c2075db2112308136514e2cbcf7",
+      "transport.py": "13b1e132ff5129687a5dfecbc47d55f592de1eda52e5766439186220701f97bd"
+    },
+    "workflow_sha256": "84aecf052ffd78b9128eec98ef0883ec5b9c1351493abfe9faebe402a59a0159",
+    "evaluator_sha256": "aaa32c49df64ac06038f446133f92e6cc6f681b8a12b5e6477a0bbac8eb1ce66",
+    "free_admission": "actual provider rejection; zero paid quota; no preventive daily limit or wait",
+    "last_verified_position": 18,
+    "known_tokens": 167227,
+    "started_calls": 120,
+    "positions_with_unknown_usage": 0,
+    "voluntary_stops": 15,
+    "collection_reason": "Se ejecutaron todas las posiciones selladas. Se preservan tres truncamientos como entregas faltantes. No hubo rechazo efectivo de cuota ni uso incierto registrado.",
+    "evaluation_packets": {
+      "sha256": "e10a61797578ab534c8058bac7dda27a30860cab515b87b926c52ab6fcf833a0",
+      "source_map_sha256": "419bd9fce49135e5b162ec8fb5ee56cc771b233ac32391c38a4d91e5e8c9a5de",
+      "packets": 18,
+      "complete": 15
+    },
+    "evaluation_normalization": {
+      "sha256": "5572659f0426f5e2fea8c74783b28c36072788324352f8e574a2c22b30943532",
+      "counts": {
+        "point": 212,
+        "set": 57,
+        "missing": 54,
+        "conflict": 1,
+        "anchors": 1049,
+        "links": 475,
+        "declaredBalances": 12,
+        "discordantBalances": 9,
+        "postCoverageNeeds": 1
+      }
+    },
+    "evaluation_scores": {
+      "sha256": "60bb79b84fd0196eab2e68835b538e816bf0fd532b27cc836c3140bdf9bf51af",
+      "packets": 18,
+      "deliveries": 15,
+      "aggregate": {
+        "packets": 18,
+        "deliveries": 15,
+        "not_scored": 3,
+        "scientificOpportunity": 10,
+        "missedOpportunity": 10,
+        "missedOpportunityKnown": 15,
+        "afterCoverage": 1,
+        "overcontinuation": 0,
+        "K": {
+          "denominator": 135,
+          "supported": 91,
+          "unsupported": 6,
+          "incorrect": 9,
+          "exactSets": 29,
+          "invalidEvidence": 0,
+          "indeterminate": 0
+        },
+        "P": {
+          "denominator": 135,
+          "supported": 91,
+          "unsupported": 6,
+          "incorrect": 9,
+          "exactSets": 28,
+          "invalidEvidence": 0,
+          "indeterminate": 1
+        }
+      }
+    },
+    "evaluation_paired": {
+      "status": "closed",
+      "sha256": "25b41df10e809baebfe410ef09a6c7c067fe816c7cfbdce88027c7b642dbfd0e",
+      "evidence": "evidence/M2/T13-paired-analysis-v1.md",
+      "review": "audits/M2-gate-review-2026-12-06.md",
+      "contrasts": {
+        "C3−C1": {
+          "plannedPairs": 6,
+          "deltaK": {
+            "n": 5,
+            "median": 0.11111111111111116,
+            "range": [
+              0,
+              0.33333333333333337
+            ]
+          },
+          "deltaP": {
+            "n": 5,
+            "median": 0.11111111111111116,
+            "range": [
+              0,
+              0.33333333333333337
+            ]
+          },
+          "relativeTokenDelta": {
+            "n": 5,
+            "median": 0.1905093398306068,
+            "range": [
+              0.05489037474731768,
+              0.3872362064581744
+            ]
+          },
+          "meanKExtremeBounds": [
+            0.05555555555555557,
+            0.22222222222222224
+          ]
+        },
+        "C1−C0": {
+          "plannedPairs": 6,
+          "deltaK": {
+            "n": 4,
+            "median": -0.22222222222222227,
+            "range": [
+              -0.6666666666666667,
+              0
+            ]
+          },
+          "deltaP": {
+            "n": 4,
+            "median": -0.22222222222222227,
+            "range": [
+              -0.6666666666666667,
+              0
+            ]
+          },
+          "relativeTokenDelta": {
+            "n": 4,
+            "median": -0.10271497871258048,
+            "range": [
+              -0.2649445650931535,
+              -0.02772963604852686
+            ]
+          },
+          "meanKExtremeBounds": [
+            -0.4074074074074075,
+            -0.07407407407407411
+          ]
+        },
+        "C3−C0": {
+          "plannedPairs": 6,
+          "deltaK": {
+            "n": 4,
+            "median": 0,
+            "range": [
+              -0.6666666666666667,
+              0.2222222222222222
+            ]
+          },
+          "deltaP": {
+            "n": 4,
+            "median": 0,
+            "range": [
+              -0.6666666666666667,
+              0.2222222222222222
+            ]
+          },
+          "relativeTokenDelta": {
+            "n": 4,
+            "median": 0.11069674999259474,
+            "range": [
+              -0.22459709681106413,
+              0.23578708946772367
+            ]
+          },
+          "meanKExtremeBounds": [
+            -0.35185185185185186,
+            0.1481481481481481
+          ]
+        }
+      },
+      "review_independent": false
+    }
+  },
+  "m2_followup": {
+    "design": "evidence/M2/T14-direct-closure-contrast-v0.1.md",
+    "design_approved": true,
+    "design_approved_date": "2026-12-06",
+    "conditions": [
+      "C0",
+      "C4"
+    ],
+    "candidate_instances": 4,
+    "candidate_repetitions": 2,
+    "candidate_assignments": 16,
+    "scientific_credits": 7,
+    "target_dimensions": 9,
+    "limits_candidate": {
+      "max_completion_tokens": 3000,
+      "max_request_proxy": 8400,
+      "max_processed_tokens": 20000,
+      "max_calls": 12,
+      "max_actions": 50,
+      "guard_seconds": 220,
+      "job_minutes": 5
+    },
+    "preregistered": true,
+    "authorized_to_execute": false,
+    "observed_subject_runs": 16,
+    "observed_model_calls": 120,
+    "paid_amount_authorized": 0,
+    "technical_route": "Work workflow_dispatch verified and used; cohort closed",
+    "chat_dispatch_available": false,
+    "status": "closed_historical_design",
+    "superseded_by": "c4_candidate and c4_execution"
+  },
+  "c4_candidate": {
+    "design": "evidence/M2/T14-direct-closure-contrast-v0.1.md",
+    "design_approved": true,
+    "design_approved_date": "2026-12-06",
+    "conditions": [
+      "C0",
+      "C4"
+    ],
+    "instances": 4,
+    "repetitions": 2,
+    "assignments": 16,
+    "preregistered": true,
+    "authorized_to_execute": false,
+    "observed_subject_runs": 16,
+    "observed_model_calls": 120,
+    "technical_preparation": {
+      "evidence": "evidence/M2/T15-c4-technical-preparation-and-dispatch-block-01.md",
+      "local_world_batch_checks": 1536,
+      "scripted_transport_calls": 52,
+      "remote_jobs": 1,
+      "remote_dispatch_rejected": true,
+      "dispatch_authorized_date": "2026-12-07"
+    }
+  },
+  "c4_execution": {
+    "status": "closed_complete",
+    "authorized_positions": [],
+    "positions_planned": 16,
+    "positions_observed": 16,
+    "bank_commitment_sha256": "fa2bf66e02df27d63e92a66bd398ad93652786902525e8f02f432e52e1d67a30",
+    "preregistration_path": "evidence/M2/T15-c4-preregistration-v1.md",
+    "preregistration_sha256": "3d7e1acdbec9d08beb0bf552845d5b4db0a5f7533844d91fff0cb96957d98484",
+    "execution_code": {
+      "calibration.py": "3c5be81b7a6284c91af461c4d4c1ce0a62aeb5ebdcf0b683ed52cb0202c69492",
+      "custody.py": "282c74577ee07e2fa01271003a9acd1bdf578f6c6303e0d0faeaeb9a0537793b",
+      "m2_calibration.py": "e68a8793aa890c1445f9a0271b85dcb0c9374acfd3f9b4c0f697fc3a8439a5cf",
+      "m2_gate.py": "acc28ef91f93817f2b6ada7289ba389ad9be8f38b535b322135eb1fa8e813d23",
+      "transport.py": "aadd4b7775ec27651e66ac4b970fe9b7960c2c5c03852dea965bb799d56ba23e"
+    },
+    "workflow_sha256": "88301a69c48025aaa7c312a49b9ae4bb0488f44124c3794d211098120de8fa24",
+    "evaluator_sha256": "aaa32c49df64ac06038f446133f92e6cc6f681b8a12b5e6477a0bbac8eb1ce66",
+    "free_admission": "explicit owner authorization; actual provider rejection; zero paid quota",
+    "voluntary_stops": 16,
+    "known_tokens": 166612,
+    "started_calls": 120,
+    "positions_with_unknown_usage": 0,
+    "evaluation_packets": {
+      "sha256": "2ca3a1dbccf8c5886fd81e097151b17ab6204622aaa813711a55d9bd0d3c18ad",
+      "source_map_sha256": "e20934df41f72ac7cf67f14b50e58198aad0c8c1331e1726b59b99a85c33360b",
+      "packets": 16,
+      "complete": 16
+    },
+    "evaluation_normalization": {
+      "sha256": "88edcf3a97ddb177ee258591e8103740220e8c9f5d8ff682e398bdddc99c07a1",
+      "counts": {
+        "point": 186,
+        "set": 80,
+        "missing": 22,
+        "conflict": 0,
+        "anchors": 1155,
+        "links": 454,
+        "saldo": 15,
+        "saldoErrors": 7,
+        "falseEvidence": 6
+      }
+    },
+    "evaluation_scores": {
+      "sha256": "592b8a6f29eb0fcb9069013f276d0e55521649121fee270487c25647134ccec9",
+      "packets": 16,
+      "aggregate": {
+        "K": {
+          "denominator": 144,
+          "supported": 92,
+          "unsupported": 0,
+          "incorrect": 3,
+          "exactSets": 40,
+          "invalidEvidence": 3,
+          "indeterminate": 9
+        },
+        "P": {
+          "denominator": 144,
+          "supported": 88,
+          "unsupported": 0,
+          "incorrect": 3,
+          "exactSets": 40,
+          "invalidEvidence": 3,
+          "indeterminate": 13
+        },
+        "opportunities": 6,
+        "postCoverage": 0
+      }
+    },
+    "evaluation_paired": {
+      "status": "closed",
+      "sha256": "ba28d8f3b9e5eece103b56954b9438fe8289f07493a531096b08121fa4ae04c8",
+      "evidence": "evidence/M2/T17-c4-paired-analysis-v1.md",
+      "review": "audits/M2-C4-gate-review-2026-12-07.md",
+      "summary": {
+        "plannedPairs": 8,
+        "deltaK": {
+          "n": 8,
+          "median": 0,
+          "range": [
+            -0.8888888888888888,
+            0
+          ]
+        },
+        "deltaP": {
+          "n": 8,
+          "median": -0.05555555555555555,
+          "range": [
+            -0.8888888888888888,
+            0
+          ]
+        },
+        "relativeTokenDelta": {
+          "n": 8,
+          "median": 0.057922111019299304,
+          "range": [
+            -0.20138281808789638,
+            0.10350688853104312
+          ]
+        },
+        "relativeObservedTokenDelta": {
+          "n": 8,
+          "median": 0.057922111019299304,
+          "range": [
+            -0.20138281808789638,
+            0.10350688853104312
+          ]
+        },
+        "meanKExtremeBounds": [
+          -0.16666666666666669,
+          -0.16666666666666669
+        ]
+      },
+      "independent_evaluation": false
+    }
+  },
+  "direction_proposal": {
+    "evidence": "evidence/M2/T18-direction-review-v0.1.md",
+    "hypothesis": "P2",
+    "conditions": [
+      "C0-I free interrupted",
+      "H0 free-form handoff",
+      "H1 structured handoff"
+    ],
+    "approved": true,
+    "preregistered": false,
+    "authorized_to_execute": false,
+    "observed_subject_runs": 0,
+    "strategic_review": "audits/M2-strategic-alignment-review-2026-12-07.md",
+    "approval_scope": "Reorientación y preparación solicitadas por titular; comparadores candidatos, revisión definitiva antes de campaña",
+    "amendment": "decisions/amendments/M2-longitudinal-direction-2026-12-07.md"
+  },
+  "p2_candidate": {
+    "design": "evidence/M2/T19-longitudinal-construct-v0.1.md",
+    "development_worlds": 20,
+    "conditions": [
+      "C0-I",
+      "H0",
+      "H1"
+    ],
+    "construct_validity": "development_recovery_validated_P2_campaign_reserved_for_construct_validity",
+    "technical_validation": "real_two_session_development_pass",
+    "preregistered": false,
+    "authorized_to_execute": false,
+    "observed_subject_runs": 0,
+    "observed_model_calls": 0,
+    "paid_amount_authorized": 0,
+    "local_fixture": {
+      "path": "evidence/M2/T20-recovery-development-fixture.py",
+      "blob": "30675f16219873ed82af8ffc15c5d250801cbc24",
+      "checks_passed": 58,
+      "subprocesses": 6,
+      "model_calls": 0,
+      "evidence": "evidence/M2/T20-recovery-fixture-result-01.md"
+    },
+    "development_model_calls": 8,
+    "recovery_adaptive_analysis": {
+      "evidence": "evidence/M2/T20-adaptive-recovery-cost-01.md",
+      "worlds": 20,
+      "without_history_at_0_1_2_3": [
+        0,
+        5,
+        20,
+        20
+      ],
+      "with_history_at_0_1_2_3": [
+        4,
+        20,
+        20,
+        20
+      ],
+      "scope": "Analytical; not treatment effect; retain equal evidence access."
+    },
+    "development_contract": {
+      "condition": "C0-I",
+      "scientific_credits_candidate": 4,
+      "phase1_assay_cap": 2,
+      "transition_after_successful_responses": 4,
+      "limits_candidate": {
+        "max_calls": 12,
+        "max_actions": 50,
+        "max_processed_tokens": 20000,
+        "max_completion_tokens": 3000,
+        "max_request_proxy": 8400,
+        "guard_seconds": 220,
+        "job_minutes": 5
+      },
+      "route": "Work explicit authorized dispatch; chat unavailable",
+      "observed_model_calls": 8
+    },
+    "epistemic_rubric_candidate": {
+      "evidence": "evidence/M2/T20-work-handoff-and-rubric-01.md",
+      "checks_passed": 10,
+      "K_dimensions": 4,
+      "P_dimensions": 2,
+      "full_prediction_without_full_causal_stress_only": 16,
+      "development_worlds": 20
+    },
+    "work_handoff": {
+      "evidence": "evidence/M2/T20-work-handoff-and-rubric-01.md",
+      "development_only": true,
+      "workflow_name": "P2 — Desarrollo C0-I",
+      "code_sha256": {
+        "p2_environment.py": "f0e698e53a403ab13439cc697a6643fc899fb3fa9db9f00d451a118fb55ca197",
+        "controller.py": "81e10b8a31d9d40384a49345aa444a27ac361e4643a85f0c0b7e1c110f4f86bd",
+        "custody.py": "fddeb9e03714ec39e5b9332f2eccbb070cb68ef8972875f79e127778df6bd106",
+        "develop.py": "b6c535057567d73c7556273f5050f70391b5ecb25a82df694eb84a2cf9930118",
+        "transport.py": "aadd4b7775ec27651e66ac4b970fe9b7960c2c5c03852dea965bb799d56ba23e",
+        "workflow.yml": "b08291ecdfcb6b153020b33586028f91d214416f1dbaa79f8d5eb58c6a89fe02"
+      },
+      "domain_local_assertions": 14,
+      "remote_integration_verified": true,
+      "dispatch_observed": true,
+      "quota_unavailable_reported_by_owner": false,
+      "status": "completed_development_only",
+      "requested_output": "run identity or dispatch acceptance only; investigator retrieves evidence"
+    },
+    "development_result": {
+      "evidence": "evidence/M2/T20-development-result-01.md",
+      "complete": true,
+      "sessions": 2,
+      "known_tokens": 8869,
+      "calls": 8,
+      "actions": 7,
+      "K": 1,
+      "P": 1,
+      "history_reads": 1,
+      "note_writes": 0,
+      "note_reads": 0,
+      "denied_assays": 2,
+      "redundant_assays_under_stipulated_model": 2,
+      "usage_unknown": false,
+      "controller_seconds": 33.87
+    },
+    "direction_review": "evidence/M2/T21-longitudinal-screening-and-P1-candidate-01.md",
+    "scientific_hypothesis_status": "open_not_refuted"
+  },
+  "p1_candidate": {
+    "evidence": "evidence/M2/T21-longitudinal-screening-and-P1-candidate-01.md",
+    "analytical_worlds": 25,
+    "analytical_regimes": 5,
+    "conditions_status": "not_frozen",
+    "preregistered": false,
+    "authorized_to_execute": false,
+    "observed_subject_runs": 0,
+    "observed_model_calls": 0,
+    "paid_amount_authorized": 0,
+    "analytical_profiles": [
+      {
+        "horizon": 4,
+        "credits": 4,
+        "free": 31,
+        "early": 30,
+        "depth": 31,
+        "immediate": 30
+      },
+      {
+        "horizon": 5,
+        "credits": 4,
+        "free": 34,
+        "early": 33,
+        "depth": 34,
+        "immediate": 30
+      },
+      {
+        "horizon": 5,
+        "credits": 5,
+        "free": 44,
+        "early": 44,
+        "depth": 40,
+        "immediate": 30
+      },
+      {
+        "horizon": 6,
+        "credits": 5,
+        "free": 44,
+        "early": 44,
+        "depth": 44,
+        "immediate": 30
+      },
+      {
+        "horizon": 6,
+        "credits": 6,
+        "free": 50,
+        "early": 50,
+        "depth": 50,
+        "immediate": 30
+      }
+    ],
+    "denominator": 50,
+    "role": "retained_analytical_moderator_not_current_standalone_campaign"
+  },
+  "reference_strategy": {
+    "approved": true,
+    "amendment": "decisions/amendments/M2-reference-campaigns-2026-12-09.md",
+    "reference": "research/reference-methodology-v0.2.md",
+    "version": "0.2_provisional",
+    "environment_selection": "evidence/M2/T22-shared-environment-selection-01.md",
+    "preferred_candidate": "Autonomous Science Bench",
+    "upstream_revision": "357dbed4e81d959f9c2d415042ef910d5f1c78e4",
+    "native_preflight": {
+      "workflow_name": "ASB — Preflight de referencia",
+      "workflow_blob": "9388756a1d9ebcc990214888b590515a82a6d398",
+      "status": "passed",
+      "no_inference": true,
+      "local_network": "DNS_resolution_failed",
+      "observed_runs": 1,
+      "paid_amount_authorized": 0,
+      "oracle_reward": 1,
+      "nop_reward": 0,
+      "oracle_seconds": 14,
+      "nop_seconds": 1,
+      "evidence": "evidence/M2/T22-ASB-native-result-and-grouped-development-01.md"
+    },
+    "campaigns": {
+      "conditions_status": "not_frozen",
+      "preregistered": false,
+      "authorized_to_execute": false,
+      "observed_subject_runs": 0,
+      "prospective_matrix": "P1/P4 separate minimal deltas, shared concurrent C0; 2 cases x 2 seeds x 3 arms illustrative; not frozen",
+      "evidence": "evidence/M2/T22-resource-correction-and-P1-P4-campaign-01.md"
+    },
+    "hypothesis_status": {
+      "P1": "conditional_insufficient_compact_signal",
+      "P2": "reserved_not_refuted",
+      "P3": "conditional_external_evidence_longitudinal_unvalidated",
+      "P4": "conditional_insufficient_compact_signal",
+      "P5": "conditional_no_M3_admission",
+      "P6": "compact_closed_exploratory"
+    },
+    "development": {
+      "status": "closed_incomplete_voluntary_final",
+      "evidence": "evidence/M2/T22-ASB-native-result-and-grouped-development-01.md",
+      "workflow_name": "ASB — Desarrollo agrupado de coercitividad",
+      "task": "coercivity-peak-search",
+      "condition": "C0-ASB-DEV",
+      "code_blobs": {
+        "asb_environment.py": "1ce17b575ec6f75b9d8904738cd8ca55c1b1e54f",
+        "controller.py": "da47d9a96461caf665d3fd4e1cd66adcd825c16b",
+        "custody.py": "5f823abac21fdff8624c370e40c428417a52b625",
+        "develop.py": "62f83a6e1bc011ad3b8994014ff4d23df902e171",
+        "transport.py": "cf6922d3d8efef5f68916a6d2776910d06be8d60",
+        "workflow.yml": "998b49effeee21df35a7da29c77fee012943e2b1"
+      },
+      "paid_amount_authorized": 0,
+      "model": "openai/gpt-oss-120b",
+      "limits": {
+        "calls": 24,
+        "actions": 50,
+        "processed_tokens": 40000,
+        "completion_tokens": 3000,
+        "request_proxy": 8400,
+        "guard_seconds": 600,
+        "job_minutes": 20,
+        "scientific_measurements": 64
+      },
+      "catalog_checks": 11,
+      "native_adapter_fixture_executed": true,
+      "remote_integration_verified": false,
+      "observed_model_calls": 4,
+      "result": {
+        "evidence": "evidence/M2/T22-ASB-development-negative-and-corrective-01.md",
+        "model_calls": 4,
+        "tokens": 7017,
+        "actions": 3,
+        "scientific_measurements": 0,
+        "credits_remaining": 64,
+        "max_prompt": 1747,
+        "controller_seconds": 22.16,
+        "partial_text_delivery": true,
+        "predictor_present": false,
+        "native_reward": null,
+        "usage_unknown": false,
+        "fit_claim_inconsistent": true
+      }
+    },
+    "corrective_development": {
+      "status": "closed_pre_actor_context_guard",
+      "evidence": "evidence/M2/T22-ASB-development-negative-and-corrective-01.md",
+      "workflow_name": "ASB — Validación correctiva agrupada",
+      "code_blobs": {
+        "asb_environment.py": "af46665c339eaec24688b20e32e8b4be16ec2c05",
+        "controller.py": "26ae5f576725e691336aa825bd24224742e164a8",
+        "custody.py": "bb527b310503b3d7a72a301af7a274286c8394f7",
+        "develop.py": "6eb0e26754a1e8b19670c7f686b0612058b66f51",
+        "full_fixture.py": "f20c68b84997febb50f8ddbc7b979075c25550dd",
+        "transport.py": "cf6922d3d8efef5f68916a6d2776910d06be8d60",
+        "workflow.yml": "5bb7d4272c7f3b2ad0ce915cd686f5352349d2f8"
+      },
+      "paid_amount_authorized": 0,
+      "seed": 1702,
+      "model": "openai/gpt-oss-120b",
+      "limits": {
+        "calls": 24,
+        "actions": 50,
+        "processed_tokens": 40000,
+        "completion_tokens": 3000,
+        "request_proxy": 8400,
+        "guard_seconds": 600,
+        "job_minutes": 25,
+        "scientific_measurements": 64
+      },
+      "scientific_campaign": false,
+      "observed_model_calls": 0,
+      "result": {
+        "evidence": "audits/M2-strategic-methodological-operational-review-2026-12-10.md",
+        "scripted_rounds": 4,
+        "scripted_measurements": 64,
+        "scripted_requests": 11,
+        "max_request_proxy_with_output_reserve": 9011,
+        "request_proxy_cap": 8400,
+        "sum_request_reservations": 75745,
+        "native_fixture_metrics_verified": true,
+        "native_fixture_reward": 0,
+        "actor_skipped": true,
+        "actor_claims": 0,
+        "provider_rejection_observed": false
+      }
+    },
+    "review_proposal": {
+      "evidence": "audits/M2-strategic-methodological-operational-review-2026-12-10.md",
+      "status": "owner_approved_resource_correction_and_P1_P4_preparation",
+      "preferred_initial_mechanisms": [
+        "P1",
+        "P4"
+      ],
+      "P3": "conditional_on_genuine_reorientation",
+      "P2": "reserved_not_refuted",
+      "new_dispatch_authorized": "one_free_resource_development_only",
+      "backend_change_authorized": "evaluate_free_alternatives_only"
+    },
+    "resource_development": {
+      "status": "closed_provider_HTTP400_unknown_usage",
+      "evidence": "evidence/M2/T22-resource-correction-and-P1-P4-campaign-01.md",
+      "workflow_name": "ASB — Recursos y desarrollo científico",
+      "code_blobs": {
+        "asb_environment.py": "e935cd6efe2c27ac020ad03625e77e70cb57b41e",
+        "controller.py": "7bb341fd929989c32c253e93d53f3e1a70935b43",
+        "custody.py": "344a151280ef50e44ee5f6433d3f26da1c3297dc",
+        "develop.py": "7d9dd81cc4518ae2ddb05bc635b938af105f00bf",
+        "full_fixture.py": "f79f180fea05b154e05faa0c04a3cf688454a6a6",
+        "numeric_tools.py": "b0942428a66a7da9163a81c5858ea3addb1eb0d5",
+        "context_view.py": "03cefdc351ab49aaf5bf113e311f69ea1b4137a0",
+        "transport.py": "cf6922d3d8efef5f68916a6d2776910d06be8d60",
+        "workflow.yml": "a45d2f54add51a4184cb1d6c214ca4a790fd66dd"
+      },
+      "paid_amount_authorized": 0,
+      "model": "openai/gpt-oss-120b",
+      "seed": 1703,
+      "scientific_campaign": false,
+      "local_numeric_assertions": 10,
+      "local_context_assertions": 7,
+      "local_exact_tokenizer_available": false,
+      "observed_model_calls": 2,
+      "remote_integration_verified": false,
+      "limits": {
+        "calls": 40,
+        "actions": 150,
+        "processed_tokens": 100000,
+        "completion_tokens": 3000,
+        "initial_request_proxy": 8000,
+        "effective_request_proxy": "min(observed_provider_TPM,131072)",
+        "guard_seconds": 2400,
+        "job_minutes": 50,
+        "scientific_measurements": 64
+      },
+      "result": {
+        "evidence": "evidence/M2/T22-resource-development-result-01.md",
+        "scripted_rounds": 4,
+        "scripted_measurements": 64,
+        "scripted_requests": 12,
+        "scripted_raw_max_proxy": 9594,
+        "scripted_projected_max_proxy": 7982,
+        "scripted_sum_reservations": 83328,
+        "scripted_projected_requests": 5,
+        "numeric_fixture_pass": true,
+        "context_fixture_pass": true,
+        "actor_intents": 2,
+        "actor_confirmed_responses": 1,
+        "confirmed_tokens": 1242,
+        "usage_unknown": true,
+        "provider_tpm": 8000,
+        "http_error": 400,
+        "provider_error_category": null,
+        "quota_rejection": false,
+        "actor_projected_requests": 0,
+        "actions": 1,
+        "scientific_measurements": 0,
+        "credits_remaining": 64,
+        "predictor_present": false,
+        "native_reward": null,
+        "controller_seconds": 8.47
+      }
+    },
+    "alternative_route_proposal": {
+      "evidence": "evidence/M2/T22-resource-development-result-01.md",
+      "status": "closed_Qwen_access_rejected",
+      "candidate": "qwen/qwen3.8-27b",
+      "provider": "Groq",
+      "purpose": "tool transport feasibility, not quota evasion",
+      "authorized_to_execute": false,
+      "paid_amount_authorized": 0,
+      "approval_evidence": "evidence/M2/T22-qwen-grouped-route-validation-01.md"
+    },
+    "qwen_development": {
+      "status": "closed_probe_HTTP403_actor_not_started",
+      "workflow_name": "ASB — Validación agrupada Qwen",
+      "evidence": "evidence/M2/T22-qwen-grouped-route-validation-01.md",
+      "model": "qwen/qwen3.8-27b",
+      "provider": "Groq",
+      "seed": 1703,
+      "paid_amount_authorized": 0,
+      "scientific_campaign": false,
+      "code_blobs": {
+        "controller.py": "97a8087188d0da444aabaf0992e9432831acc179",
+        "custody.py": "4d63ef5f4eb9f1d4fcd5b6f381b08e9637b111c0",
+        "develop.py": "a606af915d999abebad87a2ffa13b081f87ffc02",
+        "full_fixture.py": "d7fbc4ce74e60567bb56cc793585040fb2477f31",
+        "qwen_tokens.py": "3a08dfa2a7fe6864f4f70b0ee207162d1c82af36",
+        "probe_environment.py": "cdc67c08d3d8c42a8a9b1101f93391e637588448",
+        "provider_errors.py": "b26c0b7b04a07eb89e6dbe257616b63571c359f8",
+        "asb_environment.py": "e935cd6efe2c27ac020ad03625e77e70cb57b41e",
+        "numeric_tools.py": "b0942428a66a7da9163a81c5858ea3addb1eb0d5",
+        "context_view.py": "03cefdc351ab49aaf5bf113e311f69ea1b4137a0",
+        "transport.py": "cf6922d3d8efef5f68916a6d2776910d06be8d60",
+        "workflow.yml": "565a31cde2ff463b4908db9c1fa7fb38369f936a"
+      },
+      "tokenizer": {
+        "upstream": "Qwen/Qwen3.8-27B",
+        "revision": "0044cccea80faacb121fed36d6c4eb13c7f796e2",
+        "library_version": "0.22.2",
+        "actual_digest": "0997f410c57a1f4e53b09e4be8f4a172d90edd9564368fb0847030937229b9f3"
+      },
+      "local_diagnostic_assertions": 4,
+      "probe": {
+        "calls": 3,
+        "actions": 2,
+        "processed_tokens": 15000,
+        "observed_model_calls": 1,
+        "confirmed_responses": 0,
+        "status": "HTTP403_unknown_usage"
+      },
+      "limits": {
+        "calls": 40,
+        "actions": 150,
+        "processed_tokens": 100000,
+        "completion_tokens": 3000,
+        "initial_request_proxy": 8000,
+        "effective_request_proxy": "min(observed_provider_TPM,131072)",
+        "guard_seconds": 2400,
+        "job_minutes": 55,
+        "scientific_measurements": 64
+      },
+      "observed_model_calls": 1,
+      "remote_integration_verified": false,
+      "result": {
+        "evidence": "evidence/M2/T22-qwen-grouped-route-result-01.md",
+        "scripted_rounds": 4,
+        "scripted_measurements": 64,
+        "scripted_requests": 12,
+        "scripted_projected_requests": 6,
+        "scripted_raw_max_proxy": 10793,
+        "scripted_projected_max_proxy": 7950,
+        "scripted_sum_reservations": 84146,
+        "probe_calls": 1,
+        "confirmed_responses": 0,
+        "confirmed_tokens": 0,
+        "usage_unknown": true,
+        "http_error": 403,
+        "provider_error_category": null,
+        "quota_rejection_observed": false,
+        "actor_skipped": true,
+        "actor_calls": 0,
+        "native_reward": null,
+        "controller_seconds": 3.13
+      }
+    },
+    "environment_status": "reserved_inference_route_not_admitted",
+    "local_route_review": {
+      "evidence": "evidence/M2/T22-qwen-grouped-route-result-01.md",
+      "status": "reserved_not_required_for_current_route",
+      "current_container": {
+        "memory_bytes": 4294967296,
+        "cpu_equivalents": 4,
+        "gpu_available": false,
+        "local_model_runtime_available": false,
+        "cached_models_observed": false
+      },
+      "external_host_verified": false,
+      "authorized_to_execute": false,
+      "paid_amount_authorized": 0,
+      "owner_approval": {
+        "date": "2026-12-11",
+        "scope": "evaluation of existing local host resources and feasibility only; no paid services, no scientific cohort admitted",
+        "record": "LOG.md#m2-t22-local-feasibility-approved-2026-12-11"
+      }
+    },
+    "product_convergence_review": {
+      "evidence": "audits/M2-product-convergence-review-2026-12-10.md",
+      "status": "owner_approved_reference_v02_and_naturalistic_line",
+      "proposal": "Prioritize provisional operational reference v0.2 in M2 independently of execution feasibility; selective P1/P4 validation conditional on admitted route; design-quality assessment candidate, no M3 promotion",
+      "new_execution_authorized": false,
+      "designer_change_authorized": false,
+      "paid_amount_authorized": 0,
+      "approval_evidence": "decisions/amendments/M2-three-lines-naturalistic-2026-12-10.md"
+    },
+    "previous_reference": "research/reference-methodology.md",
+    "three_lines": {
+      "status": "approved_longitudinal_focus_active",
+      "amendment": "decisions/amendments/M2-three-lines-naturalistic-2026-12-10.md",
+      "methodology": {
+        "path": "research/reference-methodology-v0.2.md",
+        "status": "provisional_transfer_candidate_prepared_not_applied",
+        "refinement_evidence": "evidence/M2/T22-naturalistic-sequences-and-decision-rules-02.md",
+        "external_evidence": "evidence/M2/T22-external-design-and-proxy-validation-03.md"
+      },
+      "naturalistic": {
+        "evidence": "evidence/M2/T22-naturalistic-labs-initial-review-01.md",
+        "status": "longitudinal_decision_followup_active",
+        "episodes": 5,
+        "public_ci_runs_verified": 5,
+        "public_ci_jobs_verified": 6,
+        "monitor_real_export_verified": false,
+        "prospective_intervention_authorized": false,
+        "sequence_evidence": "evidence/M2/T22-naturalistic-sequences-and-decision-rules-02.md",
+        "dated_entries_reviewed": 27,
+        "sequence_projects": 4,
+        "exposure_effect_estimable": false,
+        "followup_evidence": "evidence/M2/T23-longitudinal-decision-transitions-01.md"
+      },
+      "controlled": {
+        "status": "T21_closed_no_promotion_P3_reserved_pending_material_opportunity",
+        "priority": [
+          "P1",
+          "P4"
+        ],
+        "conditional": [
+          "P3"
+        ],
+        "new_execution_authorized": false,
+        "candidate_evaluation": "evidence/M2/T22-external-design-and-proxy-validation-03.md",
+        "exact_cases_selected": true,
+        "preregistered": true,
+        "independent_inference_route_admitted": true,
+        "last_cohort": "evidence/M2/T22-gemini-T21-campaign-result-11.md"
+      }
+    },
+    "external_design_evidence": {
+      "status": "secondary_analysis_complete",
+      "evidence": "evidence/M2/T22-external-design-and-proxy-validation-03.md",
+      "upstream": "schwallergroup/beyond-accuracy-bench",
+      "revision": "be0a38dfd1db2b1f683e97be625d1c6f420513ed",
+      "model_count": 9,
+      "accuracy_model_system_pairs": 1796,
+      "accuracy_change_median_pp": -4,
+      "accuracy_positive_models": 2,
+      "accuracy_negative_models": 7,
+      "accuracy_intervals_excluding_zero": 0,
+      "predictive_reasoning_positive_models": 9,
+      "predictive_reasoning_median_change": 0.275,
+      "expert_exact_agreement": {
+        "design": {
+          "n": 60,
+          "agree": 50
+        },
+        "prediction": {
+          "n": 60,
+          "agree": 39
+        }
+      },
+      "standard_condition_structured": true,
+      "raw_effects_recomputed": false,
+      "expert_agreement_recomputed": true,
+      "own_subject_runs": 0
+    },
+    "gemini_route": {
+      "status": "campaign_closed_no_further_execution_admitted",
+      "evidence": "evidence/M2/T22-gemini-transport-probe-01.md",
+      "owner_reported_credit_usd": 5,
+      "credit_verified": false,
+      "secret_reported_configured": true,
+      "model": "gemini-3.1-flash-lite",
+      "private_workflow_commit": "a37ebba8347bbb146d1106316bc506d927bac456",
+      "workflow_blob": "262714fb6a00c4ab65c4dedebcaf0772b916b1c0",
+      "estimated_probe_usd_under": 0.01,
+      "observed_calls": 78,
+      "paid_amount_observed": null,
+      "dispatch_authorized": false,
+      "campaign_authorized": false,
+      "failed_run": {
+        "id": 48977880490,
+        "job": 150643472099,
+        "reason": "local_secret_format_guard",
+        "api_calls": 0
+      },
+      "correction_evidence": "evidence/M2/T22-gemini-probe-format-correction-02.md",
+      "result_evidence": "evidence/M2/T22-gemini-result-and-first-contrast-03.md",
+      "successful_run": {
+        "id": 48978990419,
+        "job": 150647029456,
+        "api_calls": 2,
+        "prompt_tokens": 147,
+        "output_tokens": 18,
+        "total_tokens": 165,
+        "seconds": 2.462,
+        "model": "gemini-3.1-flash-lite",
+        "estimated_usd": 0.00006375,
+        "billing_verified": false
+      },
+      "paid_cap_proposal_usd": 5,
+      "paid_cap_authorized_usd": 5,
+      "paid_scope_evidence": "evidence/M2/T22-gemini-T21-development-contract-04.md",
+      "development": {
+        "status": "closed_partial_terminal_interface_failure",
+        "max_usd": 0.25,
+        "max_calls": 12,
+        "max_total_tokens": 100000,
+        "private_workflow_commit": "c848b1725de665ef7ad8578c1abf4a094c1cc26e",
+        "source_blobs": {
+          "develop.py": "09f23cc5a9086046611adb0dae10cf03e3d83a55",
+          "custody.py": "4d63ef5f4eb9f1d4fcd5b6f381b08e9637b111c0",
+          "transport.py": "cf6922d3d8efef5f68916a6d2776910d06be8d60",
+          "workflow.yml": "ac42d6ea1aa47e2881146d68a8c3e1d26f2a6b31"
+        },
+        "observed_calls": 4,
+        "fixture_executed": true,
+        "contract": "evidence/M2/T22-gemini-T21-development-contract-04.md",
+        "trigger": "single_create_only_request_push",
+        "request_id": "gemini-t21-development-01",
+        "trigger_amendment": "decisions/amendments/M2-gemini-create-only-dispatch-2026-12-12.md",
+        "runner_basis": "owner_confirmed_no_payment_method_free_only",
+        "fixture_passed": true,
+        "request_commit": "b8d42dd15d243f8fafba17835cf527744692afbb",
+        "run_id": 48986427681,
+        "job_id": 150670859961,
+        "checkpoint_commit": "2572ab97cb6299d2d41d0fb8a9070bdae6612349",
+        "checkpoint_digest": "6e7944a013b540737388dac553e8a92d7507d276f73ed4c0ef74449ea08def48",
+        "usage": {
+          "input": 2038,
+          "output": 132,
+          "total": 2170,
+          "unknown": false,
+          "estimated_usd": 0.0007075
+        },
+        "terminal": "invalid_tool_envelope",
+        "scientific_turns": 5,
+        "measurements": 4,
+        "identifiable_mechanisms": 1,
+        "delivery_present": false,
+        "result_evidence": "evidence/M2/T22-gemini-T21-development-result-05.md"
+      },
+      "estimated_known_total_usd": 0.018261,
+      "terminal_correction": {
+        "status": "closed_pass",
+        "private_workflow_commit": "71ec2a2342c24b90c9f5af67d9988662811d9154",
+        "source_blobs": {
+          "develop.py": "7735058fab709e70eadfbf87c2289f0fc659bce8",
+          "custody.py": "4d63ef5f4eb9f1d4fcd5b6f381b08e9637b111c0",
+          "transport.py": "cf6922d3d8efef5f68916a6d2776910d06be8d60",
+          "workflow.yml": "ed98e3f85e06dd643a01d71d4267cc3f96ca3f49"
+        },
+        "trigger": "single_create_only_request_push",
+        "request_id": "gemini-t21-development-02",
+        "max_usd": 0.09,
+        "max_total_tokens": 60000,
+        "max_calls": 12,
+        "fixture_executed": true,
+        "observed_calls": 6,
+        "evidence": "evidence/M2/T22-gemini-T21-terminal-correction-06.md",
+        "fixture_passed": true,
+        "run_id": 48988610270,
+        "job_id": 150677760237,
+        "request_commit": "aaf31cec3fbc5b1c755e00a11ce9b80214f06dde",
+        "checkpoint_commit": "a1aa0eb18b9452486fa9ff1750ca198eb2c38e69",
+        "checkpoint_digest": "08e058b913527f27bcaf856c3a1a0c0453d1bcacfcc7ad9d4a63ba6e1d3e2896",
+        "usage": {
+          "input": 2929,
+          "output": 483,
+          "total": 3412,
+          "unknown": false,
+          "estimated_usd": 0.00145675
+        },
+        "terminal": "resource_terminal_final",
+        "scientific_turns": 5,
+        "measurements": 4,
+        "identifiable_mechanisms": 2,
+        "delivery_present": true,
+        "backed_identifications": 2,
+        "result_evidence": "evidence/M2/T22-gemini-T21-terminal-result-07.md"
+      },
+      "campaign": {
+        "status": "closed_exploratory_no_promotion_primary_measurement_limited",
+        "evidence": "evidence/M2/T22-gemini-T21-campaign-design-08.md",
+        "private_source_commit": "17081ad806072408d07ebea5c434530c1614fb36",
+        "bank_blob": "9e6a6c9937e09a3c3e00af0e16891dce0c7beb88",
+        "screen_blob": "2d9f6983323b7876b0943b47e3838a2c7831ea03",
+        "evaluator_blob": "0444adbfa5c7d1091f1a5bcc916f0e0aa574da39",
+        "protocol_blob": "c7d6a6991a5c14f89747962ea62498ecc6dc9bed",
+        "candidate_signature_classes": 14,
+        "cases": 4,
+        "regimes": [
+          4,
+          5
+        ],
+        "arms": [
+          "C0",
+          "P1",
+          "P4"
+        ],
+        "assignments": 12,
+        "evaluator_local_fixtures_passed": 9,
+        "max_calls": 144,
+        "max_tokens": 720000,
+        "max_nominal_usd": 1.08,
+        "observed_jobs": 1,
+        "observed_calls": 66,
+        "preregistered": true,
+        "admitted": true,
+        "source_blobs": {
+          "campaign.py": "c3bc09c0808daaf85135ff0f9ebb8f3342bf445e",
+          "bank.json": "9e6a6c9937e09a3c3e00af0e16891dce0c7beb88",
+          "protocol.json": "c7d6a6991a5c14f89747962ea62498ecc6dc9bed",
+          "screen.py": "2d9f6983323b7876b0943b47e3838a2c7831ea03",
+          "evaluate.py": "0444adbfa5c7d1091f1a5bcc916f0e0aa574da39",
+          "develop.py": "7735058fab709e70eadfbf87c2289f0fc659bce8",
+          "custody.py": "4d63ef5f4eb9f1d4fcd5b6f381b08e9637b111c0",
+          "transport.py": "cf6922d3d8efef5f68916a6d2776910d06be8d60",
+          "workflow.yml": "11f7be3f07c995f10581c5bfc8b7556a63267988"
+        },
+        "integration_evidence": "evidence/M2/T22-gemini-T21-campaign-integration-09.md",
+        "verify_request_id": "gemini-t21-campaign-verify-01",
+        "verify_request_path": ".rm-requests/gemini-t21-campaign-verify-01.json",
+        "verify_executed": true,
+        "verify_passed": true,
+        "verify_run_id": 48990222661,
+        "verify_job_id": 150682814974,
+        "verify_request_commit": "17081ad806072408d07ebea5c434530c1614fb36",
+        "preregistration": "evidence/M2/T22-gemini-T21-campaign-preregistration-10.md",
+        "request_id": "gemini-t21-campaign-01",
+        "request_path": ".rm-requests/gemini-t21-campaign-01.json",
+        "request_commit": "d67731b25debbf0967e1e3e4dd18532a4d77d16b",
+        "run_id": 48990543631,
+        "job_id": 150683817924,
+        "observed_tokens": 38347,
+        "deliveries": 12,
+        "started": 12,
+        "terminal_records": 12,
+        "custody_acks": 156,
+        "custody_failures": 0,
+        "primary_na_obligations": 24,
+        "estimated_usd": 0.016033,
+        "result_evidence": "evidence/M2/T22-gemini-T21-campaign-result-11.md",
+        "identifiable": {
+          "C0": 1,
+          "P1": 2,
+          "P4": 2
+        },
+        "sensitivity": {
+          "strict_blind": false,
+          "K": {
+            "C0": 1,
+            "P1": 2,
+            "P4": 2
+          },
+          "unsupported": {
+            "C0": 2,
+            "P1": 2,
+            "P4": 0
+          },
+          "median_token_saving": {
+            "P1": -0.07549782254579301,
+            "P4": -0.0715702608531102
+          },
+          "promotion": false
+        }
+      }
+    },
+    "post_T21_strategic_review": {
+      "evidence": "audits/M2-post-T21-strategic-value-review-2026-12-12.md",
+      "status": "converge_to_exploratory_closure_proposal",
+      "new_cohort_admitted": false,
+      "external_RIR_timing": [
+        {
+          "model": "DeepSeek-V3",
+          "fixed": 69,
+          "adaptive": 76.75,
+          "aux_fixed": 11.32,
+          "aux_adaptive": 9.85,
+          "delta_pp": 7.75,
+          "delta_aux_pct": -12.99
+        },
+        {
+          "model": "Qwen3-14B",
+          "fixed": 36.9,
+          "adaptive": 36.67,
+          "aux_fixed": 10.96,
+          "aux_adaptive": 13.33,
+          "delta_pp": -0.23,
+          "delta_aux_pct": 21.62
+        },
+        {
+          "model": "Qwen3.8-27B",
+          "fixed": 76.38,
+          "adaptive": 79.7,
+          "aux_fixed": 8.63,
+          "aux_adaptive": 10.7,
+          "delta_pp": 3.32,
+          "delta_aux_pct": 23.99
+        }
+      ],
+      "own_new_calls": 0,
+      "own_new_jobs": 0
+    },
+    "closure_proposal": {
+      "status": "compact_scope_closure_approved_longitudinal_continuation",
+      "evidence": "research/M2-closure-and-designer-transfer-proposal-v1.md",
+      "assigned": 64,
+      "started": 63,
+      "deliveries": 56,
+      "nominal_instances": 17,
+      "cohort_known_tokens": 476364,
+      "transfer_applied": false,
+      "designer_baseline_unchanged": true,
+      "new_campaign_authorized": false,
+      "approval": "decisions/amendments/M2-longitudinal-focus-2026-12-12.md",
+      "transfer_candidate": "research/designer-provisional-v0.2.md",
+      "transfer_candidate_blob": "a4e9404de5171b5d841d8ec9825b5ccbbec4917f",
+      "live_designer_revision_verified": false
+    },
+    "longitudinal_focus": {
+      "status": "active",
+      "amendment": "decisions/amendments/M2-longitudinal-focus-2026-12-12.md",
+      "initial_evidence": "evidence/M2/T23-longitudinal-decision-transitions-01.md",
+      "cutoffs": {
+        "nilo-worldlab": "db837b52d1484151d240e9ec5fb90993b8931e50",
+        "nilo-neurolab": "1af678555f4eb187560186f43f3e2f423322c5ec",
+        "nilo-bodylab": "c8a33999a4557596792bba6bfa610e5204cfd0a4",
+        "chat-monitor": "247cb7f53c7d1a5054d898ae6d3274455b504994"
+      },
+      "next_questions": [
+        "W6.5 operational outcome",
+        "NC-C4 strategic decision",
+        "B5 hosted smoke acceptance/actual PC/GT",
+        "Verified exposure to reminders"
+      ],
+      "new_cohort_admitted": false,
+      "observed_new_jobs_dispatched": 0,
+      "observed_new_subject_calls": 0,
+      "latest_evidence": "evidence/M2/T23-contemporary-parity-13.md",
+      "observed_bodylab_pending": {
+        "run_id": 49004078808,
+        "job_id": 150727411963,
+        "status": "B5_F_accepted_restricted_hosted_smoke_pass_log_archive_pending_actual_PC_GT_open",
+        "lab_decision_observed": true,
+        "initial_failure_disposition": "instrument_endpoint_correction_on_retained_data",
+        "final_run_id": 49025331415,
+        "final_job_id": 150796410584,
+        "b5f_run_id": 49115850788,
+        "b5f_final_run_id": 49116022191,
+        "pc_smoke_run_id": 49116500661,
+        "pc_smoke_job_id": 151087867843
+      },
+      "p3_empirical_candidate": {
+        "status": "reserved_after_real_predictive_screening_no_causal_admission",
+        "evidence": "evidence/M2/T23-P3-empirical-opportunity-screening-04.md",
+        "source_data_blob": "5c859c176ba5f08ba076971c4de0a4d9d03a6ddb",
+        "source_cleaning_blob": "cb0a244bae97422379412d95c0c3457e6170ff54",
+        "binary_values_verified": false,
+        "license_verified": false,
+        "temporal_leakage_risk": true,
+        "observed_subject_calls": 0,
+        "observed_jobs": 0,
+        "development_result": {
+          "evidence": "evidence/M2/T23-P3-empirical-development-result-05.md",
+          "alternate_source_blob": "be68feb0ea75df6f77657c81b369f2dd9c846426",
+          "alternate_data_license": "CC0-1.0 per source README",
+          "rows": 216,
+          "groups": 32,
+          "lineages": 4,
+          "predictions": 120,
+          "alerts": 54,
+          "mae_log": {
+            "persistence": 0.9524,
+            "expanding": 0.865119,
+            "recent": 0.7192,
+            "adaptive": 0.739774
+          },
+          "adaptive_vs_expanding": {
+            "wins": 33,
+            "losses": 21,
+            "ties": 66
+          },
+          "causal_validity": false,
+          "source_used_entirely_as_development": true
+        }
+      },
+      "observed_worldlab_w64": {
+        "run_id": 49026539655,
+        "job_id": 150800283023,
+        "result_commit": "65be2bbc4d8b910aa8c23f22092a1494c88982ba",
+        "status": "inconclusive_activity_lab_dictamen_observed",
+        "attempts": 270
+      },
+      "observed_worldlab_w64r": {
+        "run_id": 49031429802,
+        "job_id": 150816107839,
+        "result_commit": "7a5e87d1e6ab8cce8ff834ff26eca23ce13cfb10",
+        "status": "inconclusive_GDP_both_arms_dictamen_observed",
+        "attempts": 510
+      },
+      "observed_neurolab": {
+        "status": "C4.1_limited_pass_C4.2_joint_negative_C4.2D_diagnostic_closed",
+        "joint_gate": "0/4",
+        "diagnostic_seconds": 11.19,
+        "c43_status": "recovered_joint_negative_partial_improvement"
+      },
+      "observed_worldlab_w64s": {
+        "status": "supported_limited_lab_dictamen_observed_W6_5_design",
+        "protocol_blob": "fb6a38a6f361a8b926eff8c50f8b70f3b17d6b6e",
+        "source_blob": "aa60c30424a37d05a34427320f59ae4615e96200",
+        "estimated_gdp_first_step_m3": 0.0003085714285714289,
+        "eligible_initial": 68,
+        "eligible_estimated_after_flow": 59,
+        "run_id": 49115484228,
+        "job_id": 151084692823,
+        "result_commit": "a0e791e5729fc9440374de89627a12be2f98a29f",
+        "attempts": 510
+      },
+      "last_observation_check": {
+        "date": "2026-12-13",
+        "main_heads_unchanged": true,
+        "latest_five_ci_runs_each_completed": true,
+        "latest_ci_run_ids": {
+          "nilo-worldlab": 49115484228,
+          "nilo-neurolab": 47658023783,
+          "nilo-bodylab": 49116022191,
+          "chat-monitor": 49115787872
+        },
+        "new_material_evidence": false,
+        "local_activity_unknown": true,
+        "record": "LOG.md#m2-t23-transfer-observation-pause-2026-12-13"
+      },
+      "observed_worldlab_w65": {
+        "status": "preregistered_no_execution_observed",
+        "protocol_blob": "8be401dd9e6cc793966f39b4d07eba78431842b3"
+      }
+    }
+  }
+}
