@@ -513,3 +513,7 @@
 
 ## M2-T23-ANALYTIC-SCREEN-2026-12-13
 - [Cribado analítico](evidence/M2/T23-analytic-opportunity-screen-10.md): W6.4-S nuevo prerregistro, recálculo desde CP0 reproduce stock57.6 m³, GDP estimado .000308571 m³ y elegibles68→59; sin solver ni nueva evidencia física. Otros tres HEAD sin cambio. Guía precisada, sin gasto ni intervención.
+
+
+## M2-T23-OBSERVATION-PAUSE-2026-12-13
+- Los cuatro HEAD coinciden con cortes T23-10. Últimos cinco runs por repo consultados: todos terminales; más recientes WorldLab 49031429802, NeuroLab 47658023783, BodyLab 49025331415, Chat Monitor 49028533924. No acredita ausencia de trabajo local. No hay resultado nuevo que modifique guía. Suspender seguimiento activo por ausencia de nueva evidencia material; no cierre de investigación ni nueva cohorte. Reanudar sólo con cambios verificables, sin exigir intervención humana; si no hay novedades no producir registros repetidos. Cero jobs propios, gasto, sujetos o intervención. No se crea informe científico ni se cambia la referencia.

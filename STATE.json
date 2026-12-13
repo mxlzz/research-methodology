@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "project": "research-methodology",
-  "status": "M2_T23_longitudinal_focus_active",
+  "status": "M2_T23_waiting_for_new_longitudinal_evidence",
   "design_approval": {
     "date": "2026-11-27",
     "confirmed": true,
@@ -10,17 +10,17 @@
   "phase": "M2",
   "gate": {
     "id": "M2",
-    "status": "compact_exploration_closed_longitudinal_focus_active_not_M3",
+    "status": "compact_exploration_closed_longitudinal_observation_paused_not_M3",
     "evidence": "decisions/amendments/M2-longitudinal-focus-2026-12-12.md",
-    "scope": "approved bounded compact closure; no confirmation; longitudinal observation continues"
+    "scope": "compact closure approved; longitudinal observation temporarily paused pending material external evidence; no confirmation"
   },
   "current_task": {
     "id": "T23",
-    "status": "in_progress",
+    "status": "waiting_for_new_observation",
     "title": "Decisiones longitudinales materiales y transferencia provisional",
     "acceptance": "Evidencia real de decisiones y consecuencias que refine guía o justifique contraste representativo; no repetir corpus ni intervenir labs."
   },
-  "next_action": "Observar sólo desenlace material W6.4-S, decisión estratégica NC-C4, aceptación B5-E/GT/PC o exposición verificable; suspender seguimiento activo si no hay nueva evidencia. P3 reservada.",
+  "next_action": "Reanudar observación sólo al verificar cambio material desde los cortes fijados: desenlace W6.4-S, decisión NC-C4, aceptación B5-E/GT/PC o exposición verificable a recordatorios. Si no hay cambios, mantener pausa sin nuevas escrituras ni informes. P3 reservada; sin nueva cohorte.",
   "completed_tasks": [
     "T01",
     "T03",
@@ -702,9 +702,9 @@
     "observational_record": "research/emergent-methodological-observations.md"
   },
   "last_transaction": {
-    "id": "M2-T23-ANALYTIC-SCREEN-2026-12-13",
-    "record": "LOG.md#m2-t23-analytic-screen-2026-12-13",
-    "verification": "Commit atómico con cinco archivos; cálculo JS desde CP0 público fijado, no solver ni evaluación independiente."
+    "id": "M2-T23-OBSERVATION-PAUSE-2026-12-13",
+    "record": "LOG.md#m2-t23-observation-pause-2026-12-13",
+    "verification": "Four main HEADs unchanged; latest five CI runs per repo completed; state-only suspension recorded atomically with LOG and decisions."
   },
   "partial_tasks": {
     "T08": {
@@ -2028,7 +2028,7 @@
       "live_designer_revision_verified": false
     },
     "longitudinal_focus": {
-      "status": "active",
+      "status": "paused_pending_new_material_evidence",
       "amendment": "decisions/amendments/M2-longitudinal-focus-2026-12-12.md",
       "initial_evidence": "evidence/M2/T23-longitudinal-decision-transitions-01.md",
       "cutoffs": {
@@ -2117,6 +2117,20 @@
         "estimated_gdp_first_step_m3": 0.0003085714285714289,
         "eligible_initial": 68,
         "eligible_estimated_after_flow": 59
+      },
+      "last_observation_check": {
+        "date": "2026-12-13",
+        "main_heads_unchanged": true,
+        "latest_five_ci_runs_each_completed": true,
+        "latest_ci_run_ids": {
+          "nilo-worldlab": 49031429802,
+          "nilo-neurolab": 47658023783,
+          "nilo-bodylab": 49025331415,
+          "chat-monitor": 49028533924
+        },
+        "new_material_evidence": false,
+        "local_activity_unknown": true,
+        "record": "LOG.md#m2-t23-observation-pause-2026-12-13"
       }
     }
   }
