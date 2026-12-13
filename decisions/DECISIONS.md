@@ -323,3 +323,6 @@
 
 
 - 2026-12-13 (M2-T23-INDEPENDENT-PATHS-2026-12-13): STOP de hipótesis/candidata no equivale a cerrar requisito. Permitir línea independiente autorizada preservando límites y requisito no resuelto, sin promover integración ni asumir dependencia satisfecha. Cerrar custodia sin recontar ensayos o inferir medición destino. [Evidencia](../evidence/M2/T23-bounded-independent-paths-14.md). Observación prudencial; sin efecto causal ni nueva cohorte.
+
+
+- 2026-12-13 (M2-T23-REPRESENTATION-BOUNDARY-2026-12-13): en fronteras independientes, distinguir representabilidad contractual de discriminación del consumidor y capacidad; declarar pérdidas antes de probar, sin señales privilegiadas. [Evidencia](../evidence/M2/T23-representation-boundary-15.md). Refinamiento prudencial, no causal ni nueva cohorte.

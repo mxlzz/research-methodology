@@ -541,3 +541,7 @@
 
 ## M2-T23-INDEPENDENT-PATHS-2026-12-13
 - [Caminos independientes](evidence/M2/T23-bounded-independent-paths-14.md): NC-C4 STOP lector, ruta A autorizada según lab, requisito complejo preservado; BodyLab archivo de smoke PASS verificado en job 151095221038, cero nuevos pasos, cribado de actuation estático. WorldLab W6.5 aún sin resultado, Chat Monitor sin exposición. Cortes actualizados; refinamiento prudencial, sin nueva cohorte/gasto/intervención. Readback de optimización previo PASS (HEAD, blob histórico, registro, decisión y handoff), no segundo agente independiente.
+
+
+## M2-T23-REPRESENTATION-BOUNDARY-2026-12-13
+- [Frontera de representación](evidence/M2/T23-representation-boundary-15.md): NC-C5 contrato neutral definido, fixture pendiente; distinguir representabilidad, discriminación y capacidad. WorldLab adaptador preparado sin desenlace, BodyLab sin cambio, monitor sin exposición verificable. Sin ejecución/gasto/intervención.

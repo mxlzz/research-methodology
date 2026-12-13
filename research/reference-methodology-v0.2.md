@@ -97,3 +97,6 @@ La utilidad incremental de estas instrucciones, sus costos y pérdidas potencial
 
 
 [T23: caminos independientes](../evidence/M2/T23-bounded-independent-paths-14.md). Suspender iteraciones de una candidata cuando el valor marginal es insuficiente no implica dar por resuelto el requisito. Avanzar capacidades independientes autorizadas sólo si no dependen de la capacidad no demostrada y se preserva su límite explícito; no promover integración. Una verificación de archivo cierra custodia de evidencia previa, no cuenta como réplica ni medición de entorno destino. NeuroLab y BodyLab ofrecen observaciones prudenciales, no validación causal ni nueva regla obligatoria.
+
+
+[T23: frontera de representación](../evidence/M2/T23-representation-boundary-15.md). En interfaces independientes, comprobar qué información es representable, qué distingue efectivamente el consumidor y qué capacidad se acredita; son niveles diferentes. Declarar pérdida de información y casos no representables antes de probar, conservar comparación directa y evitar señales privilegiadas. No inferir memoria o aprendizaje de inyectividad de la codificación. Contrato NC-C5 aún sin validación, observación prudencial no causal.

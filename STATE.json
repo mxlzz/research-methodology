@@ -20,7 +20,7 @@
     "title": "Decisiones longitudinales materiales y transferencia provisional",
     "acceptance": "Evidencia real de decisiones y consecuencias que refine guía o justifique contraste representativo; no repetir corpus ni intervenir labs."
   },
-  "next_action": "Observar desenlace W6.5, contrato/decisión material NC-C4 ruta A, B5 PC/GT o actuation y exposición verificable; pausar sin novedad. P3 reservada.",
+  "next_action": "Observar desenlace W6.5, fixture/decisión material NC-C5, B5 PC/GT o actuation y exposición verificable; pausar sin novedad. P3 reservada.",
   "completed_tasks": [
     "T01",
     "T03",
@@ -143,21 +143,21 @@
       "amendment": "decisions/amendments/M2-longitudinal-focus-2026-12-12.md",
       "initial_evidence": "evidence/M2/T23-longitudinal-decision-transitions-01.md",
       "cutoffs": {
-        "nilo-worldlab": "aa0a4c4008496abc83e6b52a3bd96e322ee14c5b",
-        "nilo-neurolab": "23df71d6cf1c5c5375fb005a36ae2a66f3a4f113",
+        "nilo-worldlab": "b7e845ddec0ff094803ebaf341bb8be760d25517",
+        "nilo-neurolab": "7450134639295ce2461726185ed52fda058206b7",
         "nilo-bodylab": "bfeccf51e9e74b61b08c93220192b44147313496",
-        "chat-monitor": "0dd235bea1e8c011e8716e73f798e7739ebcc0f7"
+        "chat-monitor": "8c078a9db9c8b57d4d6bb4e81d78e61e83032212"
       },
       "next_questions": [
         "W6.5 operational outcome",
-        "NC-C4 route A neutral stimuli contract/material decision",
+        "NC-C5 neutral stimuli technical fixture or material decision",
         "B5 actual PC/GT or repeatable actuation outcome",
         "Verified exposure to reminders"
       ],
       "new_cohort_admitted": false,
       "observed_new_jobs_dispatched": 0,
       "observed_new_subject_calls": 0,
-      "latest_evidence": "evidence/M2/T23-bounded-independent-paths-14.md",
+      "latest_evidence": "evidence/M2/T23-representation-boundary-15.md",
       "observed_bodylab_pending": {
         "run_id": 49004078808,
         "job_id": 150727411963,
@@ -228,8 +228,9 @@
         "diagnostic_seconds": 11.19,
         "c43_status": "recovered_joint_negative_partial_improvement",
         "strategic_status": "STOP_reader_iterations_V1_binary_retained_dynamic_repertoire_unresolved",
-        "route_a": "lab_recorded_user_authorization_neutral_stimuli_independent_no_integration",
-        "evidence": "evidence/NC_C4_transfer_review_20261213.md"
+        "route_a": "NC_C5_neutral_contract_designed_fixture_preflight_pending",
+        "evidence": "evidence/NC_C4_transfer_review_20261213.md",
+        "route_a_protocol_blob": "26f1f9dd0493cb020508aa7b8eedca7086bfe7df"
       },
       "observed_worldlab_w64s": {
         "status": "supported_limited_lab_dictamen_observed_W6_5_design",
@@ -246,19 +247,13 @@
       "last_observation_check": {
         "date": "2026-12-13",
         "main_heads_unchanged": false,
-        "latest_three_ci_runs_each_completed": true,
-        "latest_ci_run_ids": {
-          "nilo-worldlab": 49115484228,
-          "nilo-neurolab": 47658023783,
-          "nilo-bodylab": 49118837175,
-          "chat-monitor": 49116847454
-        },
         "new_material_evidence": true,
         "local_activity_unknown": true,
-        "record": "evidence/M2/T23-bounded-independent-paths-14.md"
+        "ci_scope": "WorldLab adapter commit push runs empty; monitor prior failure reported, new CI not verified",
+        "record": "evidence/M2/T23-representation-boundary-15.md"
       },
       "observed_worldlab_w65": {
-        "status": "preregistered_no_execution_observed",
+        "status": "adapter_prepared_harness_pending_no_result_observed",
         "protocol_blob": "8be401dd9e6cc793966f39b4d07eba78431842b3"
       }
     }
@@ -280,7 +275,7 @@
       "decisions/amendments/M2-longitudinal-focus-2026-12-12.md"
     ],
     "active_evidence": [
-      "evidence/M2/T23-bounded-independent-paths-14.md"
+      "evidence/M2/T23-representation-boundary-15.md"
     ],
     "reference": "research/reference-methodology-v0.2.md"
   },
@@ -292,10 +287,10 @@
     "meaning": "Instantánea inmutable anterior a la migración: campos y valores íntegros, incluso pendientes históricos, consumos y autorizaciones anteriores. No es estado operativo ni permiso de reejecución. Recuperar sólo campo necesario; las decisiones/enmiendas y el registro histórico conservan precedencia científica."
   },
   "last_transaction": {
-    "id": "M2-T23-INDEPENDENT-PATHS-2026-12-13",
-    "record": "LOG.md#m2-t23-independent-paths-2026-12-13",
-    "evidence": "evidence/M2/T23-bounded-independent-paths-14.md",
-    "previous_id": "OPS-CONTINUITY-2026-12-13",
-    "verification": "Readback de migración PASS; compare de 4 cortes, dictámenes y log BodyLab job 151095221038; sin réplica independiente."
+    "id": "M2-T23-REPRESENTATION-BOUNDARY-2026-12-13",
+    "record": "LOG.md#m2-t23-representation-boundary-2026-12-13",
+    "evidence": "evidence/M2/T23-representation-boundary-15.md",
+    "previous_id": "M2-T23-INDEPENDENT-PATHS-2026-12-13",
+    "verification": "Compare tres repositorios, HEAD BodyLab, protocolo NC-C5 y estados fijados; no réplica ni CI nuevo verificado."
   }
 }
