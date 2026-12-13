@@ -350,3 +350,6 @@
 
 
 - 2026-12-13 (M2-T23-P4-SUFFICIENCY-2026-12-13): cerrar cribado P4 de desarrollo al resolver distinción de suficiencia; no convertir verificación en auditoría exhaustiva rutinaria ni promover mecanismo causal. [Evidencia](../evidence/M2/T23-P4-evidence-sufficiency-23.md). Avanzar síntesis integrada y mantener restricciones.
+
+
+- 2026-12-13 (M2-T23-MATURITY-SYNTHESIS-2026-12-13): consolidar perfil de madurez sin elevar evidencia observacional a causal; no repetir revisión documental ni campaña compacta; P2 siguiente análisis acotado de recuperación contextual. [Evidencia](../evidence/M2/T23-integrated-maturity-P1-P6-24.md).

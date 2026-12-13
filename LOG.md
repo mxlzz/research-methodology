@@ -577,3 +577,7 @@
 
 ## M2-T23-P4-SUFFICIENCY-2026-12-13
 - [Suficiencia P4](evidence/M2/T23-P4-evidence-sufficiency-23.md): recálculos 12165 pasos B5-C, 53248 decisiones NC-B1 y ratios W6.5 coincidentes; distinguir consistencia, resultado y custodia. Cerrar cribado documental; próxima síntesis integrada P1–P6. Sin nueva cohorte ni gasto.
+
+
+## M2-T23-MATURITY-SYNTHESIS-2026-12-13
+- [Madurez integrada P1–P6](evidence/M2/T23-integrated-maturity-P1-P6-24.md): reconciliación de alcance de cohortes, matriz prudencial y reapertura; no promoción. W6.10 activo y NC-B1 smoke técnico. Próximo P2 medición de recuperación contextual. Sin cohorte ni gasto.

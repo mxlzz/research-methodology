@@ -20,7 +20,7 @@
     "title": "Decisiones longitudinales materiales y transferencia provisional",
     "acceptance": "Evidencia real de decisiones y consecuencias que refine guía o justifique contraste representativo; no repetir corpus ni intervenir labs."
   },
-  "next_action": "Síntesis integrada de madurez P1–P6: distinguir evidencia comparativa, límites analíticos, observación y prudencia; matriz compacta de transferencia provisional y condiciones de reapertura; reconciliar v0.2 con resultados posteriores. No nueva cohorte ni cambio de diseñador. Observar novedades materiales de labs en paralelo.",
+  "next_action": "P2: comparar alcance real de recuperación de arranque antes/después de compactación, medir bytes/caracteres y comprobar recuperación de una decisión material con ruta mínima; no inferir tokens ni eficacia causal. Si no discrimina, reservar P2. Observar W6.10, B5-C/GT, NC-B1 y exposición selectivamente. Sin cohorte ni cambio de diseñador.",
   "completed_tasks": [
     "T01",
     "T03",
@@ -97,6 +97,10 @@
           "illustrative_claims": 9,
           "subject_calls": 0,
           "sufficiency_evidence": "evidence/M2/T23-P4-evidence-sufficiency-23.md"
+        },
+        "integrated_maturity": {
+          "status": "provisional_profile_reconciled_no_promotion",
+          "evidence": "evidence/M2/T23-integrated-maturity-P1-P6-24.md"
         }
       },
       "naturalistic": {
@@ -151,8 +155,8 @@
       "amendment": "decisions/amendments/M2-longitudinal-focus-2026-12-12.md",
       "initial_evidence": "evidence/M2/T23-longitudinal-decision-transitions-01.md",
       "cutoffs": {
-        "nilo-worldlab": "7726f2e0a58654bc51f72561554ffa9f2d7cb92d",
-        "nilo-neurolab": "54ea63fcbc636a21c5d86c6b57df879e5343e7b0",
+        "nilo-worldlab": "b01cb217ffc722c96231d5650eeed530d244c0ac",
+        "nilo-neurolab": "bce38547b63a26a1e5c05c5667a11f4bf5313733",
         "nilo-bodylab": "740c7c81ab85c64452d4af671f9221b38ab1c195",
         "chat-monitor": "c452efa6c12c2ddcd554f2754918641e9b2efbef"
       },
@@ -165,7 +169,7 @@
       "new_cohort_admitted": false,
       "observed_new_jobs_dispatched": 0,
       "observed_new_subject_calls": 0,
-      "latest_evidence": "evidence/M2/T23-P4-evidence-sufficiency-23.md",
+      "latest_evidence": "evidence/M2/T23-integrated-maturity-P1-P6-24.md",
       "observed_bodylab_pending": {
         "run_id": 49004078808,
         "job_id": 150727411963,
@@ -282,7 +286,7 @@
         "route_a_fixture_blob": "230ec3cc0d38228dc32f29d362248b16fb249a81",
         "route_a_closure_blob": "79ede593571ad20c047c59cabe14180ba042ba77",
         "route_b": {
-          "status": "candidate_source_frozen_runner_fixture_pending_no_data_reported",
+          "status": "four_arm_smoke_reported_PASS_full_fixture_runner_pending",
           "protocol_blob": "c22eb00711a59dc9d0c0592a7442d3a8eb1bc2c6",
           "preflight_blob": "041ab2ec2060a7939f86e4744ecdd4d3868ddd45"
         }
@@ -304,8 +308,8 @@
         "main_heads_unchanged": false,
         "new_material_evidence": true,
         "local_activity_unknown": true,
-        "ci_scope": "Two new lab preparations, no new jobs independently verified; three arithmetic recalculations",
-        "record": "evidence/M2/T23-P4-evidence-sufficiency-23.md"
+        "ci_scope": "WorldLab job in progress verified, NeuroLab smoke reported; no new scientific results",
+        "record": "evidence/M2/T23-integrated-maturity-P1-P6-24.md"
       },
       "observed_worldlab_w65": {
         "status": "lab_pass_limited_reversible_closed_W6_6_gap_review",
@@ -330,8 +334,10 @@
         "dictamen_blob": "f102627e46bc91b96d25d31a3db70c1e00a6c7ed"
       },
       "observed_worldlab_w610": {
-        "status": "finite_water_protocol_observed_no_result_verified",
-        "protocol_blob": "84190adcb20b7448826d4c7d11d958aa4ab9bee2"
+        "status": "job_in_progress_verified",
+        "protocol_blob": "84190adcb20b7448826d4c7d11d958aa4ab9bee2",
+        "run_id": 49133187602,
+        "job_id": 151140856288
       }
     }
   },
@@ -352,7 +358,7 @@
       "decisions/amendments/M2-longitudinal-focus-2026-12-12.md"
     ],
     "active_evidence": [
-      "evidence/M2/T23-P4-evidence-sufficiency-23.md"
+      "evidence/M2/T23-integrated-maturity-P1-P6-24.md"
     ],
     "reference": "research/reference-methodology-v0.2.md"
   },
@@ -364,10 +370,10 @@
     "meaning": "Instantánea inmutable anterior a la migración: campos y valores íntegros, incluso pendientes históricos, consumos y autorizaciones anteriores. No es estado operativo ni permiso de reejecución. Recuperar sólo campo necesario; las decisiones/enmiendas y el registro histórico conservan precedencia científica."
   },
   "last_transaction": {
-    "id": "M2-T23-P4-SUFFICIENCY-2026-12-13",
-    "record": "LOG.md#m2-t23-p4-sufficiency-2026-12-13",
-    "evidence": "evidence/M2/T23-P4-evidence-sufficiency-23.md",
-    "previous_id": "M2-T23-P4-CLAIM-SCREEN-2026-12-13",
-    "verification": "HEAD cuatro repos, dos protocolos y resultado original; recálculos JS de presupuestos y ratios, no replicación independiente."
+    "id": "M2-T23-MATURITY-SYNTHESIS-2026-12-13",
+    "record": "LOG.md#m2-t23-maturity-synthesis-2026-12-13",
+    "evidence": "evidence/M2/T23-integrated-maturity-P1-P6-24.md",
+    "previous_id": "M2-T23-P4-SUFFICIENCY-2026-12-13",
+    "verification": "Análisis primarios congelados, síntesis P1–P6, seguimiento HEAD cuatro repos y W6.10 job; no nueva ejecución ni evaluación independiente."
   }
 }
