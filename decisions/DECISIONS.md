@@ -380,3 +380,6 @@
 
 
 - 2026-12-13 (M2-T23-LONGITUDINAL-CAMPAIGN-ADMISSION-2026-12-13): admitir campaña longitudinal P1/P4 de tres brazos y ocho bloques tras fixture, mantener resultados previos/criterios y límites; [prerregistro](../evidence/M2/T23-longitudinal-campaign-admission-33.md).
+
+
+- 2026-12-13 (M2-T23-LONGITUDINAL-CAMPAIGN-RESULT-2026-12-13): resultado negativo P4 longitudinal, preservar control libre y no imponer verificación fija/contingente; priorizar contraste P2 real de continuidad según enmienda. [Evidencia](../evidence/M2/T23-longitudinal-campaign-result-34.md). Conciliar gasto estimado y liberar reserva.

@@ -617,3 +617,7 @@
 
 ## M2-T23-LONGITUDINAL-CAMPAIGN-ADMISSION-2026-12-13
 - [Admisión longitudinal](evidence/M2/T23-longitudinal-campaign-admission-33.md): fixture offline 49154945127 PASS, 278 checks, 24 asignaciones, protocolo/8 blobs congelados; campaña exploratoria admitida dentro de USD2.50, despacho único siguiente. Sin llamadas Gemini en fixture.
+
+
+## M2-T23-LONGITUDINAL-CAMPAIGN-RESULT-2026-12-13
+- [Resultado longitudinal](evidence/M2/T23-longitudinal-campaign-result-34.md): 24/24 evaluadas, K C0/P4c/P4f 16/17/15 de24, errores4/5/4, medianas pareadas +22.14/+45.85% tokens; no señal prerregistrada. 204 llamadas/268609 tokens, USD0.07500725 estimados. Cerrar contraste, P2 retoma siguiente; sin promoción.
