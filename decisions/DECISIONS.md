@@ -326,3 +326,6 @@
 
 
 - 2026-12-13 (M2-T23-REPRESENTATION-BOUNDARY-2026-12-13): en fronteras independientes, distinguir representabilidad contractual de discriminación del consumidor y capacidad; declarar pérdidas antes de probar, sin señales privilegiadas. [Evidencia](../evidence/M2/T23-representation-boundary-15.md). Refinamiento prudencial, no causal ni nueva cohorte.
+
+
+- 2026-12-13 (M2-T23-OPPORTUNITY-ASSISTANCE-2026-12-13): distinguir factibilidad bajo oportunidad externamente suministrada de capacidad autónoma para generarla; limitar conclusión al contraste real. [Evidencia](../evidence/M2/T23-opportunity-versus-autonomy-16.md). Observación de diseño, no eficacia demostrada.

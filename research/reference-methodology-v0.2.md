@@ -100,3 +100,6 @@ La utilidad incremental de estas instrucciones, sus costos y pérdidas potencial
 
 
 [T23: frontera de representación](../evidence/M2/T23-representation-boundary-15.md). En interfaces independientes, comprobar qué información es representable, qué distingue efectivamente el consumidor y qué capacidad se acredita; son niveles diferentes. Declarar pérdida de información y casos no representables antes de probar, conservar comparación directa y evitar señales privilegiadas. No inferir memoria o aprendizaje de inyectividad de la codificación. Contrato NC-C5 aún sin validación, observación prudencial no causal.
+
+
+[T23: oportunidad asistida](../evidence/M2/T23-opportunity-versus-autonomy-16.md). Si un ensayo suministra externamente una oportunidad necesaria para una capacidad, declarar y contabilizar ese aporte; éxito de factibilidad no acredita generación autónoma de la oportunidad. Exigir contraste apareado de la intervención sólo cuando se quiera separar causalmente sus efectos, no por rutina. B5-R prerregistrado, sin desenlace; precisión prudencial, no validación causal.

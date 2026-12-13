@@ -144,8 +144,8 @@
       "initial_evidence": "evidence/M2/T23-longitudinal-decision-transitions-01.md",
       "cutoffs": {
         "nilo-worldlab": "b7e845ddec0ff094803ebaf341bb8be760d25517",
-        "nilo-neurolab": "7450134639295ce2461726185ed52fda058206b7",
-        "nilo-bodylab": "bfeccf51e9e74b61b08c93220192b44147313496",
+        "nilo-neurolab": "f94af6254c85cac4be801de53e2b9bdfb895881f",
+        "nilo-bodylab": "9599a5edd93690fa7fb49b7a9b760d70d70137a1",
         "chat-monitor": "8c078a9db9c8b57d4d6bb4e81d78e61e83032212"
       },
       "next_questions": [
@@ -157,7 +157,7 @@
       "new_cohort_admitted": false,
       "observed_new_jobs_dispatched": 0,
       "observed_new_subject_calls": 0,
-      "latest_evidence": "evidence/M2/T23-representation-boundary-15.md",
+      "latest_evidence": "evidence/M2/T23-opportunity-versus-autonomy-16.md",
       "observed_bodylab_pending": {
         "run_id": 49004078808,
         "job_id": 150727411963,
@@ -172,7 +172,8 @@
         "pc_smoke_job_id": 151087867843,
         "pc_smoke_stored_run_id": 49118837175,
         "pc_smoke_stored_job_id": 151095221038,
-        "repeatable_actuation": "static_screen_only_bounded_native_axial_successor_contract_pending"
+        "repeatable_actuation": "B5_R_preregistered_external_returns_no_result_observed",
+        "b5r_protocol_blob": "014cedd35cf33399dea7a1ce10e1cfdbe8553482"
       },
       "p3_empirical_candidate": {
         "status": "reserved_after_real_predictive_screening_no_causal_admission",
@@ -228,9 +229,10 @@
         "diagnostic_seconds": 11.19,
         "c43_status": "recovered_joint_negative_partial_improvement",
         "strategic_status": "STOP_reader_iterations_V1_binary_retained_dynamic_repertoire_unresolved",
-        "route_a": "NC_C5_neutral_contract_designed_fixture_preflight_pending",
+        "route_a": "NC_C5_fixture_contract_frozen_no_result_observed",
         "evidence": "evidence/NC_C4_transfer_review_20261213.md",
-        "route_a_protocol_blob": "26f1f9dd0493cb020508aa7b8eedca7086bfe7df"
+        "route_a_protocol_blob": "26f1f9dd0493cb020508aa7b8eedca7086bfe7df",
+        "route_a_fixture_blob": "230ec3cc0d38228dc32f29d362248b16fb249a81"
       },
       "observed_worldlab_w64s": {
         "status": "supported_limited_lab_dictamen_observed_W6_5_design",
@@ -249,8 +251,8 @@
         "main_heads_unchanged": false,
         "new_material_evidence": true,
         "local_activity_unknown": true,
-        "ci_scope": "WorldLab adapter commit push runs empty; monitor prior failure reported, new CI not verified",
-        "record": "evidence/M2/T23-representation-boundary-15.md"
+        "ci_scope": "No new runs independently checked; two frozen contracts observed",
+        "record": "evidence/M2/T23-opportunity-versus-autonomy-16.md"
       },
       "observed_worldlab_w65": {
         "status": "adapter_prepared_harness_pending_no_result_observed",
@@ -275,7 +277,7 @@
       "decisions/amendments/M2-longitudinal-focus-2026-12-12.md"
     ],
     "active_evidence": [
-      "evidence/M2/T23-representation-boundary-15.md"
+      "evidence/M2/T23-opportunity-versus-autonomy-16.md"
     ],
     "reference": "research/reference-methodology-v0.2.md"
   },
@@ -287,10 +289,10 @@
     "meaning": "Instantánea inmutable anterior a la migración: campos y valores íntegros, incluso pendientes históricos, consumos y autorizaciones anteriores. No es estado operativo ni permiso de reejecución. Recuperar sólo campo necesario; las decisiones/enmiendas y el registro histórico conservan precedencia científica."
   },
   "last_transaction": {
-    "id": "M2-T23-REPRESENTATION-BOUNDARY-2026-12-13",
-    "record": "LOG.md#m2-t23-representation-boundary-2026-12-13",
-    "evidence": "evidence/M2/T23-representation-boundary-15.md",
-    "previous_id": "M2-T23-INDEPENDENT-PATHS-2026-12-13",
-    "verification": "Compare tres repositorios, HEAD BodyLab, protocolo NC-C5 y estados fijados; no réplica ni CI nuevo verificado."
+    "id": "M2-T23-OPPORTUNITY-ASSISTANCE-2026-12-13",
+    "record": "LOG.md#m2-t23-opportunity-assistance-2026-12-13",
+    "evidence": "evidence/M2/T23-opportunity-versus-autonomy-16.md",
+    "previous_id": "M2-T23-REPRESENTATION-BOUNDARY-2026-12-13",
+    "verification": "HEAD cuatro repositorios, compare dos y lectura de contratos congelados; no ejecución ni auditoría independiente."
   }
 }

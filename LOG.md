@@ -545,3 +545,7 @@
 
 ## M2-T23-REPRESENTATION-BOUNDARY-2026-12-13
 - [Frontera de representación](evidence/M2/T23-representation-boundary-15.md): NC-C5 contrato neutral definido, fixture pendiente; distinguir representabilidad, discriminación y capacidad. WorldLab adaptador preparado sin desenlace, BodyLab sin cambio, monitor sin exposición verificable. Sin ejecución/gasto/intervención.
+
+
+## M2-T23-OPPORTUNITY-ASSISTANCE-2026-12-13
+- [Oportunidad asistida](evidence/M2/T23-opportunity-versus-autonomy-16.md): B5-R congela retornos externos y alcance de factibilidad, NC-C5 congela fixture técnico; ambos sin resultados. Distinguir oportunidad suministrada de autonomía, comparador apareado sólo según pregunta. Sin intervención, gasto ni corrida.
