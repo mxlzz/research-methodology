@@ -353,3 +353,6 @@
 
 
 - 2026-12-13 (M2-T23-MATURITY-SYNTHESIS-2026-12-13): consolidar perfil de madurez sin elevar evidencia observacional a causal; no repetir revisión documental ni campaña compacta; P2 siguiente análisis acotado de recuperación contextual. [Evidencia](../evidence/M2/T23-integrated-maturity-P1-P6-24.md).
+
+
+- 2026-12-13 (M2-T23-P2-RECOVERY-SCOPE-2026-12-13): conservar reducción documental medible y límites de herramienta, no extrapolar a tokens ni eficacia; cerrar cribado P2, mantener recuperación proporcional. [Evidencia](../evidence/M2/T23-P2-context-recovery-scope-25.md). Sin nueva campaña, gasto o cambio de diseñador.

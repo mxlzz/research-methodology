@@ -112,3 +112,6 @@ La utilidad incremental de estas instrucciones, sus costos y pérdidas potencial
 
 
 [T23: madurez integrada P1–P6](../evidence/M2/T23-integrated-maturity-P1-P6-24.md). Perfil de transferencia prudencial reconciliado: P6 evidencia comparativa exploratoria contra imposición compacta; P1 y P4 sin promoción (T21 primaria NA, sensibilidad insuficiente); P2 recuperación posible sin beneficio incremental demostrado; P3 frecuencia/efecto causal desconocidos; P5 reservado sin señal de integración. Recomendaciones proporcionales, condiciones de reapertura y fuentes en matriz vinculada. Mantener M2, no promover ni modificar diseñador.
+
+
+[T23: alcance de recuperación P2](../evidence/M2/T23-P2-context-recovery-scope-25.md). Estado operativo −81.09% de bytes y núcleo AGENTS+STATE −74.40% entre revisiones fijadas; respaldo exacto y una decisión crítica recuperada. Diferenciar selección de contexto, transferencia efectiva del conector y tokens; no atribuir eficacia causal ni optimizar documentación por inercia. Observación documental, P2 no promovida.

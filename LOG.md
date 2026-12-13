@@ -581,3 +581,7 @@
 
 ## M2-T23-MATURITY-SYNTHESIS-2026-12-13
 - [Madurez integrada P1–P6](evidence/M2/T23-integrated-maturity-P1-P6-24.md): reconciliación de alcance de cohortes, matriz prudencial y reapertura; no promoción. W6.10 activo y NC-B1 smoke técnico. Próximo P2 medición de recuperación contextual. Sin cohorte ni gasto.
+
+
+## M2-T23-P2-RECOVERY-SCOPE-2026-12-13
+- [Recuperación P2](evidence/M2/T23-P2-context-recovery-scope-25.md): STATE 83897→15866 bytes, núcleo −74.40%, respaldo exacto y decisión de autorización recuperada; distinguir lectura selectiva hipotética y LOG completo real. W6.10 inconcluso, NC-B1 runner congelado. Cerrar cribado P2 sin promoción; siguiente P1/P3 oportunidad discriminante.
