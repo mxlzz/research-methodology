@@ -20,7 +20,7 @@
     "title": "Decisiones longitudinales materiales y transferencia provisional",
     "acceptance": "Evidencia real de decisiones y consecuencias que refine guía o justifique contraste representativo; no repetir corpus ni intervenir labs."
   },
-  "next_action": "P2: despachar fixture offline único de integración (sin Gemini/custodia), comprobar reinicio efectivo y fuentes; si PASS admitir/prerregistrar y lanzar una vez campaña 24 posiciones. Mantener presupuesto USD5 y reserva USD3.30. No cambiar HEAD durante ejecución.",
+  "next_action": "P2: despachar exclusivamente solicitud gemini-t23-p2-campaign-01 con HEAD canónico admitido; confirmar run ID. Conciliar resultado terminal y consumo antes de modificar HEAD. Aplicar criterios prerregistrados H0-C0I y H1-H0, exposición real a reinicio y forma de nota; 24 asignaciones, reserva USD3.30.",
   "completed_tasks": [
     "T01",
     "T03",
@@ -141,17 +141,17 @@
         "followup_evidence": "evidence/M2/T23-longitudinal-decision-transitions-01.md"
       },
       "controlled": {
-        "status": "T23_P2_integration_frozen_offline_fixture_pending",
+        "status": "T23_P2_campaign_admitted",
         "priority": [
           "P2"
         ],
         "conditional": [
           "P3"
         ],
-        "new_execution_authorized": false,
+        "new_execution_authorized": true,
         "candidate_evaluation": "evidence/M2/T22-external-design-and-proxy-validation-03.md",
-        "exact_cases_selected": false,
-        "preregistered": false,
+        "exact_cases_selected": true,
+        "preregistered": true,
         "independent_inference_route_admitted": true,
         "last_cohort": "evidence/M2/T23-longitudinal-campaign-result-34.md",
         "experimental_refocus": {
@@ -217,7 +217,7 @@
         },
         "next_experiment": {
           "mechanism": "P2",
-          "status": "integration_prepared_fixture_pending",
+          "status": "admitted_pending_dispatch",
           "comparators": [
             "C0I",
             "H0",
@@ -225,9 +225,9 @@
           ],
           "evidence": "evidence/M2/T23-P2-interrupted-context-integration-35.md",
           "resource_margin_usd": 4.5688255,
-          "admitted": false,
-          "preregistered": false,
-          "private_source_commit": "cc0924ef0e220d3606aee25d00bfbb6cc2a28845",
+          "admitted": true,
+          "preregistered": true,
+          "private_source_commit": "aae4b42a1364f776a767f32aeeb5a82dda8af02c",
           "source_blobs": {
             "driver.py": "be2d44aa238249e952f2aee32e653ed160414725",
             "instrument.js": "c430b97a9066670c267bbed02ff7d9056c6211c7",
@@ -247,7 +247,16 @@
           "verify_request": "gemini-t23-p2-verify-01",
           "campaign_request": "gemini-t23-p2-campaign-01",
           "opportunity": "two_line_exact_action_switch_all_four_regimes_min_gap_0.177888",
-          "resource_status": "within_conservative_autonomous_budget_runner_historical_free_only"
+          "resource_status": "within_conservative_autonomous_budget_runner_historical_free_only",
+          "original_source_commit": "cc0924ef0e220d3606aee25d00bfbb6cc2a28845",
+          "fixture": {
+            "run_id": 49157949091,
+            "job_id": 151219792383,
+            "request_commit": "aae4b42a1364f776a767f32aeeb5a82dda8af02c",
+            "pass": true,
+            "checks": 295
+          },
+          "admission_evidence": "evidence/M2/T23-P2-campaign-admission-36.md"
         }
       }
     },
@@ -505,7 +514,7 @@
       "decisions/amendments/M2-longitudinal-focus-2026-12-12.md"
     ],
     "active_evidence": [
-      "evidence/M2/T23-P2-interrupted-context-integration-35.md"
+      "evidence/M2/T23-P2-campaign-admission-36.md"
     ],
     "reference": "research/reference-methodology-v0.2.md"
   },
@@ -517,10 +526,10 @@
     "meaning": "Instantánea inmutable anterior a la migración: campos y valores íntegros, incluso pendientes históricos, consumos y autorizaciones anteriores. No es estado operativo ni permiso de reejecución. Recuperar sólo campo necesario; las decisiones/enmiendas y el registro histórico conservan precedencia científica."
   },
   "last_transaction": {
-    "id": "M2-T23-P2-INTEGRATION-2026-12-13",
-    "record": "LOG.md#m2-t23-p2-integration-2026-12-13",
-    "evidence": "evidence/M2/T23-P2-interrupted-context-integration-35.md",
-    "previous_id": "M2-T23-LONGITUDINAL-CAMPAIGN-RESULT-2026-12-13",
-    "verification": "Cribados analíticos ejecutados y negativos preservados, oportunidad dos líneas, fuente privada/8 blobs verificados. Fixture remoto pendiente; no sujetos."
+    "id": "M2-T23-P2-CAMPAIGN-ADMISSION-2026-12-13",
+    "record": "LOG.md#m2-t23-p2-campaign-admission-2026-12-13",
+    "evidence": "evidence/M2/T23-P2-campaign-admission-36.md",
+    "previous_id": "M2-T23-P2-INTEGRATION-2026-12-13",
+    "verification": "Fixture offline privado 295 checks, ocho blobs y única solicitud verificados; admisión/prerregistro antes de inferencia."
   }
 }

@@ -625,3 +625,7 @@
 
 ## M2-T23-P2-INTEGRATION-2026-12-13
 - [P2 integración y oportunidad](evidence/M2/T23-P2-interrupted-context-integration-35.md): dos cribados una línea insuficientes; dos líneas invierten asignación según evidencia en cuatro regímenes. Integración privada de 24 posiciones con reinicios efectivos, fixture offline siguiente, reserva USD3.30. Sin inferencia.
+
+
+## M2-T23-P2-CAMPAIGN-ADMISSION-2026-12-13
+- [Admisión P2](evidence/M2/T23-P2-campaign-admission-36.md): fixture 49157949091 PASS, 295 checks, 24 posiciones, criterio y banco congelados. Comparaciones H0-C0I y H1-H0, reserva USD3.30. Despacho único siguiente.
