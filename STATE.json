@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "project": "research-methodology",
-  "status": "M2_T23_longitudinal_focus_active",
+  "status": "M2_T23_bounded_exploration_closed_scope_decision_required",
   "design_approval": {
     "date": "2026-11-27",
     "confirmed": true,
@@ -10,17 +10,17 @@
   "phase": "M2",
   "gate": {
     "id": "M2",
-    "status": "M2_reviewed_no_M3_M4_H0_archival_transfer_probe",
-    "evidence": "decisions/amendments/M2-longitudinal-focus-2026-12-12.md",
-    "scope": "M2 selective longitudinal exploration only; no combination, no formal confirmation, review bounded closure after transfer probe"
+    "status": "M2_bounded_review_complete_no_M3_M4_M5",
+    "evidence": "evidence/M2/T23-H0T-archival-transfer-result-45.md",
+    "scope": "Exploración longitudinal acotada cerrada; entrega provisional; no confirmación, combinación, implementación ni cierre general"
   },
   "current_task": {
     "id": "T23",
-    "status": "in_progress",
+    "status": "completed_bounded",
     "title": "Decisiones longitudinales materiales y transferencia provisional",
     "acceptance": "Evidencia real de decisiones y consecuencias que refine guía o justifique contraste representativo; no repetir corpus ni intervenir labs."
   },
-  "next_action": "H0T: despachar una sola solicitud gemini-t23-h0t-campaign-01 con HEAD admitido, fixture offline obligatorio antes de inferencia. Confirmar run, no modificar HEAD hasta terminal. Evaluar 12 asignaciones, criterios/exposición de transferencia y recursos. Reserva USD1.10. Cerrar prueba y revisar alcance/entrega M2 sin variantes por inercia; no M3/M4/M5 ni intervención diseñador.",
+  "next_action": "Decisión crítica de alcance: aceptar entrega provisional v0.2 y suspender contrastes hasta evidencia material nueva, o autorizar fase inédita de confirmación/transferencia con diseño y recursos explícitos. No repetir H0T ni abrir M3/M4/M5 sin autorización; no modificar diseñador/labs/ASR.",
   "completed_tasks": [
     "T01",
     "T03",
@@ -42,7 +42,8 @@
     "T19",
     "T20",
     "T21",
-    "T22"
+    "T22",
+    "T23"
   ],
   "partial_tasks": {
     "T08": {
@@ -51,7 +52,13 @@
       "evidence": "evidence/E01/T09-packet-preparation-01.md"
     }
   },
-  "blockers": [],
+  "blockers": [
+    {
+      "type": "scope_authorization",
+      "reason": "Alcance experimental longitudinal vigente agotado; no nueva incertidumbre admitida que justifique repetir; objetivo general no confirmado",
+      "evidence": "evidence/M2/T23-H0T-archival-transfer-result-45.md"
+    }
+  ],
   "constraints": [
     "No ejecutar E01 antes de T07 y puerta M0",
     "No modificar diseñador vigente",
@@ -76,13 +83,13 @@
       "autonomous_allocation_authorized": true,
       "allocation_authorization_date": "2026-12-13",
       "allocation_authorization_evidence": "evidence/M2/T23-budget-authorization-and-integration-32.md",
-      "new_campaign_reserve_usd": 1.1,
+      "new_campaign_reserve_usd": 0,
       "previous_unknown_cost_reserve_usd": 0.01,
-      "latest_campaign_cost_estimated_usd": 0.04113375,
-      "latest_campaign_conservative_usd": 0.22815,
-      "available_conservative_estimate_usd": 2.114677
+      "latest_campaign_cost_estimated_usd": 0.0203535,
+      "latest_campaign_conservative_usd": 0.089631,
+      "available_conservative_estimate_usd": 2.025046
     },
-    "estimated_known_total_usd": 0.5799804999999999,
+    "estimated_known_total_usd": 0.600334,
     "rule": "Techo USD5 acumulado, asignación autónoma; saldo nominal y conservador estimados, no factura. Sin recarga/runner pago. Reconciliar uso y reservas antes de campaña; no solicitar permiso rutinario dentro del techo."
   },
   "reference_strategy": {
@@ -91,11 +98,11 @@
     "reference": "research/reference-methodology-v0.2.md",
     "version": "0.2_provisional",
     "three_lines": {
-      "status": "approved_longitudinal_focus_active",
+      "status": "bounded_longitudinal_exploration_closed_provisional_delivery",
       "amendment": "decisions/amendments/M2-three-lines-naturalistic-2026-12-10.md",
       "methodology": {
         "path": "research/reference-methodology-v0.2.md",
-        "status": "provisional_unchanged_no_routine_refinement",
+        "status": "provisional_updated_H0T_scope_limited",
         "refinement_evidence": "evidence/M2/T22-naturalistic-sequences-and-decision-rules-02.md",
         "external_evidence": "evidence/M2/T22-external-design-and-proxy-validation-03.md",
         "continuity_rule": "global_triage_before_waiting",
@@ -124,6 +131,10 @@
         "strategic_consolidation": {
           "status": "screens_closed_group_by_material_decisions",
           "evidence": "evidence/M2/T23-strategic-consolidation-29.md"
+        },
+        "h0_transfer": {
+          "status": "criterion_not_met_no_universal_handoff",
+          "evidence": "evidence/M2/T23-H0T-archival-transfer-result-45.md"
         }
       },
       "naturalistic": {
@@ -141,20 +152,18 @@
         "followup_evidence": "evidence/M2/T23-longitudinal-decision-transitions-01.md"
       },
       "controlled": {
-        "status": "T23_H0T_archival_transfer_admitted_conditional_offline_gate",
-        "priority": [
-          "P2_H0_archival_transfer_probe"
-        ],
+        "status": "H0T_completed_no_promotion_scope_review_required",
+        "priority": [],
         "conditional": [
-          "M2_scope_closure_review_after_H0T",
+          "new_scope_requires_authorization",
           "P5_not_admitted_without_second_signal"
         ],
-        "new_execution_authorized": true,
+        "new_execution_authorized": false,
         "candidate_evaluation": "evidence/M2/T22-external-design-and-proxy-validation-03.md",
         "exact_cases_selected": true,
         "preregistered": true,
         "independent_inference_route_admitted": true,
-        "last_cohort": "evidence/M2/T23-P1-delayed-discovery-result-43.md",
+        "last_cohort": "evidence/M2/T23-H0T-archival-transfer-result-45.md",
         "experimental_refocus": {
           "status": "local_policy_comparison_complete_negative_candidate_admission",
           "evidence": "evidence/M2/T23-experimental-refocus-and-calibration-policy-30.md",
@@ -451,7 +460,7 @@
         },
         "transfer_probe": {
           "mechanism": "P2_H0",
-          "status": "admitted_pending_dispatch",
+          "status": "completed_criterion_not_met_no_promotion",
           "scope": "archival_transfer_exploratory_not_M4",
           "comparators": [
             "C0I",
@@ -479,7 +488,32 @@
           "resource_margin_usd": 2.114677,
           "campaign_request": "gemini-t23-h0t-campaign-01",
           "admission_evidence": "evidence/M2/T23-integrated-gate-review-and-H0-transfer-admission-44.md",
-          "after_result": "review_limited_M2_closure_and_transfer_no_more_variants_by_inertia"
+          "after_result": "review_limited_M2_closure_and_transfer_no_more_variants_by_inertia",
+          "run_id": 49174082061,
+          "job_id": 151271414969,
+          "request_commit": "3c4ef45a50daad57085ee4bfee814bb67b8522c3",
+          "result_evidence": "evidence/M2/T23-H0T-archival-transfer-result-45.md",
+          "completed": 12,
+          "evaluated": 12,
+          "verified_resets": 12,
+          "known_calls": 80,
+          "known_tokens": 59754,
+          "nominal_cost_usd": 0.0203535,
+          "pending_usage": false,
+          "fixture": {
+            "pass": true,
+            "checks": 17
+          },
+          "signal": {
+            "k_delta": 2,
+            "improved_blocks": 2,
+            "error_delta": -1,
+            "coverage_delta": 1,
+            "median_paired_token_pct": 102.76217734096554,
+            "exposure_pass": true,
+            "criterion_pass": false,
+            "notes_read_explicit": 0
+          }
         }
       }
     },
@@ -500,7 +534,7 @@
       "live_designer_revision_verified": false
     },
     "longitudinal_focus": {
-      "status": "active",
+      "status": "bounded_review_closed_no_new_material_admission",
       "amendment": "decisions/amendments/M2-longitudinal-focus-2026-12-12.md",
       "initial_evidence": "evidence/M2/T23-longitudinal-decision-transitions-01.md",
       "cutoffs": {
@@ -510,9 +544,8 @@
         "chat-monitor": "288bd29c60515da2965ff49509adbcc034c6797f"
       },
       "next_questions": [
-        "H0 transferability to staged archived scientific decisions; no repeat of synthetic P2R",
-        "Material new outcome only if changes applicability or closure",
-        "Verified reminder exposure only if independently available"
+        "New material evidence only if it changes applicability or supports a newly authorized contrast",
+        "Critical scope decision on confirmation or provisional delivery"
       ],
       "new_cohort_admitted": false,
       "observed_new_jobs_dispatched": 0,
@@ -736,6 +769,7 @@
       "decisions/amendments/M2-longitudinal-focus-2026-12-12.md"
     ],
     "active_evidence": [
+      "evidence/M2/T23-H0T-archival-transfer-result-45.md",
       "evidence/M2/T23-integrated-gate-review-and-H0-transfer-admission-44.md"
     ],
     "reference": "research/reference-methodology-v0.2.md"
@@ -748,10 +782,10 @@
     "meaning": "Instantánea inmutable anterior a la migración: campos y valores íntegros, incluso pendientes históricos, consumos y autorizaciones anteriores. No es estado operativo ni permiso de reejecución. Recuperar sólo campo necesario; las decisiones/enmiendas y el registro histórico conservan precedencia científica."
   },
   "last_transaction": {
-    "id": "M2-T23-GATE-REVIEW-H0T-ADMISSION-2026-12-13",
-    "record": "LOG.md#m2-t23-gate-review-h0t-admission-2026-12-13",
-    "evidence": "evidence/M2/T23-integrated-gate-review-and-H0-transfer-admission-44.md",
-    "previous_id": "M2-T23-P1-DISCOVERY-RESULT-2026-12-13",
-    "verification": "Mapa N1–N7, cohortes, cinco resultados recientes y puertas cotejados; observación selectiva y banco privado de evidencia real fijados; admisión condicionada a fixture, no inferencia."
+    "id": "M2-T23-H0T-RESULT-LIMITED-M2-REVIEW-2026-12-13",
+    "record": "LOG.md#m2-t23-h0t-result-limited-m2-review-2026-12-13",
+    "evidence": "evidence/M2/T23-H0T-archival-transfer-result-45.md",
+    "previous_id": "M2-T23-GATE-REVIEW-H0T-ADMISSION-2026-12-13",
+    "verification": "Run/job terminal success; fixture 17 PASS and seven blobs match, 12 actor/eval IDs matched; criterion/exposure and resource arithmetic reconciled; limited M2 scope review, no further dispatch."
   }
 }

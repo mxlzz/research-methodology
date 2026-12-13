@@ -661,3 +661,7 @@
 
 ## M2-T23-GATE-REVIEW-H0T-ADMISSION-2026-12-13
 - [Revisión M2 y H0T](evidence/M2/T23-integrated-gate-review-and-H0-transfer-admission-44.md): 162/161/152 entregas, cinco campañas longitudinales, N1–N7 con límites; H0 única señal aceptada. No combinación/confirmación, no más variantes del mismo banco. Seis casos de evidencia archivada real en tres dominios, 12 posiciones, admisión condicionada a fixture, reserva USD1.10. Observación de labs selectiva, sin intervención.
+
+
+## M2-T23-H0T-RESULT-LIMITED-M2-REVIEW-2026-12-13
+- [H0T resultado y revisión acotada](evidence/M2/T23-H0T-archival-transfer-result-45.md): 12/12 evaluadas, K29/31, errores5/4, cobertura34/35, mediana tokens +102.76%, exposición PASS, criterio no satisfecho. 80 llamadas/59754 tokens, USD0.0203535 nominal. Sin duplicar despacho. Cerrar alcance exploratorio T23/M2, preservar señal P2R y negativos, entrega v0.2 provisional; decisión crítica de alcance antes de confirmación/transferencia.

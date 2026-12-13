@@ -413,3 +413,6 @@
 
 
 - 2026-12-13 (M2-T23-GATE-REVIEW-H0T-ADMISSION-2026-12-13): alineación parcial con avance sustantivo; preservar negativos, no promover M3/M4. Una prueba acotada de transferencia H0 frente a libre con registros archivados; no confundir retrospectiva con confirmación ni actividad con conocimiento. Cerrar/revisar alcance tras resultado, no reiterar por inercia. [Evidencia y prerregistro](../evidence/M2/T23-integrated-gate-review-and-H0-transfer-admission-44.md).
+
+
+- 2026-12-13 (M2-T23-H0T-RESULT-LIMITED-M2-REVIEW-2026-12-13): H0T no satisface criterio de utilidad pese a +2 K y -1 error, costo de tokens aproximadamente doble. No imponer traspaso universal ni rescatar por secundarias. Cerrar alcance exploratorio vigente, conservar límites P2R y restantes mecanismos; no declarar objetivo general cumplido, no M3/M4/M5 ni cambios de diseñador. Solicitar sólo decisión de alcance, no asignación rutinaria. [Evidencia](../evidence/M2/T23-H0T-archival-transfer-result-45.md).
