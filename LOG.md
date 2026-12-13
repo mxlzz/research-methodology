@@ -501,3 +501,7 @@
 
 ## M2-T23-CONTRAST-VALIDITY-2026-12-12
 - [Seguimiento focalizado](evidence/M2/T23-longitudinal-contrast-validity-07.md): W6.4 preflight PASS, 270/510 intentos, inconcluso por activity, sin contraste G2; archivo y fallo CI verificados. B5-E-O fine 12340 pasos/11 casos, equivalencia/refinamiento y verificación final offline PASS (49025331415). Sin aceptación GT/PC ni exposición real a recordatorios, NeuroLab sin cambio de LOG. No duplicar evidencia de velocidad; guía precisada, cero nuevos sujetos/jobs/gasto. Cortes actualizados.
+
+
+## M2-T23-JOINT-VALIDITY-2026-12-13
+- [Desenlaces y diagnóstico agrupados](evidence/M2/T23-joint-validity-and-diagnostic-reuse-08.md): NC-C4.1 PASS limitado, C4.2 negativo conjunto 0/4, diagnóstico offline 11.19s con rival privilegiado no desplegable; W6.4-R 510 intentos, ambos activity false pese a evaporación positiva, archivo y log comprobados, G2 no evaluado. Guía refinada por suficiencia conjunta y diagnóstico de ambos brazos. No nueva cohorte, gasto ni intervención. BodyLab sin cambio y Chat Monitor sin exposición real verificable.
