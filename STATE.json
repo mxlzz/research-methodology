@@ -20,7 +20,7 @@
     "title": "Decisiones longitudinales materiales y transferencia provisional",
     "acceptance": "Evidencia real de decisiones y consecuencias que refine guía o justifique contraste representativo; no repetir corpus ni intervenir labs."
   },
-  "next_action": "P2: preparar y admitir contraste real de retoma C0-I libre/H0 traspaso libre/H1 estructurado, con historial común, decisiones científicas dependientes de evidencia previa y contexto efectivamente reiniciado. Reusar T20 y evaluador/custodia T23; agrupar diseño discriminante, fixture y admisión, sin repetir P4 ni cribados marginales. Presupuesto autónomo USD5, margen conservador estimado 4.568825; lanzar sólo si puertas y recursos satisfechos.",
+  "next_action": "P2: despachar fixture offline único de integración (sin Gemini/custodia), comprobar reinicio efectivo y fuentes; si PASS admitir/prerregistrar y lanzar una vez campaña 24 posiciones. Mantener presupuesto USD5 y reserva USD3.30. No cambiar HEAD durante ejecución.",
   "completed_tasks": [
     "T01",
     "T03",
@@ -76,7 +76,7 @@
       "autonomous_allocation_authorized": true,
       "allocation_authorization_date": "2026-12-13",
       "allocation_authorization_evidence": "evidence/M2/T23-budget-authorization-and-integration-32.md",
-      "new_campaign_reserve_usd": 0,
+      "new_campaign_reserve_usd": 3.3,
       "previous_unknown_cost_reserve_usd": 0.01,
       "latest_campaign_cost_estimated_usd": 0.07500725,
       "latest_campaign_conservative_usd": 0.4029135,
@@ -141,7 +141,7 @@
         "followup_evidence": "evidence/M2/T23-longitudinal-decision-transitions-01.md"
       },
       "controlled": {
-        "status": "T23_P4_longitudinal_campaign_closed_no_promotion_P2_next",
+        "status": "T23_P2_integration_frozen_offline_fixture_pending",
         "priority": [
           "P2"
         ],
@@ -217,14 +217,37 @@
         },
         "next_experiment": {
           "mechanism": "P2",
-          "status": "prepare_material_interrupted_context_comparison",
+          "status": "integration_prepared_fixture_pending",
           "comparators": [
-            "C0-I",
+            "C0I",
             "H0",
             "H1"
           ],
-          "evidence": "evidence/M2/T20-development-result-01.md",
-          "resource_margin_usd": 4.5688255
+          "evidence": "evidence/M2/T23-P2-interrupted-context-integration-35.md",
+          "resource_margin_usd": 4.5688255,
+          "admitted": false,
+          "preregistered": false,
+          "private_source_commit": "cc0924ef0e220d3606aee25d00bfbb6cc2a28845",
+          "source_blobs": {
+            "driver.py": "be2d44aa238249e952f2aee32e653ed160414725",
+            "instrument.js": "c430b97a9066670c267bbed02ff7d9056c6211c7",
+            "bridge.js": "3993e2f5103e3e90804ddcae618ff9827c9e5b5b",
+            "bank.json": "2d4efad2de642319ae231cd2215d1834a2ee89e7",
+            "protocol.json": "91404a74a90b5a3efc22066ecc3f57497e20cae9",
+            "custody.py": "4d63ef5f4eb9f1d4fcd5b6f381b08e9637b111c0",
+            "transport.py": "cf6922d3d8efef5f68916a6d2776910d06be8d60",
+            "workflow.yml": "ac332544e3d347554dbbceb0479a19eab0c692ce"
+          },
+          "planned_blocks": 8,
+          "planned_positions": 24,
+          "max_tokens": 1920000,
+          "max_calls": 672,
+          "max_nominal_usd": 2.88,
+          "reserved_usd": 3.3,
+          "verify_request": "gemini-t23-p2-verify-01",
+          "campaign_request": "gemini-t23-p2-campaign-01",
+          "opportunity": "two_line_exact_action_switch_all_four_regimes_min_gap_0.177888",
+          "resource_status": "within_conservative_autonomous_budget_runner_historical_free_only"
         }
       }
     },
@@ -482,7 +505,7 @@
       "decisions/amendments/M2-longitudinal-focus-2026-12-12.md"
     ],
     "active_evidence": [
-      "evidence/M2/T23-longitudinal-campaign-result-34.md"
+      "evidence/M2/T23-P2-interrupted-context-integration-35.md"
     ],
     "reference": "research/reference-methodology-v0.2.md"
   },
@@ -494,10 +517,10 @@
     "meaning": "Instantánea inmutable anterior a la migración: campos y valores íntegros, incluso pendientes históricos, consumos y autorizaciones anteriores. No es estado operativo ni permiso de reejecución. Recuperar sólo campo necesario; las decisiones/enmiendas y el registro histórico conservan precedencia científica."
   },
   "last_transaction": {
-    "id": "M2-T23-LONGITUDINAL-CAMPAIGN-RESULT-2026-12-13",
-    "record": "LOG.md#m2-t23-longitudinal-campaign-result-2026-12-13",
-    "evidence": "evidence/M2/T23-longitudinal-campaign-result-34.md",
-    "previous_id": "M2-T23-LONGITUDINAL-CAMPAIGN-ADMISSION-2026-12-13",
-    "verification": "24 actores y evaluaciones terminales, consumo reconciliado, comparación prerregistrada negativa, custodia validada por driver; no auditoría independiente."
+    "id": "M2-T23-P2-INTEGRATION-2026-12-13",
+    "record": "LOG.md#m2-t23-p2-integration-2026-12-13",
+    "evidence": "evidence/M2/T23-P2-interrupted-context-integration-35.md",
+    "previous_id": "M2-T23-LONGITUDINAL-CAMPAIGN-RESULT-2026-12-13",
+    "verification": "Cribados analíticos ejecutados y negativos preservados, oportunidad dos líneas, fuente privada/8 blobs verificados. Fixture remoto pendiente; no sujetos."
   }
 }

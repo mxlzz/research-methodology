@@ -621,3 +621,7 @@
 
 ## M2-T23-LONGITUDINAL-CAMPAIGN-RESULT-2026-12-13
 - [Resultado longitudinal](evidence/M2/T23-longitudinal-campaign-result-34.md): 24/24 evaluadas, K C0/P4c/P4f 16/17/15 de24, errores4/5/4, medianas pareadas +22.14/+45.85% tokens; no señal prerregistrada. 204 llamadas/268609 tokens, USD0.07500725 estimados. Cerrar contraste, P2 retoma siguiente; sin promoción.
+
+
+## M2-T23-P2-INTEGRATION-2026-12-13
+- [P2 integración y oportunidad](evidence/M2/T23-P2-interrupted-context-integration-35.md): dos cribados una línea insuficientes; dos líneas invierten asignación según evidencia en cuatro regímenes. Integración privada de 24 posiciones con reinicios efectivos, fixture offline siguiente, reserva USD3.30. Sin inferencia.

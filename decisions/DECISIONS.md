@@ -383,3 +383,6 @@
 
 
 - 2026-12-13 (M2-T23-LONGITUDINAL-CAMPAIGN-RESULT-2026-12-13): resultado negativo P4 longitudinal, preservar control libre y no imponer verificación fija/contingente; priorizar contraste P2 real de continuidad según enmienda. [Evidencia](../evidence/M2/T23-longitudinal-campaign-result-34.md). Conciliar gasto estimado y liberar reserva.
+
+
+- 2026-12-13 (M2-T23-P2-INTEGRATION-2026-12-13): contrastar exigencia y estructura de traspaso por separado, herramientas e historial comunes, no forzar avance. [Diseño/criterios](../evidence/M2/T23-P2-interrupted-context-integration-35.md). Admisión condicionada a fixture, sin cambio de mandato.
