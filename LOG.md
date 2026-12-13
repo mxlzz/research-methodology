@@ -649,3 +649,7 @@
 
 ## M2-T23-P3-DIRECTION-RESULT-2026-12-13
 - [P3 resultado](evidence/M2/T23-P3-direction-result-41.md): 18/18 evaluadas, K18/11/16, fija negativa, contingente inconclusa por 2/6 exposición; 203 llamadas/292726 tokens, USD0.08174025. Cerrar configuración y priorizar P1 descubrimiento tardío.
+
+
+## M2-T23-P1-DISCOVERY-ADMISSION-2026-12-13
+- [P1 oportunidad y admisión](evidence/M2/T23-P1-delayed-discovery-admission-42.md): descubrimiento de configuraciones robustas con desafíos demorados, cuatro regímenes heterogéneos y 16 posiciones C0/E1. Oráculo15/brazo, fixture+ejecución agrupados; reserva USD1.65, cero inferencia de desarrollo.

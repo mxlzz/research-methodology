@@ -404,3 +404,6 @@
 
 
 - 2026-12-13 (M2-T23-P3-DIRECTION-RESULT-2026-12-13): no promover revisión fija/contingente ensayadas; preservar negativo y falta de exposición, no alterar trigger ni repetir por inercia. P1 prioridad, H0 señal exploratoria, P5 reservada. [Evidencia](../evidence/M2/T23-P3-direction-result-41.md).
+
+
+- 2026-12-13 (M2-T23-P1-DISCOVERY-ADMISSION-2026-12-13): admitir P1 condicionada a fixture; contraste de exploración mínima frente a libre en descubrimiento verificable, sin imponer sondeos ni mezclar mecanismos. [Prerregistro](../evidence/M2/T23-P1-delayed-discovery-admission-42.md).

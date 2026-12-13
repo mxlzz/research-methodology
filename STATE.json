@@ -20,7 +20,7 @@
     "title": "Decisiones longitudinales materiales y transferencia provisional",
     "acceptance": "Evidencia real de decisiones y consecuencias que refine guía o justifique contraste representativo; no repetir corpus ni intervenir labs."
   },
-  "next_action": "P1 descubrimiento: seleccionar contraste genuino de exploración mínima vs libre con oportunidad de retorno tardío verificable y elección reversible, no identificar bits conocidos ni repetir T21. Reusar resultados previos y entorno si discrimina, adaptación mínima si justificada; agrupar oportunidad, admisión y fixture/campaña. Margen conservador USD2.342827. Si no hay oportunidad material, reservar P1 y revisar puerta M2/valor de confirmación H0. P3 cerrada (fija negativa, contingente exposición insuficiente); no promover M3/P5 ni intervenir diseñador.",
+  "next_action": "P1: despachar una sola solicitud gemini-t23-p1-campaign-01 con HEAD admitido; fixture offline obligatorio antes de inferencia. Confirmar run, no modificar HEAD hasta terminal. Evaluar 16 asignaciones, E1-C0 K/errores/omisiones/costo/exposición, oráculo15 por brazo. Reserva USD1.65. Tras resultado revisar puerta M2 y valor de confirmación H0/integración sólo con nueva señal e interacción. Sin repetición por inercia.",
   "completed_tasks": [
     "T01",
     "T03",
@@ -76,7 +76,7 @@
       "autonomous_allocation_authorized": true,
       "allocation_authorization_date": "2026-12-13",
       "allocation_authorization_evidence": "evidence/M2/T23-budget-authorization-and-integration-32.md",
-      "new_campaign_reserve_usd": 0,
+      "new_campaign_reserve_usd": 1.65,
       "previous_unknown_cost_reserve_usd": 0.01,
       "latest_campaign_cost_estimated_usd": 0.08174025,
       "latest_campaign_conservative_usd": 0.439089,
@@ -141,7 +141,7 @@
         "followup_evidence": "evidence/M2/T23-longitudinal-decision-transitions-01.md"
       },
       "controlled": {
-        "status": "T23_P3_closed_P1_discovery_next",
+        "status": "T23_P1_discovery_admitted_conditional_offline_gate",
         "priority": [
           "P1"
         ],
@@ -149,10 +149,10 @@
           "P2_H0_future_confirmation",
           "P5_if_second_signal_and_interaction"
         ],
-        "new_execution_authorized": false,
+        "new_execution_authorized": true,
         "candidate_evaluation": "evidence/M2/T22-external-design-and-proxy-validation-03.md",
-        "exact_cases_selected": false,
-        "preregistered": false,
+        "exact_cases_selected": true,
+        "preregistered": true,
         "independent_inference_route_admitted": true,
         "last_cohort": "evidence/M2/T23-P3-direction-result-41.md",
         "experimental_refocus": {
@@ -394,10 +394,37 @@
         },
         "next_discovery": {
           "mechanism": "P1",
-          "status": "prepare_material_late_discovery_comparison",
+          "status": "admitted_pending_dispatch",
           "resource_margin_usd": 2.3428269999999998,
           "evidence": "evidence/M2/T21-longitudinal-screening-and-P1-candidate-01.md",
-          "requirement": "late_gain_verifiable_not_known_bit_identification_or_proxy"
+          "requirement": "late_gain_verifiable_not_known_bit_identification_or_proxy",
+          "admitted": true,
+          "preregistered": true,
+          "conditional_gate": "credential_free_offline_fixture_mandatory_before_actor",
+          "private_source_commit": "cd85e5b92fd68b4a18b6a9c8cd90506805349e7e",
+          "source_blobs": {
+            "driver.py": "364e81d0c5f854f68e5274773917ec29983fec1a",
+            "bridge.js": "d6a5c4ab0e45e2f568337b2c025d8d667d975cf7",
+            "bank.json": "b375f973b297bb9b51decfad8c5659c7295bd283",
+            "protocol.json": "e536bdee42bc533fad54a62cac2e28d1189f029b",
+            "custody.py": "4d63ef5f4eb9f1d4fcd5b6f381b08e9637b111c0",
+            "transport.py": "cf6922d3d8efef5f68916a6d2776910d06be8d60",
+            "workflow.yml": "a61db451f6c8901020c261e743f580324f56a405"
+          },
+          "comparators": [
+            "C0",
+            "E1"
+          ],
+          "planned_blocks": 8,
+          "planned_positions": 16,
+          "max_tokens": 960000,
+          "max_calls": 320,
+          "max_nominal_usd": 1.44,
+          "reserved_usd": 1.65,
+          "opportunity": "delayed_robust_configuration_discovery_heterogeneous_time_horizons",
+          "oracle_total_per_arm": 15,
+          "campaign_request": "gemini-t23-p1-campaign-01",
+          "admission_evidence": "evidence/M2/T23-P1-delayed-discovery-admission-42.md"
         }
       }
     },
@@ -655,7 +682,7 @@
       "decisions/amendments/M2-longitudinal-focus-2026-12-12.md"
     ],
     "active_evidence": [
-      "evidence/M2/T23-P3-direction-result-41.md"
+      "evidence/M2/T23-P1-delayed-discovery-admission-42.md"
     ],
     "reference": "research/reference-methodology-v0.2.md"
   },
@@ -667,10 +694,10 @@
     "meaning": "Instantánea inmutable anterior a la migración: campos y valores íntegros, incluso pendientes históricos, consumos y autorizaciones anteriores. No es estado operativo ni permiso de reejecución. Recuperar sólo campo necesario; las decisiones/enmiendas y el registro histórico conservan precedencia científica."
   },
   "last_transaction": {
-    "id": "M2-T23-P3-DIRECTION-RESULT-2026-12-13",
-    "record": "LOG.md#m2-t23-p3-direction-result-2026-12-13",
-    "evidence": "evidence/M2/T23-P3-direction-result-41.md",
-    "previous_id": "M2-T23-P3-DIRECTION-ADMISSION-2026-12-13",
-    "verification": "295 fixture PASS, 18/18 evaluadas, 36 transiciones, exposición y criterios conciliados, F3 negativa/A3 inconclusa, consumo conciliado; no auditor independiente."
+    "id": "M2-T23-P1-DISCOVERY-ADMISSION-2026-12-13",
+    "record": "LOG.md#m2-t23-p1-discovery-admission-2026-12-13",
+    "evidence": "evidence/M2/T23-P1-delayed-discovery-admission-42.md",
+    "previous_id": "M2-T23-P3-DIRECTION-RESULT-2026-12-13",
+    "verification": "DP de oportunidad ejecutada, cuatro regímenes, cotas de factibilidad, banco nuevo privado y siete fuentes cotejados. Admisión condicionada a fixture, sin inferencia."
   }
 }
