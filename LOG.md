@@ -505,3 +505,7 @@
 
 ## M2-T23-JOINT-VALIDITY-2026-12-13
 - [Desenlaces y diagnóstico agrupados](evidence/M2/T23-joint-validity-and-diagnostic-reuse-08.md): NC-C4.1 PASS limitado, C4.2 negativo conjunto 0/4, diagnóstico offline 11.19s con rival privilegiado no desplegable; W6.4-R 510 intentos, ambos activity false pese a evaporación positiva, archivo y log comprobados, G2 no evaluado. Guía refinada por suficiencia conjunta y diagnóstico de ambos brazos. No nueva cohorte, gasto ni intervención. BodyLab sin cambio y Chat Monitor sin exposición real verificable.
+
+
+## M2-T23-COVERAGE-2026-12-13
+- [Cobertura y recuperación](evidence/M2/T23-coverage-and-recovery-09.md): W6.4-R GDP insuficiente en ambos brazos; fe de erratas 1e-8 m³. NC-C4.3 negativo conjunto J1/4, dos fallos de cobertura con predicciones correctas; recuperación sin reentrenamiento. Guía precisada, sin nuevo gasto ni intervención.

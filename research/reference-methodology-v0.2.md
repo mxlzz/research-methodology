@@ -79,3 +79,6 @@ La utilidad incremental de estas instrucciones, sus costos y pérdidas potencial
 
 
 [T23: suficiencia conjunta y reutilización diagnóstica](../evidence/M2/T23-joint-validity-and-diagnostic-reuse-08.md). Si la capacidad final exige coexistencia de propiedades, pruebas positivas separadas no acreditan su intersección: comprobarla con oportunidad real y preservar alcance anterior si falla. Ante fallo de contraste, un control completo y diagnóstico de ambos brazos, cuando previstos y proporcionales, ayudan a distinguir límite compartido de efecto del tratamiento sin relajar criterios. Antes de otro ensayo, reutilizar evidencia y comprobar régimen analíticamente; un comparador privilegiado es diagnóstico, no solución desplegable. NeuroLab y WorldLab ilustran estas distinciones, no eficacia causal de la metodología. No agregar protocolo universal ni promover P3.
+
+
+[T23: cobertura y recuperación](../evidence/M2/T23-coverage-and-recovery-09.md). Distinguir oportunidad estructural, cobertura efectiva y desempeño observado; un fallo de cobertura no equivale a error predictivo. Reconciliar evidencia durable antes de repetir; no inventar coste faltante. Valorar mejoras parciales frente al requisito conjunto. Evidencia observacional, no causal. Fe de erratas T23-08: GDP >1e-8 m³; conclusión inconclusa intacta.

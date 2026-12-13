@@ -20,7 +20,7 @@
     "title": "Decisiones longitudinales materiales y transferencia provisional",
     "acceptance": "Evidencia real de decisiones y consecuencias que refine guía o justifique contraste representativo; no repetir corpus ni intervenir labs."
   },
-  "next_action": "Observar sólo dictamen material W6.4-R (ambos activity false), NC-C4.3 si decisión discriminante, aceptación B5-E/GT/PC o exposición verificable a recordatorios; suspender seguimiento activo si no hay nueva evidencia. P3 reservada, sin cohorte ni intervención.",
+  "next_action": "Observar sólo W6.4-S si diseño/resultado discriminante, decisión estratégica NC-C4, aceptación B5-E/GT/PC o exposición verificable; suspender seguimiento activo si sin evidencia nueva. P3 reservada.",
   "completed_tasks": [
     "T01",
     "T03",
@@ -673,7 +673,8 @@
       "evidence/M2/T23-P3-empirical-development-result-05.md",
       "evidence/M2/T23-longitudinal-material-outcomes-06.md",
       "evidence/M2/T23-longitudinal-contrast-validity-07.md",
-      "evidence/M2/T23-joint-validity-and-diagnostic-reuse-08.md"
+      "evidence/M2/T23-joint-validity-and-diagnostic-reuse-08.md",
+      "evidence/M2/T23-coverage-and-recovery-09.md"
     ],
     "audits": [
       "audits/design-review-2026-11-27.md",
@@ -700,9 +701,9 @@
     "observational_record": "research/emergent-methodological-observations.md"
   },
   "last_transaction": {
-    "id": "M2-T23-JOINT-VALIDITY-2026-12-13",
-    "record": "LOG.md#m2-t23-joint-validity-2026-12-13",
-    "verification": "Commit atómico con lease sobre cabeza previa; evidencia, guía, LOG, decisiones y STATE; fuentes públicas fijadas, resultado y log de WorldLab leídos, NeuroLab cierres sin verificación binaria independiente."
+    "id": "M2-T23-COVERAGE-2026-12-13",
+    "record": "LOG.md#m2-t23-coverage-2026-12-13",
+    "verification": "Commit atómico, cinco archivos; fuentes públicas fijadas, lectura de dictámenes, no verificación binaria independiente."
   },
   "partial_tasks": {
     "T08": {
@@ -2030,21 +2031,21 @@
       "amendment": "decisions/amendments/M2-longitudinal-focus-2026-12-12.md",
       "initial_evidence": "evidence/M2/T23-longitudinal-decision-transitions-01.md",
       "cutoffs": {
-        "nilo-worldlab": "7f801f0bce8e091efac8417929c2898751d18f96",
-        "nilo-neurolab": "88e9753f590a6f75146f3bb64c3da56adba4926a",
+        "nilo-worldlab": "70780fe24e73bf0dfba6347cb593a6345161c9f2",
+        "nilo-neurolab": "1af678555f4eb187560186f43f3e2f423322c5ec",
         "nilo-bodylab": "bba6bece85f7d5d454652a144bc3c562c72df5ab",
         "chat-monitor": "785253f10eab72466d50f646abba5e0e735c9cbb"
       },
       "next_questions": [
-        "W6.4-R lab disposition",
-        "NC-C4.3 discriminating decision",
+        "W6.4-S discriminating design/outcome",
+        "NC-C4 strategic decision",
         "B5-E-O acceptance/GT/PC",
         "Verified exposure to reminders"
       ],
       "new_cohort_admitted": false,
       "observed_new_jobs_dispatched": 0,
       "observed_new_subject_calls": 0,
-      "latest_evidence": "evidence/M2/T23-joint-validity-and-diagnostic-reuse-08.md",
+      "latest_evidence": "evidence/M2/T23-coverage-and-recovery-09.md",
       "observed_bodylab_pending": {
         "run_id": 49004078808,
         "job_id": 150727411963,
@@ -2099,13 +2100,14 @@
         "run_id": 49031429802,
         "job_id": 150816107839,
         "result_commit": "7a5e87d1e6ab8cce8ff834ff26eca23ce13cfb10",
-        "status": "both_activity_false_inconclusive_dictamen_pending",
+        "status": "inconclusive_GDP_both_arms_dictamen_observed",
         "attempts": 510
       },
       "observed_neurolab": {
         "status": "C4.1_limited_pass_C4.2_joint_negative_C4.2D_diagnostic_closed",
         "joint_gate": "0/4",
-        "diagnostic_seconds": 11.19
+        "diagnostic_seconds": 11.19,
+        "c43_status": "recovered_joint_negative_partial_improvement"
       }
     }
   }
