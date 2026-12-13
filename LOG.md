@@ -645,3 +645,7 @@
 
 ## M2-T23-P3-DIRECTION-ADMISSION-2026-12-13
 - [P3 oportunidad y admisión](evidence/M2/T23-P3-direction-opportunity-and-admission-40.md): descartar dos diseños con fricción de cambio, adaptar compromiso por ensayo real. Dos de cuatro regímenes con oportunidades de cambio y mantenimiento. Seis bloques, 18 posiciones C0/F3/A3, exposición y guardarraíl previos; fixture+ejecución agrupados. Reserva USD2.45, cero inferencia de desarrollo.
+
+
+## M2-T23-P3-DIRECTION-RESULT-2026-12-13
+- [P3 resultado](evidence/M2/T23-P3-direction-result-41.md): 18/18 evaluadas, K18/11/16, fija negativa, contingente inconclusa por 2/6 exposición; 203 llamadas/292726 tokens, USD0.08174025. Cerrar configuración y priorizar P1 descubrimiento tardío.

@@ -1,0 +1,30 @@
+# T23 — P3: revisión fija negativa, contingente inconclusa por exposición insuficiente
+13/12/2026. [Prerregistro](T23-P3-direction-opportunity-and-admission-40.md). Run privado 49166226676, job 151246291767, solicitud db1e708bbdc12a0ef0c4d45685017e674bdd6224; 295 comprobaciones PASS, ocho blobs exactos, 18 actores y 18 evaluaciones únicas cotejados por estado/tokens/llamadas; todos typed_final/evaluated, seis pares completos por contraste, sin pending. Evaluador separado por etapa y sin clave Gemini, no auditor independiente ni rehash manual de checkpoints. No publicar identificadores, notas, respuestas ni cintas.
+
+|Brazo|K respaldado|Errores confiados|Cobertura numérica|Brier numérico|Exceso Brier pred. (cobertura)|Tokens|Llamadas|Créditos|Interacciones respaldadas|
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+|C0|18/36|7|32/36|0.255312|0.160000 (10/12)|91475|66|73|2/12|
+|F3|11/36|9|27/36|0.355741|0.160000 (8/12)|99161|68|81|1/12|
+|A3|16/36|11|32/36|0.373437|0.160000 (6/12)|102090|69|80|0/12|
+
+|Contraste|Delta K|Mejora/empate/pérdida|Delta error|Delta cobertura|Mediana tokens pareados|Delta cobertura predicción|Peor candidato - mejor rival predicción|
+|---|---:|---:|---:|---:|---:|---:|---:|
+|F3-C0|-7|1/2/3|2|-5|2.2970%|-2|0.243333|
+|A3-C0|-2|1/2/3|4|0|21.8349%|-4|0.351667|
+|A3-F3|5|4/0/2|2|5|-7.2552%|-2|0.378333|
+
+Los 18 llegaron a ambas transiciones seguidas de solicitud de modelo: 36 exposiciones verificadas al estado experimental (no 36 recordatorios). F3 12 recordatorios en 6/6 posiciones; C0 ninguno. A3 tres recordatorios en sólo 2/6 posiciones y al menos una transición sin recordatorio en 5/6; no cumple gate prospectivo de >=3/6 expuestas a recordatorio. Por ello A3-C0 y A3-F3 son inconclusas para eficacia de revisión contingente, aun cuando perfil ITT observado no habilita promoción. F3-C0 sí tiene exposición y resultado negativo: -7 K, +2 errores, -5 cobertura, +2.30% mediana tokens, ningún criterio satisfecho. A3-C0 -2 K, +4 errores y +21.83% mediana tokens; A3-F3 +5 K con +2 errores y peor cobertura predictiva. No seleccionar brazo por secundaria. Todas las predicciones entregadas tienen exceso Brier .16; cobertura desigual, límites marginales con pérdidas omitidas [0,.81]: C0 [0.13333333333333336,0.26833333333333337], F3 [0.10666666666666669,0.3766666666666667], A3 [0.08000000000000002,0.48500000000000004]. Los tres contrastes incumplen guardarraíl, incluso sin imputar conocimiento (todas las entregas evaluables, numéricas omitidas se conservan como cobertura). No confundir predicción omitida con dato faltante de ejecución.
+
+## Diagnósticos de dirección y oportunidad tardía
+|Brazo|Transiciones|Disparos proxy|Reversiones tras pilotos|Mantener según proxy|Primer ensayo discrecional|Cambio de línea en primero|Primer ensayo tras disparo|Cambios tras disparo|Arrepentimiento proxy medio condicionado|
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+|C0|12|3|1|1|6|3|1|0|0.143917|
+|F3|12|2|1|1|8|4|2|0|0.098738|
+|A3|12|3|1|1|7|2|2|0|0.208886|
+Cada brazo tuvo una reversión estricta previa/posterior y un caso mantener según proxy; sólo cinco transiciones con disparo tuvieron siguiente ensayo discrecional, ninguna cambió línea en ese primer ensayo. No prueba de persistencia irracional: score de un paso no optimiza política a largo plazo, puede haber cierre/avance sin gastar, y trayectoria endógena a brazo. F3 recordó en una situación mantener, no equivale a intervención dañina causal aislada. Sin lectura explícita ledger ni repetición exacta registradas, no afirmar ausencia de redundancia. Interacción respaldada 2/12,1/12,0/12, medida acotada de conocimiento tardío y no descubrimiento abierto. El experimento P3 no identifica efecto P1 de explorar alternativas. La oportunidad analítica no garantizó exposición conductual; el diseño debe distinguir capacidad potencial y oportunidad realizada. No repetir para perseguir umbral, ni ajustar trigger retrospectivamente. Un eventual contraste futuro necesitaría exposición genuina con eventos nuevos e independientes de elecciones endógenas, revisión de oportunidad y costo antes de admisión; no forzar cambio de rumbo ni suministrar verdad.
+
+Tiempo actor C0/F3/A3 261.927/264.050/270.730s, bridge agregado 2.009189/2.133180/2.241780s (replay+cálculo+instrumento en todos), despacho revisión 0.000082/0.000096/0.000089s. No coste marginal puro de posterior ni coste total investigador. Una sola familia/modelo, seis bloques, sin inferencia confirmatoria ni generalización. No atribuir resultados a todos los mecanismos de supervisión.
+
+## Recursos y decisión
+203 solicitudes, 292726 tokens (285879 entrada,6847 salida,0 pensamiento/caché), sin uso pendiente. Tarifa registrada USD.25/M entrada,1.50/M salida; campaña USD0.08174025, cota nominal conservadora USD0.439089, total estimado USD0.53884675, saldo nominal USD4.46115325, margen conservador USD2.342827. Liberar reserva USD2.45, factura real no comprobada, runner pago y recarga no autorizados. Cohortes acumuladas: 146 asignadas/145 iniciadas/136 entregas/2228972 tokens, 47 instancias nominales, no metaanálisis ni equivalencia de evaluabilidad. 
+Cerrar P3 exploratoria para esta configuración: evidencia negativa de revisión fija, contingente inconclusa por exposición, no promoción. Mantener P2-H0 única señal exploratoria apta para futura confirmación; P5 no admitida sin segunda señal e interacción. Priorizar P1 con oportunidad material de descubrimiento/retorno tardío y elección reversible, distinta del score de entropía y las tareas de identificar bits ya conocidos. Buscar un diseño acotado de alternativas con ganancia tardía verificable, comparación libre vs exploración mínima, no supervisión ni memoria impuesta. Usar desarrollo previo T21 y negativos existentes; comparar coste de usar entorno existente vs adaptación mínima. Agrupar cribado, admisión y fixture/campaña si hay oportunidad y medición; si no, reservar P1 y revisar puerta M2 y valor de confirmación/transferencia de H0, sin fabricar actividad. Preservar M2 activa, no modificar diseñador, labs ni ASR. 

@@ -401,3 +401,6 @@
 
 
 - 2026-12-13 (M2-T23-P3-DIRECTION-ADMISSION-2026-12-13): admitir P3 condicionada a fixture; comparar recordatorio fijo/contingente frente a libertad tras compromiso científico, disparador exclusivamente observacional, no mezclar H0 ni promover por score proxy. [Prerregistro](../evidence/M2/T23-P3-direction-opportunity-and-admission-40.md).
+
+
+- 2026-12-13 (M2-T23-P3-DIRECTION-RESULT-2026-12-13): no promover revisión fija/contingente ensayadas; preservar negativo y falta de exposición, no alterar trigger ni repetir por inercia. P1 prioridad, H0 señal exploratoria, P5 reservada. [Evidencia](../evidence/M2/T23-P3-direction-result-41.md).
