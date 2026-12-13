@@ -20,7 +20,7 @@
     "title": "Decisiones longitudinales materiales y transferencia provisional",
     "acceptance": "Evidencia real de decisiones y consecuencias que refine guía o justifique contraste representativo; no repetir corpus ni intervenir labs."
   },
-  "next_action": "Decisión crítica de alcance: aceptar entrega provisional v0.2 y suspender contrastes hasta evidencia material nueva, o autorizar fase inédita de confirmación/transferencia con diseño y recursos explícitos. No repetir H0T ni abrir M3/M4/M5 sin autorización; no modificar diseñador/labs/ASR.",
+  "next_action": "Decisión crítica de alcance según auditoría: cerrar con v0.2 provisional, o autorizar una única línea final de investigaciones completas con evidencia real, aisladas, comparadores y límites previamente fijados. No iniciar campaña, modificar diseñador/labs/ASR ni reiterar bancos sintéticos sin autorización.",
   "completed_tasks": [
     "T01",
     "T03",
@@ -769,6 +769,7 @@
       "decisions/amendments/M2-longitudinal-focus-2026-12-12.md"
     ],
     "active_evidence": [
+      "audits/final-strategic-audit-and-bounded-last-line-2026-12-13.md",
       "evidence/M2/T23-H0T-archival-transfer-result-45.md",
       "evidence/M2/T23-integrated-gate-review-and-H0-transfer-admission-44.md"
     ],
@@ -782,10 +783,10 @@
     "meaning": "Instantánea inmutable anterior a la migración: campos y valores íntegros, incluso pendientes históricos, consumos y autorizaciones anteriores. No es estado operativo ni permiso de reejecución. Recuperar sólo campo necesario; las decisiones/enmiendas y el registro histórico conservan precedencia científica."
   },
   "last_transaction": {
-    "id": "M2-T23-H0T-RESULT-LIMITED-M2-REVIEW-2026-12-13",
-    "record": "LOG.md#m2-t23-h0t-result-limited-m2-review-2026-12-13",
-    "evidence": "evidence/M2/T23-H0T-archival-transfer-result-45.md",
-    "previous_id": "M2-T23-GATE-REVIEW-H0T-ADMISSION-2026-12-13",
-    "verification": "Run/job terminal success; fixture 17 PASS and seven blobs match, 12 actor/eval IDs matched; criterion/exposure and resource arithmetic reconciled; limited M2 scope review, no further dispatch."
+    "id": "M2-FINAL-STRATEGIC-AUDIT-2026-12-13",
+    "record": "LOG.md#m2-final-strategic-audit-2026-12-13",
+    "evidence": "audits/final-strategic-audit-and-bounded-last-line-2026-12-13.md",
+    "previous_id": "M2-T23-H0T-RESULT-LIMITED-M2-REVIEW-2026-12-13",
+    "verification": "Árbol y documentos de base fijada, diez informes de campaña y cálculos reconciliados; auditoría y propuesta no admitida. Estado de cierre exploratorio intacto."
   }
 }

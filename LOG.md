@@ -665,3 +665,7 @@
 
 ## M2-T23-H0T-RESULT-LIMITED-M2-REVIEW-2026-12-13
 - [H0T resultado y revisión acotada](evidence/M2/T23-H0T-archival-transfer-result-45.md): 12/12 evaluadas, K29/31, errores5/4, cobertura34/35, mediana tokens +102.76%, exposición PASS, criterio no satisfecho. 80 llamadas/59754 tokens, USD0.0203535 nominal. Sin duplicar despacho. Cerrar alcance exploratorio T23/M2, preservar señal P2R y negativos, entrega v0.2 provisional; decisión crítica de alcance antes de confirmación/transferencia.
+
+
+## M2-FINAL-STRATEGIC-AUDIT-2026-12-13
+- [Auditoría estratégica y última línea propuesta](audits/final-strategic-audit-and-bounded-last-line-2026-12-13.md): revisión de objetivo, diez cohortes, árbol 231 archivos/191 entradas LOG, fragmentación y costo, límites de validez; propuesta de contraste de investigaciones completas en casos reales aislados, sin plataforma nueva y con regla final de cierre. No aprobado, no nueva ejecución; se conserva cierre exploratorio M2/T23 y decisión crítica de alcance.

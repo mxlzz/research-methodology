@@ -416,3 +416,6 @@
 
 
 - 2026-12-13 (M2-T23-H0T-RESULT-LIMITED-M2-REVIEW-2026-12-13): H0T no satisface criterio de utilidad pese a +2 K y -1 error, costo de tokens aproximadamente doble. No imponer traspaso universal ni rescatar por secundarias. Cerrar alcance exploratorio vigente, conservar límites P2R y restantes mecanismos; no declarar objetivo general cumplido, no M3/M4/M5 ni cambios de diseñador. Solicitar sólo decisión de alcance, no asignación rutinaria. [Evidencia](../evidence/M2/T23-H0T-archival-transfer-result-45.md).
+
+
+- 2026-12-13 (M2-FINAL-STRATEGIC-AUDIT-2026-12-13): dictamen de autoauditoría: progreso científico parcial, exceso de preparación/fragmentación y representatividad insuficiente. Recomendar última línea de investigación completa frente a libre y referencia del diseñador, sólo como propuesta para decisión humana; no reabrir alcance ni declarar confirmación. [Auditoría](../audits/final-strategic-audit-and-bounded-last-line-2026-12-13.md).
