@@ -332,3 +332,6 @@
 
 
 - 2026-12-13 (M2-T23-ASSISTED-COARSE-2026-12-13): preservar resultados parciales B5-R y W6.5 sin promover capacidad o reescribir guía por evidencia prevista; aguardar aceptación y custodia del lab. [Evidencia](../evidence/M2/T23-assisted-coarse-and-operational-17.md).
+
+
+- 2026-12-13 (M2-T23-BOUNDED-CLOSURES-2026-12-13): preservar cierres limitados y observar reasignación a brechas reales; no repetir reglas v0.2 ni asumir autorización de ruta B. [Evidencia](../evidence/M2/T23-bounded-closures-and-strategic-stop-18.md).

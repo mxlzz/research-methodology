@@ -553,3 +553,7 @@
 
 ## M2-T23-ASSISTED-COARSE-2026-12-13
 - [Resultados parciales y fronteras](evidence/M2/T23-assisted-coarse-and-operational-17.md): B5-R coarse pass_all 879 pasos/20 negativos, W6.5 CI y archivo, Monitor RC7 CI. Dictámenes/custodia/transferencia pendientes. Sin nueva ejecución ni gasto; referencia v0.2 intacta.
+
+
+## M2-T23-BOUNDED-CLOSURES-2026-12-13
+- [Cierres acotados](evidence/M2/T23-bounded-closures-and-strategic-stop-18.md): W6.5 PASS limitado, NC-C5 PASS ingeniería y STOP ruta A, B5-R relay almacenado evaluator PASS pendiente persistencia/fine. Nuevas decisiones observadas; reglas existentes suficientes, sin gasto ni intervención.
