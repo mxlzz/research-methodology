@@ -94,3 +94,6 @@ La utilidad incremental de estas instrucciones, sus costos y pérdidas potencial
 
 
 [T23: paridad contemporánea](../evidence/M2/T23-contemporary-parity-13.md). En cambios operacionales, distinguir identidad histórica de fuentes y paridad contemporánea bajo entorno común cuando cambios de host pueden confundir resultados; no convertir igualdad histórica entre plataformas en requisito sin fundamento. Un smoke hospedado no prueba aptitud en PC destino. Reutilizar pruebas sólo si riesgo y contrato relevantes permanecen intactos. Evidencia observacional, no causal.
+
+
+[T23: caminos independientes](../evidence/M2/T23-bounded-independent-paths-14.md). Suspender iteraciones de una candidata cuando el valor marginal es insuficiente no implica dar por resuelto el requisito. Avanzar capacidades independientes autorizadas sólo si no dependen de la capacidad no demostrada y se preserva su límite explícito; no promover integración. Una verificación de archivo cierra custodia de evidencia previa, no cuenta como réplica ni medición de entorno destino. NeuroLab y BodyLab ofrecen observaciones prudenciales, no validación causal ni nueva regla obligatoria.

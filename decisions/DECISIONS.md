@@ -320,3 +320,6 @@
 
 
 - 2026-12-13 (OPS-CONTINUITY-2026-12-13): el titular autoriza optimización operativa sin cambio científico. AGENTS.md consolida autonomía rutinaria y recuperación selectiva; STATE.json único estado dinámico, schema 2; conservar historia íntegra como instantánea no operativa. Mantener puertas, autorizaciones críticas y restricciones. No nueva cohorte ni intervención. [Registro](../evidence/operations/continuity-optimization-2026-12-13.md).
+
+
+- 2026-12-13 (M2-T23-INDEPENDENT-PATHS-2026-12-13): STOP de hipótesis/candidata no equivale a cerrar requisito. Permitir línea independiente autorizada preservando límites y requisito no resuelto, sin promover integración ni asumir dependencia satisfecha. Cerrar custodia sin recontar ensayos o inferir medición destino. [Evidencia](../evidence/M2/T23-bounded-independent-paths-14.md). Observación prudencial; sin efecto causal ni nueva cohorte.

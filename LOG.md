@@ -537,3 +537,7 @@
 
 ## OPS-CONTINUITY-2026-12-13
 - [Optimización operativa](evidence/operations/continuity-optimization-2026-12-13.md): autonomía de decisiones rutinarias, recuperación progresiva, estado schema 2; instantánea histórica íntegra del padre 55e376948abe79bb0d3a547fc374320d9172359b. Preflight de invariantes y referencias PASS; 121731→18479 bytes de arranque mínimo. M2/T23 y cortes/criterios intactos. Sin nuevo experimento, gasto ni intervención en labs. Handoff a verificar por lectura posterior; no afirmar prueba independiente.
+
+
+## M2-T23-INDEPENDENT-PATHS-2026-12-13
+- [Caminos independientes](evidence/M2/T23-bounded-independent-paths-14.md): NC-C4 STOP lector, ruta A autorizada según lab, requisito complejo preservado; BodyLab archivo de smoke PASS verificado en job 151095221038, cero nuevos pasos, cribado de actuation estático. WorldLab W6.5 aún sin resultado, Chat Monitor sin exposición. Cortes actualizados; refinamiento prudencial, sin nueva cohorte/gasto/intervención. Readback de optimización previo PASS (HEAD, blob histórico, registro, decisión y handoff), no segundo agente independiente.

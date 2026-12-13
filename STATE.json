@@ -20,7 +20,7 @@
     "title": "Decisiones longitudinales materiales y transferencia provisional",
     "acceptance": "Evidencia real de decisiones y consecuencias que refine guía o justifique contraste representativo; no repetir corpus ni intervenir labs."
   },
-  "next_action": "Observar sólo desenlace W6.5, decisión NC-C4, B5 smoke aceptación/PC/GT o exposición verificable; pausar si sin novedad. P3 reservada.",
+  "next_action": "Observar desenlace W6.5, contrato/decisión material NC-C4 ruta A, B5 PC/GT o actuation y exposición verificable; pausar sin novedad. P3 reservada.",
   "completed_tasks": [
     "T01",
     "T03",
@@ -143,25 +143,25 @@
       "amendment": "decisions/amendments/M2-longitudinal-focus-2026-12-12.md",
       "initial_evidence": "evidence/M2/T23-longitudinal-decision-transitions-01.md",
       "cutoffs": {
-        "nilo-worldlab": "db837b52d1484151d240e9ec5fb90993b8931e50",
-        "nilo-neurolab": "1af678555f4eb187560186f43f3e2f423322c5ec",
-        "nilo-bodylab": "c8a33999a4557596792bba6bfa610e5204cfd0a4",
-        "chat-monitor": "247cb7f53c7d1a5054d898ae6d3274455b504994"
+        "nilo-worldlab": "aa0a4c4008496abc83e6b52a3bd96e322ee14c5b",
+        "nilo-neurolab": "23df71d6cf1c5c5375fb005a36ae2a66f3a4f113",
+        "nilo-bodylab": "bfeccf51e9e74b61b08c93220192b44147313496",
+        "chat-monitor": "0dd235bea1e8c011e8716e73f798e7739ebcc0f7"
       },
       "next_questions": [
         "W6.5 operational outcome",
-        "NC-C4 strategic decision",
-        "B5 hosted smoke acceptance/actual PC/GT",
+        "NC-C4 route A neutral stimuli contract/material decision",
+        "B5 actual PC/GT or repeatable actuation outcome",
         "Verified exposure to reminders"
       ],
       "new_cohort_admitted": false,
       "observed_new_jobs_dispatched": 0,
       "observed_new_subject_calls": 0,
-      "latest_evidence": "evidence/M2/T23-contemporary-parity-13.md",
+      "latest_evidence": "evidence/M2/T23-bounded-independent-paths-14.md",
       "observed_bodylab_pending": {
         "run_id": 49004078808,
         "job_id": 150727411963,
-        "status": "B5_F_accepted_restricted_hosted_smoke_pass_log_archive_pending_actual_PC_GT_open",
+        "status": "B5_F_accepted_hosted_smoke_stored_verified_actual_PC_GT_open",
         "lab_decision_observed": true,
         "initial_failure_disposition": "instrument_endpoint_correction_on_retained_data",
         "final_run_id": 49025331415,
@@ -169,7 +169,10 @@
         "b5f_run_id": 49115850788,
         "b5f_final_run_id": 49116022191,
         "pc_smoke_run_id": 49116500661,
-        "pc_smoke_job_id": 151087867843
+        "pc_smoke_job_id": 151087867843,
+        "pc_smoke_stored_run_id": 49118837175,
+        "pc_smoke_stored_job_id": 151095221038,
+        "repeatable_actuation": "static_screen_only_bounded_native_axial_successor_contract_pending"
       },
       "p3_empirical_candidate": {
         "status": "reserved_after_real_predictive_screening_no_causal_admission",
@@ -223,7 +226,10 @@
         "status": "C4.1_limited_pass_C4.2_joint_negative_C4.2D_diagnostic_closed",
         "joint_gate": "0/4",
         "diagnostic_seconds": 11.19,
-        "c43_status": "recovered_joint_negative_partial_improvement"
+        "c43_status": "recovered_joint_negative_partial_improvement",
+        "strategic_status": "STOP_reader_iterations_V1_binary_retained_dynamic_repertoire_unresolved",
+        "route_a": "lab_recorded_user_authorization_neutral_stimuli_independent_no_integration",
+        "evidence": "evidence/NC_C4_transfer_review_20261213.md"
       },
       "observed_worldlab_w64s": {
         "status": "supported_limited_lab_dictamen_observed_W6_5_design",
@@ -239,17 +245,17 @@
       },
       "last_observation_check": {
         "date": "2026-12-13",
-        "main_heads_unchanged": true,
-        "latest_five_ci_runs_each_completed": true,
+        "main_heads_unchanged": false,
+        "latest_three_ci_runs_each_completed": true,
         "latest_ci_run_ids": {
           "nilo-worldlab": 49115484228,
           "nilo-neurolab": 47658023783,
-          "nilo-bodylab": 49116022191,
-          "chat-monitor": 49115787872
+          "nilo-bodylab": 49118837175,
+          "chat-monitor": 49116847454
         },
-        "new_material_evidence": false,
+        "new_material_evidence": true,
         "local_activity_unknown": true,
-        "record": "LOG.md#m2-t23-transfer-observation-pause-2026-12-13"
+        "record": "evidence/M2/T23-bounded-independent-paths-14.md"
       },
       "observed_worldlab_w65": {
         "status": "preregistered_no_execution_observed",
@@ -274,7 +280,7 @@
       "decisions/amendments/M2-longitudinal-focus-2026-12-12.md"
     ],
     "active_evidence": [
-      "evidence/M2/T23-contemporary-parity-13.md"
+      "evidence/M2/T23-bounded-independent-paths-14.md"
     ],
     "reference": "research/reference-methodology-v0.2.md"
   },
@@ -286,14 +292,10 @@
     "meaning": "Instantánea inmutable anterior a la migración: campos y valores íntegros, incluso pendientes históricos, consumos y autorizaciones anteriores. No es estado operativo ni permiso de reejecución. Recuperar sólo campo necesario; las decisiones/enmiendas y el registro histórico conservan precedencia científica."
   },
   "last_transaction": {
-    "id": "OPS-CONTINUITY-2026-12-13",
-    "record": "LOG.md#ops-continuity-2026-12-13",
-    "evidence": "evidence/operations/continuity-optimization-2026-12-13.md",
-    "previous": {
-      "id": "M2-T23-CONTEMPORARY-PARITY-2026-12-13",
-      "record": "LOG.md#m2-t23-contemporary-parity-2026-12-13",
-      "verification": "Five-file atomic commit; W6.5 preregistration, B5-F acceptance and hosted smoke job/log read; archive not reconstructed."
-    },
-    "verification": "Migración documental atómica; comparar campos científicos y blob histórico; readback y continuidad en HEAD."
+    "id": "M2-T23-INDEPENDENT-PATHS-2026-12-13",
+    "record": "LOG.md#m2-t23-independent-paths-2026-12-13",
+    "evidence": "evidence/M2/T23-bounded-independent-paths-14.md",
+    "previous_id": "OPS-CONTINUITY-2026-12-13",
+    "verification": "Readback de migración PASS; compare de 4 cortes, dictámenes y log BodyLab job 151095221038; sin réplica independiente."
   }
 }
