@@ -359,3 +359,6 @@
 
 
 - 2026-12-13 (M2-T23-P1-P3-DECISION-OPPORTUNITY-2026-12-13): no confundir inconcluso por oportunidad con defecto instrumental; no atribuir ventaja a supervisión cuando rival simple puede elegir igual. Mantener P3 reservada y examinar oportunidad de trazas retenidas sin nueva campaña. [Evidencia](../evidence/M2/T23-P1-P3-decision-opportunity-26.md).
+
+
+- 2026-12-13 (M2-T23-RETAINED-TRACE-FEASIBILITY-2026-12-13): reservar trazas Beyond Accuracy para descripción, no inferir utilidad causal de elección desde NLL observado; buscar una única alternativa de datos medidos con cobertura contrafactual, no nueva plataforma. [Evidencia](../evidence/M2/T23-retained-trace-feasibility-27.md).

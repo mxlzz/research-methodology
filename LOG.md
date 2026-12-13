@@ -589,3 +589,7 @@
 
 ## M2-T23-P1-P3-DECISION-OPPORTUNITY-2026-12-13
 - [Oportunidad de decisión P1/P3](evidence/M2/T23-P1-P3-decision-opportunity-26.md): W6.10A identifica actividad gw insuficiente ambos brazos sin nueva física; B5-C coarse PASS preliminar. Contrastar rival simple, criterios de admisión no satisfechos, próximo examen focalizado de trazas externas retenidas. Sin cohorte ni gasto.
+
+
+## M2-T23-RETAINED-TRACE-FEASIBILITY-2026-12-13
+- [Trazas retenidas](evidence/M2/T23-retained-trace-feasibility-27.md): reconstrucción descriptiva de dos iteraciones consecutivas, alternativas y costo no acreditados; cerrar fuente para contraste causal. W6.10A cerrado y B5-C relay PASS. Próximo cribado de matriz real con alternativas medidas. Sin cohorte ni gasto.
