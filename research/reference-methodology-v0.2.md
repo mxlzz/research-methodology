@@ -85,3 +85,6 @@ La utilidad incremental de estas instrucciones, sus costos y pérdidas potencial
 
 
 [T23: cribado analítico de oportunidad](../evidence/M2/T23-analytic-opportunity-screen-10.md). Ante falta de oportunidad conjunta, un balance analítico barato con entradas reales puede discriminar un régimen candidato antes de ejecutar; conservar criterios y verificar posteriormente dinámica y acople. No equivale a prueba de factibilidad ni se exige por rutina. Recálculo coincidente de un caso observado, no evidencia causal de utilidad.
+
+
+[T23: aceptación acotada](../evidence/M2/T23-bounded-acceptance-11.md). Aceptar capacidades acotadas cuando satisfacen criterios previos bajo oportunidad efectiva, conservar negativos y límites; detener optimización al satisfacer necesidad medida, pasar a integración sólo si resuelve necesidad real. La secuencia diagnóstico–cribado–contraste válido es evidencia observacional útil, no validación causal de la guía.

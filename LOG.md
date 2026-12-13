@@ -517,3 +517,7 @@
 
 ## M2-T23-OBSERVATION-PAUSE-2026-12-13
 - Los cuatro HEAD coinciden con cortes T23-10. Últimos cinco runs por repo consultados: todos terminales; más recientes WorldLab 49031429802, NeuroLab 47658023783, BodyLab 49025331415, Chat Monitor 49028533924. No acredita ausencia de trabajo local. No hay resultado nuevo que modifique guía. Suspender seguimiento activo por ausencia de nueva evidencia material; no cierre de investigación ni nueva cohorte. Reanudar sólo con cambios verificables, sin exigir intervención humana; si no hay novedades no producir registros repetidos. Cero jobs propios, gasto, sujetos o intervención. No se crea informe científico ni se cambia la referencia.
+
+
+## M2-T23-BOUNDED-ACCEPTANCE-2026-12-13
+- [Aceptación acotada](evidence/M2/T23-bounded-acceptance-11.md): reanudación por W6.4-S supported_limited (510 intentos, primera fila reproduce cribado, ambos G1 y G2 positivos) y aceptación formal B5-E-O restringida, sin recontar ensayos previos. Chat Monitor sin exposición verificable, NC sin cambios. Guía prudencial refinada, cero gasto o intervención.

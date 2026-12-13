@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "project": "research-methodology",
-  "status": "M2_T23_waiting_for_new_longitudinal_evidence",
+  "status": "M2_T23_longitudinal_focus_active",
   "design_approval": {
     "date": "2026-11-27",
     "confirmed": true,
@@ -10,17 +10,17 @@
   "phase": "M2",
   "gate": {
     "id": "M2",
-    "status": "compact_exploration_closed_longitudinal_observation_paused_not_M3",
+    "status": "compact_exploration_closed_longitudinal_focus_active_not_M3",
     "evidence": "decisions/amendments/M2-longitudinal-focus-2026-12-12.md",
-    "scope": "compact closure approved; longitudinal observation temporarily paused pending material external evidence; no confirmation"
+    "scope": "approved bounded compact closure; longitudinal observation resumed on material evidence; no confirmation"
   },
   "current_task": {
     "id": "T23",
-    "status": "waiting_for_new_observation",
+    "status": "in_progress",
     "title": "Decisiones longitudinales materiales y transferencia provisional",
     "acceptance": "Evidencia real de decisiones y consecuencias que refine guía o justifique contraste representativo; no repetir corpus ni intervenir labs."
   },
-  "next_action": "Reanudar observación sólo al verificar cambio material desde los cortes fijados: desenlace W6.4-S, decisión NC-C4, aceptación B5-E/GT/PC o exposición verificable a recordatorios. Si no hay cambios, mantener pausa sin nuevas escrituras ni informes. P3 reservada; sin nueva cohorte.",
+  "next_action": "Observar sólo dictamen W6.4-S, decisión estratégica NC-C4, desenlace material B5-F/GT/PC o exposición verificable a recordatorios; suspender seguimiento activo si sin novedad. P3 reservada.",
   "completed_tasks": [
     "T01",
     "T03",
@@ -675,7 +675,8 @@
       "evidence/M2/T23-longitudinal-contrast-validity-07.md",
       "evidence/M2/T23-joint-validity-and-diagnostic-reuse-08.md",
       "evidence/M2/T23-coverage-and-recovery-09.md",
-      "evidence/M2/T23-analytic-opportunity-screen-10.md"
+      "evidence/M2/T23-analytic-opportunity-screen-10.md",
+      "evidence/M2/T23-bounded-acceptance-11.md"
     ],
     "audits": [
       "audits/design-review-2026-11-27.md",
@@ -702,9 +703,9 @@
     "observational_record": "research/emergent-methodological-observations.md"
   },
   "last_transaction": {
-    "id": "M2-T23-OBSERVATION-PAUSE-2026-12-13",
-    "record": "LOG.md#m2-t23-observation-pause-2026-12-13",
-    "verification": "Four main HEADs unchanged; latest five CI runs per repo completed; state-only suspension recorded atomically with LOG and decisions."
+    "id": "M2-T23-BOUNDED-ACCEPTANCE-2026-12-13",
+    "record": "LOG.md#m2-t23-bounded-acceptance-2026-12-13",
+    "verification": "Atomic five-file commit; WorldLab job/log and archived result, BodyLab acceptance report and state read; no independent binary rerun."
   },
   "partial_tasks": {
     "T08": {
@@ -2028,29 +2029,29 @@
       "live_designer_revision_verified": false
     },
     "longitudinal_focus": {
-      "status": "paused_pending_new_material_evidence",
+      "status": "active",
       "amendment": "decisions/amendments/M2-longitudinal-focus-2026-12-12.md",
       "initial_evidence": "evidence/M2/T23-longitudinal-decision-transitions-01.md",
       "cutoffs": {
-        "nilo-worldlab": "d05cadc22f480e6f6bd038bcfd1b3d8a39ff3632",
+        "nilo-worldlab": "52dfd4c38796d3520f3f1ec8c94cae804f6f2f79",
         "nilo-neurolab": "1af678555f4eb187560186f43f3e2f423322c5ec",
-        "nilo-bodylab": "bba6bece85f7d5d454652a144bc3c562c72df5ab",
-        "chat-monitor": "785253f10eab72466d50f646abba5e0e735c9cbb"
+        "nilo-bodylab": "564ff0392b8ebf4c098acb1835af0399742e1563",
+        "chat-monitor": "247cb7f53c7d1a5054d898ae6d3274455b504994"
       },
       "next_questions": [
-        "W6.4-S material outcome",
+        "W6.4-S lab disposition",
         "NC-C4 strategic decision",
-        "B5-E-O acceptance/GT/PC",
+        "B5-F/GT/PC material outcome",
         "Verified exposure to reminders"
       ],
       "new_cohort_admitted": false,
       "observed_new_jobs_dispatched": 0,
       "observed_new_subject_calls": 0,
-      "latest_evidence": "evidence/M2/T23-analytic-opportunity-screen-10.md",
+      "latest_evidence": "evidence/M2/T23-bounded-acceptance-11.md",
       "observed_bodylab_pending": {
         "run_id": 49004078808,
         "job_id": 150727411963,
-        "status": "fine_and_final_stored_PASS_acceptance_GT_PC_pending",
+        "status": "B5_E_O_accepted_restricted_B5_F_preregistered_GT_PC_pending",
         "lab_decision_observed": true,
         "initial_failure_disposition": "instrument_endpoint_correction_on_retained_data",
         "final_run_id": 49025331415,
@@ -2111,12 +2112,16 @@
         "c43_status": "recovered_joint_negative_partial_improvement"
       },
       "observed_worldlab_w64s": {
-        "status": "preregistered_analytic_screen_recalculated_no_solver",
+        "status": "supported_limited_run_verified_dictamen_pending",
         "protocol_blob": "fb6a38a6f361a8b926eff8c50f8b70f3b17d6b6e",
         "source_blob": "aa60c30424a37d05a34427320f59ae4615e96200",
         "estimated_gdp_first_step_m3": 0.0003085714285714289,
         "eligible_initial": 68,
-        "eligible_estimated_after_flow": 59
+        "eligible_estimated_after_flow": 59,
+        "run_id": 49115484228,
+        "job_id": 151084692823,
+        "result_commit": "a0e791e5729fc9440374de89627a12be2f98a29f",
+        "attempts": 510
       },
       "last_observation_check": {
         "date": "2026-12-13",
