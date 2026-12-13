@@ -557,3 +557,7 @@
 
 ## M2-T23-BOUNDED-CLOSURES-2026-12-13
 - [Cierres acotados](evidence/M2/T23-bounded-closures-and-strategic-stop-18.md): W6.5 PASS limitado, NC-C5 PASS ingeniería y STOP ruta A, B5-R relay almacenado evaluator PASS pendiente persistencia/fine. Nuevas decisiones observadas; reglas existentes suficientes, sin gasto ni intervención.
+
+
+## M2-T23-REFINEMENT-AND-REUSE-2026-12-13
+- [Refinamiento y reutilización](evidence/M2/T23-refinement-and-new-question-reuse-19.md): B5-R fine 1758 pasos PASS, comparación 2637 pasos totales PASS; W6.7 prerregistro retrospectivo cero solves, pregunta nueva. Dictámenes pendientes, sin nueva regla/gasto/intervención.

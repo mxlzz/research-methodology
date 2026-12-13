@@ -335,3 +335,6 @@
 
 
 - 2026-12-13 (M2-T23-BOUNDED-CLOSURES-2026-12-13): preservar cierres limitados y observar reasignación a brechas reales; no repetir reglas v0.2 ni asumir autorización de ruta B. [Evidencia](../evidence/M2/T23-bounded-closures-and-strategic-stop-18.md).
+
+
+- 2026-12-13 (M2-T23-REFINEMENT-AND-REUSE-2026-12-13): conservar contraste fine y selección de nueva pregunta sobre datos retenidos sin contar reevaluación como réplica; no reescribir guía ni promover capacidad antes de cierre. [Evidencia](../evidence/M2/T23-refinement-and-new-question-reuse-19.md).
