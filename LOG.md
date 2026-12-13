@@ -569,3 +569,7 @@
 
 ## M2-T23-GLOBAL-CONTINUITY-2026-12-13
 - [Continuidad global y verificación](evidence/M2/T23-global-continuity-and-verification-21.md): titular corrige WAITING prematuro; triage de tres líneas en AGENTS, próxima unidad P4 documental concreta, cuatro casos reales delimitan insuficiencia de indicadores. Sin cohorte, gasto ni cambio de diseñador.
+
+
+## M2-T23-P4-CLAIM-SCREEN-2026-12-13
+- [Cribado P4](evidence/M2/T23-P4-claim-verification-screen-22.md): nueve afirmaciones ilustrativas sobre fuentes nuevas, recálculo W6.8 y verificación final B5-R; separar contradicción, no establecido y cobertura. Sin cohorte, costo ni promoción; siguiente unidad suficiencia/costo marginal.

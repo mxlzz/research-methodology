@@ -344,3 +344,6 @@
 
 
 - 2026-12-13 (M2-T23-GLOBAL-CONTINUITY-2026-12-13): corrección autorizada de continuidad global: esperar sólo si todas las líneas viables están agotadas y hay condición temporal verificable. Priorizar incertidumbre independiente dentro del mandato. Preservar distinción de señal técnica y conclusión científica. [Registro](../evidence/M2/T23-global-continuity-and-verification-21.md). No constituye tratamiento validado ni autoriza nuevas cohortes.
+
+
+- 2026-12-13 (M2-T23-P4-CLAIM-SCREEN-2026-12-13): admitir sólo factibilidad documental de ejemplos P4; mantener fuera de confirmación, evaluar cobertura y precisión separadamente, no premiar abstención universal ni confundir U/NA. [Evidencia](../evidence/M2/T23-P4-claim-verification-screen-22.md). No nuevo tratamiento ni campaña.
