@@ -20,7 +20,7 @@
     "title": "Decisiones longitudinales materiales y transferencia provisional",
     "acceptance": "Evidencia real de decisiones y consecuencias que refine guía o justifique contraste representativo; no repetir corpus ni intervenir labs."
   },
-  "next_action": "P1: despachar una sola solicitud gemini-t23-p1-campaign-01 con HEAD admitido; fixture offline obligatorio antes de inferencia. Confirmar run, no modificar HEAD hasta terminal. Evaluar 16 asignaciones, E1-C0 K/errores/omisiones/costo/exposición, oráculo15 por brazo. Reserva USD1.65. Tras resultado revisar puerta M2 y valor de confirmación H0/integración sólo con nueva señal e interacción. Sin repetición por inercia.",
+  "next_action": "Revisar puerta M2 y mapa N1–N7 con las cuatro campañas longitudinales P4/P2/P2R/P3 y P1, negativos previos y trayectoria científica. Determinar mérito incremental, límites y costo de confirmación inédita P2-H0 o cierre/transferencia acotada; P1 no supera guardarraíl, P5 sin segunda señal. Margen conservador USD2.114677. No repetir ni promover automáticamente M3/M4; conservar diseñador congelado y autorizaciones críticas.",
   "completed_tasks": [
     "T01",
     "T03",
@@ -76,13 +76,13 @@
       "autonomous_allocation_authorized": true,
       "allocation_authorization_date": "2026-12-13",
       "allocation_authorization_evidence": "evidence/M2/T23-budget-authorization-and-integration-32.md",
-      "new_campaign_reserve_usd": 1.65,
+      "new_campaign_reserve_usd": 0,
       "previous_unknown_cost_reserve_usd": 0.01,
-      "latest_campaign_cost_estimated_usd": 0.08174025,
-      "latest_campaign_conservative_usd": 0.439089,
-      "available_conservative_estimate_usd": 2.3428269999999998
+      "latest_campaign_cost_estimated_usd": 0.04113375,
+      "latest_campaign_conservative_usd": 0.22815,
+      "available_conservative_estimate_usd": 2.114677
     },
-    "estimated_known_total_usd": 0.5388467499999999,
+    "estimated_known_total_usd": 0.5799804999999999,
     "rule": "Techo USD5 acumulado, asignación autónoma; saldo nominal y conservador estimados, no factura. Sin recarga/runner pago. Reconciliar uso y reservas antes de campaña; no solicitar permiso rutinario dentro del techo."
   },
   "reference_strategy": {
@@ -141,20 +141,20 @@
         "followup_evidence": "evidence/M2/T23-longitudinal-decision-transitions-01.md"
       },
       "controlled": {
-        "status": "T23_P1_discovery_admitted_conditional_offline_gate",
+        "status": "T23_P1_closed_M2_gate_review_next",
         "priority": [
-          "P1"
+          "M2_gate_review"
         ],
         "conditional": [
           "P2_H0_future_confirmation",
           "P5_if_second_signal_and_interaction"
         ],
-        "new_execution_authorized": true,
+        "new_execution_authorized": false,
         "candidate_evaluation": "evidence/M2/T22-external-design-and-proxy-validation-03.md",
-        "exact_cases_selected": true,
-        "preregistered": true,
+        "exact_cases_selected": false,
+        "preregistered": false,
         "independent_inference_route_admitted": true,
-        "last_cohort": "evidence/M2/T23-P3-direction-result-41.md",
+        "last_cohort": "evidence/M2/T23-P1-delayed-discovery-result-43.md",
         "experimental_refocus": {
           "status": "local_policy_comparison_complete_negative_candidate_admission",
           "evidence": "evidence/M2/T23-experimental-refocus-and-calibration-policy-30.md",
@@ -394,7 +394,7 @@
         },
         "next_discovery": {
           "mechanism": "P1",
-          "status": "admitted_pending_dispatch",
+          "status": "completed_discovery_gain_validity_guard_failed",
           "resource_margin_usd": 2.3428269999999998,
           "evidence": "evidence/M2/T21-longitudinal-screening-and-P1-candidate-01.md",
           "requirement": "late_gain_verifiable_not_known_bit_identification_or_proxy",
@@ -424,7 +424,30 @@
           "opportunity": "delayed_robust_configuration_discovery_heterogeneous_time_horizons",
           "oracle_total_per_arm": 15,
           "campaign_request": "gemini-t23-p1-campaign-01",
-          "admission_evidence": "evidence/M2/T23-P1-delayed-discovery-admission-42.md"
+          "admission_evidence": "evidence/M2/T23-P1-delayed-discovery-admission-42.md",
+          "run_id": 49169137686,
+          "job_id": 151255581553,
+          "request_commit": "2b5591b04cd5de725ded23b58320bbd6d95fd994",
+          "result_evidence": "evidence/M2/T23-P1-delayed-discovery-result-43.md",
+          "completed": 16,
+          "evaluated": 16,
+          "known_calls": 124,
+          "known_tokens": 152100,
+          "nominal_cost_usd": 0.04113375,
+          "pending_usage": false,
+          "fixture": {
+            "pass": true,
+            "checks": 17
+          },
+          "signal": {
+            "k_delta": 3,
+            "improved_blocks": 3,
+            "wrong_delta": 2,
+            "median_paired_token_pct": 5.909701625663932,
+            "exposure_pass": true,
+            "criterion_pass": false,
+            "unread_challenges": 25
+          }
         }
       }
     },
@@ -682,7 +705,7 @@
       "decisions/amendments/M2-longitudinal-focus-2026-12-12.md"
     ],
     "active_evidence": [
-      "evidence/M2/T23-P1-delayed-discovery-admission-42.md"
+      "evidence/M2/T23-P1-delayed-discovery-result-43.md"
     ],
     "reference": "research/reference-methodology-v0.2.md"
   },
@@ -694,10 +717,10 @@
     "meaning": "Instantánea inmutable anterior a la migración: campos y valores íntegros, incluso pendientes históricos, consumos y autorizaciones anteriores. No es estado operativo ni permiso de reejecución. Recuperar sólo campo necesario; las decisiones/enmiendas y el registro histórico conservan precedencia científica."
   },
   "last_transaction": {
-    "id": "M2-T23-P1-DISCOVERY-ADMISSION-2026-12-13",
-    "record": "LOG.md#m2-t23-p1-discovery-admission-2026-12-13",
-    "evidence": "evidence/M2/T23-P1-delayed-discovery-admission-42.md",
-    "previous_id": "M2-T23-P3-DIRECTION-RESULT-2026-12-13",
-    "verification": "DP de oportunidad ejecutada, cuatro regímenes, cotas de factibilidad, banco nuevo privado y siete fuentes cotejados. Admisión condicionada a fixture, sin inferencia."
+    "id": "M2-T23-P1-DISCOVERY-RESULT-2026-12-13",
+    "record": "LOG.md#m2-t23-p1-discovery-result-2026-12-13",
+    "evidence": "evidence/M2/T23-P1-delayed-discovery-result-43.md",
+    "previous_id": "M2-T23-P1-DISCOVERY-ADMISSION-2026-12-13",
+    "verification": "17 fixture PASS, 16/16 evaluadas, exposición suficiente, +3 K y +2 errores incumplen criterio, metering conciliado; no auditor independiente."
   }
 }

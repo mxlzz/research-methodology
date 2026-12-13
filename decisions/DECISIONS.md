@@ -407,3 +407,6 @@
 
 
 - 2026-12-13 (M2-T23-P1-DISCOVERY-ADMISSION-2026-12-13): admitir P1 condicionada a fixture; contraste de exploración mínima frente a libre en descubrimiento verificable, sin imponer sondeos ni mezclar mecanismos. [Prerregistro](../evidence/M2/T23-P1-delayed-discovery-admission-42.md).
+
+
+- 2026-12-13 (M2-T23-P1-DISCOVERY-RESULT-2026-12-13): P1 no promoción por deterioro de validez pese a ganancia K; preservar ambos hallazgos, sin repetir ni ajustar a posteriori. Revisar M2, H0 única señal aceptada, P5 reservada. [Evidencia](../evidence/M2/T23-P1-delayed-discovery-result-43.md).

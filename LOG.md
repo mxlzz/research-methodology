@@ -653,3 +653,7 @@
 
 ## M2-T23-P1-DISCOVERY-ADMISSION-2026-12-13
 - [P1 oportunidad y admisión](evidence/M2/T23-P1-delayed-discovery-admission-42.md): descubrimiento de configuraciones robustas con desafíos demorados, cuatro regímenes heterogéneos y 16 posiciones C0/E1. Oráculo15/brazo, fixture+ejecución agrupados; reserva USD1.65, cero inferencia de desarrollo.
+
+
+## M2-T23-P1-DISCOVERY-RESULT-2026-12-13
+- [P1 resultado](evidence/M2/T23-P1-delayed-discovery-result-43.md): 16/16 evaluadas, K2/5, errores0/2, criterio integral no satisfecho. 25/40 desafíos sin lectura. 124 llamadas/152100 tokens, USD0.04113375. Cerrar configuración y revisar puerta M2.
