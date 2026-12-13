@@ -20,7 +20,7 @@
     "title": "Decisiones longitudinales materiales y transferencia provisional",
     "acceptance": "Evidencia real de decisiones y consecuencias que refine guía o justifique contraste representativo; no repetir corpus ni intervenir labs."
   },
-  "next_action": "P1/P3: cribado focalizado de matriz experimental real pública con alternativas medidas (HTE/factorial), cobertura/licencia/constructo y factibilidad de comparación offline de políticas simples sin sujetos; cerrar si sólo optimización estática o no hay oportunidad. Observar W7.0, B5-C fine, NC-B1 y exposición. No repetir T22 ni abrir campaña.",
+  "next_action": "Cerrar cribados externos. P1: comprobar dimensionalmente oportunidad de W7.1 antes de leer resultados, fijar predicción acotada y distinguir límite analítico de contraste acoplado, sin intervenir ni simular física. Agrupar desenlaces nuevos NC-B1/B5-C si disponibles; no repetir corpus ni auditorías sin valor.",
   "completed_tasks": [
     "T01",
     "T03",
@@ -109,9 +109,9 @@
           "current_measured_state_bytes": 15866
         },
         "p1_p3_opportunity": {
-          "status": "retained_traces_descriptive_only_no_admission",
-          "evidence": "evidence/M2/T23-retained-trace-feasibility-27.md",
-          "previous_evidence": "evidence/M2/T23-P1-P3-decision-opportunity-26.md"
+          "status": "matrix_screen_closed_no_incremental_construct_or_admission",
+          "evidence": "evidence/M2/T23-empirical-matrix-screen-28.md",
+          "previous_evidence": "evidence/M2/T23-retained-trace-feasibility-27.md"
         }
       },
       "naturalistic": {
@@ -166,13 +166,13 @@
       "amendment": "decisions/amendments/M2-longitudinal-focus-2026-12-12.md",
       "initial_evidence": "evidence/M2/T23-longitudinal-decision-transitions-01.md",
       "cutoffs": {
-        "nilo-worldlab": "04914d83373425b8290b47b28d01e976953b14f8",
+        "nilo-worldlab": "ea8fb23da028554cf00606e50f8def3b71d194dc",
         "nilo-neurolab": "5dadc70a3dda72ba2305b761dfee93bba092c5bf",
         "nilo-bodylab": "7386c6066fe1576c8132c1b7d0b6716bc94fb20c",
         "chat-monitor": "c452efa6c12c2ddcd554f2754918641e9b2efbef"
       },
       "next_questions": [
-        "W7.0 material selection",
+        "W7.1 thermal coupling opportunity/outcome",
         "B5-C durable coarse/fine and GT/PC",
         "NC-B1 scientific outcome",
         "Verified exposure to reminders"
@@ -180,7 +180,7 @@
       "new_cohort_admitted": false,
       "observed_new_jobs_dispatched": 0,
       "observed_new_subject_calls": 0,
-      "latest_evidence": "evidence/M2/T23-retained-trace-feasibility-27.md",
+      "latest_evidence": "evidence/M2/T23-empirical-matrix-screen-28.md",
       "observed_bodylab_pending": {
         "run_id": 49004078808,
         "job_id": 150727411963,
@@ -330,8 +330,8 @@
         "main_heads_unchanged": false,
         "new_material_evidence": true,
         "local_activity_unknown": true,
-        "ci_scope": "WorldLab final dictamen, BodyLab stored relay job/log; external trace sample and arithmetic",
-        "record": "evidence/M2/T23-retained-trace-feasibility-27.md"
+        "ci_scope": "W7.1 protocol; BodyLab relay unchanged; external source screen no dataset replay",
+        "record": "evidence/M2/T23-empirical-matrix-screen-28.md"
       },
       "observed_worldlab_w65": {
         "status": "lab_pass_limited_reversible_closed_W6_6_gap_review",
@@ -370,6 +370,11 @@
           "wall_s": 10.432109667
         },
         "final_dictamen_blob": "c4322001e780e561f1a0e9c72320f891657923df"
+      },
+      "observed_worldlab_w71": {
+        "status": "thermal_coupling_protocol_observed_no_execution_verified",
+        "protocol_blob": "ec9b801fab7f2d95b64df08665daa676b758101c",
+        "planned_attempts_max": 750
       }
     }
   },
@@ -390,7 +395,7 @@
       "decisions/amendments/M2-longitudinal-focus-2026-12-12.md"
     ],
     "active_evidence": [
-      "evidence/M2/T23-retained-trace-feasibility-27.md"
+      "evidence/M2/T23-empirical-matrix-screen-28.md"
     ],
     "reference": "research/reference-methodology-v0.2.md"
   },
@@ -402,10 +407,10 @@
     "meaning": "Instantánea inmutable anterior a la migración: campos y valores íntegros, incluso pendientes históricos, consumos y autorizaciones anteriores. No es estado operativo ni permiso de reejecución. Recuperar sólo campo necesario; las decisiones/enmiendas y el registro histórico conservan precedencia científica."
   },
   "last_transaction": {
-    "id": "M2-T23-RETAINED-TRACE-FEASIBILITY-2026-12-13",
-    "record": "LOG.md#m2-t23-retained-trace-feasibility-2026-12-13",
-    "evidence": "evidence/M2/T23-retained-trace-feasibility-27.md",
-    "previous_id": "M2-T23-P1-P3-DECISION-OPPORTUNITY-2026-12-13",
-    "verification": "Dos trazas externas fijadas y recálculo entropía, documentación/esquema, HEAD cuatro labs, dictamen y relay log; no evaluación causal."
+    "id": "M2-T23-EMPIRICAL-MATRIX-SCREEN-2026-12-13",
+    "record": "LOG.md#m2-t23-empirical-matrix-screen-2026-12-13",
+    "evidence": "evidence/M2/T23-empirical-matrix-screen-28.md",
+    "previous_id": "M2-T23-RETAINED-TRACE-FEASIBILITY-2026-12-13",
+    "verification": "Fuentes públicas primarias, ref REMI y fallos acceso registrados, W7.1 protocolo y HEAD cuatro labs. No replay ni causalidad."
   }
 }

@@ -593,3 +593,7 @@
 
 ## M2-T23-RETAINED-TRACE-FEASIBILITY-2026-12-13
 - [Trazas retenidas](evidence/M2/T23-retained-trace-feasibility-27.md): reconstrucción descriptiva de dos iteraciones consecutivas, alternativas y costo no acreditados; cerrar fuente para contraste causal. W6.10A cerrado y B5-C relay PASS. Próximo cribado de matriz real con alternativas medidas. Sin cohorte ni gasto.
+
+
+## M2-T23-EMPIRICAL-MATRIX-SCREEN-2026-12-13
+- [Matriz experimental](evidence/M2/T23-empirical-matrix-screen-28.md): Fe-Co-Ni ya contrastada en optimización, licencia/tabla no verificadas y constructo de dirección no acreditado. Cerrar cribado externo, W7.1 oportunidad prospectiva acotada. Sin cohorte ni gasto.

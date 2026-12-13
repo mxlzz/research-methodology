@@ -362,3 +362,6 @@
 
 
 - 2026-12-13 (M2-T23-RETAINED-TRACE-FEASIBILITY-2026-12-13): reservar trazas Beyond Accuracy para descripción, no inferir utilidad causal de elección desde NLL observado; buscar una única alternativa de datos medidos con cobertura contrafactual, no nueva plataforma. [Evidencia](../evidence/M2/T23-retained-trace-feasibility-27.md).
+
+
+- 2026-12-13 (M2-T23-EMPIRICAL-MATRIX-SCREEN-2026-12-13): reservar fuente de alternativas medidas sin duplicar optimización publicada ni atribuir causalidad metodológica. Priorizar oportunidad prospectiva de decisión real W7.1. [Evidencia](../evidence/M2/T23-empirical-matrix-screen-28.md).
