@@ -613,3 +613,7 @@
 
 ## M2-T23-AUTONOMOUS-BUDGET-INTEGRATION-2026-12-13
 - [Autonomía e integración](evidence/M2/T23-budget-authorization-and-integration-32.md): autorización acumulada USD5, reserva T23 USD2.50; integración privada congelada 24 posiciones, fixture offline siguiente. Sin nueva inferencia ni gasto. No aprobación rutinaria.
+
+
+## M2-T23-LONGITUDINAL-CAMPAIGN-ADMISSION-2026-12-13
+- [Admisión longitudinal](evidence/M2/T23-longitudinal-campaign-admission-33.md): fixture offline 49154945127 PASS, 278 checks, 24 asignaciones, protocolo/8 blobs congelados; campaña exploratoria admitida dentro de USD2.50, despacho único siguiente. Sin llamadas Gemini en fixture.

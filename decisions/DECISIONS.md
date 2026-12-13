@@ -377,3 +377,6 @@
 
 
 - 2026-12-13 (M2-T23-AUTONOMOUS-BUDGET-INTEGRATION-2026-12-13): titular delega uso de presupuesto acumulado USD5; eliminar aprobación por asignación interna/campaña admitida, preservar límites y puertas. [Registro](../evidence/M2/T23-budget-authorization-and-integration-32.md).
+
+
+- 2026-12-13 (M2-T23-LONGITUDINAL-CAMPAIGN-ADMISSION-2026-12-13): admitir campaña longitudinal P1/P4 de tres brazos y ocho bloques tras fixture, mantener resultados previos/criterios y límites; [prerregistro](../evidence/M2/T23-longitudinal-campaign-admission-33.md).
