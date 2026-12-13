@@ -374,3 +374,6 @@
 
 
 - 2026-12-13 (M2-T23-LONGITUDINAL-AGENT-INSTRUMENT-2026-12-13): preservar negativo inicial, separar objetivo científico de verificación instrumental; candidata longitudinal con terminal tipado común, sin promoción. [Evidencia y admisión propuesta](../evidence/M2/T23-longitudinal-agent-instrument-31.md). No despacho sin autorización y preflight.
+
+
+- 2026-12-13 (M2-T23-AUTONOMOUS-BUDGET-INTEGRATION-2026-12-13): titular delega uso de presupuesto acumulado USD5; eliminar aprobación por asignación interna/campaña admitida, preservar límites y puertas. [Registro](../evidence/M2/T23-budget-authorization-and-integration-32.md).

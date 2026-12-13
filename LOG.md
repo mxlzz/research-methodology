@@ -609,3 +609,7 @@
 
 ## M2-T23-LONGITUDINAL-AGENT-INSTRUMENT-2026-12-13
 - [Instrumento longitudinal](evidence/M2/T23-longitudinal-agent-instrument-31.md): dos versiones de desarrollo, primera negativa, segunda oportunidad discriminante 3/1/6; 278 checks tipados PASS, código/resultados fijados. Candidata 24 posiciones no admitida, falta autorización de nueva campaña y ruta de inferencia verificable. Sin gasto ni sujetos.
+
+
+## M2-T23-AUTONOMOUS-BUDGET-INTEGRATION-2026-12-13
+- [Autonomía e integración](evidence/M2/T23-budget-authorization-and-integration-32.md): autorización acumulada USD5, reserva T23 USD2.50; integración privada congelada 24 posiciones, fixture offline siguiente. Sin nueva inferencia ni gasto. No aprobación rutinaria.
