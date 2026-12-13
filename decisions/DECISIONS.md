@@ -410,3 +410,6 @@
 
 
 - 2026-12-13 (M2-T23-P1-DISCOVERY-RESULT-2026-12-13): P1 no promoción por deterioro de validez pese a ganancia K; preservar ambos hallazgos, sin repetir ni ajustar a posteriori. Revisar M2, H0 única señal aceptada, P5 reservada. [Evidencia](../evidence/M2/T23-P1-delayed-discovery-result-43.md).
+
+
+- 2026-12-13 (M2-T23-GATE-REVIEW-H0T-ADMISSION-2026-12-13): alineación parcial con avance sustantivo; preservar negativos, no promover M3/M4. Una prueba acotada de transferencia H0 frente a libre con registros archivados; no confundir retrospectiva con confirmación ni actividad con conocimiento. Cerrar/revisar alcance tras resultado, no reiterar por inercia. [Evidencia y prerregistro](../evidence/M2/T23-integrated-gate-review-and-H0-transfer-admission-44.md).

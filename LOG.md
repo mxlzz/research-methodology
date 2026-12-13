@@ -657,3 +657,7 @@
 
 ## M2-T23-P1-DISCOVERY-RESULT-2026-12-13
 - [P1 resultado](evidence/M2/T23-P1-delayed-discovery-result-43.md): 16/16 evaluadas, K2/5, errores0/2, criterio integral no satisfecho. 25/40 desafíos sin lectura. 124 llamadas/152100 tokens, USD0.04113375. Cerrar configuración y revisar puerta M2.
+
+
+## M2-T23-GATE-REVIEW-H0T-ADMISSION-2026-12-13
+- [Revisión M2 y H0T](evidence/M2/T23-integrated-gate-review-and-H0-transfer-admission-44.md): 162/161/152 entregas, cinco campañas longitudinales, N1–N7 con límites; H0 única señal aceptada. No combinación/confirmación, no más variantes del mismo banco. Seis casos de evidencia archivada real en tres dominios, 12 posiciones, admisión condicionada a fixture, reserva USD1.10. Observación de labs selectiva, sin intervención.
