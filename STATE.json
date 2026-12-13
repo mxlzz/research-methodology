@@ -20,7 +20,7 @@
     "title": "Decisiones longitudinales materiales y transferencia provisional",
     "acceptance": "Evidencia real de decisiones y consecuencias que refine guía o justifique contraste representativo; no repetir corpus ni intervenir labs."
   },
-  "next_action": "Observar desenlace W6.5, fixture/decisión material NC-C5, B5 PC/GT o actuation y exposición verificable; pausar sin novedad. P3 reservada.",
+  "next_action": "Observar dictámenes W6.5 y B5-R coarse, eventual fine, fixture NC-C5, PC/GT y exposición verificable; pausar sin novedad. P3 reservada.",
   "completed_tasks": [
     "T01",
     "T03",
@@ -143,10 +143,10 @@
       "amendment": "decisions/amendments/M2-longitudinal-focus-2026-12-12.md",
       "initial_evidence": "evidence/M2/T23-longitudinal-decision-transitions-01.md",
       "cutoffs": {
-        "nilo-worldlab": "b7e845ddec0ff094803ebaf341bb8be760d25517",
+        "nilo-worldlab": "f8879a5071d08e80fc506398b3bea3b6ae993458",
         "nilo-neurolab": "f94af6254c85cac4be801de53e2b9bdfb895881f",
-        "nilo-bodylab": "9599a5edd93690fa7fb49b7a9b760d70d70137a1",
-        "chat-monitor": "8c078a9db9c8b57d4d6bb4e81d78e61e83032212"
+        "nilo-bodylab": "f44a1e6b524967fe577f71b6f6968d2700ad981e",
+        "chat-monitor": "c452efa6c12c2ddcd554f2754918641e9b2efbef"
       },
       "next_questions": [
         "W6.5 operational outcome",
@@ -157,7 +157,7 @@
       "new_cohort_admitted": false,
       "observed_new_jobs_dispatched": 0,
       "observed_new_subject_calls": 0,
-      "latest_evidence": "evidence/M2/T23-opportunity-versus-autonomy-16.md",
+      "latest_evidence": "evidence/M2/T23-assisted-coarse-and-operational-17.md",
       "observed_bodylab_pending": {
         "run_id": 49004078808,
         "job_id": 150727411963,
@@ -172,8 +172,16 @@
         "pc_smoke_job_id": 151087867843,
         "pc_smoke_stored_run_id": 49118837175,
         "pc_smoke_stored_job_id": 151095221038,
-        "repeatable_actuation": "B5_R_preregistered_external_returns_no_result_observed",
-        "b5r_protocol_blob": "014cedd35cf33399dea7a1ce10e1cfdbe8553482"
+        "repeatable_actuation": "B5_R_coarse_evaluator_pass_stored_acceptance_fine_pending",
+        "b5r_protocol_blob": "014cedd35cf33399dea7a1ce10e1cfdbe8553482",
+        "b5r_coarse": {
+          "run_id": 49128989835,
+          "job_id": 151127366224,
+          "steps": 879,
+          "negatives": 20,
+          "artifact_id": 16681474426,
+          "pass_all": true
+        }
       },
       "p3_empirical_candidate": {
         "status": "reserved_after_real_predictive_screening_no_causal_admission",
@@ -251,12 +259,15 @@
         "main_heads_unchanged": false,
         "new_material_evidence": true,
         "local_activity_unknown": true,
-        "ci_scope": "No new runs independently checked; two frozen contracts observed",
-        "record": "evidence/M2/T23-opportunity-versus-autonomy-16.md"
+        "ci_scope": "Three jobs completed success; logs read; no independent artifact validation",
+        "record": "evidence/M2/T23-assisted-coarse-and-operational-17.md"
       },
       "observed_worldlab_w65": {
-        "status": "adapter_prepared_harness_pending_no_result_observed",
-        "protocol_blob": "8be401dd9e6cc793966f39b4d07eba78431842b3"
+        "status": "CI_success_archive_branch_verified_partial_readback_dictamen_pending",
+        "protocol_blob": "8be401dd9e6cc793966f39b4d07eba78431842b3",
+        "run_id": 49128749762,
+        "job_id": 151126597012,
+        "archive_commit": "fa9f2c6b1b3fa89de72c3a7647d42f4a7b803378"
       }
     }
   },
@@ -277,7 +288,7 @@
       "decisions/amendments/M2-longitudinal-focus-2026-12-12.md"
     ],
     "active_evidence": [
-      "evidence/M2/T23-opportunity-versus-autonomy-16.md"
+      "evidence/M2/T23-assisted-coarse-and-operational-17.md"
     ],
     "reference": "research/reference-methodology-v0.2.md"
   },
@@ -289,10 +300,10 @@
     "meaning": "Instantánea inmutable anterior a la migración: campos y valores íntegros, incluso pendientes históricos, consumos y autorizaciones anteriores. No es estado operativo ni permiso de reejecución. Recuperar sólo campo necesario; las decisiones/enmiendas y el registro histórico conservan precedencia científica."
   },
   "last_transaction": {
-    "id": "M2-T23-OPPORTUNITY-ASSISTANCE-2026-12-13",
-    "record": "LOG.md#m2-t23-opportunity-assistance-2026-12-13",
-    "evidence": "evidence/M2/T23-opportunity-versus-autonomy-16.md",
-    "previous_id": "M2-T23-REPRESENTATION-BOUNDARY-2026-12-13",
-    "verification": "HEAD cuatro repositorios, compare dos y lectura de contratos congelados; no ejecución ni auditoría independiente."
+    "id": "M2-T23-ASSISTED-COARSE-2026-12-13",
+    "record": "LOG.md#m2-t23-assisted-coarse-2026-12-13",
+    "evidence": "evidence/M2/T23-assisted-coarse-and-operational-17.md",
+    "previous_id": "M2-T23-OPPORTUNITY-ASSISTANCE-2026-12-13",
+    "verification": "HEAD cuatro repositorios, tres jobs y logs, lectura parcial archivo W6.5; no réplica ni auditoría independiente."
   }
 }

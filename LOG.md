@@ -549,3 +549,7 @@
 
 ## M2-T23-OPPORTUNITY-ASSISTANCE-2026-12-13
 - [Oportunidad asistida](evidence/M2/T23-opportunity-versus-autonomy-16.md): B5-R congela retornos externos y alcance de factibilidad, NC-C5 congela fixture técnico; ambos sin resultados. Distinguir oportunidad suministrada de autonomía, comparador apareado sólo según pregunta. Sin intervención, gasto ni corrida.
+
+
+## M2-T23-ASSISTED-COARSE-2026-12-13
+- [Resultados parciales y fronteras](evidence/M2/T23-assisted-coarse-and-operational-17.md): B5-R coarse pass_all 879 pasos/20 negativos, W6.5 CI y archivo, Monitor RC7 CI. Dictámenes/custodia/transferencia pendientes. Sin nueva ejecución ni gasto; referencia v0.2 intacta.

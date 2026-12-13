@@ -329,3 +329,6 @@
 
 
 - 2026-12-13 (M2-T23-OPPORTUNITY-ASSISTANCE-2026-12-13): distinguir factibilidad bajo oportunidad externamente suministrada de capacidad autónoma para generarla; limitar conclusión al contraste real. [Evidencia](../evidence/M2/T23-opportunity-versus-autonomy-16.md). Observación de diseño, no eficacia demostrada.
+
+
+- 2026-12-13 (M2-T23-ASSISTED-COARSE-2026-12-13): preservar resultados parciales B5-R y W6.5 sin promover capacidad o reescribir guía por evidencia prevista; aguardar aceptación y custodia del lab. [Evidencia](../evidence/M2/T23-assisted-coarse-and-operational-17.md).

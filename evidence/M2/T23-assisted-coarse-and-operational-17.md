@@ -1,0 +1,14 @@
+# T23 — Primer contraste asistido y fronteras de aceptación
+13/12/2026. Observación pasiva de HEAD y resultados CI; no ejecución propia, intervención ni gasto.
+
+## BodyLab
+Main f44a1e6b524967fe577f71b6f6968d2700ad981e; STATE blob 40d9750c1b0313b1f912a3c5c08798aa1ccb5f2d registra coarse pendiente de revisión. [Run 49128989835](https://github.com/mxlzz/nilo-bodylab/actions/runs/49128989835), job 151127366224 completed/success; log leído, B5_R_VERDICT pass_all=true, 879 pasos, 20 negativos. P/H tres impulsos pagados cada uno; N sin retorno uno, dos rechazos contact; R uno, rechazo reserve; Z cero. Trabajo externo P -0.03 J, H +0.02222222222222222 J; renovaciones ~2 y 4 nm. Artefacto 16681474426 reportado subido, no descargado ni auditado independientemente. Es evidencia primaria de salida del evaluador a dt .001, no aceptación final, ni comparación fina, ni prueba de autonomía. Confirmación gruesa coherente con predicciones congeladas en T23-16. El contraste N apoya necesidad de oportunidad en el dominio ensayado; no identifica autonomía ni efecto aislado de todos los componentes. No alterar guía por un resultado ya anticipado. Esperar dictamen y custodia, luego fine si lab lo admite.
+
+## WorldLab
+Main f8879a5071d08e80fc506398b3bea3b6ae993458; STATE blob 86ae85b42f19f2f03ba5c20be03162935ee172d5 registra ejecución. [Run 49128749762](https://github.com/mxlzz/nilo-worldlab/actions/runs/49128749762), job 151126597012 completed/success; log confirma manifest comprobado y push a rama research/wl-w65-gravity-operational del [archivo fa9f2c6b1b3fa89de72c3a7647d42f4a7b803378](https://github.com/mxlzz/nilo-worldlab/commit/fa9f2c6b1b3fa89de72c3a7647d42f4a7b803378). science-audit.json blob 0433a519f20bdc3ea912f7758270e9c8a7c74224: 240 pasos, gravedad 69.34069552456103 m3, gw 0.07396288364262815 m3. No se cotejaron todos los gates ni paridad CP, ZIP o dictamen; no declarar promoción W5.3.
+
+## Chat Monitor / NeuroLab
+Monitor main c452efa6c12c2ddcd554f2754918641e9b2efbef, auditoría RC7 blob ff57aa6c46362e8400107bad391ddb9795ae48dc. [CI 49128970064](https://github.com/mxlzz/chat-monitor/actions/runs/49128970064), job 151127300576 completed/success; log confirma 782 core, 499 integración sintética, 700 política, 407 UI, 10 MV3 storage, entre otras. ZIP RC7 blob d1f4cd32bd6f39ec950a448edeac0922ec7988ba según auditoría del lab; no inspección propia del ZIP. Sin instalación real, ni exposición observada a recordatorios. NeuroLab main f94af6254c85cac4be801de53e2b9bdfb895881f sin cambio.
+
+## Decisión
+Preservar evidencia primaria y distinguir éxito de job, aceptación de criterio, custodia y transferencia. No repetir regla ya registrada ni reescribir referencia v0.2 por este resultado parcial. P3 reservada; próximas observaciones: dictámenes W6.5/B5-R coarse y eventual fine, NC-C5 fixture, PC/GT y exposición real. Actividad local desconocida. No nueva cohorte.
