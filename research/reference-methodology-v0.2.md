@@ -103,3 +103,6 @@ La utilidad incremental de estas instrucciones, sus costos y pérdidas potencial
 
 
 [T23: oportunidad asistida](../evidence/M2/T23-opportunity-versus-autonomy-16.md). Si un ensayo suministra externamente una oportunidad necesaria para una capacidad, declarar y contabilizar ese aporte; éxito de factibilidad no acredita generación autónoma de la oportunidad. Exigir contraste apareado de la intervención sólo cuando se quiera separar causalmente sus efectos, no por rutina. B5-R prerregistrado, sin desenlace; precisión prudencial, no validación causal.
+
+
+[T23: continuidad y señales de verificación](../evidence/M2/T23-global-continuity-and-verification-21.md). La espera de una línea no justifica detener otras con trabajo material autorizado. Revisar alternativas antes de esperar, sin fabricar actividad ni ampliar mandato. Un indicador técnico aislado (CI verde o parser NA) no identifica conclusión científica: contrastar resultado designado, criterio y cobertura, alcance y custodia. Cuatro casos seleccionados demuestran insuficiencia lógica de los indicadores, no frecuencia ni eficacia causal de una intervención P4. Precisión prudencial, no ritual de verificación obligatorio.

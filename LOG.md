@@ -565,3 +565,7 @@
 
 ## M2-T23-NEGATIVE-REUSE-2026-12-13
 - [Negativo reutilizado e identificabilidad](evidence/M2/T23-negative-reuse-and-identifiability-20.md): W6.7 ambos brazos sin linajes, abandono de repetición; W6.8 cribado sin contacto práctico; NC-B1 diseño condicional pendiente autorización; B5-R relay fine PASS. Sin nueva ejecución, gasto ni regla redundante.
+
+
+## M2-T23-GLOBAL-CONTINUITY-2026-12-13
+- [Continuidad global y verificación](evidence/M2/T23-global-continuity-and-verification-21.md): titular corrige WAITING prematuro; triage de tres líneas en AGENTS, próxima unidad P4 documental concreta, cuatro casos reales delimitan insuficiencia de indicadores. Sin cohorte, gasto ni cambio de diseñador.

@@ -20,7 +20,7 @@
     "title": "Decisiones longitudinales materiales y transferencia provisional",
     "acceptance": "Evidencia real de decisiones y consecuencias que refine guía o justifique contraste representativo; no repetir corpus ni intervenir labs."
   },
-  "next_action": "Observar decisión W6.8, aceptación durable B5-R y GT, NC-B1 si autorizado, exposición verificable; pausar sin novedad. P3 reservada.",
+  "next_action": "Línea acumulativa/P4: cribar factibilidad de verificación de afirmaciones materiales con evidencia pública retenida, cobertura y NA; fijar criterios de admisión antes de leer casos nuevos, sin sujetos ni nueva cohorte. En paralelo, sólo novedades de W6.8, B5-R/GT, NC-B1 si autorizado y exposición verificable. Evaluar las tres líneas antes de WAITING.",
   "completed_tasks": [
     "T01",
     "T03",
@@ -89,7 +89,8 @@
         "path": "research/reference-methodology-v0.2.md",
         "status": "provisional_transfer_candidate_prepared_not_applied",
         "refinement_evidence": "evidence/M2/T22-naturalistic-sequences-and-decision-rules-02.md",
-        "external_evidence": "evidence/M2/T22-external-design-and-proxy-validation-03.md"
+        "external_evidence": "evidence/M2/T22-external-design-and-proxy-validation-03.md",
+        "continuity_rule": "global_triage_before_waiting"
       },
       "naturalistic": {
         "evidence": "evidence/M2/T22-naturalistic-labs-initial-review-01.md",
@@ -149,9 +150,9 @@
         "chat-monitor": "c452efa6c12c2ddcd554f2754918641e9b2efbef"
       },
       "next_questions": [
-        "W6.5 operational outcome",
-        "NC-C5 neutral stimuli technical fixture or material decision",
-        "B5 actual PC/GT or repeatable actuation outcome",
+        "W6.8 material selection decision",
+        "B5-R durable acceptance and GT/PC",
+        "NC-B1 decision/result if authorized",
         "Verified exposure to reminders"
       ],
       "new_cohort_admitted": false,
@@ -327,7 +328,7 @@
       "decisions/amendments/M2-longitudinal-focus-2026-12-12.md"
     ],
     "active_evidence": [
-      "evidence/M2/T23-negative-reuse-and-identifiability-20.md"
+      "evidence/M2/T23-global-continuity-and-verification-21.md"
     ],
     "reference": "research/reference-methodology-v0.2.md"
   },
@@ -339,10 +340,10 @@
     "meaning": "Instantánea inmutable anterior a la migración: campos y valores íntegros, incluso pendientes históricos, consumos y autorizaciones anteriores. No es estado operativo ni permiso de reejecución. Recuperar sólo campo necesario; las decisiones/enmiendas y el registro histórico conservan precedencia científica."
   },
   "last_transaction": {
-    "id": "M2-T23-NEGATIVE-REUSE-2026-12-13",
-    "record": "LOG.md#m2-t23-negative-reuse-2026-12-13",
-    "evidence": "evidence/M2/T23-negative-reuse-and-identifiability-20.md",
-    "previous_id": "M2-T23-REFINEMENT-AND-REUSE-2026-12-13",
-    "verification": "Compare tres repositorios, HEAD Monitor, registros fijados, W6.7 job y fine relay log; no réplica ni rehash propio."
+    "id": "M2-T23-GLOBAL-CONTINUITY-2026-12-13",
+    "record": "LOG.md#m2-t23-global-continuity-2026-12-13",
+    "evidence": "evidence/M2/T23-global-continuity-and-verification-21.md",
+    "previous_id": "M2-T23-NEGATIVE-REUSE-2026-12-13",
+    "verification": "Corrección de protocolo y estado; síntesis documental de cuatro registros ya fijados, no experimento ni auditoría independiente."
   }
 }

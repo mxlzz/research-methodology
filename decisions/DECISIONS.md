@@ -341,3 +341,6 @@
 
 
 - 2026-12-13 (M2-T23-NEGATIVE-REUSE-2026-12-13): conservar negativo W6.7 y decisión material de no repetir; no confundir cribado o límite de identificabilidad con capacidad probada. [Evidencia](../evidence/M2/T23-negative-reuse-and-identifiability-20.md).
+
+
+- 2026-12-13 (M2-T23-GLOBAL-CONTINUITY-2026-12-13): corrección autorizada de continuidad global: esperar sólo si todas las líneas viables están agotadas y hay condición temporal verificable. Priorizar incertidumbre independiente dentro del mandato. Preservar distinción de señal técnica y conclusión científica. [Registro](../evidence/M2/T23-global-continuity-and-verification-21.md). No constituye tratamiento validado ni autoriza nuevas cohortes.
