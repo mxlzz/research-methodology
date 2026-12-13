@@ -561,3 +561,7 @@
 
 ## M2-T23-REFINEMENT-AND-REUSE-2026-12-13
 - [Refinamiento y reutilización](evidence/M2/T23-refinement-and-new-question-reuse-19.md): B5-R fine 1758 pasos PASS, comparación 2637 pasos totales PASS; W6.7 prerregistro retrospectivo cero solves, pregunta nueva. Dictámenes pendientes, sin nueva regla/gasto/intervención.
+
+
+## M2-T23-NEGATIVE-REUSE-2026-12-13
+- [Negativo reutilizado e identificabilidad](evidence/M2/T23-negative-reuse-and-identifiability-20.md): W6.7 ambos brazos sin linajes, abandono de repetición; W6.8 cribado sin contacto práctico; NC-B1 diseño condicional pendiente autorización; B5-R relay fine PASS. Sin nueva ejecución, gasto ni regla redundante.

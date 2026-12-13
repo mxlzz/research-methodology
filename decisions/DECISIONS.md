@@ -338,3 +338,6 @@
 
 
 - 2026-12-13 (M2-T23-REFINEMENT-AND-REUSE-2026-12-13): conservar contraste fine y selección de nueva pregunta sobre datos retenidos sin contar reevaluación como réplica; no reescribir guía ni promover capacidad antes de cierre. [Evidencia](../evidence/M2/T23-refinement-and-new-question-reuse-19.md).
+
+
+- 2026-12-13 (M2-T23-NEGATIVE-REUSE-2026-12-13): conservar negativo W6.7 y decisión material de no repetir; no confundir cribado o límite de identificabilidad con capacidad probada. [Evidencia](../evidence/M2/T23-negative-reuse-and-identifiability-20.md).
