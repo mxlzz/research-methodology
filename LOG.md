@@ -605,3 +605,7 @@
 
 ## M2-T23-EXPERIMENTAL-REFOCUS-2026-12-13
 - [Reorientación y ensayo de políticas](evidence/M2/T23-experimental-refocus-and-calibration-policy-30.md): titular exige producción experimental; 54 evaluaciones exactas en 18 regímenes, lookahead 0 regímenes con mejora material frente a ambos simples, negativo preservado. Prioridad admisión de agentes con medición robusta; observación secundaria. Sin nueva cohorte/gasto.
+
+
+## M2-T23-LONGITUDINAL-AGENT-INSTRUMENT-2026-12-13
+- [Instrumento longitudinal](evidence/M2/T23-longitudinal-agent-instrument-31.md): dos versiones de desarrollo, primera negativa, segunda oportunidad discriminante 3/1/6; 278 checks tipados PASS, código/resultados fijados. Candidata 24 posiciones no admitida, falta autorización de nueva campaña y ruta de inferencia verificable. Sin gasto ni sujetos.

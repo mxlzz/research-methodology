@@ -371,3 +371,6 @@
 
 
 - 2026-12-13 (M2-T23-EXPERIMENTAL-REFOCUS-2026-12-13): priorizar experimentación directa; no confundir política computacional con sujeto LLM, no promover lookahead sin señal frente a rival fuerte. [Evidencia y próximo bloque](../evidence/M2/T23-experimental-refocus-and-calibration-policy-30.md). Puertas y restricciones intactas.
+
+
+- 2026-12-13 (M2-T23-LONGITUDINAL-AGENT-INSTRUMENT-2026-12-13): preservar negativo inicial, separar objetivo científico de verificación instrumental; candidata longitudinal con terminal tipado común, sin promoción. [Evidencia y admisión propuesta](../evidence/M2/T23-longitudinal-agent-instrument-31.md). No despacho sin autorización y preflight.

@@ -20,7 +20,7 @@
     "title": "Decisiones longitudinales materiales y transferencia provisional",
     "acceptance": "Evidencia real de decisiones y consecuencias que refine guía o justifique contraste representativo; no repetir corpus ni intervenir labs."
   },
-  "next_action": "Prioridad experimento directo: un bloque integrado de admisión de agentes P1/P4, moderador fiabilidad instrumental y alternativa mínima contingente, caso longitudinal discriminante nuevo, terminal tipado común con fixtures, recursos/aislamiento/evaluación gratuitos verificados. Reutilizar ruta privada previa sin repetir T21/ASB, no despachar ni gastar sin admisión. Si no hay ruta, informar limitación crítica concreta; no más cribados observacionales.",
+  "next_action": "Única decisión crítica: autorización de nueva campaña exploratoria P1/P4 y vía de inferencia (gratuita verificable o Gemini existente, cap adicional propuesto USD2.50 dentro de USD5 histórico). Tras autorización integrar terminal tipado y custodia privada, fijar banco/criterios y preflight; lanzar sólo si admisión/gratuidad runner y presupuesto verificados. No observaciones de rutina ni nuevos proxies.",
   "completed_tasks": [
     "T01",
     "T03",
@@ -51,7 +51,13 @@
       "evidence": "evidence/E01/T09-packet-preparation-01.md"
     }
   },
-  "blockers": [],
+  "blockers": [
+    {
+      "id": "T23-agent-campaign-admission",
+      "reason": "No se acreditó inferencia gratuita y no hay autorización específica de nueva cohorte/gasto. Fixture local positivo, integración remota y prerregistro pendientes.",
+      "resolution": "Autorización crítica acotada y verificación de recursos; no iniciar antes de puerta."
+    }
+  ],
   "constraints": [
     "No ejecutar E01 antes de T07 y puerta M0",
     "No modificar diseñador vigente",
@@ -133,7 +139,7 @@
         "followup_evidence": "evidence/M2/T23-longitudinal-decision-transitions-01.md"
       },
       "controlled": {
-        "status": "direct_experiment_preparation_priority_policy_development_executed_no_new_cohort",
+        "status": "longitudinal_construct_development_pass_typed_fixture_pass_integration_and_admission_pending",
         "priority": [
           "P1",
           "P4"
@@ -156,6 +162,20 @@
           "policy_evaluations": 54,
           "qualified": 0,
           "subject_calls": 0
+        },
+        "next_candidate": {
+          "status": "exploratory_candidate_not_admitted",
+          "evidence": "evidence/M2/T23-longitudinal-agent-instrument-31.md",
+          "source": "experiments/T23/longitudinal_measurement_development.js",
+          "results": "evidence/M2/T23-longitudinal-measurement-results-31.json",
+          "fixture_checks": 278,
+          "policy_evaluations": 48,
+          "initial_screen": "failed",
+          "scientific_screen": "passed_3_advantage_1_disadvantage_6_nontrivial",
+          "planned_blocks": 8,
+          "planned_positions": 24,
+          "resource_status": "no_verified_free_inference_or_new_paid_authorization",
+          "proposed_incremental_cap_usd": 2.5
         }
       }
     },
@@ -413,7 +433,7 @@
       "decisions/amendments/M2-longitudinal-focus-2026-12-12.md"
     ],
     "active_evidence": [
-      "evidence/M2/T23-experimental-refocus-and-calibration-policy-30.md"
+      "evidence/M2/T23-longitudinal-agent-instrument-31.md"
     ],
     "reference": "research/reference-methodology-v0.2.md"
   },
@@ -425,10 +445,10 @@
     "meaning": "Instantánea inmutable anterior a la migración: campos y valores íntegros, incluso pendientes históricos, consumos y autorizaciones anteriores. No es estado operativo ni permiso de reejecución. Recuperar sólo campo necesario; las decisiones/enmiendas y el registro histórico conservan precedencia científica."
   },
   "last_transaction": {
-    "id": "M2-T23-EXPERIMENTAL-REFOCUS-2026-12-13",
-    "record": "LOG.md#m2-t23-experimental-refocus-2026-12-13",
-    "evidence": "evidence/M2/T23-experimental-refocus-and-calibration-policy-30.md",
-    "previous_id": "M2-T23-STRATEGIC-CONSOLIDATION-2026-12-13",
-    "verification": "54 evaluaciones exactas de políticas en 18 regímenes, código/resultados reproducidos; sin inferencia de agentes ni evaluación independiente."
+    "id": "M2-T23-LONGITUDINAL-AGENT-INSTRUMENT-2026-12-13",
+    "record": "LOG.md#m2-t23-longitudinal-agent-instrument-2026-12-13",
+    "evidence": "evidence/M2/T23-longitudinal-agent-instrument-31.md",
+    "previous_id": "M2-T23-EXPERIMENTAL-REFOCUS-2026-12-13",
+    "verification": "48 evaluaciones de políticas, fixture tipado local, ruta privada y recursos locales comprobados; no integración/inferencia independiente."
   }
 }
