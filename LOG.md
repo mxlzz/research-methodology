@@ -573,3 +573,7 @@
 
 ## M2-T23-P4-CLAIM-SCREEN-2026-12-13
 - [Cribado P4](evidence/M2/T23-P4-claim-verification-screen-22.md): nueve afirmaciones ilustrativas sobre fuentes nuevas, recálculo W6.8 y verificación final B5-R; separar contradicción, no establecido y cobertura. Sin cohorte, costo ni promoción; siguiente unidad suficiencia/costo marginal.
+
+
+## M2-T23-P4-SUFFICIENCY-2026-12-13
+- [Suficiencia P4](evidence/M2/T23-P4-evidence-sufficiency-23.md): recálculos 12165 pasos B5-C, 53248 decisiones NC-B1 y ratios W6.5 coincidentes; distinguir consistencia, resultado y custodia. Cerrar cribado documental; próxima síntesis integrada P1–P6. Sin nueva cohorte ni gasto.

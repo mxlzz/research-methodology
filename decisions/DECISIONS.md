@@ -347,3 +347,6 @@
 
 
 - 2026-12-13 (M2-T23-P4-CLAIM-SCREEN-2026-12-13): admitir sólo factibilidad documental de ejemplos P4; mantener fuera de confirmación, evaluar cobertura y precisión separadamente, no premiar abstención universal ni confundir U/NA. [Evidencia](../evidence/M2/T23-P4-claim-verification-screen-22.md). No nuevo tratamiento ni campaña.
+
+
+- 2026-12-13 (M2-T23-P4-SUFFICIENCY-2026-12-13): cerrar cribado P4 de desarrollo al resolver distinción de suficiencia; no convertir verificación en auditoría exhaustiva rutinaria ni promover mecanismo causal. [Evidencia](../evidence/M2/T23-P4-evidence-sufficiency-23.md). Avanzar síntesis integrada y mantener restricciones.

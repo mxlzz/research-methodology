@@ -106,3 +106,6 @@ La utilidad incremental de estas instrucciones, sus costos y pérdidas potencial
 
 
 [T23: continuidad y señales de verificación](../evidence/M2/T23-global-continuity-and-verification-21.md). La espera de una línea no justifica detener otras con trabajo material autorizado. Revisar alternativas antes de esperar, sin fabricar actividad ni ampliar mandato. Un indicador técnico aislado (CI verde o parser NA) no identifica conclusión científica: contrastar resultado designado, criterio y cobertura, alcance y custodia. Cuatro casos seleccionados demuestran insuficiencia lógica de los indicadores, no frecuencia ni eficacia causal de una intervención P4. Precisión prudencial, no ritual de verificación obligatorio.
+
+
+[T23: suficiencia de evidencia P4](../evidence/M2/T23-P4-evidence-sufficiency-23.md). Comprobar cifras de diseño desde su derivación y cifras de resultado desde datos/denominadores pertinentes; distinguir recálculo aritmético, verificación de datos generadores y replicación. Ajustar profundidad al riesgo y a la decisión, declarar límites; no afirmar ahorro integral sin medirlo. Cribado documental cerrado, sin eficacia incremental demostrada.
