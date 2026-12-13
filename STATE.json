@@ -20,7 +20,7 @@
     "title": "Decisiones longitudinales materiales y transferencia provisional",
     "acceptance": "Evidencia real de decisiones y consecuencias que refine guía o justifique contraste representativo; no repetir corpus ni intervenir labs."
   },
-  "next_action": "Agrupar desenlaces W7.1 run49134687223 y B5-C run49134655008, y decisión NC-B2 si material. Contrastar oportunidad/criterio/rival simple según T23-29; consultar status y dictamen, no registrar cada preflight. No otro cribado, síntesis ni auditoría rutinaria; WAITING sólo si ambos sin desenlace y ninguna línea viable. No nueva cohorte ni cambio de diseñador.",
+  "next_action": "Prioridad experimento directo: un bloque integrado de admisión de agentes P1/P4, moderador fiabilidad instrumental y alternativa mínima contingente, caso longitudinal discriminante nuevo, terminal tipado común con fixtures, recursos/aislamiento/evaluación gratuitos verificados. Reutilizar ruta privada previa sin repetir T21/ASB, no despachar ni gastar sin admisión. Si no hay ruta, informar limitación crítica concreta; no más cribados observacionales.",
   "completed_tasks": [
     "T01",
     "T03",
@@ -87,7 +87,7 @@
       "amendment": "decisions/amendments/M2-three-lines-naturalistic-2026-12-10.md",
       "methodology": {
         "path": "research/reference-methodology-v0.2.md",
-        "status": "provisional_transfer_candidate_prepared_not_applied",
+        "status": "provisional_unchanged_no_routine_refinement",
         "refinement_evidence": "evidence/M2/T22-naturalistic-sequences-and-decision-rules-02.md",
         "external_evidence": "evidence/M2/T22-external-design-and-proxy-validation-03.md",
         "continuity_rule": "global_triage_before_waiting",
@@ -120,7 +120,7 @@
       },
       "naturalistic": {
         "evidence": "evidence/M2/T22-naturalistic-labs-initial-review-01.md",
-        "status": "longitudinal_decision_followup_active",
+        "status": "secondary_material_only",
         "episodes": 5,
         "public_ci_runs_verified": 5,
         "public_ci_jobs_verified": 6,
@@ -133,7 +133,7 @@
         "followup_evidence": "evidence/M2/T23-longitudinal-decision-transitions-01.md"
       },
       "controlled": {
-        "status": "T21_closed_no_promotion_P3_reserved_pending_material_opportunity",
+        "status": "direct_experiment_preparation_priority_policy_development_executed_no_new_cohort",
         "priority": [
           "P1",
           "P4"
@@ -146,7 +146,17 @@
         "exact_cases_selected": true,
         "preregistered": true,
         "independent_inference_route_admitted": true,
-        "last_cohort": "evidence/M2/T22-gemini-T21-campaign-result-11.md"
+        "last_cohort": "evidence/M2/T22-gemini-T21-campaign-result-11.md",
+        "experimental_refocus": {
+          "status": "local_policy_comparison_complete_negative_candidate_admission",
+          "evidence": "evidence/M2/T23-experimental-refocus-and-calibration-policy-30.md",
+          "source": "experiments/T23/calibration_policy_development.js",
+          "results": "evidence/M2/T23-calibration-policy-results-30.json",
+          "regimes": 18,
+          "policy_evaluations": 54,
+          "qualified": 0,
+          "subject_calls": 0
+        }
       }
     },
     "closure_proposal": {
@@ -403,7 +413,7 @@
       "decisions/amendments/M2-longitudinal-focus-2026-12-12.md"
     ],
     "active_evidence": [
-      "evidence/M2/T23-strategic-consolidation-29.md"
+      "evidence/M2/T23-experimental-refocus-and-calibration-policy-30.md"
     ],
     "reference": "research/reference-methodology-v0.2.md"
   },
@@ -415,10 +425,10 @@
     "meaning": "Instantánea inmutable anterior a la migración: campos y valores íntegros, incluso pendientes históricos, consumos y autorizaciones anteriores. No es estado operativo ni permiso de reejecución. Recuperar sólo campo necesario; las decisiones/enmiendas y el registro histórico conservan precedencia científica."
   },
   "last_transaction": {
-    "id": "M2-T23-STRATEGIC-CONSOLIDATION-2026-12-13",
-    "record": "LOG.md#m2-t23-strategic-consolidation-2026-12-13",
-    "evidence": "evidence/M2/T23-strategic-consolidation-29.md",
-    "previous_id": "M2-T23-EMPIRICAL-MATRIX-SCREEN-2026-12-13",
-    "verification": "Mandato/enmienda/gates y LOG, NC-B1 dictamen, recálculo W7.1, dos runs activos; autoevaluación sin nuevo experimento."
+    "id": "M2-T23-EXPERIMENTAL-REFOCUS-2026-12-13",
+    "record": "LOG.md#m2-t23-experimental-refocus-2026-12-13",
+    "evidence": "evidence/M2/T23-experimental-refocus-and-calibration-policy-30.md",
+    "previous_id": "M2-T23-STRATEGIC-CONSOLIDATION-2026-12-13",
+    "verification": "54 evaluaciones exactas de políticas en 18 regímenes, código/resultados reproducidos; sin inferencia de agentes ni evaluación independiente."
   }
 }

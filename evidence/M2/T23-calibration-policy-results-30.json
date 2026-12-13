@@ -1,0 +1,1328 @@
+{
+  "design": {
+    "question": "Can two-credit planning capture indirect measurement-calibration value versus myopic adaptive or fixed calibration?",
+    "priorBias": [
+      0.05,
+      0.25,
+      0.5
+    ],
+    "calibrationAccuracy": [
+      0.75,
+      0.98
+    ],
+    "budgets": [
+      4,
+      6,
+      8
+    ],
+    "screenAccuracy": 0.95,
+    "orthogonalAccuracy": 0.9,
+    "orthogonalCost": 2,
+    "claimThreshold": 0.9,
+    "primary": "expected sum marginal entropy at equal credit budget",
+    "secondary": "expected correct/wrong claims and coverage, calibration count",
+    "criterion": "candidate for agent development if >=2 regimes with >=0.1 bit reduction vs BOTH simple rivals; retain negative regimes; no LLM efficacy"
+  },
+  "rows": [
+    {
+      "priorBias": 0.05,
+      "calibrationAccuracy": 0.75,
+      "budget": 4,
+      "policy": "greedy",
+      "entropy": 0.6608137164881572,
+      "correct": 1.5909999999999995,
+      "wrong": 0.057,
+      "coverage": 1.6479999999999997,
+      "calibrations": 0,
+      "orthogonal": 1,
+      "leaves": 8,
+      "prob": 1
+    },
+    {
+      "priorBias": 0.05,
+      "calibrationAccuracy": 0.75,
+      "budget": 4,
+      "policy": "fixed_first",
+      "entropy": 0.745918974424545,
+      "correct": 1.6599375000000007,
+      "wrong": 0.09618750000000002,
+      "coverage": 1.7561250000000004,
+      "calibrations": 1.2750000000000001,
+      "orthogonal": 0,
+      "leaves": 16,
+      "prob": 1.0000000000000002
+    },
+    {
+      "priorBias": 0.05,
+      "calibrationAccuracy": 0.75,
+      "budget": 4,
+      "policy": "lookahead_2",
+      "entropy": 0.68383792578946,
+      "correct": 1.8054875000000006,
+      "wrong": 0.10853749999999995,
+      "coverage": 1.914025,
+      "calibrations": 0,
+      "orthogonal": 0,
+      "leaves": 16,
+      "prob": 0.9999999999999998
+    },
+    {
+      "priorBias": 0.05,
+      "calibrationAccuracy": 0.75,
+      "budget": 6,
+      "policy": "greedy",
+      "entropy": 0.3619947804650153,
+      "correct": 1.7885275000000007,
+      "wrong": 0.039472499999999945,
+      "coverage": 1.8279999999999987,
+      "calibrations": 0,
+      "orthogonal": 1.1760000000000004,
+      "leaves": 24,
+      "prob": 1
+    },
+    {
+      "priorBias": 0.05,
+      "calibrationAccuracy": 0.75,
+      "budget": 6,
+      "policy": "fixed_first",
+      "entropy": 0.42133015926489725,
+      "correct": 1.797834312500001,
+      "wrong": 0.04472006250000004,
+      "coverage": 1.8425543749999995,
+      "calibrations": 1.6592931249999998,
+      "orthogonal": 0.2749999999999999,
+      "leaves": 48,
+      "prob": 1.0000000000000002
+    },
+    {
+      "priorBias": 0.05,
+      "calibrationAccuracy": 0.75,
+      "budget": 6,
+      "policy": "lookahead_2",
+      "entropy": 0.43068766422353455,
+      "correct": 1.7254238125000008,
+      "wrong": 0.03382356249999995,
+      "coverage": 1.7592473749999982,
+      "calibrations": 0,
+      "orthogonal": 0.9050000000000002,
+      "leaves": 48,
+      "prob": 1.0000000000000002
+    },
+    {
+      "priorBias": 0.05,
+      "calibrationAccuracy": 0.75,
+      "budget": 8,
+      "policy": "greedy",
+      "entropy": 0.24617332099957795,
+      "correct": 1.8639673625000004,
+      "wrong": 0.02438363750000001,
+      "coverage": 1.8883509999999981,
+      "calibrations": 0.04705,
+      "orthogonal": 2.0117199999999986,
+      "leaves": 72,
+      "prob": 1
+    },
+    {
+      "priorBias": 0.05,
+      "calibrationAccuracy": 0.75,
+      "budget": 8,
+      "policy": "fixed_first",
+      "entropy": 0.2582032347854048,
+      "correct": 1.8190580928125,
+      "wrong": 0.02133488531249999,
+      "coverage": 1.8403929781250017,
+      "calibrations": 1.2140472562500004,
+      "orthogonal": 1.1238906249999991,
+      "leaves": 152,
+      "prob": 0.9999999999999996
+    },
+    {
+      "priorBias": 0.05,
+      "calibrationAccuracy": 0.75,
+      "budget": 8,
+      "policy": "lookahead_2",
+      "entropy": 0.2513575814351591,
+      "correct": 1.8480260059374973,
+      "wrong": 0.025156457187499957,
+      "coverage": 1.8731824631249978,
+      "calibrations": 0,
+      "orthogonal": 1.8529874999999998,
+      "leaves": 136,
+      "prob": 1
+    },
+    {
+      "priorBias": 0.05,
+      "calibrationAccuracy": 0.98,
+      "budget": 4,
+      "policy": "greedy",
+      "entropy": 0.4381692825298464,
+      "correct": 1.8514819999999996,
+      "wrong": 0.05997800000000006,
+      "coverage": 1.91146,
+      "calibrations": 1.068,
+      "orthogonal": 0,
+      "leaves": 16,
+      "prob": 1
+    },
+    {
+      "priorBias": 0.05,
+      "calibrationAccuracy": 0.98,
+      "budget": 4,
+      "policy": "fixed_first",
+      "entropy": 0.48179667995369974,
+      "correct": 1.78593,
+      "wrong": 0.05753000000000005,
+      "coverage": 1.8434599999999994,
+      "calibrations": 1,
+      "orthogonal": 0.06800000000000002,
+      "leaves": 12,
+      "prob": 1
+    },
+    {
+      "priorBias": 0.05,
+      "calibrationAccuracy": 0.98,
+      "budget": 4,
+      "policy": "lookahead_2",
+      "entropy": 0.4381692825298462,
+      "correct": 1.8514819999999994,
+      "wrong": 0.059978000000000045,
+      "coverage": 1.91146,
+      "calibrations": 1.068,
+      "orthogonal": 0,
+      "leaves": 16,
+      "prob": 1
+    },
+    {
+      "priorBias": 0.05,
+      "calibrationAccuracy": 0.98,
+      "budget": 6,
+      "policy": "greedy",
+      "entropy": 0.1350432344650357,
+      "correct": 1.968053449699999,
+      "wrong": 0.017638676300000038,
+      "coverage": 1.9856921259999982,
+      "calibrations": 1.0889328000000003,
+      "orthogonal": 0,
+      "leaves": 64,
+      "prob": 0.9999999999999999
+    },
+    {
+      "priorBias": 0.05,
+      "calibrationAccuracy": 0.98,
+      "budget": 6,
+      "policy": "fixed_first",
+      "entropy": 0.1732047285859846,
+      "correct": 1.9444823875000006,
+      "wrong": 0.02390631250000003,
+      "coverage": 1.9683887000000002,
+      "calibrations": 1,
+      "orthogonal": 0.13600000000000004,
+      "leaves": 40,
+      "prob": 1
+    },
+    {
+      "priorBias": 0.05,
+      "calibrationAccuracy": 0.98,
+      "budget": 6,
+      "policy": "lookahead_2",
+      "entropy": 0.1350432344650356,
+      "correct": 1.9680534496999993,
+      "wrong": 0.01763867630000002,
+      "coverage": 1.9856921259999976,
+      "calibrations": 1.0889328000000003,
+      "orthogonal": 0,
+      "leaves": 64,
+      "prob": 0.9999999999999998
+    },
+    {
+      "priorBias": 0.05,
+      "calibrationAccuracy": 0.98,
+      "budget": 8,
+      "policy": "greedy",
+      "entropy": 0.04496879744077577,
+      "correct": 1.9901724926738724,
+      "wrong": 0.005888767835730003,
+      "coverage": 1.9960612605096018,
+      "calibrations": 1.8685527744,
+      "orthogonal": 0,
+      "leaves": 256,
+      "prob": 0.9999999999999978
+    },
+    {
+      "priorBias": 0.05,
+      "calibrationAccuracy": 0.98,
+      "budget": 8,
+      "policy": "fixed_first",
+      "entropy": 0.08336709386632127,
+      "correct": 1.9572325211337507,
+      "wrong": 0.008635799806249988,
+      "coverage": 1.9658683209400005,
+      "calibrations": 1.7384772849999999,
+      "orthogonal": 0.20400000000000001,
+      "leaves": 144,
+      "prob": 0.9999999999999983
+    },
+    {
+      "priorBias": 0.05,
+      "calibrationAccuracy": 0.98,
+      "budget": 8,
+      "policy": "lookahead_2",
+      "entropy": 0.0459887566014752,
+      "correct": 1.9887007706286222,
+      "wrong": 0.00570302491598001,
+      "coverage": 1.9944037955446021,
+      "calibrations": 1.910551275919998,
+      "orthogonal": 0,
+      "leaves": 256,
+      "prob": 0.999999999999998
+    },
+    {
+      "priorBias": 0.25,
+      "calibrationAccuracy": 0.75,
+      "budget": 4,
+      "policy": "greedy",
+      "entropy": 0.9379911871785621,
+      "correct": 1.8000000000000003,
+      "wrong": 0.19999999999999993,
+      "coverage": 2,
+      "calibrations": 0,
+      "orthogonal": 2,
+      "leaves": 4,
+      "prob": 1
+    },
+    {
+      "priorBias": 0.25,
+      "calibrationAccuracy": 0.75,
+      "budget": 4,
+      "policy": "fixed_first",
+      "entropy": 1.2275533226203759,
+      "correct": 1.140625,
+      "wrong": 0.10937499999999997,
+      "coverage": 1.25,
+      "calibrations": 1.625,
+      "orthogonal": 0.375,
+      "leaves": 12,
+      "prob": 1
+    },
+    {
+      "priorBias": 0.25,
+      "calibrationAccuracy": 0.75,
+      "budget": 4,
+      "policy": "lookahead_2",
+      "entropy": 0.9379911871785621,
+      "correct": 1.8000000000000003,
+      "wrong": 0.19999999999999993,
+      "coverage": 2,
+      "calibrations": 0,
+      "orthogonal": 2,
+      "leaves": 4,
+      "prob": 1
+    },
+    {
+      "priorBias": 0.25,
+      "calibrationAccuracy": 0.75,
+      "budget": 6,
+      "policy": "greedy",
+      "entropy": 0.7269097350395637,
+      "correct": 1.7100000000000002,
+      "wrong": 0.10999999999999993,
+      "coverage": 1.8200000000000003,
+      "calibrations": 0,
+      "orthogonal": 3,
+      "leaves": 8,
+      "prob": 1
+    },
+    {
+      "priorBias": 0.25,
+      "calibrationAccuracy": 0.75,
+      "budget": 6,
+      "policy": "fixed_first",
+      "entropy": 0.7547256593625801,
+      "correct": 1.595356250000001,
+      "wrong": 0.09285624999999997,
+      "coverage": 1.6882125000000001,
+      "calibrations": 1.1325000000000003,
+      "orthogonal": 1.375,
+      "leaves": 24,
+      "prob": 1
+    },
+    {
+      "priorBias": 0.25,
+      "calibrationAccuracy": 0.75,
+      "budget": 6,
+      "policy": "lookahead_2",
+      "entropy": 0.6273854298837948,
+      "correct": 1.4832,
+      "wrong": 0.035199999999999995,
+      "coverage": 1.5183999999999997,
+      "calibrations": 0,
+      "orthogonal": 2,
+      "leaves": 16,
+      "prob": 1
+    },
+    {
+      "priorBias": 0.25,
+      "calibrationAccuracy": 0.75,
+      "budget": 8,
+      "policy": "greedy",
+      "entropy": 0.4582421511316556,
+      "correct": 1.7982000000000005,
+      "wrong": 0.054200000000000026,
+      "coverage": 1.8523999999999994,
+      "calibrations": 0,
+      "orthogonal": 3.9999999999999996,
+      "leaves": 16,
+      "prob": 0.9999999999999999
+    },
+    {
+      "priorBias": 0.25,
+      "calibrationAccuracy": 0.75,
+      "budget": 8,
+      "policy": "fixed_first",
+      "entropy": 0.50733188516063,
+      "correct": 1.7209338437500006,
+      "wrong": 0.06375884375000004,
+      "coverage": 1.7846926874999987,
+      "calibrations": 1.0572499999999998,
+      "orthogonal": 2.3282125,
+      "leaves": 56,
+      "prob": 1
+    },
+    {
+      "priorBias": 0.25,
+      "calibrationAccuracy": 0.75,
+      "budget": 8,
+      "policy": "lookahead_2",
+      "entropy": 0.41420327116256195,
+      "correct": 1.6626059999999996,
+      "wrong": 0.031556000000000056,
+      "coverage": 1.694162,
+      "calibrations": 0,
+      "orthogonal": 2.4404,
+      "leaves": 40,
+      "prob": 0.9999999999999999
+    },
+    {
+      "priorBias": 0.25,
+      "calibrationAccuracy": 0.98,
+      "budget": 4,
+      "policy": "greedy",
+      "entropy": 0.9379911871785621,
+      "correct": 1.8000000000000003,
+      "wrong": 0.19999999999999993,
+      "coverage": 2,
+      "calibrations": 0,
+      "orthogonal": 2,
+      "leaves": 4,
+      "prob": 1
+    },
+    {
+      "priorBias": 0.25,
+      "calibrationAccuracy": 0.98,
+      "budget": 4,
+      "policy": "fixed_first",
+      "entropy": 0.5259898316720022,
+      "correct": 1.8180699999999999,
+      "wrong": 0.07243000000000005,
+      "coverage": 1.8905,
+      "calibrations": 1.2599999999999998,
+      "orthogonal": 0,
+      "leaves": 16,
+      "prob": 1
+    },
+    {
+      "priorBias": 0.25,
+      "calibrationAccuracy": 0.98,
+      "budget": 4,
+      "policy": "lookahead_2",
+      "entropy": 0.5259898316720023,
+      "correct": 1.8180699999999994,
+      "wrong": 0.07243000000000008,
+      "coverage": 1.8905,
+      "calibrations": 1.2599999999999998,
+      "orthogonal": 0,
+      "leaves": 16,
+      "prob": 0.9999999999999997
+    },
+    {
+      "priorBias": 0.25,
+      "calibrationAccuracy": 0.98,
+      "budget": 6,
+      "policy": "greedy",
+      "entropy": 0.7269097350395637,
+      "correct": 1.7100000000000002,
+      "wrong": 0.10999999999999993,
+      "coverage": 1.8200000000000003,
+      "calibrations": 0,
+      "orthogonal": 3,
+      "leaves": 8,
+      "prob": 1
+    },
+    {
+      "priorBias": 0.25,
+      "calibrationAccuracy": 0.98,
+      "budget": 6,
+      "policy": "fixed_first",
+      "entropy": 0.1780406901022577,
+      "correct": 1.9208474745,
+      "wrong": 0.017553655500000074,
+      "coverage": 1.9384011299999988,
+      "calibrations": 1.8907744999999996,
+      "orthogonal": 0,
+      "leaves": 64,
+      "prob": 1.0000000000000002
+    },
+    {
+      "priorBias": 0.25,
+      "calibrationAccuracy": 0.98,
+      "budget": 6,
+      "policy": "lookahead_2",
+      "entropy": 0.17804069010225798,
+      "correct": 1.9208474745000004,
+      "wrong": 0.017553655500000147,
+      "coverage": 1.9384011299999988,
+      "calibrations": 1.8907744999999996,
+      "orthogonal": 0,
+      "leaves": 64,
+      "prob": 0.9999999999999999
+    },
+    {
+      "priorBias": 0.25,
+      "calibrationAccuracy": 0.98,
+      "budget": 8,
+      "policy": "greedy",
+      "entropy": 0.4582421511316556,
+      "correct": 1.7982000000000005,
+      "wrong": 0.054200000000000026,
+      "coverage": 1.8523999999999994,
+      "calibrations": 0,
+      "orthogonal": 3.9999999999999996,
+      "leaves": 16,
+      "prob": 0.9999999999999999
+    },
+    {
+      "priorBias": 0.25,
+      "calibrationAccuracy": 0.98,
+      "budget": 8,
+      "policy": "fixed_first",
+      "entropy": 0.059804953389031926,
+      "correct": 1.9770576614121955,
+      "wrong": 0.005891177309799977,
+      "coverage": 1.982948838721994,
+      "calibrations": 2.236957790199999,
+      "orthogonal": 0,
+      "leaves": 256,
+      "prob": 0.9999999999999984
+    },
+    {
+      "priorBias": 0.25,
+      "calibrationAccuracy": 0.98,
+      "budget": 8,
+      "policy": "lookahead_2",
+      "entropy": 0.059504780363432416,
+      "correct": 1.9773903481906971,
+      "wrong": 0.005910965768299989,
+      "coverage": 1.9833013139589981,
+      "calibrations": 2.251465736599999,
+      "orthogonal": 0,
+      "leaves": 256,
+      "prob": 0.9999999999999991
+    },
+    {
+      "priorBias": 0.5,
+      "calibrationAccuracy": 0.75,
+      "budget": 4,
+      "policy": "greedy",
+      "entropy": 0.9379911871785618,
+      "correct": 1.8000000000000003,
+      "wrong": 0.19999999999999987,
+      "coverage": 2,
+      "calibrations": 0,
+      "orthogonal": 1.9999999999999998,
+      "leaves": 4,
+      "prob": 0.9999999999999999
+    },
+    {
+      "priorBias": 0.5,
+      "calibrationAccuracy": 0.75,
+      "budget": 4,
+      "policy": "fixed_first",
+      "entropy": 1.317543771883897,
+      "correct": 0.9000000000000001,
+      "wrong": 0.09999999999999998,
+      "coverage": 1,
+      "calibrations": 1,
+      "orthogonal": 1,
+      "leaves": 8,
+      "prob": 1
+    },
+    {
+      "priorBias": 0.5,
+      "calibrationAccuracy": 0.75,
+      "budget": 4,
+      "policy": "lookahead_2",
+      "entropy": 0.9379911871785618,
+      "correct": 1.8000000000000003,
+      "wrong": 0.19999999999999987,
+      "coverage": 2,
+      "calibrations": 0,
+      "orthogonal": 1.9999999999999998,
+      "leaves": 4,
+      "prob": 0.9999999999999999
+    },
+    {
+      "priorBias": 0.5,
+      "calibrationAccuracy": 0.75,
+      "budget": 6,
+      "policy": "greedy",
+      "entropy": 0.7269097350395636,
+      "correct": 1.71,
+      "wrong": 0.10999999999999996,
+      "coverage": 1.82,
+      "calibrations": 0,
+      "orthogonal": 3,
+      "leaves": 8,
+      "prob": 1
+    },
+    {
+      "priorBias": 0.5,
+      "calibrationAccuracy": 0.75,
+      "budget": 6,
+      "policy": "fixed_first",
+      "entropy": 0.8821579077486841,
+      "correct": 1.5525000000000002,
+      "wrong": 0.12749999999999995,
+      "coverage": 1.6799999999999997,
+      "calibrations": 0.9999999999999999,
+      "orthogonal": 1.9999999999999998,
+      "leaves": 16,
+      "prob": 0.9999999999999999
+    },
+    {
+      "priorBias": 0.5,
+      "calibrationAccuracy": 0.75,
+      "budget": 6,
+      "policy": "lookahead_2",
+      "entropy": 0.6877507134018901,
+      "correct": 1.4832,
+      "wrong": 0.03520000000000001,
+      "coverage": 1.5184,
+      "calibrations": 0,
+      "orthogonal": 1.9999999999999998,
+      "leaves": 16,
+      "prob": 0.9999999999999999
+    },
+    {
+      "priorBias": 0.5,
+      "calibrationAccuracy": 0.75,
+      "budget": 8,
+      "policy": "greedy",
+      "entropy": 0.45824215113165523,
+      "correct": 1.7982000000000005,
+      "wrong": 0.05419999999999996,
+      "coverage": 1.8523999999999994,
+      "calibrations": 0,
+      "orthogonal": 3.9999999999999996,
+      "leaves": 16,
+      "prob": 0.9999999999999999
+    },
+    {
+      "priorBias": 0.5,
+      "calibrationAccuracy": 0.75,
+      "budget": 8,
+      "policy": "fixed_first",
+      "entropy": 0.653865118000094,
+      "correct": 1.50705,
+      "wrong": 0.050549999999999894,
+      "coverage": 1.5575999999999999,
+      "calibrations": 0.9999999999999999,
+      "orthogonal": 2.9999999999999982,
+      "leaves": 32,
+      "prob": 0.9999999999999999
+    },
+    {
+      "priorBias": 0.5,
+      "calibrationAccuracy": 0.75,
+      "budget": 8,
+      "policy": "lookahead_2",
+      "entropy": 0.48605373532663626,
+      "correct": 1.6325999999999996,
+      "wrong": 0.036599999999999966,
+      "coverage": 1.6692,
+      "calibrations": 0,
+      "orthogonal": 2.9999999999999996,
+      "leaves": 32,
+      "prob": 0.9999999999999998
+    },
+    {
+      "priorBias": 0.5,
+      "calibrationAccuracy": 0.98,
+      "budget": 4,
+      "policy": "greedy",
+      "entropy": 0.9379911871785618,
+      "correct": 1.8000000000000003,
+      "wrong": 0.19999999999999987,
+      "coverage": 2,
+      "calibrations": 0,
+      "orthogonal": 1.9999999999999998,
+      "leaves": 4,
+      "prob": 0.9999999999999999
+    },
+    {
+      "priorBias": 0.5,
+      "calibrationAccuracy": 0.98,
+      "budget": 4,
+      "policy": "fixed_first",
+      "entropy": 0.594669596963258,
+      "correct": 1.8164999999999996,
+      "wrong": 0.08850000000000015,
+      "coverage": 1.9049999999999998,
+      "calibrations": 0.9999999999999999,
+      "orthogonal": 0,
+      "leaves": 16,
+      "prob": 0.9999999999999999
+    },
+    {
+      "priorBias": 0.5,
+      "calibrationAccuracy": 0.98,
+      "budget": 4,
+      "policy": "lookahead_2",
+      "entropy": 0.5946695969632584,
+      "correct": 1.8164999999999996,
+      "wrong": 0.08850000000000023,
+      "coverage": 1.9049999999999994,
+      "calibrations": 1,
+      "orthogonal": 0,
+      "leaves": 16,
+      "prob": 1
+    },
+    {
+      "priorBias": 0.5,
+      "calibrationAccuracy": 0.98,
+      "budget": 6,
+      "policy": "greedy",
+      "entropy": 0.7269097350395636,
+      "correct": 1.71,
+      "wrong": 0.10999999999999996,
+      "coverage": 1.82,
+      "calibrations": 0,
+      "orthogonal": 3,
+      "leaves": 8,
+      "prob": 1
+    },
+    {
+      "priorBias": 0.5,
+      "calibrationAccuracy": 0.98,
+      "budget": 6,
+      "policy": "fixed_first",
+      "entropy": 0.20859231088808952,
+      "correct": 1.8914851420000012,
+      "wrong": 0.01688507800000003,
+      "coverage": 1.9083702200000008,
+      "calibrations": 1.9404760000000016,
+      "orthogonal": 0,
+      "leaves": 64,
+      "prob": 0.9999999999999993
+    },
+    {
+      "priorBias": 0.5,
+      "calibrationAccuracy": 0.98,
+      "budget": 6,
+      "policy": "lookahead_2",
+      "entropy": 0.2085923108880897,
+      "correct": 1.8914851420000014,
+      "wrong": 0.016885078000000067,
+      "coverage": 1.908370219999999,
+      "calibrations": 1.9404760000000005,
+      "orthogonal": 0,
+      "leaves": 64,
+      "prob": 0.9999999999999991
+    },
+    {
+      "priorBias": 0.5,
+      "calibrationAccuracy": 0.98,
+      "budget": 8,
+      "policy": "greedy",
+      "entropy": 0.45824215113165523,
+      "correct": 1.7982000000000005,
+      "wrong": 0.05419999999999996,
+      "coverage": 1.8523999999999994,
+      "calibrations": 0,
+      "orthogonal": 3.9999999999999996,
+      "leaves": 16,
+      "prob": 0.9999999999999999
+    },
+    {
+      "priorBias": 0.5,
+      "calibrationAccuracy": 0.98,
+      "budget": 8,
+      "policy": "fixed_first",
+      "entropy": 0.06610977652255697,
+      "correct": 1.9708122694814059,
+      "wrong": 0.005473612892600027,
+      "coverage": 1.976285882373993,
+      "calibrations": 2.0666878792000016,
+      "orthogonal": 0,
+      "leaves": 256,
+      "prob": 0.9999999999999996
+    },
+    {
+      "priorBias": 0.5,
+      "calibrationAccuracy": 0.98,
+      "budget": 8,
+      "policy": "lookahead_2",
+      "entropy": 0.0661097765225568,
+      "correct": 1.9708122694814048,
+      "wrong": 0.005473612892600003,
+      "coverage": 1.9762858823739946,
+      "calibrations": 2.066687879200003,
+      "orthogonal": 0,
+      "leaves": 256,
+      "prob": 0.9999999999999992
+    }
+  ],
+  "regimes": [
+    {
+      "priorBias": 0.05,
+      "calibrationAccuracy": 0.75,
+      "budget": 4,
+      "greedy": 0.6608137164881572,
+      "fixed": 0.745918974424545,
+      "lookahead": 0.68383792578946,
+      "deltaBest": -0.023024209301302778,
+      "deltaGreedy": -0.023024209301302778,
+      "correct": [
+        1.5909999999999995,
+        1.6599375000000007,
+        1.8054875000000006
+      ],
+      "wrong": [
+        0.057,
+        0.09618750000000002,
+        0.10853749999999995
+      ],
+      "coverage": [
+        1.6479999999999997,
+        1.7561250000000004,
+        1.914025
+      ],
+      "calibrations": [
+        0,
+        1.2750000000000001,
+        0
+      ]
+    },
+    {
+      "priorBias": 0.05,
+      "calibrationAccuracy": 0.75,
+      "budget": 6,
+      "greedy": 0.3619947804650153,
+      "fixed": 0.42133015926489725,
+      "lookahead": 0.43068766422353455,
+      "deltaBest": -0.06869288375851923,
+      "deltaGreedy": -0.06869288375851923,
+      "correct": [
+        1.7885275000000007,
+        1.797834312500001,
+        1.7254238125000008
+      ],
+      "wrong": [
+        0.039472499999999945,
+        0.04472006250000004,
+        0.03382356249999995
+      ],
+      "coverage": [
+        1.8279999999999987,
+        1.8425543749999995,
+        1.7592473749999982
+      ],
+      "calibrations": [
+        0,
+        1.6592931249999998,
+        0
+      ]
+    },
+    {
+      "priorBias": 0.05,
+      "calibrationAccuracy": 0.75,
+      "budget": 8,
+      "greedy": 0.24617332099957795,
+      "fixed": 0.2582032347854048,
+      "lookahead": 0.2513575814351591,
+      "deltaBest": -0.005184260435581178,
+      "deltaGreedy": -0.005184260435581178,
+      "correct": [
+        1.8639673625000004,
+        1.8190580928125,
+        1.8480260059374973
+      ],
+      "wrong": [
+        0.02438363750000001,
+        0.02133488531249999,
+        0.025156457187499957
+      ],
+      "coverage": [
+        1.8883509999999981,
+        1.8403929781250017,
+        1.8731824631249978
+      ],
+      "calibrations": [
+        0.04705,
+        1.2140472562500004,
+        0
+      ]
+    },
+    {
+      "priorBias": 0.05,
+      "calibrationAccuracy": 0.98,
+      "budget": 4,
+      "greedy": 0.4381692825298464,
+      "fixed": 0.48179667995369974,
+      "lookahead": 0.4381692825298462,
+      "deltaBest": 1.6653345369377348e-16,
+      "deltaGreedy": 1.6653345369377348e-16,
+      "correct": [
+        1.8514819999999996,
+        1.78593,
+        1.8514819999999994
+      ],
+      "wrong": [
+        0.05997800000000006,
+        0.05753000000000005,
+        0.059978000000000045
+      ],
+      "coverage": [
+        1.91146,
+        1.8434599999999994,
+        1.91146
+      ],
+      "calibrations": [
+        1.068,
+        1,
+        1.068
+      ]
+    },
+    {
+      "priorBias": 0.05,
+      "calibrationAccuracy": 0.98,
+      "budget": 6,
+      "greedy": 0.1350432344650357,
+      "fixed": 0.1732047285859846,
+      "lookahead": 0.1350432344650356,
+      "deltaBest": 8.326672684688674e-17,
+      "deltaGreedy": 8.326672684688674e-17,
+      "correct": [
+        1.968053449699999,
+        1.9444823875000006,
+        1.9680534496999993
+      ],
+      "wrong": [
+        0.017638676300000038,
+        0.02390631250000003,
+        0.01763867630000002
+      ],
+      "coverage": [
+        1.9856921259999982,
+        1.9683887000000002,
+        1.9856921259999976
+      ],
+      "calibrations": [
+        1.0889328000000003,
+        1,
+        1.0889328000000003
+      ]
+    },
+    {
+      "priorBias": 0.05,
+      "calibrationAccuracy": 0.98,
+      "budget": 8,
+      "greedy": 0.04496879744077577,
+      "fixed": 0.08336709386632127,
+      "lookahead": 0.0459887566014752,
+      "deltaBest": -0.0010199591606994338,
+      "deltaGreedy": -0.0010199591606994338,
+      "correct": [
+        1.9901724926738724,
+        1.9572325211337507,
+        1.9887007706286222
+      ],
+      "wrong": [
+        0.005888767835730003,
+        0.008635799806249988,
+        0.00570302491598001
+      ],
+      "coverage": [
+        1.9960612605096018,
+        1.9658683209400005,
+        1.9944037955446021
+      ],
+      "calibrations": [
+        1.8685527744,
+        1.7384772849999999,
+        1.910551275919998
+      ]
+    },
+    {
+      "priorBias": 0.25,
+      "calibrationAccuracy": 0.75,
+      "budget": 4,
+      "greedy": 0.9379911871785621,
+      "fixed": 1.2275533226203759,
+      "lookahead": 0.9379911871785621,
+      "deltaBest": 0,
+      "deltaGreedy": 0,
+      "correct": [
+        1.8000000000000003,
+        1.140625,
+        1.8000000000000003
+      ],
+      "wrong": [
+        0.19999999999999993,
+        0.10937499999999997,
+        0.19999999999999993
+      ],
+      "coverage": [
+        2,
+        1.25,
+        2
+      ],
+      "calibrations": [
+        0,
+        1.625,
+        0
+      ]
+    },
+    {
+      "priorBias": 0.25,
+      "calibrationAccuracy": 0.75,
+      "budget": 6,
+      "greedy": 0.7269097350395637,
+      "fixed": 0.7547256593625801,
+      "lookahead": 0.6273854298837948,
+      "deltaBest": 0.09952430515576893,
+      "deltaGreedy": 0.09952430515576893,
+      "correct": [
+        1.7100000000000002,
+        1.595356250000001,
+        1.4832
+      ],
+      "wrong": [
+        0.10999999999999993,
+        0.09285624999999997,
+        0.035199999999999995
+      ],
+      "coverage": [
+        1.8200000000000003,
+        1.6882125000000001,
+        1.5183999999999997
+      ],
+      "calibrations": [
+        0,
+        1.1325000000000003,
+        0
+      ]
+    },
+    {
+      "priorBias": 0.25,
+      "calibrationAccuracy": 0.75,
+      "budget": 8,
+      "greedy": 0.4582421511316556,
+      "fixed": 0.50733188516063,
+      "lookahead": 0.41420327116256195,
+      "deltaBest": 0.04403887996909367,
+      "deltaGreedy": 0.04403887996909367,
+      "correct": [
+        1.7982000000000005,
+        1.7209338437500006,
+        1.6626059999999996
+      ],
+      "wrong": [
+        0.054200000000000026,
+        0.06375884375000004,
+        0.031556000000000056
+      ],
+      "coverage": [
+        1.8523999999999994,
+        1.7846926874999987,
+        1.694162
+      ],
+      "calibrations": [
+        0,
+        1.0572499999999998,
+        0
+      ]
+    },
+    {
+      "priorBias": 0.25,
+      "calibrationAccuracy": 0.98,
+      "budget": 4,
+      "greedy": 0.9379911871785621,
+      "fixed": 0.5259898316720022,
+      "lookahead": 0.5259898316720023,
+      "deltaBest": -1.1102230246251565e-16,
+      "deltaGreedy": 0.4120013555065598,
+      "correct": [
+        1.8000000000000003,
+        1.8180699999999999,
+        1.8180699999999994
+      ],
+      "wrong": [
+        0.19999999999999993,
+        0.07243000000000005,
+        0.07243000000000008
+      ],
+      "coverage": [
+        2,
+        1.8905,
+        1.8905
+      ],
+      "calibrations": [
+        0,
+        1.2599999999999998,
+        1.2599999999999998
+      ]
+    },
+    {
+      "priorBias": 0.25,
+      "calibrationAccuracy": 0.98,
+      "budget": 6,
+      "greedy": 0.7269097350395637,
+      "fixed": 0.1780406901022577,
+      "lookahead": 0.17804069010225798,
+      "deltaBest": -2.7755575615628914e-16,
+      "deltaGreedy": 0.5488690449373057,
+      "correct": [
+        1.7100000000000002,
+        1.9208474745,
+        1.9208474745000004
+      ],
+      "wrong": [
+        0.10999999999999993,
+        0.017553655500000074,
+        0.017553655500000147
+      ],
+      "coverage": [
+        1.8200000000000003,
+        1.9384011299999988,
+        1.9384011299999988
+      ],
+      "calibrations": [
+        0,
+        1.8907744999999996,
+        1.8907744999999996
+      ]
+    },
+    {
+      "priorBias": 0.25,
+      "calibrationAccuracy": 0.98,
+      "budget": 8,
+      "greedy": 0.4582421511316556,
+      "fixed": 0.059804953389031926,
+      "lookahead": 0.059504780363432416,
+      "deltaBest": 0.0003001730255995094,
+      "deltaGreedy": 0.3987373707682232,
+      "correct": [
+        1.7982000000000005,
+        1.9770576614121955,
+        1.9773903481906971
+      ],
+      "wrong": [
+        0.054200000000000026,
+        0.005891177309799977,
+        0.005910965768299989
+      ],
+      "coverage": [
+        1.8523999999999994,
+        1.982948838721994,
+        1.9833013139589981
+      ],
+      "calibrations": [
+        0,
+        2.236957790199999,
+        2.251465736599999
+      ]
+    },
+    {
+      "priorBias": 0.5,
+      "calibrationAccuracy": 0.75,
+      "budget": 4,
+      "greedy": 0.9379911871785618,
+      "fixed": 1.317543771883897,
+      "lookahead": 0.9379911871785618,
+      "deltaBest": 0,
+      "deltaGreedy": 0,
+      "correct": [
+        1.8000000000000003,
+        0.9000000000000001,
+        1.8000000000000003
+      ],
+      "wrong": [
+        0.19999999999999987,
+        0.09999999999999998,
+        0.19999999999999987
+      ],
+      "coverage": [
+        2,
+        1,
+        2
+      ],
+      "calibrations": [
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "priorBias": 0.5,
+      "calibrationAccuracy": 0.75,
+      "budget": 6,
+      "greedy": 0.7269097350395636,
+      "fixed": 0.8821579077486841,
+      "lookahead": 0.6877507134018901,
+      "deltaBest": 0.039159021637673486,
+      "deltaGreedy": 0.039159021637673486,
+      "correct": [
+        1.71,
+        1.5525000000000002,
+        1.4832
+      ],
+      "wrong": [
+        0.10999999999999996,
+        0.12749999999999995,
+        0.03520000000000001
+      ],
+      "coverage": [
+        1.82,
+        1.6799999999999997,
+        1.5184
+      ],
+      "calibrations": [
+        0,
+        0.9999999999999999,
+        0
+      ]
+    },
+    {
+      "priorBias": 0.5,
+      "calibrationAccuracy": 0.75,
+      "budget": 8,
+      "greedy": 0.45824215113165523,
+      "fixed": 0.653865118000094,
+      "lookahead": 0.48605373532663626,
+      "deltaBest": -0.02781158419498103,
+      "deltaGreedy": -0.02781158419498103,
+      "correct": [
+        1.7982000000000005,
+        1.50705,
+        1.6325999999999996
+      ],
+      "wrong": [
+        0.05419999999999996,
+        0.050549999999999894,
+        0.036599999999999966
+      ],
+      "coverage": [
+        1.8523999999999994,
+        1.5575999999999999,
+        1.6692
+      ],
+      "calibrations": [
+        0,
+        0.9999999999999999,
+        0
+      ]
+    },
+    {
+      "priorBias": 0.5,
+      "calibrationAccuracy": 0.98,
+      "budget": 4,
+      "greedy": 0.9379911871785618,
+      "fixed": 0.594669596963258,
+      "lookahead": 0.5946695969632584,
+      "deltaBest": -3.3306690738754696e-16,
+      "deltaGreedy": 0.3433215902153034,
+      "correct": [
+        1.8000000000000003,
+        1.8164999999999996,
+        1.8164999999999996
+      ],
+      "wrong": [
+        0.19999999999999987,
+        0.08850000000000015,
+        0.08850000000000023
+      ],
+      "coverage": [
+        2,
+        1.9049999999999998,
+        1.9049999999999994
+      ],
+      "calibrations": [
+        0,
+        0.9999999999999999,
+        1
+      ]
+    },
+    {
+      "priorBias": 0.5,
+      "calibrationAccuracy": 0.98,
+      "budget": 6,
+      "greedy": 0.7269097350395636,
+      "fixed": 0.20859231088808952,
+      "lookahead": 0.2085923108880897,
+      "deltaBest": -1.6653345369377348e-16,
+      "deltaGreedy": 0.5183174241514739,
+      "correct": [
+        1.71,
+        1.8914851420000012,
+        1.8914851420000014
+      ],
+      "wrong": [
+        0.10999999999999996,
+        0.01688507800000003,
+        0.016885078000000067
+      ],
+      "coverage": [
+        1.82,
+        1.9083702200000008,
+        1.908370219999999
+      ],
+      "calibrations": [
+        0,
+        1.9404760000000016,
+        1.9404760000000005
+      ]
+    },
+    {
+      "priorBias": 0.5,
+      "calibrationAccuracy": 0.98,
+      "budget": 8,
+      "greedy": 0.45824215113165523,
+      "fixed": 0.06610977652255697,
+      "lookahead": 0.0661097765225568,
+      "deltaBest": 1.6653345369377348e-16,
+      "deltaGreedy": 0.39213237460909844,
+      "correct": [
+        1.7982000000000005,
+        1.9708122694814059,
+        1.9708122694814048
+      ],
+      "wrong": [
+        0.05419999999999996,
+        0.005473612892600027,
+        0.005473612892600003
+      ],
+      "coverage": [
+        1.8523999999999994,
+        1.976285882373993,
+        1.9762858823739946
+      ],
+      "calibrations": [
+        0,
+        2.0666878792000016,
+        2.066687879200003
+      ]
+    }
+  ],
+  "qualified": 0,
+  "invariants": "probability mass, legal cost, coverage accounting pass on every row"
+}

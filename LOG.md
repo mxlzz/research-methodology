@@ -601,3 +601,7 @@
 
 ## M2-T23-STRATEGIC-CONSOLIDATION-2026-12-13
 - [Consolidación estratégica](evidence/M2/T23-strategic-consolidation-29.md): alineación parcial, fragmentación reciente y retorno decreciente; cerrar cribados y agrupar decisiones. NC-B1 PASS condicional con rival T equivalente; W7.1/B5-C activos, predicción acotada. Ajustar AGENTS sin cambiar mandato. Sin gasto/cohorte.
+
+
+## M2-T23-EXPERIMENTAL-REFOCUS-2026-12-13
+- [Reorientación y ensayo de políticas](evidence/M2/T23-experimental-refocus-and-calibration-policy-30.md): titular exige producción experimental; 54 evaluaciones exactas en 18 regímenes, lookahead 0 regímenes con mejora material frente a ambos simples, negativo preservado. Prioridad admisión de agentes con medición robusta; observación secundaria. Sin nueva cohorte/gasto.
