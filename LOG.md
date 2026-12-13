@@ -529,3 +529,7 @@
 
 ## M2-T23-TRANSFER-OBSERVATION-PAUSE-2026-12-13
 - Cuatro HEAD sin cambios desde T23-12; últimos cinco runs por repositorio terminales, IDs más recientes 49115484228/47658023783/49116022191/49115787872. Sin evidencia nueva; se aplica la decisión M2-T23-OBSERVATION-PAUSE-2026-12-13 ya registrada. Pausa operativa, no cierre ni modificación de guía. Actividad local desconocida. Cero gasto, sujetos, jobs propios e intervención; sin informe redundante.
+
+
+## M2-T23-CONTEMPORARY-PARITY-2026-12-13
+- [Paridad contemporánea](evidence/M2/T23-contemporary-parity-13.md): W6.5 prerregistro operativo, comparador mismo host y no repetir crash sin nuevo riesgo; B5-F aceptación formal y nuevo smoke hospedado 7700 pasos PASS, mediana .72476s, archivo en log pendiente de reconstrucción. PC real/GT abiertos. Guía precisada, cero gasto ni intervención.

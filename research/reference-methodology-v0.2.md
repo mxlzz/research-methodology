@@ -91,3 +91,6 @@ La utilidad incremental de estas instrucciones, sus costos y pérdidas potencial
 
 
 [T23: transferencia operacional](../evidence/M2/T23-operational-transfer-12.md). Separar evidencia científica de equivalencia operacional y aptitud en entorno destino. Validar las propiedades nuevas en la frontera modificada, reutilizar controles previos si el riesgo no cambió, preservar versiones; no repetir toda la física ni extrapolar CI a PC real. Observación prudencial, no efecto causal probado.
+
+
+[T23: paridad contemporánea](../evidence/M2/T23-contemporary-parity-13.md). En cambios operacionales, distinguir identidad histórica de fuentes y paridad contemporánea bajo entorno común cuando cambios de host pueden confundir resultados; no convertir igualdad histórica entre plataformas en requisito sin fundamento. Un smoke hospedado no prueba aptitud en PC destino. Reutilizar pruebas sólo si riesgo y contrato relevantes permanecen intactos. Evidencia observacional, no causal.
