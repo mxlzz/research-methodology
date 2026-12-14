@@ -1,7 +1,7 @@
 {
   "schema_version": 3,
   "project": "research-methodology",
-  "status": "R2_integration_fixture_pending",
+  "status": "R2_admitted_pending_single_dispatch",
   "design_approval": {
     "date": "2026-12-14",
     "confirmed": true,
@@ -12,16 +12,16 @@
   "phase": "R2",
   "gate": {
     "id": "R2",
-    "status": "frozen_protocol_offline_fixture_pending",
+    "status": "admitted_pre_registered_pending_dispatch",
     "criterion": "Un contraste de investigaciones completas entre B0/B1 con planificación libre, correcciones comunes de contrato y reserva, casos inéditos fijados, evaluación/criterios prerregistrados, recursos efectivos y fixture antes de despacho; si inviable o sin beneficio material, R4."
   },
   "current_task": {
     "id": "R2",
-    "status": "in_progress",
-    "title": "Conciliar prueba de integración y admitir contraste selectivo",
+    "status": "admitted",
+    "title": "Contraste selectivo de continuación estratégica",
     "evidence": "evidence/R2/selective-continuation-integration-01.md"
   },
-  "next_action": "Conciliar fixture privado 49361334693/job 151908951091 sin inferencia. Si PASS y hashes/recursos compatibles, admitir R2 y emitir request único .rm-requests/r2-campaign-01.json; no cambiar HEAD canónico durante ejecución. Si falla, una corrección material acotada o cierre R4; no repetir factorial.",
+  "next_action": "Conciliar request privado .rm-requests/r2-campaign-01.json y run; si ausente y HEAD privado coincide, emitir una única adición con canonical_revision igual a HEAD público admitido, private_base fijado y scope R2_v1_6_assignments. No cambiar main canónico durante ejecución. Al terminal, verificar uso/custodia y evaluación, adjudicar paquetes anónimos antes de decodificar; decidir referencia y cierre.",
   "completed_tasks": [
     "R0",
     "R1"
@@ -54,7 +54,7 @@
         "autonomous_allocation_authorized": true,
         "allocation_authorization_date": "2026-12-13",
         "allocation_authorization_evidence": "evidence/M2/T23-budget-authorization-and-integration-32.md",
-        "new_campaign_reserve_usd": 0,
+        "new_campaign_reserve_usd": 1.23,
         "previous_unknown_cost_reserve_usd": 0.01,
         "latest_campaign_cost_estimated_usd": 0.18806075,
         "latest_campaign_conservative_usd": 0.749172,
@@ -66,10 +66,10 @@
     "proposed_campaign_plan": {
       "cap_usd_estimate": 2,
       "actor_tokens_max": 1200000,
-      "status": "R2_provisional_1_23_not_reserved",
+      "status": "R2_admitted_reserved_1_23",
       "R1": 960000,
       "R1_reserve_usd": 1.64,
-      "remaining_conservative_usd_after_reserve": 1.275874,
+      "remaining_conservative_usd_after_reserve": 0.045874,
       "R2_R3": "conditioned and not simultaneously budgeted",
       "external_and_contingency_usd": 0.2,
       "R2": 720000,
@@ -114,11 +114,11 @@
     }
   },
   "last_transaction": {
-    "id": "R2-SELECTIVE-INTEGRATION-2026-12-14",
-    "record": "LOG.md#r2-selective-integration-2026-12-14",
+    "id": "R2-SELECTIVE-CONTRAST-ADMISSION-2026-12-14",
+    "record": "LOG.md#r2-selective-contrast-admission-2026-12-14",
     "evidence": "evidence/R2/selective-continuation-integration-01.md",
-    "previous_id": "R1-CLOSED-R2-SELECTIVE-REFINEMENT-2026-12-14",
-    "verification": "HEAD privado y nueve blobs verificados; protocolo R2 congelado, fixture offline en curso, ninguna inferencia ni reserva adicional activada."
+    "previous_id": "R2-SELECTIVE-INTEGRATION-2026-12-14",
+    "verification": "Fixture R2 PASS con cero inferencias y nueve blobs coincidentes, campaña omitida, request ausente; reserva conciliada antes de despacho, no factura verificada."
   },
   "R1_admission": {
     "admitted": true,
@@ -170,8 +170,8 @@
       "primary_unchanged": true
     }
   },
-  "R2_candidate": {
-    "status": "frozen_pending_fixture",
+  "R2_admission": {
+    "status": "admitted_pending_single_dispatch",
     "factor": "continuation_content_strategic_vs_neutral",
     "planning": "free_both",
     "planned_positions": 6,
@@ -195,6 +195,10 @@
     },
     "fixture_run_id": 49361334693,
     "fixture_job_id": 151908951091,
-    "admitted": false
+    "admitted": true,
+    "preregistered": true,
+    "fixture_pass": true,
+    "scope": "R2_v1_6_assignments",
+    "request_path": ".rm-requests/r2-campaign-01.json"
   }
 }

@@ -440,3 +440,6 @@
 
 
 - 2026-12-14 (R2-SELECTIVE-INTEGRATION-2026-12-14): congelar contraste selectivo R2, 720k tokens máximo y reserva propuesta USD1.23, correcciones comunes y criterio K/rigor/eficiencia previo. Admitir sólo tras prueba técnica satisfactoria y recursos compatibles. [Evidencia](../evidence/R2/selective-continuation-integration-01.md).
+
+
+- 2026-12-14 (R2-SELECTIVE-CONTRAST-ADMISSION-2026-12-14): admitir el único contraste selectivo R2 tras fixture exitoso y conciliación conservadora, mantener evaluación y fuentes congeladas, sin incremento de presupuesto ni reintentos. [Evidencia](../evidence/R2/selective-continuation-integration-01.md).

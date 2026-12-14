@@ -697,3 +697,7 @@
 
 ## R2-SELECTIVE-INTEGRATION-2026-12-14
 - [Integración R2](evidence/R2/selective-continuation-integration-01.md): seis investigaciones nuevas, B neutra/estratégica con planificación libre; correcciones comunes de interfaz, medición y cierre; reuso de cinco componentes R1, revisión anónima, fixture offline 49361334693 pendiente; sin campaña admitida.
+
+
+## R2-SELECTIVE-CONTRAST-ADMISSION-2026-12-14
+- [Admisión R2](evidence/R2/selective-continuation-integration-01.md): fixture PASS ambas familias, seis asignaciones, cero actores; 720k máximo y USD1.23 reserva dentro del margen histórico. Único request, sin nueva inferencia en la admisión.
