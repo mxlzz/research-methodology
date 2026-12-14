@@ -1,0 +1,59 @@
+name: R0 — isolated empirical compute preflight
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'experiments/R0/compute-preflight.py'
+permissions:
+  contents: read
+concurrency:
+  group: rm-r0-compute-preflight
+  cancel-in-progress: false
+jobs:
+  fixture:
+    if: github.event.repository.private == false && github.run_attempt == 1 && github.event_name == 'push'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Prepare public smoke inputs and standard image
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p "$RUNNER_TEMP/rm-r0"/{build,neuro,digits,vault}
+          root="$RUNNER_TEMP/rm-r0"
+          chmod 777 "$root"/{neuro,digits,vault}
+          curl -fsSL https://raw.githubusercontent.com/mxlzz/nilo-neurolab/523cb7b2c80027b6202341163b4636eceefb4318/neurocore/reference.py -o "$root/neuro/reference.py"
+          test "$(git hash-object "$root/neuro/reference.py")" = acb35c9fb11ff1e06db96fb460d9c2bbcfc0bf40
+          cp experiments/R0/compute-preflight.py "$root/build/fixture.py"
+          cat > "$root/build/Dockerfile" <<'EOF'
+          FROM python:3.12-slim AS prep
+          RUN python -m pip install --no-cache-dir numpy==2.3.5 scipy==1.17.0 scikit-learn==1.8.0
+          COPY fixture.py /opt/fixture.py
+          ENV OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 PYTHONDONTWRITEBYTECODE=1
+          FROM prep AS actor
+          RUN python -c 'from importlib.resources import files; p=files("sklearn.datasets.data").joinpath("digits.csv.gz"); assert p.is_file(); p.unlink()'
+          EOF
+          docker build --target prep -t rm-r0-prep "$root/build"
+          docker run --rm --network none --user 65534:65534 -v "$root:/out" rm-r0-prep python /opt/fixture.py stage /out
+          docker build --target actor -t rm-r0-actor "$root/build"
+          docker image inspect rm-r0-actor --format '{{.Id}}'
+      - name: Execute both empirical smoke cases in separate restricted containers
+        shell: bash
+        run: |
+          set -euo pipefail
+          root="$RUNNER_TEMP/rm-r0"
+          export R0_HOST_SENTINEL=never_in_actor
+          for case in neuro digits; do
+            docker run --rm --network none --read-only --tmpfs /tmp:rw,nosuid,nodev,size=64m \
+              --cap-drop ALL --security-opt no-new-privileges --pids-limit 64 --memory 1g --cpus 2 \
+              --user 65534:65534 --workdir /work --env PYTHONPATH=/work \
+              --mount "type=bind,src=$root/$case,dst=/work" \
+              rm-r0-actor python /opt/fixture.py "$case"
+          done
+          test -f "$root/vault/smoke_holdout.npz"
+          test -f "$root/neuro/own_output.txt"
+          test -f "$root/digits/own_output.txt"
+          echo R0_PUBLIC_OFFLINE_FIXTURE_PASS

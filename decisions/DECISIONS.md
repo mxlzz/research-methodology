@@ -422,3 +422,6 @@
 
 
 - 2026-12-14 (R-REDESIGN-APPROVED-2026-12-14): aprobación expresa del rediseño 2.0 de investigación completa comparada y refinamiento acumulativo. Sustituye plan anterior, preserva evidencia y restricciones, inicia R0 sin gasto nuevo. [Enmienda](../decisions/amendments/R-redesign-2026-12-14.md).
+
+
+- 2026-12-14 (R0-EMPIRICAL-COMPUTE-PREFLIGHT-2026-12-14): selección provisional de investigación de adaptación/retención sobre núcleo NeuroLab y robustez sobre datos reales UCI digits en lugar de bancos externos completos, por viabilidad CPU y reuso. Prueba remota única pública gratuita sin sujetos, sin modificar labs; R1 no admitida. [Evidencia](../evidence/R0/empirical-compute-feasibility-01.md).

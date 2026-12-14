@@ -1,7 +1,7 @@
 {
   "schema_version": 3,
   "project": "research-methodology",
-  "status": "R0_preparation_authorized_not_admitted",
+  "status": "R0_empirical_cases_selected_public_preflight_pending",
   "design_approval": {
     "date": "2026-12-14",
     "confirmed": true,
@@ -12,15 +12,16 @@
   "phase": "R0",
   "gate": {
     "id": "R0",
-    "status": "preparation_open_campaign_not_admitted",
+    "status": "scientific_smoke_local_pass_remote_boundary_pending",
     "criterion": "Casos de investigación completa viables, aislamiento, comparabilidad, rúbricas y pruebas reservadas, límites de recursos y preregistro congelados antes de primera inferencia científica"
   },
   "current_task": {
     "id": "R0",
-    "status": "pending",
-    "title": "Preparación agrupada y selección de casos científicos ejecutables"
+    "status": "in_progress",
+    "title": "Preparación agrupada de investigaciones completas",
+    "evidence": "evidence/R0/empirical-compute-feasibility-01.md"
   },
-  "next_action": "Comprobar en una única unidad agrupada la viabilidad de un caso propio y uno externo reutilizando infraestructura existente, sin inferencia paga ni intervenir labs; verificar ciclo empírico, aislamiento, evaluación y recursos, seleccionar diseño R1 viable y congelar prerregistro o cerrar si no cumple. No construir plataforma ni repetir contrastes compactos.",
+  "next_action": "Conciliar resultado de la única prueba técnica pública R0 (workflow r0-compute-preflight.yml, commit de esta transacción); si PASS, congelar campaña R1 y adaptar únicamente ejecución científica aislada al transporte/custodia existente, verificar recursos y evaluación antes de admisión. Si falla, decidir corrección material única o cierre; no inferencias en R0.",
   "completed_tasks": [],
   "partial_tasks": {},
   "blockers": [],
@@ -87,6 +88,7 @@
       "decisions/amendments/R-redesign-2026-12-14.md"
     ],
     "active_evidence": [
+      "evidence/R0/empirical-compute-feasibility-01.md",
       "audits/final-strategic-audit-and-bounded-last-line-2026-12-13.md",
       "evidence/M2/T23-H0T-archival-transfer-result-45.md"
     ],
@@ -105,10 +107,10 @@
     }
   },
   "last_transaction": {
-    "id": "R-REDESIGN-APPROVED-2026-12-14",
-    "record": "LOG.md#r-redesign-approved-2026-12-14",
-    "evidence": "decisions/amendments/R-redesign-2026-12-14.md",
-    "previous_id": "M2-FINAL-STRATEGIC-AUDIT-2026-12-13",
-    "verification": "Actualización coordinada del objetivo, diseño, plan, protocolo, referencia, instrucciones, decisión y estado; preservación por commit histórico; sin experimentos."
+    "id": "R0-EMPIRICAL-COMPUTE-PREFLIGHT-2026-12-14",
+    "record": "LOG.md#r0-empirical-compute-preflight-2026-12-14",
+    "evidence": "evidence/R0/empirical-compute-feasibility-01.md",
+    "previous_id": "R-REDESIGN-APPROVED-2026-12-14",
+    "verification": "Casos de cómputo empírico local verificados, hash fuente exacto, GitHub público y tarifa estándar gratuita contrastados; workflow de humo único preparado, resultado remoto pendiente. Sin sujetos ni gasto nuevo."
   }
 }

@@ -673,3 +673,7 @@
 
 ## R-REDESIGN-APPROVED-2026-12-14
 - [Rediseño aprobado](decisions/amendments/R-redesign-2026-12-14.md): objetivo, diseño factorial de investigaciones completas, plan R0–R4, protocolo y referencia inicial sincronizados. Estado M2 preservado en 924ccdd6630bc68ff73d9f185b425d3d4abbdaaf, R0 preparación sin campaña admitida ni gasto nuevo. Ajuste ChatGPT pendiente de sustitución por titular.
+
+
+## R0-EMPIRICAL-COMPUTE-PREFLIGHT-2026-12-14
+- [Viabilidad empírica agrupada](evidence/R0/empirical-compute-feasibility-01.md): NeuroLab fuente exacta 300 actualizaciones +100 replay; digits UCI 1797 muestras, cómputo local PASS. Reutilizar Docker estándar + transporte/custodia; bancos externos completos no prioritarios por dependencias. Una prueba remota pública sin clave ni datos reservados; campaña no admitida.
