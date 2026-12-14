@@ -1,7 +1,7 @@
 {
   "schema_version": 3,
   "project": "research-methodology",
-  "status": "R0_empirical_cases_selected_public_preflight_pending",
+  "status": "R0_R1_full_investigation_private_fixture_pending",
   "design_approval": {
     "date": "2026-12-14",
     "confirmed": true,
@@ -12,16 +12,16 @@
   "phase": "R0",
   "gate": {
     "id": "R0",
-    "status": "scientific_smoke_local_pass_remote_boundary_pending",
+    "status": "public_empirical_boundary_pass_private_integration_pending",
     "criterion": "Casos de investigación completa viables, aislamiento, comparabilidad, rúbricas y pruebas reservadas, límites de recursos y preregistro congelados antes de primera inferencia científica"
   },
   "current_task": {
     "id": "R0",
     "status": "in_progress",
-    "title": "Preparación agrupada de investigaciones completas",
-    "evidence": "evidence/R0/empirical-compute-feasibility-01.md"
+    "title": "Conciliar integración de campaña completa",
+    "evidence": "evidence/R0/r1-full-investigation-integration-02.md"
   },
-  "next_action": "Conciliar resultado de la única prueba técnica pública R0 (workflow r0-compute-preflight.yml, commit de esta transacción); si PASS, congelar campaña R1 y adaptar únicamente ejecución científica aislada al transporte/custodia existente, verificar recursos y evaluación antes de admisión. Si falla, decidir corrección material única o cierre; no inferencias en R0.",
+  "next_action": "Conciliar run privado 49348825854/job 151864092033; verificar fixture offline y ausencia de actores, hashes, límites/recursos y evaluación. Si PASS y recursos compatibles, admitir y despachar R1 una vez; si defecto material, una corrección acotada o cierre. No repetir prueba pública ni desarrollar plataforma.",
   "completed_tasks": [],
   "partial_tasks": {},
   "blockers": [],
@@ -63,10 +63,11 @@
     "proposed_campaign_plan": {
       "cap_usd_estimate": 2,
       "actor_tokens_max": 1200000,
-      "status": "provisional_no_new_spending_authorized",
-      "R1": 720000,
-      "R2": 240000,
-      "R3": 240000,
+      "status": "R1_provisional_960k_pending_admission",
+      "R1": 960000,
+      "R1_reserve_usd": 1.64,
+      "remaining_conservative_usd_after_reserve": 0.385046,
+      "R2_R3": "conditioned and not simultaneously budgeted",
       "external_and_contingency_usd": 0.2
     },
     "current_new_spend": 0
@@ -88,9 +89,9 @@
       "decisions/amendments/R-redesign-2026-12-14.md"
     ],
     "active_evidence": [
+      "evidence/R0/r1-full-investigation-integration-02.md",
       "evidence/R0/empirical-compute-feasibility-01.md",
-      "audits/final-strategic-audit-and-bounded-last-line-2026-12-13.md",
-      "evidence/M2/T23-H0T-archival-transfer-result-45.md"
+      "audits/final-strategic-audit-and-bounded-last-line-2026-12-13.md"
     ],
     "reference": "research/reference-methodology.md"
   },
@@ -107,10 +108,31 @@
     }
   },
   "last_transaction": {
-    "id": "R0-EMPIRICAL-COMPUTE-PREFLIGHT-2026-12-14",
-    "record": "LOG.md#r0-empirical-compute-preflight-2026-12-14",
-    "evidence": "evidence/R0/empirical-compute-feasibility-01.md",
-    "previous_id": "R-REDESIGN-APPROVED-2026-12-14",
-    "verification": "Casos de cómputo empírico local verificados, hash fuente exacto, GitHub público y tarifa estándar gratuita contrastados; workflow de humo único preparado, resultado remoto pendiente. Sin sujetos ni gasto nuevo."
+    "id": "R0-R1-FULL-INVESTIGATION-INTEGRATION-2026-12-14",
+    "record": "LOG.md#r0-r1-full-investigation-integration-2026-12-14",
+    "evidence": "evidence/R0/r1-full-investigation-integration-02.md",
+    "previous_id": "R0-EMPIRICAL-COMPUTE-PREFLIGHT-2026-12-14",
+    "verification": "Public run/job/log PASS, private source commit and nine blobs verified; private offline fixture in progress, no scientific inference or new paid authorization."
+  },
+  "R1_admission": {
+    "admitted": false,
+    "private_source_commit": "b8b3ebb05873241e1b7dbe638a773e6802f06c02",
+    "source_blobs": {
+      ".github/workflows/r1-full-investigation.yml": "b48f994ee69fcbcce97d94426616e6e3cb634ff0",
+      "technical-fixtures/asb-qwen-v1/custody.py": "4d63ef5f4eb9f1d4fcd5b6f381b08e9637b111c0",
+      "technical-fixtures/c4-v1/transport.py": "cf6922d3d8efef5f68916a6d2776910d06be8d60",
+      "technical-fixtures/r1-v1/Dockerfile": "1ec9bfada19d4d8292c25a32760825530135145f",
+      "technical-fixtures/r1-v1/bank.json": "10740639eaaf5dd372f9d728bbb754eedb896b19",
+      "technical-fixtures/r1-v1/cases.py": "e7596efa32aa05235d937086b994e33f8fc5680e",
+      "technical-fixtures/r1-v1/driver.py": "980bc38adaf62f60d10527fb4cf39b9026df5aaf",
+      "technical-fixtures/r1-v1/protocol.json": "20ce1fb89c0b135850922aa4fcf941f90611c552",
+      "technical-fixtures/r1-v1/sandbox.py": "54df47dc5089bd95f63f826cda5dde8514df6df0"
+    },
+    "planned_positions": 12,
+    "max_tokens": 960000,
+    "reserve_usd": 1.64,
+    "fixture_run_id": 49348825854,
+    "fixture_job_id": 151864092033,
+    "status": "pending_offline_fixture_and_resource_gate"
   }
 }

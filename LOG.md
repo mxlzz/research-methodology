@@ -677,3 +677,7 @@
 
 ## R0-EMPIRICAL-COMPUTE-PREFLIGHT-2026-12-14
 - [Viabilidad empírica agrupada](evidence/R0/empirical-compute-feasibility-01.md): NeuroLab fuente exacta 300 actualizaciones +100 replay; digits UCI 1797 muestras, cómputo local PASS. Reutilizar Docker estándar + transporte/custodia; bancos externos completos no prioritarios por dependencias. Una prueba remota pública sin clave ni datos reservados; campaña no admitida.
+
+
+## R0-R1-FULL-INVESTIGATION-INTEGRATION-2026-12-14
+- [R0 resultado e integración R1](evidence/R0/r1-full-investigation-integration-02.md): prueba pública PASS, 300 actualizaciones/100 replay NeuroLab y 337 predicciones perturbadas digits, frontera verificada. Paquete privado 12 investigaciones completas con Python aislado, evaluación retenida y factorial; límite provisional 80k/actor y reserva USD1.64, sin campaña admitida. Fixture privado 49348825854 en curso; no llamadas a sujetos.

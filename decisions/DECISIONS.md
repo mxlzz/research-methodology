@@ -425,3 +425,6 @@
 
 
 - 2026-12-14 (R0-EMPIRICAL-COMPUTE-PREFLIGHT-2026-12-14): selección provisional de investigación de adaptación/retención sobre núcleo NeuroLab y robustez sobre datos reales UCI digits en lugar de bancos externos completos, por viabilidad CPU y reuso. Prueba remota única pública gratuita sin sujetos, sin modificar labs; R1 no admitida. [Evidencia](../evidence/R0/empirical-compute-feasibility-01.md).
+
+
+- 2026-12-14 (R0-R1-FULL-INVESTIGATION-INTEGRATION-2026-12-14): mantener dos casos empíricos y una repetición, factorial A/B, ejecución Python aislada y evaluación reproducible separada. Priorizar horizonte de investigación (80k vs 60k provisional) sobre cantidad de campañas, sin aumentar techo ni admitir todavía. [Evidencia](../evidence/R0/r1-full-investigation-integration-02.md).
