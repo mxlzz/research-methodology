@@ -431,3 +431,6 @@
 
 
 - 2026-12-14 (R1-FULL-INVESTIGATION-ADMISSION-2026-12-14): admitir campaña factorial de investigaciones completas según protocolo privado congelado, fixture técnico exitoso y reserva conservadora; no gasto adicional autorizado ni reintentos automáticos. R2/R3 condicionados. [Evidencia](../evidence/R1/full-investigation-admission-01.md).
+
+
+- 2026-12-14 (R1-RESULTS-PARTIAL-EVALUATION-2026-12-14): preservar R1 original inconclusa, no incorporar mecanismos; corregir diagnóstico de contrato de entrada mediante replay offline de todos los códigos D1 sin cambios, no nuevos actores. Señal de finalización estratégica merece evaluación selectiva sólo si viabilidad y recursos lo permiten. [Evidencia](../evidence/R1/full-investigation-result-02.md).

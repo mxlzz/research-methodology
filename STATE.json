@@ -1,7 +1,7 @@
 {
   "schema_version": 3,
   "project": "research-methodology",
-  "status": "R1_admitted_pending_single_dispatch",
+  "status": "R1_completed_primary_inconclusive_compatibility_replay_pending",
   "design_approval": {
     "date": "2026-12-14",
     "confirmed": true,
@@ -12,16 +12,16 @@
   "phase": "R1",
   "gate": {
     "id": "R1",
-    "status": "admitted_pre_registered_pending_dispatch",
-    "criterion": "Campaña única de 12 investigaciones; fixture previo sin claves y comparación/evaluación según protocolo fijado; preservar faltantes y exposición; conciliar consumo y resultados antes de promover."
+    "status": "primary_inconclusive_no_promotion_posthoc_diagnostic_pending",
+    "criterion": "Preservar primaria, conciliar diagnóstico de compatibilidad sin inferencias, decidir una única alternativa material R2 o cierre"
   },
   "current_task": {
     "id": "R1",
-    "status": "admitted",
-    "title": "Primera campaña factorial de investigaciones completas",
-    "evidence": "evidence/R1/full-investigation-admission-01.md"
+    "status": "evaluation_pending_diagnostic",
+    "title": "Conciliación de evaluación y decisión de refinamiento",
+    "evidence": "evidence/R1/full-investigation-result-02.md"
   },
-  "next_action": "Conciliar primero existencia del request privado .rm-requests/r1-campaign-01.json y su run; si ausente y HEAD privado coincide, emitir una sola adición con canonical_revision igual a HEAD público admitido, private_base fijado y scope R1_v1_12_assignments. No modificar main canónico durante ejecución. Al terminal verificar fixture, actores, evaluación/custodia, recursos, anonimizar y puntuar informes antes de decodificar condiciones.",
+  "next_action": "Conciliar run privado 49357129958/job 151893925042 de replay exacto sin inferencias. Mantener evaluación primaria inconclusa, decidir si existe justificación para un único R2 continuación estratégica vs neutra con planificación libre y correcciones comunes del contrato/recursos, o cerrar. No repetir R1, no rescatar selectivamente, no modificar referencia sin evidencia.",
   "completed_tasks": [
     "R0"
   ],
@@ -53,26 +53,26 @@
         "autonomous_allocation_authorized": true,
         "allocation_authorization_date": "2026-12-13",
         "allocation_authorization_evidence": "evidence/M2/T23-budget-authorization-and-integration-32.md",
-        "new_campaign_reserve_usd": 1.64,
+        "new_campaign_reserve_usd": 0,
         "previous_unknown_cost_reserve_usd": 0.01,
-        "latest_campaign_cost_estimated_usd": 0.0203535,
-        "latest_campaign_conservative_usd": 0.089631,
-        "available_conservative_estimate_usd": 2.025046
+        "latest_campaign_cost_estimated_usd": 0.18806075,
+        "latest_campaign_conservative_usd": 0.749172,
+        "available_conservative_estimate_usd": 1.275874
       },
-      "estimated_known_total_usd": 0.600334,
+      "estimated_known_total_usd": 0.78839475,
       "rule": "Techo USD5 acumulado, asignación autónoma; saldo nominal y conservador estimados, no factura. Sin recarga/runner pago. Reconciliar uso y reservas antes de campaña; no solicitar permiso rutinario dentro del techo."
     },
     "proposed_campaign_plan": {
       "cap_usd_estimate": 2,
       "actor_tokens_max": 1200000,
-      "status": "R1_admitted_reserved_1_64",
+      "status": "R1_reconciled_R2_R3_not_admitted",
       "R1": 960000,
       "R1_reserve_usd": 1.64,
-      "remaining_conservative_usd_after_reserve": 0.385046,
+      "remaining_conservative_usd_after_reserve": 1.275874,
       "R2_R3": "conditioned and not simultaneously budgeted",
       "external_and_contingency_usd": 0.2
     },
-    "current_new_spend": 0
+    "current_new_spend": 0.18806075
   },
   "references": {
     "objective": "OBJECTIVE.md",
@@ -91,9 +91,9 @@
       "decisions/amendments/R-redesign-2026-12-14.md"
     ],
     "active_evidence": [
+      "evidence/R1/full-investigation-result-02.md",
       "evidence/R1/full-investigation-admission-01.md",
-      "evidence/R0/r1-full-investigation-integration-02.md",
-      "evidence/R0/empirical-compute-feasibility-01.md"
+      "evidence/R0/r1-full-investigation-integration-02.md"
     ],
     "reference": "research/reference-methodology.md"
   },
@@ -110,11 +110,11 @@
     }
   },
   "last_transaction": {
-    "id": "R1-FULL-INVESTIGATION-ADMISSION-2026-12-14",
-    "record": "LOG.md#r1-full-investigation-admission-2026-12-14",
-    "evidence": "evidence/R1/full-investigation-admission-01.md",
-    "previous_id": "R0-R1-FULL-INVESTIGATION-INTEGRATION-2026-12-14",
-    "verification": "Fixture privado PASS, cero actores, nueve blobs iniciales y cambio único workflow corregido y verificado; precio oficial vigente, reserva dentro de margen histórico, sin factura; admisión previa al único request."
+    "id": "R1-RESULTS-PARTIAL-EVALUATION-2026-12-14",
+    "record": "LOG.md#r1-results-partial-evaluation-2026-12-14",
+    "evidence": "evidence/R1/full-investigation-result-02.md",
+    "previous_id": "R1-FULL-INVESTIGATION-ADMISSION-2026-12-14",
+    "verification": "12 terminales y 12 evaluaciones originales conciliados con checkpoints, 150 llamadas/499448 tokens; adjudicación parcial no ciega, primaria inconclusa, diagnóstico post hoc offline único en curso."
   },
   "R1_admission": {
     "admitted": true,
@@ -135,10 +135,30 @@
     "reserve_usd": 1.64,
     "fixture_run_id": 49348825854,
     "fixture_job_id": 151864092033,
-    "status": "admitted_pending_single_dispatch",
+    "status": "executed_no_replay_allowed",
     "preregistered": true,
     "fixture_pass": true,
     "scope": "R1_v1_12_assignments",
-    "request_path": ".rm-requests/r1-campaign-01.json"
+    "request_path": ".rm-requests/r1-campaign-01.json",
+    "request_commit": "25c6f1ace8e39de40822177b577111edb8e07e4d",
+    "run_id": 49350139486,
+    "campaign_job_id": 151869391460,
+    "results": {
+      "assigned": 12,
+      "started": 12,
+      "submitted": 7,
+      "objective_valid": 3,
+      "objective_invalid": 4,
+      "reservation_censored": 5,
+      "tokens": 499448,
+      "primary": "inconclusive_no_promotion"
+    },
+    "posthoc_diagnostic": {
+      "private_commit": "d60c54cc8d7312ff0c8afc0c969a5b51568b8475",
+      "run_id": 49357129958,
+      "job_id": 151893925042,
+      "status": "in_progress",
+      "model_calls": 0
+    }
   }
 }

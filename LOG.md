@@ -685,3 +685,7 @@
 
 ## R1-FULL-INVESTIGATION-ADMISSION-2026-12-14
 - [Admisión R1](evidence/R1/full-investigation-admission-01.md): R0 concluida; fixture privado PASS sin inferencia, dos casos y cuatro endpoints cada uno. Corrección de disparo Git diff, protocolo científico intacto; 12 posiciones factoriales, 960k cap, USD1.64 reserva dentro de margen histórico. Un único request; no declarar resultados antes de ejecución.
+
+
+## R1-RESULTS-PARTIAL-EVALUATION-2026-12-14
+- [R1 resultados y diagnóstico](evidence/R1/full-investigation-result-02.md): 12 iniciadas, 7 finales, 3 códigos válidos, 4 inválidos, 5 caps preventivos; 101 ensayos Python (57 exitosos), 499448 tokens, USD0.18806075 nominal. Primaria inconclusa, B estratégica 5/6 vs neutra 2/6 entregas (señal secundaria), no promoción. Replay único sin inferencia de cuatro entregas D1 con ruta de entrenamiento disponible, preserva primario. R2 condicionado.
