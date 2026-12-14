@@ -701,3 +701,7 @@
 
 ## R2-SELECTIVE-CONTRAST-ADMISSION-2026-12-14
 - [Admisión R2](evidence/R2/selective-continuation-integration-01.md): fixture PASS ambas familias, seis asignaciones, cero actores; 720k máximo y USD1.23 reserva dentro del margen histórico. Único request, sin nueva inferencia en la admisión.
+
+
+## R2-R4-CONSOLIDATED-LIMITED-CLOSURE-2026-12-14
+- [Resultado R2 y cierre R4](evidence/R2/selective-continuation-result-02.md): 6 iniciadas, 4 finales y válidas, 2 output_cap, 219944 tokens. B estratégica y neutra 2/3 finales, único par completo favorable en rendimiento/consumo pero no K ni guardas robustas. Sin promoción; R3 omitida; referencia mínima provisional consolidada. Rediseño 18 iniciadas, 11 finales, 719392 tokens. Cierre limitado según objetivo y plan aprobados, no nuevos sujetos.

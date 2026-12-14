@@ -443,3 +443,6 @@
 
 
 - 2026-12-14 (R2-SELECTIVE-CONTRAST-ADMISSION-2026-12-14): admitir el único contraste selectivo R2 tras fixture exitoso y conciliación conservadora, mantener evaluación y fuentes congeladas, sin incremento de presupuesto ni reintentos. [Evidencia](../evidence/R2/selective-continuation-integration-01.md).
+
+
+- 2026-12-14 (R2-R4-CONSOLIDATED-LIMITED-CLOSURE-2026-12-14): cerrar R2 inconclusa sin promoción, omitir R3 y completar R4 con referencia libre provisional e instrucciones utilizables. No afirmar superioridad, equivalencia ni transferencia. No extender investigación por recursos residuales. [Evidencia](../evidence/R2/selective-continuation-result-02.md).

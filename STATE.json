@@ -1,7 +1,7 @@
 {
   "schema_version": 3,
   "project": "research-methodology",
-  "status": "R2_admitted_pending_single_dispatch",
+  "status": "R4_closed_limited_reference_no_promotion",
   "design_approval": {
     "date": "2026-12-14",
     "confirmed": true,
@@ -9,22 +9,24 @@
     "scope": "Diseño 2.0 y preparación R0–R4 condicionada; no gasto adicional ni cambios de proyectos activos",
     "evidence": "decisions/amendments/R-redesign-2026-12-14.md"
   },
-  "phase": "R2",
+  "phase": "R4",
   "gate": {
-    "id": "R2",
-    "status": "admitted_pre_registered_pending_dispatch",
-    "criterion": "Un contraste de investigaciones completas entre B0/B1 con planificación libre, correcciones comunes de contrato y reserva, casos inéditos fijados, evaluación/criterios prerregistrados, recursos efectivos y fixture antes de despacho; si inviable o sin beneficio material, R4."
+    "id": "R4",
+    "status": "closed_limited_negative_promotion",
+    "criterion": "Cierre limitado previsto por plan: referencia mínima, evidencias, límites y decisiones consolidados; no candidata promovida ni transferencia demostrada."
   },
   "current_task": {
-    "id": "R2",
-    "status": "admitted",
-    "title": "Contraste selectivo de continuación estratégica",
-    "evidence": "evidence/R2/selective-continuation-integration-01.md"
+    "id": "R4",
+    "status": "completed",
+    "title": "Consolidación y cierre limitado de la línea experimental",
+    "evidence": "evidence/R2/selective-continuation-result-02.md"
   },
-  "next_action": "Conciliar request privado .rm-requests/r2-campaign-01.json y run; si ausente y HEAD privado coincide, emitir una única adición con canonical_revision igual a HEAD público admitido, private_base fijado y scope R2_v1_6_assignments. No cambiar main canónico durante ejecución. Al terminal, verificar uso/custodia y evaluación, adjudicar paquetes anónimos antes de decodificar; decidir referencia y cierre.",
+  "next_action": "Ninguna acción autónoma adicional. R3 omitida por falta de candidata; referencia mínima y evidencias conservadas. Sólo nueva decisión explícita del titular puede reabrir alcance o autorizar transferencia a labs.",
   "completed_tasks": [
     "R0",
-    "R1"
+    "R1",
+    "R2",
+    "R4"
   ],
   "partial_tasks": {},
   "blockers": [],
@@ -54,29 +56,29 @@
         "autonomous_allocation_authorized": true,
         "allocation_authorization_date": "2026-12-13",
         "allocation_authorization_evidence": "evidence/M2/T23-budget-authorization-and-integration-32.md",
-        "new_campaign_reserve_usd": 1.23,
+        "new_campaign_reserve_usd": 0,
         "previous_unknown_cost_reserve_usd": 0.01,
-        "latest_campaign_cost_estimated_usd": 0.18806075,
-        "latest_campaign_conservative_usd": 0.749172,
-        "available_conservative_estimate_usd": 1.275874
+        "latest_campaign_cost_estimated_usd": 0.08276475,
+        "latest_campaign_conservative_usd": 0.329916,
+        "available_conservative_estimate_usd": 0.945958
       },
-      "estimated_known_total_usd": 0.78839475,
+      "estimated_known_total_usd": 0.8711595,
       "rule": "Techo USD5 acumulado, asignación autónoma; saldo nominal y conservador estimados, no factura. Sin recarga/runner pago. Reconciliar uso y reservas antes de campaña; no solicitar permiso rutinario dentro del techo."
     },
     "proposed_campaign_plan": {
       "cap_usd_estimate": 2,
       "actor_tokens_max": 1200000,
-      "status": "R2_admitted_reserved_1_23",
+      "status": "closed_reconciled_no_new_campaign",
       "R1": 960000,
       "R1_reserve_usd": 1.64,
-      "remaining_conservative_usd_after_reserve": 0.045874,
+      "remaining_conservative_usd_after_reserve": 0.945958,
       "R2_R3": "conditioned and not simultaneously budgeted",
       "external_and_contingency_usd": 0.2,
       "R2": 720000,
       "R2_reserve_proposed_usd": 1.23,
       "R3": "only if new evidence and reconciled resources"
     },
-    "current_new_spend": 0.18806075
+    "current_new_spend": 0.2708255
   },
   "references": {
     "objective": "OBJECTIVE.md",
@@ -95,9 +97,9 @@
       "decisions/amendments/R-redesign-2026-12-14.md"
     ],
     "active_evidence": [
-      "evidence/R2/selective-continuation-integration-01.md",
+      "evidence/R2/selective-continuation-result-02.md",
       "evidence/R1/full-investigation-result-02.md",
-      "evidence/R1/full-investigation-admission-01.md"
+      "evidence/R2/selective-continuation-integration-01.md"
     ],
     "reference": "research/reference-methodology.md"
   },
@@ -114,11 +116,11 @@
     }
   },
   "last_transaction": {
-    "id": "R2-SELECTIVE-CONTRAST-ADMISSION-2026-12-14",
-    "record": "LOG.md#r2-selective-contrast-admission-2026-12-14",
-    "evidence": "evidence/R2/selective-continuation-integration-01.md",
-    "previous_id": "R2-SELECTIVE-INTEGRATION-2026-12-14",
-    "verification": "Fixture R2 PASS con cero inferencias y nueve blobs coincidentes, campaña omitida, request ausente; reserva conciliada antes de despacho, no factura verificada."
+    "id": "R2-R4-CONSOLIDATED-LIMITED-CLOSURE-2026-12-14",
+    "record": "LOG.md#r2-r4-consolidated-limited-closure-2026-12-14",
+    "evidence": "evidence/R2/selective-continuation-result-02.md",
+    "previous_id": "R2-SELECTIVE-CONTRAST-ADMISSION-2026-12-14",
+    "verification": "Seis terminales, checkpoints, uso y cuatro evaluaciones conciliados; adjudicación del mismo investigador con cegamiento no garantizado, criterios previos no superados, R3 omitida, R4 cierre limitado y referencia mínima entregada."
   },
   "R1_admission": {
     "admitted": true,
@@ -171,7 +173,7 @@
     }
   },
   "R2_admission": {
-    "status": "admitted_pending_single_dispatch",
+    "status": "executed_closed_inconclusive_no_promotion",
     "factor": "continuation_content_strategic_vs_neutral",
     "planning": "free_both",
     "planned_positions": 6,
@@ -199,6 +201,29 @@
     "preregistered": true,
     "fixture_pass": true,
     "scope": "R2_v1_6_assignments",
-    "request_path": ".rm-requests/r2-campaign-01.json"
+    "request_path": ".rm-requests/r2-campaign-01.json",
+    "request_commit": "e0c19c624e09ee470c420813d8601aaa85c1bda1",
+    "run_id": 49361809039,
+    "campaign_job_id": 151911295592,
+    "results": {
+      "assigned": 6,
+      "started": 6,
+      "submitted": 4,
+      "objective_valid": 4,
+      "output_cap_censored": 2,
+      "tokens": 219944,
+      "primary": "inconclusive_no_promotion",
+      "evidence": "evidence/R2/selective-continuation-result-02.md"
+    }
+  },
+  "R3": {
+    "status": "omitted_no_promoted_candidate",
+    "reason": "R2 no cumple umbrales o guardas robustas; no prolongar por saldo disponible"
+  },
+  "R4": {
+    "status": "completed_limited",
+    "reference": "research/reference-methodology.md",
+    "scope": "Referencia libre provisional; no superioridad general ni transferencia demostrada",
+    "evidence": "evidence/R2/selective-continuation-result-02.md"
   }
 }
