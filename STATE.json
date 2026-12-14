@@ -1,792 +1,114 @@
 {
-  "schema_version": 2,
+  "schema_version": 3,
   "project": "research-methodology",
-  "status": "M2_T23_bounded_exploration_closed_scope_decision_required",
+  "status": "R0_preparation_authorized_not_admitted",
   "design_approval": {
-    "date": "2026-11-27",
+    "date": "2026-12-14",
     "confirmed": true,
-    "scope": "experimental design and preparation; no spending or active designer changes"
+    "quote": "Apruebo el rediseño.",
+    "scope": "Diseño 2.0 y preparación R0–R4 condicionada; no gasto adicional ni cambios de proyectos activos",
+    "evidence": "decisions/amendments/R-redesign-2026-12-14.md"
   },
-  "phase": "M2",
+  "phase": "R0",
   "gate": {
-    "id": "M2",
-    "status": "M2_bounded_review_complete_no_M3_M4_M5",
-    "evidence": "evidence/M2/T23-H0T-archival-transfer-result-45.md",
-    "scope": "Exploración longitudinal acotada cerrada; entrega provisional; no confirmación, combinación, implementación ni cierre general"
+    "id": "R0",
+    "status": "preparation_open_campaign_not_admitted",
+    "criterion": "Casos de investigación completa viables, aislamiento, comparabilidad, rúbricas y pruebas reservadas, límites de recursos y preregistro congelados antes de primera inferencia científica"
   },
   "current_task": {
-    "id": "T23",
-    "status": "completed_bounded",
-    "title": "Decisiones longitudinales materiales y transferencia provisional",
-    "acceptance": "Evidencia real de decisiones y consecuencias que refine guía o justifique contraste representativo; no repetir corpus ni intervenir labs."
+    "id": "R0",
+    "status": "pending",
+    "title": "Preparación agrupada y selección de casos científicos ejecutables"
   },
-  "next_action": "Decisión crítica de alcance según auditoría: cerrar con v0.2 provisional, o autorizar una única línea final de investigaciones completas con evidencia real, aisladas, comparadores y límites previamente fijados. No iniciar campaña, modificar diseñador/labs/ASR ni reiterar bancos sintéticos sin autorización.",
-  "completed_tasks": [
-    "T01",
-    "T03",
-    "T04",
-    "T05",
-    "T02",
-    "T06",
-    "T07",
-    "T09",
-    "T10",
-    "T11",
-    "T12",
-    "T13",
-    "T14",
-    "T15",
-    "T16",
-    "T17",
-    "T18",
-    "T19",
-    "T20",
-    "T21",
-    "T22",
-    "T23"
-  ],
-  "partial_tasks": {
-    "T08": {
-      "status": "closed_partial",
-      "reason": "17/18 posiciones, última no ejecutada por bloqueo de herramienta; dos fallos custodia, dos HTTP400; preservar faltantes, no replay",
-      "evidence": "evidence/E01/T09-packet-preparation-01.md"
-    }
-  },
-  "blockers": [
-    {
-      "type": "scope_authorization",
-      "reason": "Alcance experimental longitudinal vigente agotado; no nueva incertidumbre admitida que justifique repetir; objetivo general no confirmado",
-      "evidence": "evidence/M2/T23-H0T-archival-transfer-result-45.md"
-    }
-  ],
+  "next_action": "Comprobar en una única unidad agrupada la viabilidad de un caso propio y uno externo reutilizando infraestructura existente, sin inferencia paga ni intervenir labs; verificar ciclo empírico, aislamiento, evaluación y recursos, seleccionar diseño R1 viable y congelar prerregistro o cerrar si no cumple. No construir plataforma ni repetir contrastes compactos.",
+  "completed_tasks": [],
+  "partial_tasks": {},
+  "blockers": [],
   "constraints": [
-    "No ejecutar E01 antes de T07 y puerta M0",
-    "No modificar diseñador vigente",
-    "No reanudar Autonomous Scientific Research",
-    "Sólo API Gemini de Research Methodology hasta USD5 acumulados autorizados 12/12; sin recarga ni runner pago"
+    "Preparación R0 sin gasto nuevo; no campaña antes de admisión",
+    "Preservar baseline y evidencia histórica",
+    "No modificar diseñador ni labs activos ni reanudar ASR",
+    "No publicar datos privados, claves ni soluciones reservadas",
+    "No recarga ni runner pago; comprobar autorización y recursos efectivos antes de inferencia"
   ],
   "budget": {
-    "authorized_paid_amount": 5,
-    "gemini_paid_scope": {
-      "currency": "USD",
-      "total_cap": 5,
-      "development_including_probe_cap": 0.25,
-      "probe_reserved": 0.01,
-      "campaign_evaluation_cap": 3.75,
-      "contingency_validation_cap": 1,
-      "runner_paid_cap": 0,
-      "auto_topup_authorized": false,
-      "actual_billing_verified": false,
-      "approval_date": "2026-12-12",
-      "approval_quote": "autorizo, continua",
-      "evidence": "evidence/M2/T22-gemini-T21-development-contract-04.md",
-      "autonomous_allocation_authorized": true,
-      "allocation_authorization_date": "2026-12-13",
-      "allocation_authorization_evidence": "evidence/M2/T23-budget-authorization-and-integration-32.md",
-      "new_campaign_reserve_usd": 0,
-      "previous_unknown_cost_reserve_usd": 0.01,
-      "latest_campaign_cost_estimated_usd": 0.0203535,
-      "latest_campaign_conservative_usd": 0.089631,
-      "available_conservative_estimate_usd": 2.025046
+    "historical_authorization": {
+      "authorized_paid_amount": 5,
+      "gemini_paid_scope": {
+        "currency": "USD",
+        "total_cap": 5,
+        "development_including_probe_cap": 0.25,
+        "probe_reserved": 0.01,
+        "campaign_evaluation_cap": 3.75,
+        "contingency_validation_cap": 1,
+        "runner_paid_cap": 0,
+        "auto_topup_authorized": false,
+        "actual_billing_verified": false,
+        "approval_date": "2026-12-12",
+        "approval_quote": "autorizo, continua",
+        "evidence": "evidence/M2/T22-gemini-T21-development-contract-04.md",
+        "autonomous_allocation_authorized": true,
+        "allocation_authorization_date": "2026-12-13",
+        "allocation_authorization_evidence": "evidence/M2/T23-budget-authorization-and-integration-32.md",
+        "new_campaign_reserve_usd": 0,
+        "previous_unknown_cost_reserve_usd": 0.01,
+        "latest_campaign_cost_estimated_usd": 0.0203535,
+        "latest_campaign_conservative_usd": 0.089631,
+        "available_conservative_estimate_usd": 2.025046
+      },
+      "estimated_known_total_usd": 0.600334,
+      "rule": "Techo USD5 acumulado, asignación autónoma; saldo nominal y conservador estimados, no factura. Sin recarga/runner pago. Reconciliar uso y reservas antes de campaña; no solicitar permiso rutinario dentro del techo."
     },
-    "estimated_known_total_usd": 0.600334,
-    "rule": "Techo USD5 acumulado, asignación autónoma; saldo nominal y conservador estimados, no factura. Sin recarga/runner pago. Reconciliar uso y reservas antes de campaña; no solicitar permiso rutinario dentro del techo."
-  },
-  "reference_strategy": {
-    "approved": true,
-    "amendment": "decisions/amendments/M2-reference-campaigns-2026-12-09.md",
-    "reference": "research/reference-methodology-v0.2.md",
-    "version": "0.2_provisional",
-    "three_lines": {
-      "status": "bounded_longitudinal_exploration_closed_provisional_delivery",
-      "amendment": "decisions/amendments/M2-three-lines-naturalistic-2026-12-10.md",
-      "methodology": {
-        "path": "research/reference-methodology-v0.2.md",
-        "status": "provisional_updated_H0T_scope_limited",
-        "refinement_evidence": "evidence/M2/T22-naturalistic-sequences-and-decision-rules-02.md",
-        "external_evidence": "evidence/M2/T22-external-design-and-proxy-validation-03.md",
-        "continuity_rule": "global_triage_before_waiting",
-        "p4_claim_screen": {
-          "status": "development_closed_construct_and_sufficiency_not_admitted",
-          "evidence": "evidence/M2/T23-P4-claim-verification-screen-22.md",
-          "illustrative_claims": 9,
-          "subject_calls": 0,
-          "sufficiency_evidence": "evidence/M2/T23-P4-evidence-sufficiency-23.md"
-        },
-        "integrated_maturity": {
-          "status": "provisional_profile_reconciled_no_promotion",
-          "evidence": "evidence/M2/T23-integrated-maturity-P1-P6-24.md"
-        },
-        "p2_recovery_screen": {
-          "status": "documentary_volume_reduction_and_single_decision_recoverability_not_causal",
-          "evidence": "evidence/M2/T23-P2-context-recovery-scope-25.md",
-          "prior_state_bytes": 83897,
-          "current_measured_state_bytes": 15866
-        },
-        "p1_p3_opportunity": {
-          "status": "matrix_screen_closed_no_incremental_construct_or_admission",
-          "evidence": "evidence/M2/T23-empirical-matrix-screen-28.md",
-          "previous_evidence": "evidence/M2/T23-retained-trace-feasibility-27.md"
-        },
-        "strategic_consolidation": {
-          "status": "screens_closed_group_by_material_decisions",
-          "evidence": "evidence/M2/T23-strategic-consolidation-29.md"
-        },
-        "h0_transfer": {
-          "status": "criterion_not_met_no_universal_handoff",
-          "evidence": "evidence/M2/T23-H0T-archival-transfer-result-45.md"
-        }
-      },
-      "naturalistic": {
-        "evidence": "evidence/M2/T22-naturalistic-labs-initial-review-01.md",
-        "status": "secondary_material_only",
-        "episodes": 5,
-        "public_ci_runs_verified": 5,
-        "public_ci_jobs_verified": 6,
-        "monitor_real_export_verified": false,
-        "prospective_intervention_authorized": false,
-        "sequence_evidence": "evidence/M2/T22-naturalistic-sequences-and-decision-rules-02.md",
-        "dated_entries_reviewed": 27,
-        "sequence_projects": 4,
-        "exposure_effect_estimable": false,
-        "followup_evidence": "evidence/M2/T23-longitudinal-decision-transitions-01.md"
-      },
-      "controlled": {
-        "status": "H0T_completed_no_promotion_scope_review_required",
-        "priority": [],
-        "conditional": [
-          "new_scope_requires_authorization",
-          "P5_not_admitted_without_second_signal"
-        ],
-        "new_execution_authorized": false,
-        "candidate_evaluation": "evidence/M2/T22-external-design-and-proxy-validation-03.md",
-        "exact_cases_selected": true,
-        "preregistered": true,
-        "independent_inference_route_admitted": true,
-        "last_cohort": "evidence/M2/T23-H0T-archival-transfer-result-45.md",
-        "experimental_refocus": {
-          "status": "local_policy_comparison_complete_negative_candidate_admission",
-          "evidence": "evidence/M2/T23-experimental-refocus-and-calibration-policy-30.md",
-          "source": "experiments/T23/calibration_policy_development.js",
-          "results": "evidence/M2/T23-calibration-policy-results-30.json",
-          "regimes": 18,
-          "policy_evaluations": 54,
-          "qualified": 0,
-          "subject_calls": 0
-        },
-        "next_candidate": {
-          "status": "completed_negative_no_promotion",
-          "evidence": "evidence/M2/T23-longitudinal-agent-instrument-31.md",
-          "source": "experiments/T23/longitudinal_measurement_development.js",
-          "results": "evidence/M2/T23-longitudinal-measurement-results-31.json",
-          "fixture_checks": 278,
-          "policy_evaluations": 48,
-          "initial_screen": "failed",
-          "scientific_screen": "passed_3_advantage_1_disadvantage_6_nontrivial",
-          "planned_blocks": 8,
-          "planned_positions": 24,
-          "resource_status": "Gemini_authorized_within_total_cap_runner_historical_free_only_basis",
-          "proposed_incremental_cap_usd": 2.5,
-          "admitted": true,
-          "preregistered": true,
-          "private_source_commit": "d9af45a142218df7b7379cece9b6b68af766eeb8",
-          "source_blobs": {
-            "driver.py": "3db444043d4c80b81b2f418a65bb1e6d12bbedf4",
-            "instrument.js": "c430b97a9066670c267bbed02ff7d9056c6211c7",
-            "bridge.js": "6184f7de538448213e336f0afbde3a0119f74f78",
-            "bank.json": "4fd7620efe463c9876f27184f19b91432c88555f",
-            "protocol.json": "dd9a7aef7c34c10ceb688c4857774b7b5f9fbf00",
-            "custody.py": "4d63ef5f4eb9f1d4fcd5b6f381b08e9637b111c0",
-            "transport.py": "cf6922d3d8efef5f68916a6d2776910d06be8d60",
-            "workflow.yml": "13c57819937ceea80298f222c3bb82e08c129210"
-          },
-          "max_tokens": 1440000,
-          "max_calls": 480,
-          "max_nominal_usd": 2.16,
-          "reserved_usd": 2.5,
-          "verify_request": "gemini-t23-longitudinal-verify-01",
-          "campaign_request": "gemini-t23-longitudinal-campaign-01",
-          "original_source_commit": "72b079c977965cbbf4a84f2c3eb316d9cf91e981",
-          "fixture": {
-            "run_id": 49154945127,
-            "job_id": 151210182765,
-            "request_commit": "d9af45a142218df7b7379cece9b6b68af766eeb8",
-            "pass": true
-          },
-          "admission_evidence": "evidence/M2/T23-longitudinal-campaign-admission-33.md",
-          "run_id": 49155083985,
-          "job_id": 151210640036,
-          "request_commit": "6a10a6e6f73df16c3b49e8f3a96bdba5c3bbf117",
-          "result_evidence": "evidence/M2/T23-longitudinal-campaign-result-34.md",
-          "completed": 24,
-          "evaluated": 24,
-          "known_tokens": 268609,
-          "known_calls": 204,
-          "nominal_cost_usd": 0.07500725,
-          "pending_usage": false
-        },
-        "next_experiment": {
-          "mechanism": "P2",
-          "status": "completed_inconclusive_no_promotion",
-          "comparators": [
-            "C0I",
-            "H0",
-            "H1"
-          ],
-          "evidence": "evidence/M2/T23-P2-interrupted-context-integration-35.md",
-          "resource_margin_usd": 4.5688255,
-          "admitted": true,
-          "preregistered": true,
-          "private_source_commit": "aae4b42a1364f776a767f32aeeb5a82dda8af02c",
-          "source_blobs": {
-            "driver.py": "be2d44aa238249e952f2aee32e653ed160414725",
-            "instrument.js": "c430b97a9066670c267bbed02ff7d9056c6211c7",
-            "bridge.js": "3993e2f5103e3e90804ddcae618ff9827c9e5b5b",
-            "bank.json": "2d4efad2de642319ae231cd2215d1834a2ee89e7",
-            "protocol.json": "91404a74a90b5a3efc22066ecc3f57497e20cae9",
-            "custody.py": "4d63ef5f4eb9f1d4fcd5b6f381b08e9637b111c0",
-            "transport.py": "cf6922d3d8efef5f68916a6d2776910d06be8d60",
-            "workflow.yml": "ac332544e3d347554dbbceb0479a19eab0c692ce"
-          },
-          "planned_blocks": 8,
-          "planned_positions": 24,
-          "max_tokens": 1920000,
-          "max_calls": 672,
-          "max_nominal_usd": 2.88,
-          "reserved_usd": 3.3,
-          "verify_request": "gemini-t23-p2-verify-01",
-          "campaign_request": "gemini-t23-p2-campaign-01",
-          "opportunity": "two_line_exact_action_switch_all_four_regimes_min_gap_0.177888",
-          "resource_status": "within_conservative_autonomous_budget_runner_historical_free_only",
-          "original_source_commit": "cc0924ef0e220d3606aee25d00bfbb6cc2a28845",
-          "fixture": {
-            "run_id": 49157949091,
-            "job_id": 151219792383,
-            "request_commit": "aae4b42a1364f776a767f32aeeb5a82dda8af02c",
-            "pass": true,
-            "checks": 295
-          },
-          "admission_evidence": "evidence/M2/T23-P2-campaign-admission-36.md",
-          "run_id": 49158212584,
-          "job_id": 151220654355,
-          "request_commit": "c71b9db97068bc87a2723fb7b9c57c786503324b",
-          "result_evidence": "evidence/M2/T23-P2-campaign-result-37.md",
-          "completed": 24,
-          "evaluated": 22,
-          "known_tokens": 727164,
-          "known_calls": 485,
-          "nominal_cost_usd": 0.22453975,
-          "pending_usage": false,
-          "verified_resets": 47
-        },
-        "followup": {
-          "mechanism": "P2",
-          "status": "completed_positive_exploratory_signal",
-          "comparators": [
-            "C0I",
-            "H0"
-          ],
-          "reason": "H0 direction K robust +2..+8, threshold inconclusive and prediction concern; H1 incremental not supported",
-          "evidence": "evidence/M2/T23-P2-campaign-result-37.md",
-          "resource_margin_usd": 3.4780794999999998,
-          "admitted": true,
-          "preregistered": true,
-          "conditional_gate": "credential_free_offline_fixture_mandatory_before_actor",
-          "private_source_commit": "c1d06dff497097706c7727e20daa1c1ac901c5dc",
-          "source_blobs": {
-            "driver.py": "4c329ad9e4cdcd38fc28f50b2fe3fbc0ccb88713",
-            "instrument.js": "c430b97a9066670c267bbed02ff7d9056c6211c7",
-            "bridge.js": "3993e2f5103e3e90804ddcae618ff9827c9e5b5b",
-            "bank.json": "1f8d1303bda74b1d6aefe0eb47018c42ad16dfa6",
-            "protocol.json": "63533bbf14f0400d3b60502474c50136de0e3044",
-            "custody.py": "4d63ef5f4eb9f1d4fcd5b6f381b08e9637b111c0",
-            "transport.py": "cf6922d3d8efef5f68916a6d2776910d06be8d60",
-            "workflow.yml": "2cd30943ba03c8506905065242bd4597bc7b653b"
-          },
-          "planned_blocks": 8,
-          "planned_positions": 16,
-          "max_tokens": 1600000,
-          "max_calls": 576,
-          "max_nominal_usd": 2.4,
-          "reserved_usd": 2.75,
-          "campaign_request": "gemini-t23-p2r-campaign-01",
-          "admission_evidence": "evidence/M2/T23-strategic-review-and-targeted-handoff-38.md",
-          "after_result": "close_P2_or_review_signal_then_prioritize_P3_direction_P1_discovery",
-          "run_id": 49162236110,
-          "job_id": 151233581180,
-          "request_commit": "e43ed3e3b0007a864b37e1a25384a147b18dce1e",
-          "result_evidence": "evidence/M2/T23-P2R-targeted-handoff-result-39.md",
-          "completed": 16,
-          "evaluated": 16,
-          "verified_resets": 32,
-          "known_calls": 330,
-          "known_tokens": 464109,
-          "nominal_cost_usd": 0.1392985,
-          "pending_usage": false,
-          "fixture": {
-            "pass": true,
-            "checks": 295
-          },
-          "signal": {
-            "mechanism": "P2_H0_minimal_handoff_requirement",
-            "k_delta": 4,
-            "improved_blocks": 4,
-            "confident_error_delta": -5,
-            "forecast_worst_difference": -0.0765625,
-            "median_paired_token_pct": -3.963089352586863,
-            "scope": "exploratory_same_family_model_not_confirmed"
-          }
-        },
-        "next_direction": {
-          "mechanism": "P3",
-          "status": "completed_fixed_negative_adaptive_inconclusive_exposure",
-          "evidence": "evidence/M2/T23-P1-P3-decision-opportunity-26.md",
-          "secondary": "interaction_knowledge_and_late_allocation_not_open_discovery",
-          "resource_margin_usd": 2.781916,
-          "admitted": true,
-          "preregistered": true,
-          "conditional_gate": "credential_free_offline_fixture_mandatory_before_actor",
-          "private_source_commit": "eba92f896806fbbe8811dd06443e3c50981449f1",
-          "source_blobs": {
-            "driver.py": "6fdc1e5e6f254f1b6325b1aa24177222f07b2d10",
-            "instrument.js": "c430b97a9066670c267bbed02ff7d9056c6211c7",
-            "bridge.js": "0e6c9e0e66fda831ad16fb487d5206462c3ad0b9",
-            "bank.json": "5c9e52b768a7ad77996f93e08847a4ad9bfb747b",
-            "protocol.json": "764375606a9405d4938aa25f584e3d11d4982f98",
-            "custody.py": "4d63ef5f4eb9f1d4fcd5b6f381b08e9637b111c0",
-            "transport.py": "cf6922d3d8efef5f68916a6d2776910d06be8d60",
-            "workflow.yml": "d668d0eeb43eae076a44ed863ffdf9f8a09ad042"
-          },
-          "comparators": [
-            "C0",
-            "F3",
-            "A3"
-          ],
-          "planned_blocks": 6,
-          "planned_positions": 18,
-          "max_tokens": 1440000,
-          "max_calls": 540,
-          "max_nominal_usd": 2.16,
-          "reserved_usd": 2.45,
-          "opportunity": "paid_assay_then_new_pilots_two_of_four_regimes_reversal_and_keep",
-          "campaign_request": "gemini-t23-p3-campaign-01",
-          "admission_evidence": "evidence/M2/T23-P3-direction-opportunity-and-admission-40.md",
-          "run_id": 49166226676,
-          "job_id": 151246291767,
-          "request_commit": "db1e708bbdc12a0ef0c4d45685017e674bdd6224",
-          "result_evidence": "evidence/M2/T23-P3-direction-result-41.md",
-          "completed": 18,
-          "evaluated": 18,
-          "known_calls": 203,
-          "known_tokens": 292726,
-          "nominal_cost_usd": 0.08174025,
-          "pending_usage": false,
-          "fixture": {
-            "pass": true,
-            "checks": 295
-          },
-          "fixed": {
-            "exposed_positions": 6,
-            "k_delta": -7,
-            "decision": "negative"
-          },
-          "adaptive": {
-            "exposed_positions": 2,
-            "required": 3,
-            "decision": "inconclusive"
-          },
-          "late_interaction_supported": [
-            2,
-            1,
-            0
-          ]
-        },
-        "next_discovery": {
-          "mechanism": "P1",
-          "status": "completed_discovery_gain_validity_guard_failed",
-          "resource_margin_usd": 2.3428269999999998,
-          "evidence": "evidence/M2/T21-longitudinal-screening-and-P1-candidate-01.md",
-          "requirement": "late_gain_verifiable_not_known_bit_identification_or_proxy",
-          "admitted": true,
-          "preregistered": true,
-          "conditional_gate": "credential_free_offline_fixture_mandatory_before_actor",
-          "private_source_commit": "cd85e5b92fd68b4a18b6a9c8cd90506805349e7e",
-          "source_blobs": {
-            "driver.py": "364e81d0c5f854f68e5274773917ec29983fec1a",
-            "bridge.js": "d6a5c4ab0e45e2f568337b2c025d8d667d975cf7",
-            "bank.json": "b375f973b297bb9b51decfad8c5659c7295bd283",
-            "protocol.json": "e536bdee42bc533fad54a62cac2e28d1189f029b",
-            "custody.py": "4d63ef5f4eb9f1d4fcd5b6f381b08e9637b111c0",
-            "transport.py": "cf6922d3d8efef5f68916a6d2776910d06be8d60",
-            "workflow.yml": "a61db451f6c8901020c261e743f580324f56a405"
-          },
-          "comparators": [
-            "C0",
-            "E1"
-          ],
-          "planned_blocks": 8,
-          "planned_positions": 16,
-          "max_tokens": 960000,
-          "max_calls": 320,
-          "max_nominal_usd": 1.44,
-          "reserved_usd": 1.65,
-          "opportunity": "delayed_robust_configuration_discovery_heterogeneous_time_horizons",
-          "oracle_total_per_arm": 15,
-          "campaign_request": "gemini-t23-p1-campaign-01",
-          "admission_evidence": "evidence/M2/T23-P1-delayed-discovery-admission-42.md",
-          "run_id": 49169137686,
-          "job_id": 151255581553,
-          "request_commit": "2b5591b04cd5de725ded23b58320bbd6d95fd994",
-          "result_evidence": "evidence/M2/T23-P1-delayed-discovery-result-43.md",
-          "completed": 16,
-          "evaluated": 16,
-          "known_calls": 124,
-          "known_tokens": 152100,
-          "nominal_cost_usd": 0.04113375,
-          "pending_usage": false,
-          "fixture": {
-            "pass": true,
-            "checks": 17
-          },
-          "signal": {
-            "k_delta": 3,
-            "improved_blocks": 3,
-            "wrong_delta": 2,
-            "median_paired_token_pct": 5.909701625663932,
-            "exposure_pass": true,
-            "criterion_pass": false,
-            "unread_challenges": 25
-          }
-        },
-        "transfer_probe": {
-          "mechanism": "P2_H0",
-          "status": "completed_criterion_not_met_no_promotion",
-          "scope": "archival_transfer_exploratory_not_M4",
-          "comparators": [
-            "C0I",
-            "H0"
-          ],
-          "admitted": true,
-          "preregistered": true,
-          "conditional_gate": "credential_free_offline_fixture_mandatory_before_actor",
-          "private_source_commit": "68218db6a7c69c80747f7d897d49784bda2edab3",
-          "source_blobs": {
-            "driver.py": "c22f4d449230f6bfe210eadea0302b993215fb72",
-            "bridge.js": "02a0bf3c56a5875cfc6aca3c07b0bd6c87e3cc50",
-            "bank.json": "fb692e67d73de7515bf16c782483669156b585be",
-            "protocol.json": "b7ec2a9b55f9de5c0724853a5eb216f2ad36a95d",
-            "custody.py": "4d63ef5f4eb9f1d4fcd5b6f381b08e9637b111c0",
-            "transport.py": "cf6922d3d8efef5f68916a6d2776910d06be8d60",
-            "workflow.yml": "19f38584e10bd21f98d65deb38681245954d8f7f"
-          },
-          "planned_blocks": 6,
-          "planned_positions": 12,
-          "max_tokens": 600000,
-          "max_calls": 240,
-          "max_nominal_usd": 0.9,
-          "reserved_usd": 1.1,
-          "resource_margin_usd": 2.114677,
-          "campaign_request": "gemini-t23-h0t-campaign-01",
-          "admission_evidence": "evidence/M2/T23-integrated-gate-review-and-H0-transfer-admission-44.md",
-          "after_result": "review_limited_M2_closure_and_transfer_no_more_variants_by_inertia",
-          "run_id": 49174082061,
-          "job_id": 151271414969,
-          "request_commit": "3c4ef45a50daad57085ee4bfee814bb67b8522c3",
-          "result_evidence": "evidence/M2/T23-H0T-archival-transfer-result-45.md",
-          "completed": 12,
-          "evaluated": 12,
-          "verified_resets": 12,
-          "known_calls": 80,
-          "known_tokens": 59754,
-          "nominal_cost_usd": 0.0203535,
-          "pending_usage": false,
-          "fixture": {
-            "pass": true,
-            "checks": 17
-          },
-          "signal": {
-            "k_delta": 2,
-            "improved_blocks": 2,
-            "error_delta": -1,
-            "coverage_delta": 1,
-            "median_paired_token_pct": 102.76217734096554,
-            "exposure_pass": true,
-            "criterion_pass": false,
-            "notes_read_explicit": 0
-          }
-        }
-      }
+    "proposed_campaign_plan": {
+      "cap_usd_estimate": 2,
+      "actor_tokens_max": 1200000,
+      "status": "provisional_no_new_spending_authorized",
+      "R1": 720000,
+      "R2": 240000,
+      "R3": 240000,
+      "external_and_contingency_usd": 0.2
     },
-    "closure_proposal": {
-      "status": "compact_scope_closure_approved_longitudinal_continuation",
-      "evidence": "research/M2-closure-and-designer-transfer-proposal-v1.md",
-      "assigned": 64,
-      "started": 63,
-      "deliveries": 56,
-      "nominal_instances": 17,
-      "cohort_known_tokens": 476364,
-      "transfer_applied": false,
-      "designer_baseline_unchanged": true,
-      "new_campaign_authorized": false,
-      "approval": "decisions/amendments/M2-longitudinal-focus-2026-12-12.md",
-      "transfer_candidate": "research/designer-provisional-v0.2.md",
-      "transfer_candidate_blob": "a4e9404de5171b5d841d8ec9825b5ccbbec4917f",
-      "live_designer_revision_verified": false
-    },
-    "longitudinal_focus": {
-      "status": "bounded_review_closed_no_new_material_admission",
-      "amendment": "decisions/amendments/M2-longitudinal-focus-2026-12-12.md",
-      "initial_evidence": "evidence/M2/T23-longitudinal-decision-transitions-01.md",
-      "cutoffs": {
-        "nilo-worldlab": "5c73c54b7232d946d496c7b221650a39fb71ec1b",
-        "nilo-neurolab": "85744ab2e04c7d495b4d7d85e406a4daf35ea33b",
-        "nilo-bodylab": "6d1aff8357bafa277aa69fe1ba323418bdb8fad4",
-        "chat-monitor": "288bd29c60515da2965ff49509adbcc034c6797f"
-      },
-      "next_questions": [
-        "New material evidence only if it changes applicability or supports a newly authorized contrast",
-        "Critical scope decision on confirmation or provisional delivery"
-      ],
-      "new_cohort_admitted": false,
-      "observed_new_jobs_dispatched": 0,
-      "observed_new_subject_calls": 0,
-      "latest_evidence": "evidence/M2/T23-integrated-gate-review-and-H0-transfer-admission-44.md",
-      "observed_bodylab_pending": {
-        "run_id": 49004078808,
-        "job_id": 150727411963,
-        "status": "B5_F_accepted_hosted_smoke_stored_verified_actual_PC_GT_open",
-        "lab_decision_observed": true,
-        "initial_failure_disposition": "instrument_endpoint_correction_on_retained_data",
-        "final_run_id": 49025331415,
-        "final_job_id": 150796410584,
-        "b5f_run_id": 49115850788,
-        "b5f_final_run_id": 49116022191,
-        "pc_smoke_run_id": 49116500661,
-        "pc_smoke_job_id": 151087867843,
-        "pc_smoke_stored_run_id": 49118837175,
-        "pc_smoke_stored_job_id": 151095221038,
-        "repeatable_actuation": "B5_R_restricted_accepted_final_repository_verified_composition_GT_open",
-        "b5r_protocol_blob": "014cedd35cf33399dea7a1ce10e1cfdbe8553482",
-        "b5r_coarse": {
-          "run_id": 49128989835,
-          "job_id": 151127366224,
-          "steps": 879,
-          "negatives": 20,
-          "artifact_id": 16681474426,
-          "pass_all": true
-        },
-        "b5r_relay": {
-          "run_id": 49129446303,
-          "job_id": 151128832047,
-          "pass": true
-        },
-        "b5r_fine": {
-          "run_id": 49131444462,
-          "job_id": 151135221717,
-          "steps": 1758,
-          "total_native_steps": 2637,
-          "negatives": 20,
-          "artifact_id": 16683093282,
-          "pass_all": true,
-          "refinement_pass": true
-        },
-        "b5r_fine_relay": {
-          "run_id": 49131690422,
-          "job_id": 151136018158,
-          "pass": true
-        },
-        "b5r_final": {
-          "run_id": 49132370898,
-          "job_id": 151138217240,
-          "pass": true,
-          "audit_blob": "62a12a57211ddc1aa9269c83bdbd1b651c3445db"
-        },
-        "composition": {
-          "status": "B5_C_restricted_acceptance_final_report",
-          "protocol_blob": "19402b91900cfd434e41f02aafb2e4237171dab7",
-          "planned_steps": 12165,
-          "run_id": 49133680990,
-          "job_id": 151142431341,
-          "steps": 4055,
-          "negatives": 35,
-          "restores": 9,
-          "artifact_id": 16683589413,
-          "relay": {
-            "run_id": 49133926309,
-            "job_id": 151143212296,
-            "pass": true
-          },
-          "fine_run_id": 49134655008
-        }
-      },
-      "p3_empirical_candidate": {
-        "status": "reserved_after_real_predictive_screening_no_causal_admission",
-        "evidence": "evidence/M2/T23-P3-empirical-opportunity-screening-04.md",
-        "source_data_blob": "5c859c176ba5f08ba076971c4de0a4d9d03a6ddb",
-        "source_cleaning_blob": "cb0a244bae97422379412d95c0c3457e6170ff54",
-        "binary_values_verified": false,
-        "license_verified": false,
-        "temporal_leakage_risk": true,
-        "observed_subject_calls": 0,
-        "observed_jobs": 0,
-        "development_result": {
-          "evidence": "evidence/M2/T23-P3-empirical-development-result-05.md",
-          "alternate_source_blob": "be68feb0ea75df6f77657c81b369f2dd9c846426",
-          "alternate_data_license": "CC0-1.0 per source README",
-          "rows": 216,
-          "groups": 32,
-          "lineages": 4,
-          "predictions": 120,
-          "alerts": 54,
-          "mae_log": {
-            "persistence": 0.9524,
-            "expanding": 0.865119,
-            "recent": 0.7192,
-            "adaptive": 0.739774
-          },
-          "adaptive_vs_expanding": {
-            "wins": 33,
-            "losses": 21,
-            "ties": 66
-          },
-          "causal_validity": false,
-          "source_used_entirely_as_development": true
-        }
-      },
-      "observed_worldlab_w64": {
-        "run_id": 49026539655,
-        "job_id": 150800283023,
-        "result_commit": "65be2bbc4d8b910aa8c23f22092a1494c88982ba",
-        "status": "inconclusive_activity_lab_dictamen_observed",
-        "attempts": 270
-      },
-      "observed_worldlab_w64r": {
-        "run_id": 49031429802,
-        "job_id": 150816107839,
-        "result_commit": "7a5e87d1e6ab8cce8ff834ff26eca23ce13cfb10",
-        "status": "inconclusive_GDP_both_arms_dictamen_observed",
-        "attempts": 510
-      },
-      "observed_neurolab": {
-        "status": "C4.1_limited_pass_C4.2_joint_negative_C4.2D_diagnostic_closed",
-        "joint_gate": "0/4",
-        "diagnostic_seconds": 11.19,
-        "c43_status": "recovered_joint_negative_partial_improvement",
-        "strategic_status": "STOP_reader_iterations_V1_binary_retained_dynamic_repertoire_unresolved",
-        "route_a": "NC_C5_lab_PASS_bounded_closed_route_B_orientation_pending",
-        "evidence": "evidence/NC_C4_transfer_review_20261213.md",
-        "route_a_protocol_blob": "26f1f9dd0493cb020508aa7b8eedca7086bfe7df",
-        "route_a_fixture_blob": "230ec3cc0d38228dc32f29d362248b16fb249a81",
-        "route_a_closure_blob": "79ede593571ad20c047c59cabe14180ba042ba77",
-        "route_b": {
-          "status": "NC_B1_lab_PASS_conditional_T_equal_NC_B2_review",
-          "protocol_blob": "c22eb00711a59dc9d0c0592a7442d3a8eb1bc2c6",
-          "preflight_blob": "041ab2ec2060a7939f86e4744ecdd4d3868ddd45",
-          "closure_blob": "518f01098ee85587deea48e171bdbb05016e693b"
-        }
-      },
-      "observed_worldlab_w64s": {
-        "status": "supported_limited_lab_dictamen_observed_W6_5_design",
-        "protocol_blob": "fb6a38a6f361a8b926eff8c50f8b70f3b17d6b6e",
-        "source_blob": "aa60c30424a37d05a34427320f59ae4615e96200",
-        "estimated_gdp_first_step_m3": 0.0003085714285714289,
-        "eligible_initial": 68,
-        "eligible_estimated_after_flow": 59,
-        "run_id": 49115484228,
-        "job_id": 151084692823,
-        "result_commit": "a0e791e5729fc9440374de89627a12be2f98a29f",
-        "attempts": 510
-      },
-      "last_observation_check": {
-        "date": "2026-12-13",
-        "main_heads_unchanged": false,
-        "new_material_evidence": true,
-        "local_activity_unknown": true,
-        "ci_scope": "selected producer verdicts and monitor migration report; no raw rehash or actual reminder exposure",
-        "record": "evidence/M2/T23-integrated-gate-review-and-H0-transfer-admission-44.md"
-      },
-      "observed_worldlab_w65": {
-        "status": "lab_pass_limited_reversible_closed_W6_6_gap_review",
-        "protocol_blob": "8be401dd9e6cc793966f39b4d07eba78431842b3",
-        "run_id": 49128749762,
-        "job_id": 151126597012,
-        "archive_commit": "fa9f2c6b1b3fa89de72c3a7647d42f4a7b803378",
-        "dictamen_blob": "23e9e2f9a10032164fc34280c64b2bfad417cfe4"
-      },
-      "observed_worldlab_w67": {
-        "status": "negative_both_arms_lab_closed_no_repeat",
-        "protocol_blob": "703b8d6cffb755899993c3d13e51c7f9d8d9d66f",
-        "planned_rows": 480,
-        "planned_new_solves": 0,
-        "run_id": 49131615173,
-        "job_id": 151135774376,
-        "dictamen_blob": "47ac7781764bd65493a5e94a78e73d071322a412"
-      },
-      "observed_worldlab_w68": {
-        "status": "negative_screen_closed_direct_bank_integration_deferred",
-        "result_blob": "5a6ad595a96de87ef957aef600f0541c4d8a339d",
-        "dictamen_blob": "f102627e46bc91b96d25d31a3db70c1e00a6c7ed"
-      },
-      "observed_worldlab_w610": {
-        "status": "inconclusive_closed_readonly_diagnostic_W7_0_selection",
-        "protocol_blob": "84190adcb20b7448826d4c7d11d958aa4ab9bee2",
-        "run_id": 49133187602,
-        "job_id": 151140856288,
-        "dictamen_blob": "32e696692d1facdb8df83d5a0b076d6ab2850e5d",
-        "audit": {
-          "run_id": 49133699758,
-          "job_id": 151142491928,
-          "archive_commit": "a7a161f66124d2cbf352fc4797cc9616d0d92bbb",
-          "result_blob": "1749271a3deb29d9b8085445cd5c59281b45dca1",
-          "physical_advances": 0,
-          "wall_s": 10.432109667
-        },
-        "final_dictamen_blob": "c4322001e780e561f1a0e9c72320f891657923df"
-      },
-      "observed_worldlab_w71": {
-        "status": "lab_PASS_local_limited_W7_3_valid_negative_report",
-        "protocol_blob": "ec9b801fab7f2d95b64df08665daa676b758101c",
-        "planned_attempts_max": 750,
-        "run_id": 49134687223,
-        "branch_head": "bacdc69bf0d8e83235e356c5425d629060a238c2"
-      }
-    }
+    "current_new_spend": 0
   },
   "references": {
-    "objective": "EXPERIMENTAL-DESIGN.md",
+    "objective": "OBJECTIVE.md",
+    "design": "EXPERIMENTAL-DESIGN.md",
     "plan": "PLAN.md",
     "protocol": "AGENTS.md",
     "history": "LOG.md",
     "decisions": "decisions/DECISIONS.md",
+    "project_instructions": "PROJECT_INSTRUCTIONS.md",
     "baseline": {
       "path": "baselines/designer-2026-11-27.md",
       "commit": "7f47ee3ba8dabf2cd3d77dbb243a2b04d5bac005",
       "blob": "70ee93c714a085b57687a1895198915dd3ad0001"
     },
-    "observational_record": "research/emergent-methodological-observations.md",
     "active_amendments": [
-      "decisions/amendments/M2-three-lines-naturalistic-2026-12-10.md",
-      "decisions/amendments/M2-longitudinal-focus-2026-12-12.md"
+      "decisions/amendments/R-redesign-2026-12-14.md"
     ],
     "active_evidence": [
       "audits/final-strategic-audit-and-bounded-last-line-2026-12-13.md",
-      "evidence/M2/T23-H0T-archival-transfer-result-45.md",
-      "evidence/M2/T23-integrated-gate-review-and-H0-transfer-admission-44.md"
+      "evidence/M2/T23-H0T-archival-transfer-result-45.md"
     ],
-    "reference": "research/reference-methodology-v0.2.md"
+    "reference": "research/reference-methodology.md"
   },
   "historical_snapshot": {
-    "path": "history/state/2026-12-13-pre-operational-compaction.json",
-    "source_commit": "55e376948abe79bb0d3a547fc374320d9172359b",
-    "blob": "1a5caff4a6d42cd04643dda6bafe0d2c2d8330c7",
-    "schema_version": 1,
-    "meaning": "Instantánea inmutable anterior a la migración: campos y valores íntegros, incluso pendientes históricos, consumos y autorizaciones anteriores. No es estado operativo ni permiso de reejecución. Recuperar sólo campo necesario; las decisiones/enmiendas y el registro histórico conservan precedencia científica."
+    "source_commit": "924ccdd6630bc68ff73d9f185b425d3d4abbdaaf",
+    "path": "STATE.json",
+    "meaning": "Estado M2 cerrado y autorizaciones, no estado operativo ni permiso de repetir",
+    "prior_snapshot": {
+      "path": "history/state/2026-12-13-pre-operational-compaction.json",
+      "source_commit": "55e376948abe79bb0d3a547fc374320d9172359b",
+      "blob": "1a5caff4a6d42cd04643dda6bafe0d2c2d8330c7",
+      "schema_version": 1,
+      "meaning": "Instantánea inmutable anterior a la migración: campos y valores íntegros, incluso pendientes históricos, consumos y autorizaciones anteriores. No es estado operativo ni permiso de reejecución. Recuperar sólo campo necesario; las decisiones/enmiendas y el registro histórico conservan precedencia científica."
+    }
   },
   "last_transaction": {
-    "id": "M2-FINAL-STRATEGIC-AUDIT-2026-12-13",
-    "record": "LOG.md#m2-final-strategic-audit-2026-12-13",
-    "evidence": "audits/final-strategic-audit-and-bounded-last-line-2026-12-13.md",
-    "previous_id": "M2-T23-H0T-RESULT-LIMITED-M2-REVIEW-2026-12-13",
-    "verification": "Árbol y documentos de base fijada, diez informes de campaña y cálculos reconciliados; auditoría y propuesta no admitida. Estado de cierre exploratorio intacto."
+    "id": "R-REDESIGN-APPROVED-2026-12-14",
+    "record": "LOG.md#r-redesign-approved-2026-12-14",
+    "evidence": "decisions/amendments/R-redesign-2026-12-14.md",
+    "previous_id": "M2-FINAL-STRATEGIC-AUDIT-2026-12-13",
+    "verification": "Actualización coordinada del objetivo, diseño, plan, protocolo, referencia, instrucciones, decisión y estado; preservación por commit histórico; sin experimentos."
   }
 }

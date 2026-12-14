@@ -669,3 +669,7 @@
 
 ## M2-FINAL-STRATEGIC-AUDIT-2026-12-13
 - [Auditoría estratégica y última línea propuesta](audits/final-strategic-audit-and-bounded-last-line-2026-12-13.md): revisión de objetivo, diez cohortes, árbol 231 archivos/191 entradas LOG, fragmentación y costo, límites de validez; propuesta de contraste de investigaciones completas en casos reales aislados, sin plataforma nueva y con regla final de cierre. No aprobado, no nueva ejecución; se conserva cierre exploratorio M2/T23 y decisión crítica de alcance.
+
+
+## R-REDESIGN-APPROVED-2026-12-14
+- [Rediseño aprobado](decisions/amendments/R-redesign-2026-12-14.md): objetivo, diseño factorial de investigaciones completas, plan R0–R4, protocolo y referencia inicial sincronizados. Estado M2 preservado en 924ccdd6630bc68ff73d9f185b425d3d4abbdaaf, R0 preparación sin campaña admitida ni gasto nuevo. Ajuste ChatGPT pendiente de sustitución por titular.

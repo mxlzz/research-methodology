@@ -419,3 +419,6 @@
 
 
 - 2026-12-13 (M2-FINAL-STRATEGIC-AUDIT-2026-12-13): dictamen de autoauditoría: progreso científico parcial, exceso de preparación/fragmentación y representatividad insuficiente. Recomendar última línea de investigación completa frente a libre y referencia del diseñador, sólo como propuesta para decisión humana; no reabrir alcance ni declarar confirmación. [Auditoría](../audits/final-strategic-audit-and-bounded-last-line-2026-12-13.md).
+
+
+- 2026-12-14 (R-REDESIGN-APPROVED-2026-12-14): aprobación expresa del rediseño 2.0 de investigación completa comparada y refinamiento acumulativo. Sustituye plan anterior, preserva evidencia y restricciones, inicia R0 sin gasto nuevo. [Enmienda](../decisions/amendments/R-redesign-2026-12-14.md).
