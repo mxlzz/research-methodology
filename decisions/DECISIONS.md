@@ -428,3 +428,6 @@
 
 
 - 2026-12-14 (R0-R1-FULL-INVESTIGATION-INTEGRATION-2026-12-14): mantener dos casos empíricos y una repetición, factorial A/B, ejecución Python aislada y evaluación reproducible separada. Priorizar horizonte de investigación (80k vs 60k provisional) sobre cantidad de campañas, sin aumentar techo ni admitir todavía. [Evidencia](../evidence/R0/r1-full-investigation-integration-02.md).
+
+
+- 2026-12-14 (R1-FULL-INVESTIGATION-ADMISSION-2026-12-14): admitir campaña factorial de investigaciones completas según protocolo privado congelado, fixture técnico exitoso y reserva conservadora; no gasto adicional autorizado ni reintentos automáticos. R2/R3 condicionados. [Evidencia](../evidence/R1/full-investigation-admission-01.md).

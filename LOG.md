@@ -681,3 +681,7 @@
 
 ## R0-R1-FULL-INVESTIGATION-INTEGRATION-2026-12-14
 - [R0 resultado e integración R1](evidence/R0/r1-full-investigation-integration-02.md): prueba pública PASS, 300 actualizaciones/100 replay NeuroLab y 337 predicciones perturbadas digits, frontera verificada. Paquete privado 12 investigaciones completas con Python aislado, evaluación retenida y factorial; límite provisional 80k/actor y reserva USD1.64, sin campaña admitida. Fixture privado 49348825854 en curso; no llamadas a sujetos.
+
+
+## R1-FULL-INVESTIGATION-ADMISSION-2026-12-14
+- [Admisión R1](evidence/R1/full-investigation-admission-01.md): R0 concluida; fixture privado PASS sin inferencia, dos casos y cuatro endpoints cada uno. Corrección de disparo Git diff, protocolo científico intacto; 12 posiciones factoriales, 960k cap, USD1.64 reserva dentro de margen histórico. Un único request; no declarar resultados antes de ejecución.

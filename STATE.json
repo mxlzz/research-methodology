@@ -1,7 +1,7 @@
 {
   "schema_version": 3,
   "project": "research-methodology",
-  "status": "R0_R1_full_investigation_private_fixture_pending",
+  "status": "R1_admitted_pending_single_dispatch",
   "design_approval": {
     "date": "2026-12-14",
     "confirmed": true,
@@ -9,20 +9,22 @@
     "scope": "Diseño 2.0 y preparación R0–R4 condicionada; no gasto adicional ni cambios de proyectos activos",
     "evidence": "decisions/amendments/R-redesign-2026-12-14.md"
   },
-  "phase": "R0",
+  "phase": "R1",
   "gate": {
-    "id": "R0",
-    "status": "public_empirical_boundary_pass_private_integration_pending",
-    "criterion": "Casos de investigación completa viables, aislamiento, comparabilidad, rúbricas y pruebas reservadas, límites de recursos y preregistro congelados antes de primera inferencia científica"
+    "id": "R1",
+    "status": "admitted_pre_registered_pending_dispatch",
+    "criterion": "Campaña única de 12 investigaciones; fixture previo sin claves y comparación/evaluación según protocolo fijado; preservar faltantes y exposición; conciliar consumo y resultados antes de promover."
   },
   "current_task": {
-    "id": "R0",
-    "status": "in_progress",
-    "title": "Conciliar integración de campaña completa",
-    "evidence": "evidence/R0/r1-full-investigation-integration-02.md"
+    "id": "R1",
+    "status": "admitted",
+    "title": "Primera campaña factorial de investigaciones completas",
+    "evidence": "evidence/R1/full-investigation-admission-01.md"
   },
-  "next_action": "Conciliar run privado 49348825854/job 151864092033; verificar fixture offline y ausencia de actores, hashes, límites/recursos y evaluación. Si PASS y recursos compatibles, admitir y despachar R1 una vez; si defecto material, una corrección acotada o cierre. No repetir prueba pública ni desarrollar plataforma.",
-  "completed_tasks": [],
+  "next_action": "Conciliar primero existencia del request privado .rm-requests/r1-campaign-01.json y su run; si ausente y HEAD privado coincide, emitir una sola adición con canonical_revision igual a HEAD público admitido, private_base fijado y scope R1_v1_12_assignments. No modificar main canónico durante ejecución. Al terminal verificar fixture, actores, evaluación/custodia, recursos, anonimizar y puntuar informes antes de decodificar condiciones.",
+  "completed_tasks": [
+    "R0"
+  ],
   "partial_tasks": {},
   "blockers": [],
   "constraints": [
@@ -51,7 +53,7 @@
         "autonomous_allocation_authorized": true,
         "allocation_authorization_date": "2026-12-13",
         "allocation_authorization_evidence": "evidence/M2/T23-budget-authorization-and-integration-32.md",
-        "new_campaign_reserve_usd": 0,
+        "new_campaign_reserve_usd": 1.64,
         "previous_unknown_cost_reserve_usd": 0.01,
         "latest_campaign_cost_estimated_usd": 0.0203535,
         "latest_campaign_conservative_usd": 0.089631,
@@ -63,7 +65,7 @@
     "proposed_campaign_plan": {
       "cap_usd_estimate": 2,
       "actor_tokens_max": 1200000,
-      "status": "R1_provisional_960k_pending_admission",
+      "status": "R1_admitted_reserved_1_64",
       "R1": 960000,
       "R1_reserve_usd": 1.64,
       "remaining_conservative_usd_after_reserve": 0.385046,
@@ -89,9 +91,9 @@
       "decisions/amendments/R-redesign-2026-12-14.md"
     ],
     "active_evidence": [
+      "evidence/R1/full-investigation-admission-01.md",
       "evidence/R0/r1-full-investigation-integration-02.md",
-      "evidence/R0/empirical-compute-feasibility-01.md",
-      "audits/final-strategic-audit-and-bounded-last-line-2026-12-13.md"
+      "evidence/R0/empirical-compute-feasibility-01.md"
     ],
     "reference": "research/reference-methodology.md"
   },
@@ -108,17 +110,17 @@
     }
   },
   "last_transaction": {
-    "id": "R0-R1-FULL-INVESTIGATION-INTEGRATION-2026-12-14",
-    "record": "LOG.md#r0-r1-full-investigation-integration-2026-12-14",
-    "evidence": "evidence/R0/r1-full-investigation-integration-02.md",
-    "previous_id": "R0-EMPIRICAL-COMPUTE-PREFLIGHT-2026-12-14",
-    "verification": "Public run/job/log PASS, private source commit and nine blobs verified; private offline fixture in progress, no scientific inference or new paid authorization."
+    "id": "R1-FULL-INVESTIGATION-ADMISSION-2026-12-14",
+    "record": "LOG.md#r1-full-investigation-admission-2026-12-14",
+    "evidence": "evidence/R1/full-investigation-admission-01.md",
+    "previous_id": "R0-R1-FULL-INVESTIGATION-INTEGRATION-2026-12-14",
+    "verification": "Fixture privado PASS, cero actores, nueve blobs iniciales y cambio único workflow corregido y verificado; precio oficial vigente, reserva dentro de margen histórico, sin factura; admisión previa al único request."
   },
   "R1_admission": {
-    "admitted": false,
-    "private_source_commit": "b8b3ebb05873241e1b7dbe638a773e6802f06c02",
+    "admitted": true,
+    "private_source_commit": "614db0fd8c60e9e0b36512fb72ff8fa8b3c65a03",
     "source_blobs": {
-      ".github/workflows/r1-full-investigation.yml": "b48f994ee69fcbcce97d94426616e6e3cb634ff0",
+      ".github/workflows/r1-full-investigation.yml": "565a00894767f356320a76477be3f5bff64900e9",
       "technical-fixtures/asb-qwen-v1/custody.py": "4d63ef5f4eb9f1d4fcd5b6f381b08e9637b111c0",
       "technical-fixtures/c4-v1/transport.py": "cf6922d3d8efef5f68916a6d2776910d06be8d60",
       "technical-fixtures/r1-v1/Dockerfile": "1ec9bfada19d4d8292c25a32760825530135145f",
@@ -133,6 +135,10 @@
     "reserve_usd": 1.64,
     "fixture_run_id": 49348825854,
     "fixture_job_id": 151864092033,
-    "status": "pending_offline_fixture_and_resource_gate"
+    "status": "admitted_pending_single_dispatch",
+    "preregistered": true,
+    "fixture_pass": true,
+    "scope": "R1_v1_12_assignments",
+    "request_path": ".rm-requests/r1-campaign-01.json"
   }
 }
