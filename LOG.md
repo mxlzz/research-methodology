@@ -689,3 +689,7 @@
 
 ## R1-RESULTS-PARTIAL-EVALUATION-2026-12-14
 - [R1 resultados y diagnóstico](evidence/R1/full-investigation-result-02.md): 12 iniciadas, 7 finales, 3 códigos válidos, 4 inválidos, 5 caps preventivos; 101 ensayos Python (57 exitosos), 499448 tokens, USD0.18806075 nominal. Primaria inconclusa, B estratégica 5/6 vs neutra 2/6 entregas (señal secundaria), no promoción. Replay único sin inferencia de cuatro entregas D1 con ruta de entrenamiento disponible, preserva primario. R2 condicionado.
+
+
+## R1-CLOSED-R2-SELECTIVE-REFINEMENT-2026-12-14
+- [Cierre R1 y selección R2](evidence/R1/full-investigation-result-02.md): 4/4 fallos originales por ruta, 32/32 replays compatibles válidos sin cambiar código, sin inferencia. R1 primaria inconclusa, sin promoción. R2 único contraste continuación estratégica/neutra con planificación libre, seis investigaciones nuevas previstas, correcciones comunes y reserva provisional USD1.23; sin admisión ni despacho todavía.

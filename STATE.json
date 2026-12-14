@@ -1,7 +1,7 @@
 {
   "schema_version": 3,
   "project": "research-methodology",
-  "status": "R1_completed_primary_inconclusive_compatibility_replay_pending",
+  "status": "R2_selective_preparation_authorized_not_admitted",
   "design_approval": {
     "date": "2026-12-14",
     "confirmed": true,
@@ -9,21 +9,22 @@
     "scope": "Diseño 2.0 y preparación R0–R4 condicionada; no gasto adicional ni cambios de proyectos activos",
     "evidence": "decisions/amendments/R-redesign-2026-12-14.md"
   },
-  "phase": "R1",
+  "phase": "R2",
   "gate": {
-    "id": "R1",
-    "status": "primary_inconclusive_no_promotion_posthoc_diagnostic_pending",
-    "criterion": "Preservar primaria, conciliar diagnóstico de compatibilidad sin inferencias, decidir una única alternativa material R2 o cierre"
+    "id": "R2",
+    "status": "R1_closed_inconclusive_R2_single_binary_contrast_selected",
+    "criterion": "Un contraste de investigaciones completas entre B0/B1 con planificación libre, correcciones comunes de contrato y reserva, casos inéditos fijados, evaluación/criterios prerregistrados, recursos efectivos y fixture antes de despacho; si inviable o sin beneficio material, R4."
   },
   "current_task": {
-    "id": "R1",
-    "status": "evaluation_pending_diagnostic",
-    "title": "Conciliación de evaluación y decisión de refinamiento",
+    "id": "R2",
+    "status": "pending",
+    "title": "Preparar y admitir contraste selectivo de continuación estratégica",
     "evidence": "evidence/R1/full-investigation-result-02.md"
   },
-  "next_action": "Conciliar run privado 49357129958/job 151893925042 de replay exacto sin inferencias. Mantener evaluación primaria inconclusa, decidir si existe justificación para un único R2 continuación estratégica vs neutra con planificación libre y correcciones comunes del contrato/recursos, o cerrar. No repetir R1, no rescatar selectivamente, no modificar referencia sin evidencia.",
+  "next_action": "Reutilizar R1 en un único bloque de preparación y admisión R2: dos brazos B0/B1 planificación libre, seis posiciones/tres bloques nuevos, 120k tokens por actor y reserva propuesta USD1.23 dentro de margen estimado; aplicar correcciones comunes de contrato y oportunidad de cierre, fijar casos y criterios, comprobar fixture/recursos y despachar una sola vez si viable. No repetir factorial ni relanzar R1; R4 si no hay evidencia material o ruta viable.",
   "completed_tasks": [
-    "R0"
+    "R0",
+    "R1"
   ],
   "partial_tasks": {},
   "blockers": [],
@@ -65,12 +66,15 @@
     "proposed_campaign_plan": {
       "cap_usd_estimate": 2,
       "actor_tokens_max": 1200000,
-      "status": "R1_reconciled_R2_R3_not_admitted",
+      "status": "R2_provisional_1_23_not_reserved",
       "R1": 960000,
       "R1_reserve_usd": 1.64,
       "remaining_conservative_usd_after_reserve": 1.275874,
       "R2_R3": "conditioned and not simultaneously budgeted",
-      "external_and_contingency_usd": 0.2
+      "external_and_contingency_usd": 0.2,
+      "R2": 720000,
+      "R2_reserve_proposed_usd": 1.23,
+      "R3": "only if new evidence and reconciled resources"
     },
     "current_new_spend": 0.18806075
   },
@@ -110,11 +114,11 @@
     }
   },
   "last_transaction": {
-    "id": "R1-RESULTS-PARTIAL-EVALUATION-2026-12-14",
-    "record": "LOG.md#r1-results-partial-evaluation-2026-12-14",
+    "id": "R1-CLOSED-R2-SELECTIVE-REFINEMENT-2026-12-14",
+    "record": "LOG.md#r1-closed-r2-selective-refinement-2026-12-14",
     "evidence": "evidence/R1/full-investigation-result-02.md",
-    "previous_id": "R1-FULL-INVESTIGATION-ADMISSION-2026-12-14",
-    "verification": "12 terminales y 12 evaluaciones originales conciliados con checkpoints, 150 llamadas/499448 tokens; adjudicación parcial no ciega, primaria inconclusa, diagnóstico post hoc offline único en curso."
+    "previous_id": "R1-RESULTS-PARTIAL-EVALUATION-2026-12-14",
+    "verification": "Replay único 4/4 fallos originales por ruta y 32/32 compatibles verificados en logs; primaria intacta, R1 cerrada, R2 preparación selectiva sin nueva inferencia."
   },
   "R1_admission": {
     "admitted": true,
@@ -151,14 +155,31 @@
       "objective_invalid": 4,
       "reservation_censored": 5,
       "tokens": 499448,
-      "primary": "inconclusive_no_promotion"
+      "primary": "closed_inconclusive_no_promotion"
     },
     "posthoc_diagnostic": {
       "private_commit": "d60c54cc8d7312ff0c8afc0c969a5b51568b8475",
       "run_id": 49357129958,
       "job_id": 151893925042,
-      "status": "in_progress",
-      "model_calls": 0
+      "status": "completed_success",
+      "model_calls": 0,
+      "actors_replayed": 4,
+      "original_missing_path": 4,
+      "valid_compatible_executions": 32,
+      "planned_compatible_executions": 32,
+      "primary_unchanged": true
     }
+  },
+  "R2_candidate": {
+    "status": "preparation_only_not_admitted",
+    "factor": "continuation_content_strategic_vs_neutral",
+    "planning": "free_both",
+    "planned_positions": 6,
+    "blocks": 3,
+    "max_tokens": 720000,
+    "reserve_usd": 1.23,
+    "reference": "C00",
+    "candidate": "C01",
+    "historical_evidence": "evidence/R1/full-investigation-result-02.md"
   }
 }

@@ -434,3 +434,6 @@
 
 
 - 2026-12-14 (R1-RESULTS-PARTIAL-EVALUATION-2026-12-14): preservar R1 original inconclusa, no incorporar mecanismos; corregir diagnóstico de contrato de entrada mediante replay offline de todos los códigos D1 sin cambios, no nuevos actores. Señal de finalización estratégica merece evaluación selectiva sólo si viabilidad y recursos lo permiten. [Evidencia](../evidence/R1/full-investigation-result-02.md).
+
+
+- 2026-12-14 (R1-CLOSED-R2-SELECTIVE-REFINEMENT-2026-12-14): diagnóstico post hoc confirma incompatibilidad de entrada sin invalidar criterio original. Seleccionar R2 continuación estratégica vs neutra por señal secundaria de finalización y proporcionalidad, no adoptar regla ni repetir factorial. Si no hay beneficio material o ruta viable, cerrar. [Evidencia](../evidence/R1/full-investigation-result-02.md).
