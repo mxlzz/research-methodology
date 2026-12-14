@@ -437,3 +437,6 @@
 
 
 - 2026-12-14 (R1-CLOSED-R2-SELECTIVE-REFINEMENT-2026-12-14): diagnóstico post hoc confirma incompatibilidad de entrada sin invalidar criterio original. Seleccionar R2 continuación estratégica vs neutra por señal secundaria de finalización y proporcionalidad, no adoptar regla ni repetir factorial. Si no hay beneficio material o ruta viable, cerrar. [Evidencia](../evidence/R1/full-investigation-result-02.md).
+
+
+- 2026-12-14 (R2-SELECTIVE-INTEGRATION-2026-12-14): congelar contraste selectivo R2, 720k tokens máximo y reserva propuesta USD1.23, correcciones comunes y criterio K/rigor/eficiencia previo. Admitir sólo tras prueba técnica satisfactoria y recursos compatibles. [Evidencia](../evidence/R2/selective-continuation-integration-01.md).

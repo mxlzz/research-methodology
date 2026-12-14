@@ -693,3 +693,7 @@
 
 ## R1-CLOSED-R2-SELECTIVE-REFINEMENT-2026-12-14
 - [Cierre R1 y selección R2](evidence/R1/full-investigation-result-02.md): 4/4 fallos originales por ruta, 32/32 replays compatibles válidos sin cambiar código, sin inferencia. R1 primaria inconclusa, sin promoción. R2 único contraste continuación estratégica/neutra con planificación libre, seis investigaciones nuevas previstas, correcciones comunes y reserva provisional USD1.23; sin admisión ni despacho todavía.
+
+
+## R2-SELECTIVE-INTEGRATION-2026-12-14
+- [Integración R2](evidence/R2/selective-continuation-integration-01.md): seis investigaciones nuevas, B neutra/estratégica con planificación libre; correcciones comunes de interfaz, medición y cierre; reuso de cinco componentes R1, revisión anónima, fixture offline 49361334693 pendiente; sin campaña admitida.

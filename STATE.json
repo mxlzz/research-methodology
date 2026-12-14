@@ -1,7 +1,7 @@
 {
   "schema_version": 3,
   "project": "research-methodology",
-  "status": "R2_selective_preparation_authorized_not_admitted",
+  "status": "R2_integration_fixture_pending",
   "design_approval": {
     "date": "2026-12-14",
     "confirmed": true,
@@ -12,16 +12,16 @@
   "phase": "R2",
   "gate": {
     "id": "R2",
-    "status": "R1_closed_inconclusive_R2_single_binary_contrast_selected",
+    "status": "frozen_protocol_offline_fixture_pending",
     "criterion": "Un contraste de investigaciones completas entre B0/B1 con planificación libre, correcciones comunes de contrato y reserva, casos inéditos fijados, evaluación/criterios prerregistrados, recursos efectivos y fixture antes de despacho; si inviable o sin beneficio material, R4."
   },
   "current_task": {
     "id": "R2",
-    "status": "pending",
-    "title": "Preparar y admitir contraste selectivo de continuación estratégica",
-    "evidence": "evidence/R1/full-investigation-result-02.md"
+    "status": "in_progress",
+    "title": "Conciliar prueba de integración y admitir contraste selectivo",
+    "evidence": "evidence/R2/selective-continuation-integration-01.md"
   },
-  "next_action": "Reutilizar R1 en un único bloque de preparación y admisión R2: dos brazos B0/B1 planificación libre, seis posiciones/tres bloques nuevos, 120k tokens por actor y reserva propuesta USD1.23 dentro de margen estimado; aplicar correcciones comunes de contrato y oportunidad de cierre, fijar casos y criterios, comprobar fixture/recursos y despachar una sola vez si viable. No repetir factorial ni relanzar R1; R4 si no hay evidencia material o ruta viable.",
+  "next_action": "Conciliar fixture privado 49361334693/job 151908951091 sin inferencia. Si PASS y hashes/recursos compatibles, admitir R2 y emitir request único .rm-requests/r2-campaign-01.json; no cambiar HEAD canónico durante ejecución. Si falla, una corrección material acotada o cierre R4; no repetir factorial.",
   "completed_tasks": [
     "R0",
     "R1"
@@ -95,9 +95,9 @@
       "decisions/amendments/R-redesign-2026-12-14.md"
     ],
     "active_evidence": [
+      "evidence/R2/selective-continuation-integration-01.md",
       "evidence/R1/full-investigation-result-02.md",
-      "evidence/R1/full-investigation-admission-01.md",
-      "evidence/R0/r1-full-investigation-integration-02.md"
+      "evidence/R1/full-investigation-admission-01.md"
     ],
     "reference": "research/reference-methodology.md"
   },
@@ -114,11 +114,11 @@
     }
   },
   "last_transaction": {
-    "id": "R1-CLOSED-R2-SELECTIVE-REFINEMENT-2026-12-14",
-    "record": "LOG.md#r1-closed-r2-selective-refinement-2026-12-14",
-    "evidence": "evidence/R1/full-investigation-result-02.md",
-    "previous_id": "R1-RESULTS-PARTIAL-EVALUATION-2026-12-14",
-    "verification": "Replay único 4/4 fallos originales por ruta y 32/32 compatibles verificados en logs; primaria intacta, R1 cerrada, R2 preparación selectiva sin nueva inferencia."
+    "id": "R2-SELECTIVE-INTEGRATION-2026-12-14",
+    "record": "LOG.md#r2-selective-integration-2026-12-14",
+    "evidence": "evidence/R2/selective-continuation-integration-01.md",
+    "previous_id": "R1-CLOSED-R2-SELECTIVE-REFINEMENT-2026-12-14",
+    "verification": "HEAD privado y nueve blobs verificados; protocolo R2 congelado, fixture offline en curso, ninguna inferencia ni reserva adicional activada."
   },
   "R1_admission": {
     "admitted": true,
@@ -171,7 +171,7 @@
     }
   },
   "R2_candidate": {
-    "status": "preparation_only_not_admitted",
+    "status": "frozen_pending_fixture",
     "factor": "continuation_content_strategic_vs_neutral",
     "planning": "free_both",
     "planned_positions": 6,
@@ -180,6 +180,21 @@
     "reserve_usd": 1.23,
     "reference": "C00",
     "candidate": "C01",
-    "historical_evidence": "evidence/R1/full-investigation-result-02.md"
+    "historical_evidence": "evidence/R1/full-investigation-result-02.md",
+    "private_source_commit": "33b166af58d977e60ba84b08f0adbd257a5c5aa3",
+    "source_blobs": {
+      ".github/workflows/r2-full-investigation.yml": "87a290c18be74ecf56136bb1e680c914d873fe3d",
+      "technical-fixtures/asb-qwen-v1/custody.py": "4d63ef5f4eb9f1d4fcd5b6f381b08e9637b111c0",
+      "technical-fixtures/c4-v1/transport.py": "cf6922d3d8efef5f68916a6d2776910d06be8d60",
+      "technical-fixtures/r1-v1/Dockerfile": "1ec9bfada19d4d8292c25a32760825530135145f",
+      "technical-fixtures/r1-v1/cases.py": "e7596efa32aa05235d937086b994e33f8fc5680e",
+      "technical-fixtures/r1-v1/sandbox.py": "54df47dc5089bd95f63f826cda5dde8514df6df0",
+      "technical-fixtures/r2-v1/bank.json": "7a4179448aa2711a8490b99ff35eccfd648c4aac",
+      "technical-fixtures/r2-v1/driver.py": "eb16211458e1e07955df48d7184d0e71b6878eee",
+      "technical-fixtures/r2-v1/protocol.json": "716f7f5ff141fbcab42ef3068e6773fd27995837"
+    },
+    "fixture_run_id": 49361334693,
+    "fixture_job_id": 151908951091,
+    "admitted": false
   }
 }
