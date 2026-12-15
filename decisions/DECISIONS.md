@@ -452,3 +452,6 @@
 
 
 - 2026-12-15 (L1-LONGITUDINAL-ADMISSION-2026-12-15): admitir contraste longitudinal tras preflight exitoso y conciliación conservadora. No ampliar crédito ni alterar criterios/HEAD durante ejecución. [Evidencia](../evidence/L1/longitudinal-admission-preparation-01.md).
+
+
+- 2026-12-15 (L1-RESULT-L2-FOCUSED-HORIZON-2026-12-15): cerrar L1 inconclusa; concentrar crédito en un par nuevo L2 de memoria causal, no rescatar sujetos, separar stderr y diagnóstico post hoc W1; admitir sólo con fixture final y margen. [Resultado](../evidence/L1/longitudinal-result-02.md) · [Preparación](../evidence/L2/extended-neuro-admission-preparation-01.md).

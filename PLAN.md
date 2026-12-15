@@ -12,3 +12,7 @@ Agrupar preparación, ejecución y evaluación por campaña, paralelizar bloques
 
 ## Extensión longitudinal L1 (autorizada 15/12/2026)
 R0–R4 conservados como historia cerrada; [reapertura](./decisions/amendments/L1-longitudinal-reopening-2026-12-15.md). Contraste único de contenido de continuación bajo horizonte ampliado, dos pares y hasta 160 llamadas por actor, problemas científicos derivados de snapshots y evaluación pasiva. [Diseño congelado y preparación](./evidence/L1/longitudinal-admission-preparation-01.md). Priorizar crédito efectivo y resultados; admitir tras fixture, ejecutar, conciliar y decidir si evidencia justifica transferencia/contraste adicional o cierre. Sin repetir R1/R2 ni reabrir proyectos activos.
+
+
+### Refinamiento longitudinal L2
+[Resultado L1](./evidence/L1/longitudinal-result-02.md) sin exposición larga suficiente; [L2](./evidence/L2/extended-neuro-admission-preparation-01.md) concentra horizonte y corrige censura de herramienta común. Un par nuevo, sin confirmación general; seguir únicamente por valor incremental y crédito conciliado.

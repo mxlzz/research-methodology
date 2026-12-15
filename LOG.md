@@ -713,3 +713,7 @@
 
 ## L1-LONGITUDINAL-ADMISSION-2026-12-15
 - [Admisión L1](evidence/L1/longitudinal-admission-preparation-01.md): fixture PASS 12 endpoints, cuatro posiciones, cero inferencias; presupuesto .88 máximo contabilizado y .93 reserva. Único despacho condicionado a HEAD/request.
+
+
+## L1-RESULT-L2-FOCUSED-HORIZON-2026-12-15
+- [L1 resultado](evidence/L1/longitudinal-result-02.md): cuatro sujetos, 84 llamadas, dos entregas, una válida primaria, dos timeout; ninguno alcanza 50. USD.1442315 estimado. Sin promoción. [L2](evidence/L2/extended-neuro-admission-preparation-01.md) pareja nueva con recuperación de timeout y crédito concentrado, fixture pendiente.
