@@ -729,3 +729,7 @@
 
 ## L2-RESULT-L3-CUMULATIVE-PROGRAM-2026-12-15
 - [L2](evidence/L2/extended-neuro-result-02.md): 2/2 finales y válidos, 24/26 llamadas, ninguna llega a 50, costo .1149645. Sin promoción. [L3](evidence/L3/cumulative-program-preparation-01.md): programa de cuatro preguntas acumulativas, MEDIUM común, par nuevo, .675 reserva propuesta y fixture pendiente.
+
+
+## L3-CUMULATIVE-PROGRAM-ADMISSION-2026-12-15
+- [Admisión L3](evidence/L3/cumulative-program-preparation-01.md): fixture PASS, control positivo informado media 0.900183, dos posiciones, .64 máximo y .675 reserva, cero inferencias. Única solicitud.

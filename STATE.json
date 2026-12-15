@@ -1,7 +1,7 @@
 {
   "schema_version": 3,
   "project": "research-methodology",
-  "status": "L3_cumulative_program_fixture_pending",
+  "status": "L3_admitted_pending_single_dispatch",
   "design_approval": {
     "date": "2026-12-14",
     "confirmed": true,
@@ -12,16 +12,16 @@
   "phase": "L3",
   "gate": {
     "id": "L3",
-    "status": "frozen_pending_offline_fixture",
+    "status": "admitted_pre_registered_pending_dispatch",
     "criterion": "Programa científico común acumulativo, control de señal recuperable y fixture PASS antes de una sola pareja nueva."
   },
   "current_task": {
     "id": "L3",
-    "status": "in_progress",
+    "status": "admitted",
     "title": "Programa científico acumulativo de horizonte ampliado",
     "evidence": "evidence/L3/cumulative-program-preparation-01.md"
   },
-  "next_action": "Conciliar fixture 49551661687/job 152567267825, verificar control positivo, hashes, recursos y request ausente. Si PASS, admitir y despachar única adición .rm-requests/long-campaign-03.json, scope L3_v1_2_assignments. Mantener HEAD canónico durante ejecución.",
+  "next_action": "Conciliar request privado .rm-requests/long-campaign-03.json; si ausente y HEAD privado coincide, crear una sola adición con canonical_revision igual a HEAD público admitido, private_base fijado y scope L3_v1_2_assignments. Mantener main canónico durante ejecución. Conciliar terminales, etapas, horizonte, evaluación científica y costo; decidir por evidencia y margen.",
   "completed_tasks": [
     "R0",
     "R1",
@@ -58,7 +58,7 @@
         "autonomous_allocation_authorized": true,
         "allocation_authorization_date": "2026-12-13",
         "allocation_authorization_evidence": "evidence/M2/T23-budget-authorization-and-integration-32.md",
-        "new_campaign_reserve_usd": 0,
+        "new_campaign_reserve_usd": 0.675,
         "previous_unknown_cost_reserve_usd": 0.01,
         "latest_campaign_cost_estimated_usd": 0.1149645,
         "latest_campaign_conservative_usd": 0.1149645,
@@ -70,10 +70,10 @@
     "proposed_campaign_plan": {
       "cap_usd_estimate": 2,
       "actor_tokens_max": 1200000,
-      "status": "L3_proposed_reserve_0_675_not_admitted",
+      "status": "L3_admitted_reserved_0_675",
       "R1": 960000,
       "R1_reserve_usd": 1.64,
-      "remaining_conservative_usd_after_reserve": 0.686762,
+      "remaining_conservative_usd_after_reserve": 0.011762,
       "R2_R3": "conditioned and not simultaneously budgeted",
       "external_and_contingency_usd": 0.2,
       "R2": 720000,
@@ -134,11 +134,11 @@
     }
   },
   "last_transaction": {
-    "id": "L2-RESULT-L3-CUMULATIVE-PROGRAM-2026-12-15",
-    "record": "LOG.md#l2-result-l3-cumulative-program-2026-12-15",
-    "evidence": "evidence/L2/extended-neuro-result-02.md",
-    "previous_id": "L2-FOCUSED-LONGITUDINAL-ADMISSION-2026-12-15",
-    "verification": "L2 dos checkpoints, consumo y 12 escenarios conciliados; sin horizonte suficiente. L3 congelada, 11 blobs y fixture pendiente; sin inferencias nuevas."
+    "id": "L3-CUMULATIVE-PROGRAM-ADMISSION-2026-12-15",
+    "record": "LOG.md#l3-cumulative-program-admission-2026-12-15",
+    "evidence": "evidence/L3/cumulative-program-preparation-01.md",
+    "previous_id": "L2-RESULT-L3-CUMULATIVE-PROGRAM-2026-12-15",
+    "verification": "Fixture PASS, 2 posiciones, 6 endpoints, control positivo informado ~90% y causalidad comprobada; 11 blobs coincidentes, request ausente, cero inferencias; reserva conciliada."
   },
   "R1_admission": {
     "admitted": true,
@@ -349,8 +349,8 @@
       "evidence": "evidence/L2/extended-neuro-result-02.md"
     }
   },
-  "L3_candidate": {
-    "status": "frozen_pending_fixture",
+  "L3_admission": {
+    "status": "admitted_pending_single_dispatch",
     "private_source_commit": "f9562e2edf96fb21845154e79308ce0505de4440",
     "source_blobs": {
       ".github/workflows/long-program-investigation.yml": "958b54a08d03504f14c2a23ff87ae5604c9d1c91",
@@ -375,8 +375,16 @@
     "scientific_stages": 4,
     "fixture_run_id": 49551661687,
     "fixture_job_id": 152567267825,
-    "admitted": false,
+    "admitted": true,
     "scope": "L3_v1_2_assignments",
-    "request_path": ".rm-requests/long-campaign-03.json"
+    "request_path": ".rm-requests/long-campaign-03.json",
+    "preregistered": true,
+    "fixture_pass": true,
+    "learnability_control": {
+      "quality_mean": 0.9001833445718267,
+      "threshold": 0.55,
+      "oracle_informed": true,
+      "not_actor_visible": true
+    }
   }
 }
