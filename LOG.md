@@ -733,3 +733,7 @@
 
 ## L3-CUMULATIVE-PROGRAM-ADMISSION-2026-12-15
 - [Admisión L3](evidence/L3/cumulative-program-preparation-01.md): fixture PASS, control positivo informado media 0.900183, dos posiciones, .64 máximo y .675 reserva, cero inferencias. Única solicitud.
+
+
+## L3-RESULT-L4-REFERENCE-INVESTIGATION-2026-12-15
+- [L3](evidence/L3/cumulative-program-result-02.md): 35 llamadas confirmadas, 1 entrega inválida y 1 censura de custodia, costo .07240475; sin horizonte ni promoción. [L4](evidence/L4/reference-investigation-preparation-01.md): último contraste sobre referencia funcional, contrato visible y custodia explícita; fixture pendiente.

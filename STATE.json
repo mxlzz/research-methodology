@@ -1,7 +1,7 @@
 {
   "schema_version": 3,
   "project": "research-methodology",
-  "status": "L3_admitted_pending_single_dispatch",
+  "status": "L4_reference_investigation_fixture_pending",
   "design_approval": {
     "date": "2026-12-14",
     "confirmed": true,
@@ -9,26 +9,27 @@
     "scope": "Diseño 2.0 y preparación R0–R4 condicionada; no gasto adicional ni cambios de proyectos activos",
     "evidence": "decisions/amendments/R-redesign-2026-12-14.md"
   },
-  "phase": "L3",
+  "phase": "L4",
   "gate": {
-    "id": "L3",
-    "status": "admitted_pre_registered_pending_dispatch",
-    "criterion": "Programa científico común acumulativo, control de señal recuperable y fixture PASS antes de una sola pareja nueva."
+    "id": "L4",
+    "status": "frozen_pending_offline_fixture",
+    "criterion": "Último contraste sobre referencia funcional; contrato de entrega, custodia explícita, fixture y recursos antes de inferencia."
   },
   "current_task": {
-    "id": "L3",
-    "status": "admitted",
-    "title": "Programa científico acumulativo de horizonte ampliado",
-    "evidence": "evidence/L3/cumulative-program-preparation-01.md"
+    "id": "L4",
+    "status": "in_progress",
+    "title": "Investigación de mecanismos y límites sobre referencia funcional",
+    "evidence": "evidence/L4/reference-investigation-preparation-01.md"
   },
-  "next_action": "Conciliar request privado .rm-requests/long-campaign-03.json; si ausente y HEAD privado coincide, crear una sola adición con canonical_revision igual a HEAD público admitido, private_base fijado y scope L3_v1_2_assignments. Mantener main canónico durante ejecución. Conciliar terminales, etapas, horizonte, evaluación científica y costo; decidir por evidencia y margen.",
+  "next_action": "Conciliar fixture 49562396852/job 152605390117. Si PASS con hashes, margen y request ausente, admitir y despachar única adición .rm-requests/long-campaign-04.json, scope L4_v1_2_assignments. Mantener HEAD durante ejecución. Evaluar y cerrar extensión si no hay evidencia discriminante; no nuevas correcciones para consumir crédito.",
   "completed_tasks": [
     "R0",
     "R1",
     "R2",
     "R4",
     "L1",
-    "L2"
+    "L2",
+    "L3"
   ],
   "partial_tasks": {},
   "blockers": [],
@@ -58,22 +59,22 @@
         "autonomous_allocation_authorized": true,
         "allocation_authorization_date": "2026-12-13",
         "allocation_authorization_evidence": "evidence/M2/T23-budget-authorization-and-integration-32.md",
-        "new_campaign_reserve_usd": 0.675,
+        "new_campaign_reserve_usd": 0,
         "previous_unknown_cost_reserve_usd": 0.01,
-        "latest_campaign_cost_estimated_usd": 0.1149645,
-        "latest_campaign_conservative_usd": 0.1149645,
-        "available_conservative_estimate_usd": 0.686762
+        "latest_campaign_cost_estimated_usd": 0.07240475,
+        "latest_campaign_conservative_usd": 0.07240475,
+        "available_conservative_estimate_usd": 0.61435725
       },
-      "estimated_known_total_usd": 1.1303555,
+      "estimated_known_total_usd": 1.20276025,
       "rule": "Techo USD5 acumulado, asignación autónoma; saldo nominal y conservador estimados, no factura. Sin recarga/runner pago. Reconciliar uso y reservas antes de campaña; no solicitar permiso rutinario dentro del techo."
     },
     "proposed_campaign_plan": {
       "cap_usd_estimate": 2,
       "actor_tokens_max": 1200000,
-      "status": "L3_admitted_reserved_0_675",
+      "status": "L4_proposed_reserve_0_60_not_admitted",
       "R1": 960000,
       "R1_reserve_usd": 1.64,
-      "remaining_conservative_usd_after_reserve": 0.011762,
+      "remaining_conservative_usd_after_reserve": 0.61435725,
       "R2_R3": "conditioned and not simultaneously budgeted",
       "external_and_contingency_usd": 0.2,
       "R2": 720000,
@@ -93,9 +94,14 @@
         "actor_usd": 0.32,
         "reserve_usd": 0.675,
         "actor_calls_max": 200
+      },
+      "L4": {
+        "actor_usd": 0.28,
+        "reserve_usd": 0.6,
+        "actor_calls_max": 80
       }
     },
-    "current_new_spend": 0.5300215
+    "current_new_spend": 0.60242625
   },
   "references": {
     "objective": "OBJECTIVE.md",
@@ -115,9 +121,9 @@
       "decisions/amendments/L1-longitudinal-reopening-2026-12-15.md"
     ],
     "active_evidence": [
-      "evidence/L3/cumulative-program-preparation-01.md",
-      "evidence/L2/extended-neuro-result-02.md",
-      "evidence/L2/extended-neuro-admission-preparation-01.md"
+      "evidence/L4/reference-investigation-preparation-01.md",
+      "evidence/L3/cumulative-program-result-02.md",
+      "evidence/L3/cumulative-program-preparation-01.md"
     ],
     "reference": "research/reference-methodology.md"
   },
@@ -134,11 +140,11 @@
     }
   },
   "last_transaction": {
-    "id": "L3-CUMULATIVE-PROGRAM-ADMISSION-2026-12-15",
-    "record": "LOG.md#l3-cumulative-program-admission-2026-12-15",
-    "evidence": "evidence/L3/cumulative-program-preparation-01.md",
-    "previous_id": "L2-RESULT-L3-CUMULATIVE-PROGRAM-2026-12-15",
-    "verification": "Fixture PASS, 2 posiciones, 6 endpoints, control positivo informado ~90% y causalidad comprobada; 11 blobs coincidentes, request ausente, cero inferencias; reserva conciliada."
+    "id": "L3-RESULT-L4-REFERENCE-INVESTIGATION-2026-12-15",
+    "record": "LOG.md#l3-result-l4-reference-investigation-2026-12-15",
+    "evidence": "evidence/L3/cumulative-program-result-02.md",
+    "previous_id": "L3-CUMULATIVE-PROGRAM-ADMISSION-2026-12-15",
+    "verification": "L3 dos checkpoints, censura antes de llamada 12, uso conciliado, entrega inválida; L4 nuevo par sobre referencia funcional, 12 blobs, fixture pendiente, sin inferencias nuevas."
   },
   "R1_admission": {
     "admitted": true,
@@ -350,7 +356,7 @@
     }
   },
   "L3_admission": {
-    "status": "admitted_pending_single_dispatch",
+    "status": "executed_inconclusive_custody_and_contract",
     "private_source_commit": "f9562e2edf96fb21845154e79308ce0505de4440",
     "source_blobs": {
       ".github/workflows/long-program-investigation.yml": "958b54a08d03504f14c2a23ff87ae5604c9d1c91",
@@ -385,6 +391,51 @@
       "threshold": 0.55,
       "oracle_informed": true,
       "not_actor_visible": true
+    },
+    "request_commit": "d4781c49598cfe7ccb5c93519ccf002d1bd7a3d1",
+    "run_id": 49552149388,
+    "campaign_job_id": 152569695000,
+    "results": {
+      "started": 2,
+      "submitted": 1,
+      "objective_valid": 0,
+      "custody_censored": 1,
+      "confirmed_calls": 35,
+      "tokens": 210009,
+      "cost_units": 289619,
+      "estimated_usd": 0.07240475,
+      "primary": "inconclusive_horizon_no_promotion",
+      "evidence": "evidence/L3/cumulative-program-result-02.md"
     }
+  },
+  "L4_candidate": {
+    "status": "frozen_pending_fixture",
+    "private_source_commit": "fd6603113e261e3a39e0d190f391fb3558d5ad22",
+    "source_blobs": {
+      ".github/workflows/long-reference-investigation.yml": "b6af1704e02ee26b512160c92d5b71a46de3f8d2",
+      "technical-fixtures/c4-v1/transport.py": "cf6922d3d8efef5f68916a6d2776910d06be8d60",
+      "technical-fixtures/long-v1/cases.py": "86e3cd42c1765071becd6d2a278dd13eb8a81bf9",
+      "technical-fixtures/long-v1/reference.py": "acb35c9fb11ff1e06db96fb460d9c2bbcfc0bf40",
+      "technical-fixtures/long-v1/world_limiter.py": "fdbc1c56b90ca35b71925c1b4dfe24198845b7f5",
+      "technical-fixtures/long-v2/sandbox.py": "1509fc23b7486b7b8c7b6db300a690fc554ef0a5",
+      "technical-fixtures/long-v4/bank.json": "d3a06d605e16cb4bb2aab0081b4a11042aa197d8",
+      "technical-fixtures/long-v4/baseline.py": "6fbce1dff9d436d2eb8380aced3cd7c1d42f4ff3",
+      "technical-fixtures/long-v4/custody_l4.py": "3fd91ec8b9623869c6b26db9e210f7968baab8c1",
+      "technical-fixtures/long-v4/driver.py": "4d8bc239b4ba829ddc17446806a1fd2266912339",
+      "technical-fixtures/long-v4/protocol.json": "20427b1f93ce4dc022c1fd237106ea9fb07bcdb2",
+      "technical-fixtures/r1-v1/Dockerfile": "1ec9bfada19d4d8292c25a32760825530135145f"
+    },
+    "planned_positions": 2,
+    "blocks": 1,
+    "actor_calls_max": 80,
+    "actor_seconds_target": 3600,
+    "max_cost_units": 2240000,
+    "reserve_usd": 0.6,
+    "thinking": "MEDIUM",
+    "fixture_run_id": 49562396852,
+    "fixture_job_id": 152605390117,
+    "admitted": false,
+    "scope": "L4_v1_2_assignments",
+    "request_path": ".rm-requests/long-campaign-04.json"
   }
 }

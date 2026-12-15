@@ -467,3 +467,6 @@
 
 
 - 2026-12-15 (L3-CUMULATIVE-PROGRAM-ADMISSION-2026-12-15): admitir L3 tras prueba técnica y señal recuperable, sin revelar control al actor; no cambiar criterios o recursos durante ejecución. [Evidencia](../evidence/L3/cumulative-program-preparation-01.md).
+
+
+- 2026-12-15 (L3-RESULT-L4-REFERENCE-INVESTIGATION-2026-12-15): cerrar L3 inconclusa, un último par con método funcional común y preguntas de mecanismos/robustez/costo; no prolongar por consumir saldo. [Resultado](../evidence/L3/cumulative-program-result-02.md) · [Preparación](../evidence/L4/reference-investigation-preparation-01.md).

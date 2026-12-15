@@ -20,3 +20,7 @@ R0–R4 conservados como historia cerrada; [reapertura](./decisions/amendments/L
 
 ### Programa acumulativo L3
 [L2](./evidence/L2/extended-neuro-result-02.md) sin horizonte suficiente pese a 2/2 entregas. [L3](./evidence/L3/cumulative-program-preparation-01.md) compara continuación en cuatro preguntas científicas acumulativas con MEDIUM común y control de señal recuperable. Nuevo par, sin reabrir R/L cerradas; cierre condicionado a evidencia y crédito conciliado.
+
+
+### Último contraste longitudinal L4
+[L3](./evidence/L3/cumulative-program-result-02.md) inconclusa; [L4](./evidence/L4/reference-investigation-preparation-01.md) estudio sobre referencia funcional, nuevo par y recursos conciliados. No más campañas correctivas sin evidencia discriminante; preservar resultado limitado.
