@@ -737,3 +737,7 @@
 
 ## L3-RESULT-L4-REFERENCE-INVESTIGATION-2026-12-15
 - [L3](evidence/L3/cumulative-program-result-02.md): 35 llamadas confirmadas, 1 entrega inválida y 1 censura de custodia, costo .07240475; sin horizonte ni promoción. [L4](evidence/L4/reference-investigation-preparation-01.md): último contraste sobre referencia funcional, contrato visible y custodia explícita; fixture pendiente.
+
+
+## L4-REFERENCE-INVESTIGATION-ADMISSION-2026-12-15
+- [Admisión L4](evidence/L4/reference-investigation-preparation-01.md): fixture PASS, referencia funcional y contrato visible, reintento simulado, dos posiciones, .56 máximo y .60 reserva. Única solicitud.

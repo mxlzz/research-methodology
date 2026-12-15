@@ -1,7 +1,7 @@
 {
   "schema_version": 3,
   "project": "research-methodology",
-  "status": "L4_reference_investigation_fixture_pending",
+  "status": "L4_admitted_pending_single_dispatch",
   "design_approval": {
     "date": "2026-12-14",
     "confirmed": true,
@@ -12,16 +12,16 @@
   "phase": "L4",
   "gate": {
     "id": "L4",
-    "status": "frozen_pending_offline_fixture",
+    "status": "admitted_pre_registered_pending_dispatch",
     "criterion": "Último contraste sobre referencia funcional; contrato de entrega, custodia explícita, fixture y recursos antes de inferencia."
   },
   "current_task": {
     "id": "L4",
-    "status": "in_progress",
+    "status": "admitted",
     "title": "Investigación de mecanismos y límites sobre referencia funcional",
     "evidence": "evidence/L4/reference-investigation-preparation-01.md"
   },
-  "next_action": "Conciliar fixture 49562396852/job 152605390117. Si PASS con hashes, margen y request ausente, admitir y despachar única adición .rm-requests/long-campaign-04.json, scope L4_v1_2_assignments. Mantener HEAD durante ejecución. Evaluar y cerrar extensión si no hay evidencia discriminante; no nuevas correcciones para consumir crédito.",
+  "next_action": "Conciliar request privado .rm-requests/long-campaign-04.json; si ausente y HEAD privado coincide, crear una sola adición con canonical_revision igual a HEAD público admitido, private_base fijado y scope L4_v1_2_assignments. Mantener main canónico durante ejecución. Conciliar terminales, exposición, resultados científicos y costo; cerrar extensión limitada si no hay evidencia discriminante.",
   "completed_tasks": [
     "R0",
     "R1",
@@ -59,7 +59,7 @@
         "autonomous_allocation_authorized": true,
         "allocation_authorization_date": "2026-12-13",
         "allocation_authorization_evidence": "evidence/M2/T23-budget-authorization-and-integration-32.md",
-        "new_campaign_reserve_usd": 0,
+        "new_campaign_reserve_usd": 0.6,
         "previous_unknown_cost_reserve_usd": 0.01,
         "latest_campaign_cost_estimated_usd": 0.07240475,
         "latest_campaign_conservative_usd": 0.07240475,
@@ -71,10 +71,10 @@
     "proposed_campaign_plan": {
       "cap_usd_estimate": 2,
       "actor_tokens_max": 1200000,
-      "status": "L4_proposed_reserve_0_60_not_admitted",
+      "status": "L4_admitted_reserved_0_60",
       "R1": 960000,
       "R1_reserve_usd": 1.64,
-      "remaining_conservative_usd_after_reserve": 0.61435725,
+      "remaining_conservative_usd_after_reserve": 0.01435725,
       "R2_R3": "conditioned and not simultaneously budgeted",
       "external_and_contingency_usd": 0.2,
       "R2": 720000,
@@ -140,11 +140,11 @@
     }
   },
   "last_transaction": {
-    "id": "L3-RESULT-L4-REFERENCE-INVESTIGATION-2026-12-15",
-    "record": "LOG.md#l3-result-l4-reference-investigation-2026-12-15",
-    "evidence": "evidence/L3/cumulative-program-result-02.md",
-    "previous_id": "L3-CUMULATIVE-PROGRAM-ADMISSION-2026-12-15",
-    "verification": "L3 dos checkpoints, censura antes de llamada 12, uso conciliado, entrega inválida; L4 nuevo par sobre referencia funcional, 12 blobs, fixture pendiente, sin inferencias nuevas."
+    "id": "L4-REFERENCE-INVESTIGATION-ADMISSION-2026-12-15",
+    "record": "LOG.md#l4-reference-investigation-admission-2026-12-15",
+    "evidence": "evidence/L4/reference-investigation-preparation-01.md",
+    "previous_id": "L3-RESULT-L4-REFERENCE-INVESTIGATION-2026-12-15",
+    "verification": "Fixture PASS, dos posiciones, referencia funcional media .90018, contrato visible positivo/negativo, reintento simulado seguro, 12 blobs coincidentes, cero inferencias, request ausente; reserva conciliada."
   },
   "R1_admission": {
     "admitted": true,
@@ -408,8 +408,8 @@
       "evidence": "evidence/L3/cumulative-program-result-02.md"
     }
   },
-  "L4_candidate": {
-    "status": "frozen_pending_fixture",
+  "L4_admission": {
+    "status": "admitted_pending_single_dispatch",
     "private_source_commit": "fd6603113e261e3a39e0d190f391fb3558d5ad22",
     "source_blobs": {
       ".github/workflows/long-reference-investigation.yml": "b6af1704e02ee26b512160c92d5b71a46de3f8d2",
@@ -434,8 +434,13 @@
     "thinking": "MEDIUM",
     "fixture_run_id": 49562396852,
     "fixture_job_id": 152605390117,
-    "admitted": false,
+    "admitted": true,
     "scope": "L4_v1_2_assignments",
-    "request_path": ".rm-requests/long-campaign-04.json"
+    "request_path": ".rm-requests/long-campaign-04.json",
+    "preregistered": true,
+    "fixture_pass": true,
+    "visible_contract_pass": true,
+    "baseline_fixture_mean": 0.9001833445718267,
+    "custody_simulation_pass": true
   }
 }

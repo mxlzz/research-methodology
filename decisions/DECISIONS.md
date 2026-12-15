@@ -470,3 +470,6 @@
 
 
 - 2026-12-15 (L3-RESULT-L4-REFERENCE-INVESTIGATION-2026-12-15): cerrar L3 inconclusa, un último par con método funcional común y preguntas de mecanismos/robustez/costo; no prolongar por consumir saldo. [Resultado](../evidence/L3/cumulative-program-result-02.md) · [Preparación](../evidence/L4/reference-investigation-preparation-01.md).
+
+
+- 2026-12-15 (L4-REFERENCE-INVESTIGATION-ADMISSION-2026-12-15): admitir último contraste longitudinal con referencia funcional compartida, contrato visible y custodia explícita; no alterar criterio durante ejecución. [Evidencia](../evidence/L4/reference-investigation-preparation-01.md).
