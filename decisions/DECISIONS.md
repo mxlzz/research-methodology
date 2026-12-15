@@ -446,3 +446,6 @@
 
 
 - 2026-12-14 (R2-R4-CONSOLIDATED-LIMITED-CLOSURE-2026-12-14): cerrar R2 inconclusa sin promoción, omitir R3 y completar R4 con referencia libre provisional e instrucciones utilizables. No afirmar superioridad, equivalencia ni transferencia. No extender investigación por recursos residuales. [Evidencia](../evidence/R2/selective-continuation-result-02.md).
+
+
+- 2026-12-15 (L1-LONGITUDINAL-REOPENING-2026-12-15): [reapertura longitudinal](decisions/amendments/L1-longitudinal-reopening-2026-12-15.md), mantener Gemini y crédito cargado, priorizar duración, dos casos nuevos y evaluación pasiva, corregir truncación y reservar por costo. [Evidencia](../evidence/L1/longitudinal-admission-preparation-01.md).

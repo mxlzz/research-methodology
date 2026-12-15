@@ -705,3 +705,7 @@
 
 ## R2-R4-CONSOLIDATED-LIMITED-CLOSURE-2026-12-14
 - [Resultado R2 y cierre R4](evidence/R2/selective-continuation-result-02.md): 6 iniciadas, 4 finales y válidas, 2 output_cap, 219944 tokens. B estratégica y neutra 2/3 finales, único par completo favorable en rendimiento/consumo pero no K ni guardas robustas. Sin promoción; R3 omitida; referencia mínima provisional consolidada. Rediseño 18 iniciadas, 11 finales, 719392 tokens. Cierre limitado según objetivo y plan aprobados, no nuevos sujetos.
+
+
+## L1-LONGITUDINAL-REOPENING-2026-12-15
+- [L1](evidence/L1/longitudinal-admission-preparation-01.md): reapertura expresa, dos pares de horizonte ampliado, $0.93 reserva propuesta, fixture offline pendiente, sin gasto nuevo.

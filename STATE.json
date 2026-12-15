@@ -1,7 +1,7 @@
 {
   "schema_version": 3,
   "project": "research-methodology",
-  "status": "R4_closed_limited_reference_no_promotion",
+  "status": "L1_longitudinal_fixture_pending",
   "design_approval": {
     "date": "2026-12-14",
     "confirmed": true,
@@ -9,19 +9,19 @@
     "scope": "Diseño 2.0 y preparación R0–R4 condicionada; no gasto adicional ni cambios de proyectos activos",
     "evidence": "decisions/amendments/R-redesign-2026-12-14.md"
   },
-  "phase": "R4",
+  "phase": "L1",
   "gate": {
-    "id": "R4",
-    "status": "closed_limited_negative_promotion",
-    "criterion": "Cierre limitado previsto por plan: referencia mínima, evidencias, límites y decisiones consolidados; no candidata promovida ni transferencia demostrada."
+    "id": "L1",
+    "status": "frozen_protocol_offline_fixture_pending",
+    "criterion": "Fixture integral y recursos compatibles antes de único despacho; contraste longitudinal científico, no ampliar infraestructura."
   },
   "current_task": {
-    "id": "R4",
-    "status": "completed",
-    "title": "Consolidación y cierre limitado de la línea experimental",
-    "evidence": "evidence/R2/selective-continuation-result-02.md"
+    "id": "L1",
+    "status": "in_progress",
+    "title": "Campaña longitudinal Gemini",
+    "evidence": "evidence/L1/longitudinal-admission-preparation-01.md"
   },
-  "next_action": "Ninguna acción autónoma adicional. R3 omitida por falta de candidata; referencia mínima y evidencias conservadas. Sólo nueva decisión explícita del titular puede reabrir alcance o autorizar transferencia a labs.",
+  "next_action": "Conciliar fixture privado run 49543719238/job 152539376430. Si PASS, verificar hashes, margen y ausencia de solicitud, admitir y despachar exactamente una vez .rm-requests/long-campaign-01.json, scope L1_v1_4_assignments; mantener HEAD canónico durante ejecución. Evaluar trayectoria y resultados; no repetir R1/R2.",
   "completed_tasks": [
     "R0",
     "R1",
@@ -68,7 +68,7 @@
     "proposed_campaign_plan": {
       "cap_usd_estimate": 2,
       "actor_tokens_max": 1200000,
-      "status": "closed_reconciled_no_new_campaign",
+      "status": "L1_proposed_reserve_0_93_not_admitted",
       "R1": 960000,
       "R1_reserve_usd": 1.64,
       "remaining_conservative_usd_after_reserve": 0.945958,
@@ -76,7 +76,12 @@
       "external_and_contingency_usd": 0.2,
       "R2": 720000,
       "R2_reserve_proposed_usd": 1.23,
-      "R3": "only if new evidence and reconciled resources"
+      "R3": "only if new evidence and reconciled resources",
+      "L1": {
+        "actor_usd": 0.22,
+        "reserve_usd": 0.93,
+        "actor_calls_max": 160
+      }
     },
     "current_new_spend": 0.2708255
   },
@@ -94,12 +99,13 @@
       "blob": "70ee93c714a085b57687a1895198915dd3ad0001"
     },
     "active_amendments": [
-      "decisions/amendments/R-redesign-2026-12-14.md"
+      "decisions/amendments/R-redesign-2026-12-14.md",
+      "decisions/amendments/L1-longitudinal-reopening-2026-12-15.md"
     ],
     "active_evidence": [
+      "evidence/L1/longitudinal-admission-preparation-01.md",
       "evidence/R2/selective-continuation-result-02.md",
-      "evidence/R1/full-investigation-result-02.md",
-      "evidence/R2/selective-continuation-integration-01.md"
+      "evidence/R1/full-investigation-result-02.md"
     ],
     "reference": "research/reference-methodology.md"
   },
@@ -116,11 +122,11 @@
     }
   },
   "last_transaction": {
-    "id": "R2-R4-CONSOLIDATED-LIMITED-CLOSURE-2026-12-14",
-    "record": "LOG.md#r2-r4-consolidated-limited-closure-2026-12-14",
-    "evidence": "evidence/R2/selective-continuation-result-02.md",
-    "previous_id": "R2-SELECTIVE-CONTRAST-ADMISSION-2026-12-14",
-    "verification": "Seis terminales, checkpoints, uso y cuatro evaluaciones conciliados; adjudicación del mismo investigador con cegamiento no garantizado, criterios previos no superados, R3 omitida, R4 cierre limitado y referencia mínima entregada."
+    "id": "L1-LONGITUDINAL-REOPENING-2026-12-15",
+    "record": "LOG.md#l1-longitudinal-reopening-2026-12-15",
+    "evidence": "evidence/L1/longitudinal-admission-preparation-01.md",
+    "previous_id": "R2-R4-CONSOLIDATED-LIMITED-CLOSURE-2026-12-14",
+    "verification": "Autorización explícita y congelación L1; HEAD privado y once blobs verificados, fixture pendiente, sin nuevos actores."
   },
   "R1_admission": {
     "admitted": true,
@@ -225,5 +231,39 @@
     "reference": "research/reference-methodology.md",
     "scope": "Referencia libre provisional; no superioridad general ni transferencia demostrada",
     "evidence": "evidence/R2/selective-continuation-result-02.md"
+  },
+  "longitudinal_approval": {
+    "date": "2026-12-15",
+    "quote": "Vayamos con la API de Gemini hasta agotar el crédito cargado. Tenes libertad para usarlo. Desarrolla los experimentos propuestos con tantas llamadas como consideres",
+    "scope": "Reapertura longitudinal, uso autónomo del crédito cargado, sin recarga ni runner pago",
+    "evidence": "decisions/amendments/L1-longitudinal-reopening-2026-12-15.md"
+  },
+  "L1_candidate": {
+    "status": "frozen_pending_fixture",
+    "private_source_commit": "b98ba90c4dbe3471c126478647a899e0478919a1",
+    "source_blobs": {
+      ".github/workflows/long-full-investigation.yml": "f6743009d40cc9cd2a0751e0b5b23a5dcde59b2d",
+      "technical-fixtures/asb-qwen-v1/custody.py": "4d63ef5f4eb9f1d4fcd5b6f381b08e9637b111c0",
+      "technical-fixtures/c4-v1/transport.py": "cf6922d3d8efef5f68916a6d2776910d06be8d60",
+      "technical-fixtures/long-v1/bank.json": "c491eacbf8c2f4ea86e1e1adb9877380a1b96dd5",
+      "technical-fixtures/long-v1/cases.py": "86e3cd42c1765071becd6d2a278dd13eb8a81bf9",
+      "technical-fixtures/long-v1/driver.py": "8292899d1434c4dd3238dc582675595d97a1303e",
+      "technical-fixtures/long-v1/protocol.json": "1d2dcc788f4fd29d122cf974c210d6bf57225469",
+      "technical-fixtures/long-v1/reference.py": "acb35c9fb11ff1e06db96fb460d9c2bbcfc0bf40",
+      "technical-fixtures/long-v1/sandbox.py": "fd663a8364708341cb67e5220a6f0d128600d785",
+      "technical-fixtures/long-v1/world_limiter.py": "fdbc1c56b90ca35b71925c1b4dfe24198845b7f5",
+      "technical-fixtures/r1-v1/Dockerfile": "1ec9bfada19d4d8292c25a32760825530135145f"
+    },
+    "planned_positions": 4,
+    "blocks": 2,
+    "actor_calls_max": 160,
+    "actor_seconds_target": 2400,
+    "max_cost_units": 3520000,
+    "reserve_usd": 0.93,
+    "fixture_run_id": 49543719238,
+    "fixture_job_id": 152539376430,
+    "admitted": false,
+    "scope": "L1_v1_4_assignments",
+    "request_path": ".rm-requests/long-campaign-01.json"
   }
 }
