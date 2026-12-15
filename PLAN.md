@@ -16,3 +16,7 @@ R0–R4 conservados como historia cerrada; [reapertura](./decisions/amendments/L
 
 ### Refinamiento longitudinal L2
 [Resultado L1](./evidence/L1/longitudinal-result-02.md) sin exposición larga suficiente; [L2](./evidence/L2/extended-neuro-admission-preparation-01.md) concentra horizonte y corrige censura de herramienta común. Un par nuevo, sin confirmación general; seguir únicamente por valor incremental y crédito conciliado.
+
+
+### Programa acumulativo L3
+[L2](./evidence/L2/extended-neuro-result-02.md) sin horizonte suficiente pese a 2/2 entregas. [L3](./evidence/L3/cumulative-program-preparation-01.md) compara continuación en cuatro preguntas científicas acumulativas con MEDIUM común y control de señal recuperable. Nuevo par, sin reabrir R/L cerradas; cierre condicionado a evidencia y crédito conciliado.

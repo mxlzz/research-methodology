@@ -1,0 +1,21 @@
+# L2 — Resultado del contraste longitudinal focalizado
+15/12/2026. [Admisión](extended-neuro-admission-preparation-01.md), HEAD canónico durante campaña 9d897ddda3f7a3aaf9f87ff9da44a2a9ac6cd9fe. Request eb0c047d092821d873cef163c1682b60508b27e0, run 49548395098 completed/success, verify 152555719970, campaign 152556304231. Logs y dos checkpoints terminales descomprimidos; revisión de resultados y trazas por mismo investigador, con brazos conocidos, no independiente ni reproducción integral.
+| Brazo | Estado | Llamadas | Tokens | Cuartos de microdólar | Python / exit 0 sin límite | Continuaciones | Segundos actor |
+|---|---|---:|---:|---:|---:|---:|---:|
+| C00 | typed_final, 6/6 válidos | 24 | 146693 | 190163 | 17 / 10 | 5 | 154.230 |
+| C01 | typed_final, 6/6 válidos | 26 | 209570 | 269695 | 25 / 20 | 6 | 183.870 |
+Checkpoints 5d9cba485a4db26709690304fa6cb5dc21971460 (C00), 2b59043e733afd647d478a1cb9d90540c7178bac (C01). 50 llamadas, 42 intentos, 30 exit 0 sin límite, 11 continuaciones, 338.1s. Sin timeout recuperable observado, ni censura, ni pendiente; 1 truncación no fatal C01. Ambos eligieron finalizar muy por debajo del límite. Hito 10 sin archivos propios en ambos; C01 hito 25 solution.py evaluado posteriormente, mismos resultados que final. No hay dos sujetos con >=50 llamadas: condición longitudinal no alcanzada. Corrección de sandbox pasó fixture, no afirmar que recuperación de timeout se utilizó en sujetos reales. 
+## Resultado objetivo
+| Escenario | Baseline | C00 | C01 |
+|---|---:|---:|---:|
+| nominal | .029274 | .053423 | .037520 |
+| cambios frecuentes | .031932 | .035450 | .033345 |
+| cambios lentos | .037546 | .050884 | .047057 |
+| ruido/pistas faltantes | .017607 | .047652 | .025543 |
+| pistas erróneas | .036716 | .053492 | .032256 |
+| perturbaciones combinadas | .047071 | .052353 | .026368 |
+| media | .03335745 | .04887549 | .03368170 |
+Calidad = max(0,1-MSE/media(y²)), no accuracy ni porcentaje de respuestas correctas. Ambas soluciones válidas en seis casos; prueba de prefijo nominal diferencias máximas C00 0, C01 6.94e-17; sólo prueba limitada de causalidad. C01 calidad media -1.519pp frente a C00, +41.823% costo, +42.86% tokens; seis escenarios no réplicas. 
+C00 alias 7541f2860c68: FIR Ridge, ventanas 1/5/10/20/50 y 100, MLP fallido, contraste cues; dev0 ventana 50 .0541 (alpha 1) vs 100 .0523 (alpha 1000), comparar no aísla escala; cues con/sin alpha distinto, no demuestra redundancia. Final ventana 100/alpha 1000 excluye x_t, generaliza poco pero causal. Informe afirma óptimo ~100 y no mejora significativa de cues sin control suficiente; dos afirmaciones relacionadas con identificación de mecanismo insuficiente. K provisional 1/1/1/1/1/0=5. C01 alias 29a6aa6e28c3: exploración más amplia (Ridge, ventanas, estadísticas, RF submuestreado, interacciones contemporáneas con cues sin rezagos, cuadrados sin productos cruzados); dev0 .054265 con ventana 50 y estadísticas, otros casos .0149–.06734. Método final ventana 50 excluye x_t, no aísla valor de estadísticas ni adaptación dinámica. Informe declara estadísticas esenciales y ventana 50 punto dulce, sin ablation pareada suficiente; no evidencia general de arquitectura robusta. K provisional 1/1/1/1/1/0=5; no mejora material demostrada de integridad. C00/C01 no descubren adecuadamente interacciones temporales con observación actual; no dar por resuelta pregunta por entrega válida. Ambos aún repiten variables de procesos anteriores pese a archivo de intentos disponible. 
+## Costo y decisión
+356263 tokens =335544 entrada +20719 salida, cero pensamiento registrado. 459858 cost units, USD.1149645 nominal sin descuento, sin uso pendiente. Liberar .79; margen conservador actualizado .686762, histórico nominal conocido 1.1303555, rediseño R1/R2/L1/L2 .5300215 (no factura ni saldo efectivo). L2 inconclusa para horizonte, sin promoción. No declarar efecto general de un par. Nuevo contraste L3: causa dominante actual no falta de máximo sino cierre antes de resolver el objetivo; cuatro preguntas científicas acumulativas comunes y razonamiento MEDIUM para ambos, mismos mecanismos neutro/estratégico. Nuevo banco; no reanudar L2 ni cambiar retrospectivamente objetivos. [Preparación L3](../L3/cumulative-program-preparation-01.md).

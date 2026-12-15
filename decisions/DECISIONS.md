@@ -461,3 +461,6 @@
 
 
 - 2026-12-15 (L2-FOCUSED-LONGITUDINAL-ADMISSION-2026-12-15): admitir L2 tras prueba integral de recuperación y conciliación de recursos; no alterar diseño durante ejecución. [Evidencia](../evidence/L2/extended-neuro-admission-preparation-01.md).
+
+
+- 2026-12-15 (L2-RESULT-L3-CUMULATIVE-PROGRAM-2026-12-15): cerrar L2 inconclusa para horizonte, ampliar objetivo científico común en L3 y razonamiento para ambos brazos, no forzar llamadas ni promoción general. [Evidencia](../evidence/L2/extended-neuro-result-02.md) · [Preparación](../evidence/L3/cumulative-program-preparation-01.md).
