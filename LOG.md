@@ -717,3 +717,7 @@
 
 ## L1-RESULT-L2-FOCUSED-HORIZON-2026-12-15
 - [L1 resultado](evidence/L1/longitudinal-result-02.md): cuatro sujetos, 84 llamadas, dos entregas, una válida primaria, dos timeout; ninguno alcanza 50. USD.1442315 estimado. Sin promoción. [L2](evidence/L2/extended-neuro-admission-preparation-01.md) pareja nueva con recuperación de timeout y crédito concentrado, fixture pendiente.
+
+
+## L1-COMPATIBILITY-DIAGNOSTIC-2026-12-15
+- [Diagnóstico W1](evidence/L1/longitudinal-result-02.md): 12/12 válidos sin inferencia, diferencia computacional en un par; primario y conclusión longitudinal inconclusa no cambian.

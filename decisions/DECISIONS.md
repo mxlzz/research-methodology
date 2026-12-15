@@ -455,3 +455,6 @@
 
 
 - 2026-12-15 (L1-RESULT-L2-FOCUSED-HORIZON-2026-12-15): cerrar L1 inconclusa; concentrar crédito en un par nuevo L2 de memoria causal, no rescatar sujetos, separar stderr y diagnóstico post hoc W1; admitir sólo con fixture final y margen. [Resultado](../evidence/L1/longitudinal-result-02.md) · [Preparación](../evidence/L2/extended-neuro-admission-preparation-01.md).
+
+
+- 2026-12-15 (L1-COMPATIBILITY-DIAGNOSTIC-2026-12-15): conservar diagnóstico W1 como evidencia post hoc; no promover condición por un par. [Evidencia](../evidence/L1/longitudinal-result-02.md).

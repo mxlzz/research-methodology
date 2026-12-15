@@ -128,11 +128,11 @@
     }
   },
   "last_transaction": {
-    "id": "L1-RESULT-L2-FOCUSED-HORIZON-2026-12-15",
-    "record": "LOG.md#l1-result-l2-focused-horizon-2026-12-15",
+    "id": "L1-COMPATIBILITY-DIAGNOSTIC-2026-12-15",
+    "record": "LOG.md#l1-compatibility-diagnostic-2026-12-15",
     "evidence": "evidence/L1/longitudinal-result-02.md",
-    "previous_id": "L1-LONGITUDINAL-ADMISSION-2026-12-15",
-    "verification": "Cuatro checkpoints y consumo conciliados, L1 inconclusa; congelación L2 y 12 blobs, fixture final pendiente, sin nueva inferencia."
+    "previous_id": "L1-RESULT-L2-FOCUSED-HORIZON-2026-12-15",
+    "verification": "12 replays válidos de entregas W1 originales, ningún llamado a modelo, resultado primario inalterado; L2 fixture final aún no admitido."
   },
   "R1_admission": {
     "admitted": true,
@@ -287,6 +287,15 @@
       "estimated_usd": 0.1442315,
       "primary": "inconclusive_horizon_no_promotion",
       "evidence": "evidence/L1/longitudinal-result-02.md"
+    },
+    "posthoc": {
+      "status": "completed_success",
+      "run_id": 49547658821,
+      "job_id": 152553118698,
+      "actor_submissions": 2,
+      "valid_replays": 12,
+      "model_calls": 0,
+      "primary_unchanged": true
     }
   },
   "L2_candidate": {
