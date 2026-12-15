@@ -449,3 +449,6 @@
 
 
 - 2026-12-15 (L1-LONGITUDINAL-REOPENING-2026-12-15): [reapertura longitudinal](decisions/amendments/L1-longitudinal-reopening-2026-12-15.md), mantener Gemini y crédito cargado, priorizar duración, dos casos nuevos y evaluación pasiva, corregir truncación y reservar por costo. [Evidencia](../evidence/L1/longitudinal-admission-preparation-01.md).
+
+
+- 2026-12-15 (L1-LONGITUDINAL-ADMISSION-2026-12-15): admitir contraste longitudinal tras preflight exitoso y conciliación conservadora. No ampliar crédito ni alterar criterios/HEAD durante ejecución. [Evidencia](../evidence/L1/longitudinal-admission-preparation-01.md).

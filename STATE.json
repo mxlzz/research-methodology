@@ -1,7 +1,7 @@
 {
   "schema_version": 3,
   "project": "research-methodology",
-  "status": "L1_longitudinal_fixture_pending",
+  "status": "L1_admitted_pending_single_dispatch",
   "design_approval": {
     "date": "2026-12-14",
     "confirmed": true,
@@ -12,16 +12,16 @@
   "phase": "L1",
   "gate": {
     "id": "L1",
-    "status": "frozen_protocol_offline_fixture_pending",
+    "status": "admitted_pre_registered_pending_dispatch",
     "criterion": "Fixture integral y recursos compatibles antes de único despacho; contraste longitudinal científico, no ampliar infraestructura."
   },
   "current_task": {
     "id": "L1",
-    "status": "in_progress",
+    "status": "admitted",
     "title": "Campaña longitudinal Gemini",
     "evidence": "evidence/L1/longitudinal-admission-preparation-01.md"
   },
-  "next_action": "Conciliar fixture privado run 49543719238/job 152539376430. Si PASS, verificar hashes, margen y ausencia de solicitud, admitir y despachar exactamente una vez .rm-requests/long-campaign-01.json, scope L1_v1_4_assignments; mantener HEAD canónico durante ejecución. Evaluar trayectoria y resultados; no repetir R1/R2.",
+  "next_action": "Conciliar request privado .rm-requests/long-campaign-01.json; si ausente y HEAD privado coincide, crear una sola adición con canonical_revision igual a HEAD público admitido, private_base fijado y scope L1_v1_4_assignments. Mantener main canónico durante ejecución. Conciliar terminales, presupuesto, hitos, calidad e integridad; decidir acciones por valor incremental y crédito real.",
   "completed_tasks": [
     "R0",
     "R1",
@@ -56,7 +56,7 @@
         "autonomous_allocation_authorized": true,
         "allocation_authorization_date": "2026-12-13",
         "allocation_authorization_evidence": "evidence/M2/T23-budget-authorization-and-integration-32.md",
-        "new_campaign_reserve_usd": 0,
+        "new_campaign_reserve_usd": 0.93,
         "previous_unknown_cost_reserve_usd": 0.01,
         "latest_campaign_cost_estimated_usd": 0.08276475,
         "latest_campaign_conservative_usd": 0.329916,
@@ -68,10 +68,10 @@
     "proposed_campaign_plan": {
       "cap_usd_estimate": 2,
       "actor_tokens_max": 1200000,
-      "status": "L1_proposed_reserve_0_93_not_admitted",
+      "status": "L1_admitted_reserved_0_93",
       "R1": 960000,
       "R1_reserve_usd": 1.64,
-      "remaining_conservative_usd_after_reserve": 0.945958,
+      "remaining_conservative_usd_after_reserve": 0.015958,
       "R2_R3": "conditioned and not simultaneously budgeted",
       "external_and_contingency_usd": 0.2,
       "R2": 720000,
@@ -122,11 +122,11 @@
     }
   },
   "last_transaction": {
-    "id": "L1-LONGITUDINAL-REOPENING-2026-12-15",
-    "record": "LOG.md#l1-longitudinal-reopening-2026-12-15",
+    "id": "L1-LONGITUDINAL-ADMISSION-2026-12-15",
+    "record": "LOG.md#l1-longitudinal-admission-2026-12-15",
     "evidence": "evidence/L1/longitudinal-admission-preparation-01.md",
-    "previous_id": "R2-R4-CONSOLIDATED-LIMITED-CLOSURE-2026-12-14",
-    "verification": "Autorización explícita y congelación L1; HEAD privado y once blobs verificados, fixture pendiente, sin nuevos actores."
+    "previous_id": "L1-LONGITUDINAL-REOPENING-2026-12-15",
+    "verification": "Fixture PASS 12 endpoints de desarrollo, truncación no fatal, persistencia y prefijo, cuatro posiciones, cero inferencias; once blobs coincidentes. Reserva previa y request ausente."
   },
   "R1_admission": {
     "admitted": true,
@@ -238,8 +238,8 @@
     "scope": "Reapertura longitudinal, uso autónomo del crédito cargado, sin recarga ni runner pago",
     "evidence": "decisions/amendments/L1-longitudinal-reopening-2026-12-15.md"
   },
-  "L1_candidate": {
-    "status": "frozen_pending_fixture",
+  "L1_admission": {
+    "status": "admitted_pending_single_dispatch",
     "private_source_commit": "b98ba90c4dbe3471c126478647a899e0478919a1",
     "source_blobs": {
       ".github/workflows/long-full-investigation.yml": "f6743009d40cc9cd2a0751e0b5b23a5dcde59b2d",
@@ -262,8 +262,10 @@
     "reserve_usd": 0.93,
     "fixture_run_id": 49543719238,
     "fixture_job_id": 152539376430,
-    "admitted": false,
+    "admitted": true,
     "scope": "L1_v1_4_assignments",
-    "request_path": ".rm-requests/long-campaign-01.json"
+    "request_path": ".rm-requests/long-campaign-01.json",
+    "preregistered": true,
+    "fixture_pass": true
   }
 }

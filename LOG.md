@@ -709,3 +709,7 @@
 
 ## L1-LONGITUDINAL-REOPENING-2026-12-15
 - [L1](evidence/L1/longitudinal-admission-preparation-01.md): reapertura expresa, dos pares de horizonte ampliado, $0.93 reserva propuesta, fixture offline pendiente, sin gasto nuevo.
+
+
+## L1-LONGITUDINAL-ADMISSION-2026-12-15
+- [Admisión L1](evidence/L1/longitudinal-admission-preparation-01.md): fixture PASS 12 endpoints, cuatro posiciones, cero inferencias; presupuesto .88 máximo contabilizado y .93 reserva. Único despacho condicionado a HEAD/request.
