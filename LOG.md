@@ -721,3 +721,7 @@
 
 ## L1-COMPATIBILITY-DIAGNOSTIC-2026-12-15
 - [Diagnóstico W1](evidence/L1/longitudinal-result-02.md): 12/12 válidos sin inferencia, diferencia computacional en un par; primario y conclusión longitudinal inconclusa no cambian.
+
+
+## L2-FOCUSED-LONGITUDINAL-ADMISSION-2026-12-15
+- [Admisión L2](evidence/L2/extended-neuro-admission-preparation-01.md): fixture final PASS, pareja nueva, máximo .76 y reserva .79, cero inferencias. Única solicitud autorizada.

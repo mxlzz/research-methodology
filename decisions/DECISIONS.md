@@ -458,3 +458,6 @@
 
 
 - 2026-12-15 (L1-COMPATIBILITY-DIAGNOSTIC-2026-12-15): conservar diagnóstico W1 como evidencia post hoc; no promover condición por un par. [Evidencia](../evidence/L1/longitudinal-result-02.md).
+
+
+- 2026-12-15 (L2-FOCUSED-LONGITUDINAL-ADMISSION-2026-12-15): admitir L2 tras prueba integral de recuperación y conciliación de recursos; no alterar diseño durante ejecución. [Evidencia](../evidence/L2/extended-neuro-admission-preparation-01.md).
