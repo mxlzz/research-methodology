@@ -1,0 +1,84 @@
+# Continuity guard — piloto operativo v0.1
+
+19/12/2026. Componente candidato, no tratamiento científico, no adopción general.
+Resuelve el incidente concreto de L4: el estado decía pendiente, pero el request
+único, el workflow y sus terminales ya existían. Se mantiene separado del diseño
+experimental y de AGENTS.md. No modifica el Diseñador ni los labs.
+
+## Uso
+
+Python 3.10+; sólo biblioteca estándar. Desde esta carpeta:
+
+    python -m unittest -v
+    python continuity_guard.py fixtures/l4_stale.json
+    python continuity_guard.py fixtures/l4_closed.json
+    python continuity_guard.py /ruta/privada/observacion.json
+
+También acepta stdin con `-`. Salida JSON y código de salida: 0
+CONSISTENT_CLOSED; 2 WAIT_FOR_REMOTE; 3 RECONCILE; 4 BLOCK; 5
+REVIEW_BEFORE_DISPATCH. **Nunca autoriza ni ejecuta despachos**: incluso código 5
+sólo significa que una revisión actual no detectó request, run o claim y permite
+evaluar si corresponde iniciar bajo los permisos, recursos y gates aplicables.
+El ejecutor debe revalidar los refs justo antes de cualquier escritura, usar
+identidad única y no repetir por un acuse incierto.
+
+## Contrato de entrada
+
+Consultar los dos ejemplos. La observación la construye un lector autorizado
+(GitHub API/connector/CLI) antes de ejecutar, no a partir de la prosa del agente.
+No es otro archivo de estado: se usa de forma efímera en cada decisión. No
+publicar observaciones privadas, datos crudos, soluciones ni secretos.
+
+- `operation`: ID de request inmutable, alcance, revisión pública canónica de
+  admisión, base privada, estado declarado (pending_dispatch/dispatched/closed),
+  gate admitted (literal booleano), revisión del estado leído, IDs de todas
+  las posiciones previstas y run registrado (null si no existe). Normalizar
+  desde el estado **existente**, sin modificar su esquema.
+- `observed`: HEAD canónico antes y después de recolectar, HEAD privado,
+  request exacto (null sólo cuando su ausencia se verificó inequívocamente),
+  todos los runs asociados al request y todas las posiciones terminales o
+  claims observados. Si hubo error de lectura, paginación sin resolver,
+  discrepancia de identidad, falta de autorización o una observación parcial,
+  `complete=false`; nunca equiparar un error con ausencia.
+- Request: ID, alcance y revisiones exactas, más commit de incorporación.
+  Run: ID, head_sha, attempt, status, conclusion, campaign_job_verified.
+  El lector debe comprobar que no confunde un fixture exitoso con el job de
+  campaña y recuperar todos los intentos/runs asociados.
+- Terminal: posición, run ID, checkpoint, integridad verificada, evento final,
+  ausencia de pendiente y resultado operativo (positivo o negativo). La
+  verificación de identidad y digest debe realizarla el lector con el mecanismo
+  nativo de custodia; no basta que exista un archivo.
+- `recorded_evidence_verified`: true sólo cuando el cierre registrado identifica
+  el run observado y se releyó evidencia suficiente del mismo resultado
+  y coherencia con la última transacción. Un juicio de ciencia válido no se
+  deduce de este campo: conservar fallo, censura y resultado científico aparte.
+
+## Alcance y límites
+
+El código aplica contratos de consistencia y reconoce situaciones de riesgo,
+pero **no recoge datos por sí solo**, no verifica criptográficamente checkpoints
+por sí mismo, no bloquea herramientas de escritura de un agente externo ni
+ejecuta CI. No confía en «pendiente» como permiso. Una atestación falsa o
+incompleta del lector puede inducir falsa clasificación; la muestra no prueba
+eficacia en otros repositorios. En una futura aplicación real, integrar la
+recolección mediante las herramientas autorizadas existentes, sin crear un
+segundo orquestador ni exponer credenciales. No ejecutar inferencia por defecto.
+
+## Evidencia de piloto
+
+- `fixtures/l4_stale.json`: proyección histórica normalizada del estado público
+  e7e73b8e y de las observaciones reales del 19/12 del run 49562931638.
+  Listado por head_sha, total_count=1, attempt=1; jobs verify/campaign success.
+  Dos checkpoints terminales recuperados, digest/identidad/contabilidad
+  comprobados, refs coincidentes. Debe dar RECONCILE, no despacho.
+- `fixtures/l4_closed.json`: proyección posterior al commit 139ac4c8,
+  relectura verificada de seis archivos del cierre y mismos terminales.
+  Debe dar CONSISTENT_CLOSED. No son capturas completas de los repositorios.
+- Pruebas locales Python 3.12.16: 13 métodos unittest, incluyendo 22 casos de
+  rechazo, casos de espera, revisión predespacho no autorizante, JSON inválido,
+  conflicto de HEAD y fallo/duplicación de run/terminal. Cero llamadas de
+  modelo, sin red del verificador ni cambios de protocolo. Se trata de
+  validación lógica local, no de prueba independiente ni comparación causal.
+
+Fuente: [conciliación L4](../../evidence/L4/reference-investigation-result-02.md).
+Ver [entrega propuesta al Diseñador](DESIGNER_HANDOFF.md).

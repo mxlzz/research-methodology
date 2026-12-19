@@ -1,0 +1,67 @@
+# Entrega propuesta al Diseñador de Investigaciones
+
+Estado: candidata, validada localmente contra un incidente histórico;
+**no incorporación automática**. El diseñador existente sigue siendo la
+autoridad que especifica el proyecto, pide aprobación y prepara las
+instrucciones específicas del nuevo investigador. Se conserva intacta su
+línea base y las restricciones de los proyectos actuales.
+
+## Instrucción reutilizable (propuesta, no instalada)
+
+> Al diseñar una nueva investigación, evaluá si existen operaciones remotas
+> asíncronas o de costo/relevancia material (p. ej. campañas en GitHub Actions)
+> cuya duplicación o pérdida de estado represente un riesgo. Si no existen,
+> no agregues el verificador ni artefactos nuevos. Si existen, reutilizá el
+> mecanismo de custodia/identidad del proyecto y definí desde el diseño cómo
+> conciliar cada operación antes de enviarla o cerrarla: identificador único,
+> revisión autorizada y base, estado persistente existente, prueba verificable
+> de ejecución, resultado y ausencia de operaciones pendientes. Establecé
+> una única fuente de estado; nunca dupliques el estado operativo.
+>
+> Considerá el guard de continuidad como control determinista externo,
+> no como metodología científica. Si se aprueba su adopción, incorporá una
+> versión fija verificada al entorno del futuro investigador, junto a un
+> adaptador mínimo que lea los datos mediante herramientas autorizadas.
+> Antes de despachar o reanudar una operación, obtener observaciones
+> completas, verificar HEAD y aplicar el guard. BLOCK o RECONCILE impiden
+> iniciar de nuevo; WAIT_FOR_REMOTE sólo si existe condición temporal real;
+> REVIEW_BEFORE_DISPATCH nunca sustituye gate, permisos, presupuesto ni
+> revalidación inmediata del estado. Ante dato faltante, conflicto o
+> permiso ausente, detener la operación afectada y comunicar el motivo.
+> CONSISTENT_CLOSED confirma coherencia operativa, no validez científica.
+>
+> Entregar los archivos existentes necesarios según la disciplina, no
+> obligar a todos los proyectos a usar el guard, un esquema adicional,
+> subagentes, auditorías periódicas ni nuevos workflows. Preservar
+> negativos y límites; mantener la evaluación científica independiente
+> cuando sea viable y justificar cualquier transferencia de metodología
+> por evidencia. No modificar objetivos, dependencias o permisos sin
+> autorización.
+
+## Encaje con el procedimiento actual
+
+1. El diseñador trabaja antes del investigador: examina antecedentes,
+   especifica objetivo y criterio de éxito, diseña una ruta proporcionada
+   y obtiene aprobación para inicializar.
+2. Si el proyecto necesita ejecución remota, el diseñador prepara el
+   contrato de continuidad como parte de AGENTS.md/STATE.json y las
+   instrucciones del proyecto, referenciando la versión del control sin
+   duplicar todo el texto. No crea otro coordinador.
+3. El investigador conserva autonomía dentro del objetivo y cumple el
+   contrato operativo. GitHub continúa siendo fuente de verdad técnica.
+4. Un evaluador distinto, cuando se justifique y sea viable, revisa
+   resultados científicos. La lógica del guard no puntúa investigación.
+5. Research Methodology evalúa mejoras y sus límites; Notion registra
+   decisiones de adopción y vínculos, no replica estados volátiles.
+
+## Admisión futura
+
+Primero validar en una investigación nueva o copia de historial, no
+en labs activos. El piloto local no acredita la recolección automática
+de GitHub, el cumplimiento del guard por cada agente ni un beneficio
+científico. Antes de habilitar despachos, comparar guard con y sin
+integración sobre casos reservados de acuse perdido, lectura parcial,
+duplicación, estado alterado y cierre negativo, midiendo falsos bloqueos
+y duplicaciones evitadas. Probar el lector real en modo sólo lectura,
+sin inferencia ni escritura. La transferencia de una revisión concreta
+al diseñador requiere decisión explícita; esta propuesta no la activa.
