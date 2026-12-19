@@ -1,7 +1,7 @@
 {
   "schema_version": 3,
   "project": "research-methodology",
-  "status": "L4_admitted_pending_single_dispatch",
+  "status": "longitudinal_extension_closed_limited_no_promotion",
   "design_approval": {
     "date": "2026-12-14",
     "confirmed": true,
@@ -12,16 +12,16 @@
   "phase": "L4",
   "gate": {
     "id": "L4",
-    "status": "admitted_pre_registered_pending_dispatch",
-    "criterion": "Último contraste sobre referencia funcional; contrato de entrega, custodia explícita, fixture y recursos antes de inferencia."
+    "status": "closed_inconclusive_no_promotion",
+    "criterion": "Contraste conciliado; criterios de promoción y exposición larga común no satisfechos."
   },
   "current_task": {
     "id": "L4",
-    "status": "admitted",
-    "title": "Investigación de mecanismos y límites sobre referencia funcional",
-    "evidence": "evidence/L4/reference-investigation-preparation-01.md"
+    "status": "completed_limited",
+    "title": "Conciliación y cierre limitado de la extensión longitudinal",
+    "evidence": "evidence/L4/reference-investigation-result-02.md"
   },
-  "next_action": "Conciliar request privado .rm-requests/long-campaign-04.json; si ausente y HEAD privado coincide, crear una sola adición con canonical_revision igual a HEAD público admitido, private_base fijado y scope L4_v1_2_assignments. Mantener main canónico durante ejecución. Conciliar terminales, exposición, resultados científicos y costo; cerrar extensión limitada si no hay evidencia discriminante.",
+  "next_action": "FINALIZADO en alcance experimental aprobado: L4 ya ejecutada y conciliada, cierre limitado sin promoción. No volver a despachar, no abrir campañas por saldo residual; cualquier nueva investigación o transferencia al diseñador/labs requiere alcance autorizado y evidencia. El prototipo operativo de verificación se mantiene separado del tratamiento científico.",
   "completed_tasks": [
     "R0",
     "R1",
@@ -29,7 +29,8 @@
     "R4",
     "L1",
     "L2",
-    "L3"
+    "L3",
+    "L4"
   ],
   "partial_tasks": {},
   "blockers": [],
@@ -59,22 +60,22 @@
         "autonomous_allocation_authorized": true,
         "allocation_authorization_date": "2026-12-13",
         "allocation_authorization_evidence": "evidence/M2/T23-budget-authorization-and-integration-32.md",
-        "new_campaign_reserve_usd": 0.6,
+        "new_campaign_reserve_usd": 0,
         "previous_unknown_cost_reserve_usd": 0.01,
-        "latest_campaign_cost_estimated_usd": 0.07240475,
-        "latest_campaign_conservative_usd": 0.07240475,
-        "available_conservative_estimate_usd": 0.61435725
+        "latest_campaign_cost_estimated_usd": 0.2080395,
+        "latest_campaign_conservative_usd": 0.2080395,
+        "available_conservative_estimate_usd": 0.40631775
       },
-      "estimated_known_total_usd": 1.20276025,
+      "estimated_known_total_usd": 1.41079975,
       "rule": "Techo USD5 acumulado, asignación autónoma; saldo nominal y conservador estimados, no factura. Sin recarga/runner pago. Reconciliar uso y reservas antes de campaña; no solicitar permiso rutinario dentro del techo."
     },
     "proposed_campaign_plan": {
       "cap_usd_estimate": 2,
       "actor_tokens_max": 1200000,
-      "status": "L4_admitted_reserved_0_60",
+      "status": "L4_closed_reserve_released_no_new_campaign",
       "R1": 960000,
       "R1_reserve_usd": 1.64,
-      "remaining_conservative_usd_after_reserve": 0.01435725,
+      "remaining_conservative_usd_after_reserve": 0.40631775,
       "R2_R3": "conditioned and not simultaneously budgeted",
       "external_and_contingency_usd": 0.2,
       "R2": 720000,
@@ -101,7 +102,7 @@
         "actor_calls_max": 80
       }
     },
-    "current_new_spend": 0.60242625
+    "current_new_spend": 0.81046575
   },
   "references": {
     "objective": "OBJECTIVE.md",
@@ -121,6 +122,7 @@
       "decisions/amendments/L1-longitudinal-reopening-2026-12-15.md"
     ],
     "active_evidence": [
+      "evidence/L4/reference-investigation-result-02.md",
       "evidence/L4/reference-investigation-preparation-01.md",
       "evidence/L3/cumulative-program-result-02.md",
       "evidence/L3/cumulative-program-preparation-01.md"
@@ -140,11 +142,11 @@
     }
   },
   "last_transaction": {
-    "id": "L4-REFERENCE-INVESTIGATION-ADMISSION-2026-12-15",
-    "record": "LOG.md#l4-reference-investigation-admission-2026-12-15",
-    "evidence": "evidence/L4/reference-investigation-preparation-01.md",
-    "previous_id": "L3-RESULT-L4-REFERENCE-INVESTIGATION-2026-12-15",
-    "verification": "Fixture PASS, dos posiciones, referencia funcional media .90018, contrato visible positivo/negativo, reintento simulado seguro, 12 blobs coincidentes, cero inferencias, request ausente; reserva conciliada."
+    "id": "L4-RESULT-LONGITUDINAL-LIMITED-CLOSURE-2026-12-19",
+    "record": "LOG.md#l4-result-longitudinal-limited-closure-2026-12-19",
+    "evidence": "evidence/L4/reference-investigation-result-02.md",
+    "previous_id": "L4-REFERENCE-INVESTIGATION-ADMISSION-2026-12-15",
+    "verification": "Request y run únicos conciliados; ambos refs terminales y digest SHA256 verificados; C00 16/C01 80 llamadas, 1/2 entrega válida, 663693 tokens, 832158 cost units; no pendiente; cierre inconcluso sin nuevas inferencias."
   },
   "R1_admission": {
     "admitted": true,
@@ -409,7 +411,7 @@
     }
   },
   "L4_admission": {
-    "status": "admitted_pending_single_dispatch",
+    "status": "executed_closed_inconclusive_no_promotion",
     "private_source_commit": "fd6603113e261e3a39e0d190f391fb3558d5ad22",
     "source_blobs": {
       ".github/workflows/long-reference-investigation.yml": "b6af1704e02ee26b512160c92d5b71a46de3f8d2",
@@ -441,6 +443,25 @@
     "fixture_pass": true,
     "visible_contract_pass": true,
     "baseline_fixture_mean": 0.9001833445718267,
-    "custody_simulation_pass": true
+    "custody_simulation_pass": true,
+    "request_commit": "38e5f0444e6ca06d7bb01587b2a144d6c95c192a",
+    "run_id": 49562931638,
+    "campaign_job_id": 152608159632,
+    "results": {
+      "assigned": 2,
+      "started": 2,
+      "submitted": 1,
+      "objective_valid": 1,
+      "missing_final": 1,
+      "confirmed_calls": 96,
+      "tokens": 663693,
+      "cost_units": 832158,
+      "actual_horizon_by_arm": {
+        "C00": 16,
+        "C01": 80
+      },
+      "primary": "inconclusive_no_promotion",
+      "evidence": "evidence/L4/reference-investigation-result-02.md"
+    }
   }
 }

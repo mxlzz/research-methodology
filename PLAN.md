@@ -24,3 +24,6 @@ R0–R4 conservados como historia cerrada; [reapertura](./decisions/amendments/L
 
 ### Último contraste longitudinal L4
 [L3](./evidence/L3/cumulative-program-result-02.md) inconclusa; [L4](./evidence/L4/reference-investigation-preparation-01.md) estudio sobre referencia funcional, nuevo par y recursos conciliados. No más campañas correctivas sin evidencia discriminante; preservar resultado limitado.
+
+### Cierre de la extensión longitudinal (19/12/2026)
+[L4](./evidence/L4/reference-investigation-result-02.md) ejecutada el 15/12 y conciliada: una entrega válida igual a referencia, una sin entrega, sin exposición larga común ni contraste evaluable. Extensión cerrada con alcance limitado, sin promoción ni transferencia. No reabrir por saldo residual.

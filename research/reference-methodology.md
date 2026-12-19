@@ -26,3 +26,6 @@ Continuación por defecto: «Continuá.» Planificación y notas libres, no obli
 - Aplicabilidad: investigación computacional de corto horizonte con LLM pequeño, CPU, Python y dos familias de casos; ninguna transferencia a otros modelos, dominios o proyectos prolongados demostrada. Para aplicación externa a labs, decisión del titular y validación contextual, no transferencia automática. 
 
 Este es el entregable de cierre de la línea aprobada, no certificación de una metodología general. La guía v0.2 y resultados previos permanecen disponibles. No ampliar el proyecto ni crear nuevas campañas automáticamente.
+
+## Extensión longitudinal L1–L4 — cierre limitado (19/12/2026)
+[Resultado y conciliación L4](../evidence/L4/reference-investigation-result-02.md): C00 final válida a 16 llamadas e igual a baseline, C01 sin entrega a 80, sin exposición larga común ni comparación científica pareada. No se promueve contenido estratégico ni se prueba superioridad de referencia libre. Conservar instrucciones mínimas R4 provisionales y alcance de aplicabilidad; no transferir automáticamente. La discrepancia de continuidad detectada en L4 es evidencia operativa de necesidad de conciliación, no un resultado causal sobre metodología.

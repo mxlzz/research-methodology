@@ -741,3 +741,6 @@
 
 ## L4-REFERENCE-INVESTIGATION-ADMISSION-2026-12-15
 - [Admisión L4](evidence/L4/reference-investigation-preparation-01.md): fixture PASS, referencia funcional y contrato visible, reintento simulado, dos posiciones, .56 máximo y .60 reserva. Única solicitud.
+
+## L4-RESULT-LONGITUDINAL-LIMITED-CLOSURE-2026-12-19
+- [Resultado L4](evidence/L4/reference-investigation-result-02.md): solicitud única y run terminal 49562931638 conciliados; checkpoints íntegros, C00 16 llamadas/entrega válida (6/6 endpoints, igual a baseline), C01 80/no entrega; 663693 tokens, USD0.20803950 estimados. No exposición larga común ni par evaluable, sin promoción. Cierre limitado de extensión; ninguna nueva ejecución ni cambio de labs/diseñador.
