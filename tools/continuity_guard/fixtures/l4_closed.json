@@ -1,0 +1,61 @@
+{
+  "schema_version": 1,
+  "operation": {
+    "id": "long-campaign-04",
+    "status": "closed",
+    "admitted": true,
+    "canonical_revision": "e7e73b8e004174b3aa3f990804e4b4c053128697",
+    "private_base": "fd6603113e261e3a39e0d190f391fb3558d5ad22",
+    "scope": "L4_v1_2_assignments",
+    "state_revision": "139ac4c8d62af53601e01afda371053d3da05bea",
+    "positions": [
+      "C00",
+      "C01"
+    ],
+    "recorded_run_id": 49562931638
+  },
+  "observed": {
+    "canonical_head_before": "139ac4c8d62af53601e01afda371053d3da05bea",
+    "canonical_head_after": "139ac4c8d62af53601e01afda371053d3da05bea",
+    "complete": true,
+    "private_head": "38e5f0444e6ca06d7bb01587b2a144d6c95c192a",
+    "request": {
+      "id": "long-campaign-04",
+      "canonical_revision": "e7e73b8e004174b3aa3f990804e4b4c053128697",
+      "private_base": "fd6603113e261e3a39e0d190f391fb3558d5ad22",
+      "scope": "L4_v1_2_assignments",
+      "commit": "38e5f0444e6ca06d7bb01587b2a144d6c95c192a"
+    },
+    "runs": [
+      {
+        "id": 49562931638,
+        "head_sha": "38e5f0444e6ca06d7bb01587b2a144d6c95c192a",
+        "attempt": 1,
+        "status": "completed",
+        "conclusion": "success",
+        "campaign_job_verified": true
+      }
+    ],
+    "terminals": [
+      {
+        "position": "C00",
+        "run_id": 49562931638,
+        "checkpoint": "6fe00ed5c8756cf28306876e7a7f0fc43e49f70d",
+        "integrity_verified": true,
+        "is_terminal": true,
+        "pending": false,
+        "outcome": "typed_final"
+      },
+      {
+        "position": "C01",
+        "run_id": 49562931638,
+        "checkpoint": "c8131c5cbd53cdaf3407247783ccfd5a8422d3c1",
+        "integrity_verified": true,
+        "is_terminal": true,
+        "pending": false,
+        "outcome": "final_opportunity_failed"
+      }
+    ],
+    "recorded_evidence_verified": true
+  }
+}
