@@ -150,3 +150,18 @@ justo antes de escribir. No hay permisos técnicos de bloqueo de herramientas.
 `--replay` nunca significa lectura fresca; `--counterfactual` etiqueta
 explícitamente la reconstrucción histórica del predespacho.
 Ver [validación v0.3](VALIDATION_V03.md) y propuesta al Diseñador.
+
+## v0.4 — piloto en sombra con contrato de recibos local
+
+[Plan prerregistrado](SHADOW_PLAN.md) · [Validación](VALIDATION_V04.md) ·
+[resultados](shadow_results.json). Se ejercitó el núcleo sin cambios con
+un lector nuevo para dos repositorios Git desechables y recibos JSON.
+`python run_shadow.py` realiza tres microestudios de búsqueda y observa
+15 estados normales + 8 fallas; no toca GitHub ni exige credenciales.
+El harness sólo diagnostica y el fixture ejecuta independientemente.
+
+Primera ejecución: 15/15 normales, 8/8 fallas, 0 autorizaciones, sin
+modificaciones observadas por lector, frente a 15/15 y 2/8 de una referencia
+que sí inspecciona run/job y cantidad de recibos. Los resultados no son
+independientes y el coste remoto no se midió. Un cambio coordinado de
+recibo y evidencia puede pasar: no sustituye la evaluación científica.

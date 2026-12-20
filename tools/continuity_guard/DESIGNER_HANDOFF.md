@@ -102,3 +102,18 @@ nueva de bajo riesgo o fixture aislado con el contrato que su Diseñador
 realmente usaría; prueba de CLI autorizado, idempotencia/exclusión mutua y
 medición de coste y falsos bloqueos. Incorporación explícita pendiente del
 titular, sin editar el Diseñador ni fusionar este PR.
+
+## Actualización v0.4 — admisión condicional a modo sombra
+
+[Ensayo prerregistrado y resultados](VALIDATION_V04.md): 15/15 estados
+normales, 8/8 fallas detectadas con contrato de recibos diferente, sin
+intervenir en el ejecutor. Coste mediano local 14 lecturas vs 5 de referencia;
+no extrapolar a cuota de GitHub. Un resultado científicamente falso pero
+internamente consistente puede pasar. No confundir con auditor científico.
+
+Recomendar incorporación **optativa y observacional**, sólo para una futura
+investigación con operaciones remotas/materiales. El Diseñador especifica
+el contrato y define cuándo ignorar un bloqueo informativo no pertinente.
+No replicar el fixture en cada investigación ni crear un servicio coordinador.
+Todavía se requiere evaluación independiente, disponibilidad del lector
+autorizado y aprobación expresa del titular para transferir/merge.
