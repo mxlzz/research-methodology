@@ -82,3 +82,38 @@ segundo orquestador ni exponer credenciales. No ejecutar inferencia por defecto.
 
 Fuente: [conciliación L4](../../evidence/L4/reference-investigation-result-02.md).
 Ver [entrega propuesta al Diseñador](DESIGNER_HANDOFF.md).
+
+## v0.2 — colector de evidencia GitHub (L4)
+
+El guard genérico sigue sin hacer red. El nuevo colector separado
+[`collect_l4.py`](collect_l4.py) automatiza el contrato específico de L4 con
+Python 3.10+ y `gh api` autenticado con acceso de lectura a ambos repositorios.
+No necesita permisos de escritura ni ejecuta workflows. Ejemplo (sustituir
+el nombre privado usando su configuración autorizada, no publicar tokens):
+
+    python collect_l4.py --canonical mxlzz/research-methodology --private OWNER/PRIVATE-REPO
+    python -m unittest -v
+    python evaluate.py
+
+El collector comprueba HEAD antes/después, commit único de request y padre,
+estado de admisión inmutable, banco de asignaciones y workflow por blob SHA,
+paginación acotada, identidad de run y job, pasos de campaña, hashes Git y
+digest de checkpoints, orden de eventos, asignación, intento y ausencia de
+pendientes. Para cierre verifica anclas del resultado canónico y llamadas
+registradas. Salida reducida, sin código del sujeto ni datos privados.
+La ruta `--replay` acepta una lista ordenada de objetos `{"path": "...",
+"body": {...}}` por stdin; una lectura faltante devuelve BLOCK/90 y su ruta
+solicitada. No reutiliza respuestas para las relecturas de HEAD. El modo
+`--historical-state` sólo permite reconstrucciones contrafactuales con replay;
+nunca es autorización ni evidencia fresca.
+
+**Límite intencional:** sólo L4 y su contrato de custodia archivado; si no hay
+request, si el privado avanzó, si hay otro contrato o terminal no contemplado,
+bloquea. No es un preflight genérico para campañas nuevas. No verifica toda la
+cadena de commits de custodia, la corrección científica ni autenticidad de un
+replay externo. Las lecturas no son una transacción atómica distribuida.
+El ejecutor futuro debe conservar permisos mínimos, exclusión mutua y
+revalidación antes de cualquier escritura. Ningún resultado habilita despacho.
+
+Ver [validación v0.2](VALIDATION.md), incluida la distinción entre una prueba
+real mediante conector GitHub y la ruta CLI aún no ensayada con credenciales.

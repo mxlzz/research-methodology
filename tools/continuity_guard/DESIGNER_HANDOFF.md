@@ -65,3 +65,19 @@ duplicación, estado alterado y cierre negativo, midiendo falsos bloqueos
 y duplicaciones evitadas. Probar el lector real en modo sólo lectura,
 sin inferencia ni escritura. La transferencia de una revisión concreta
 al diseñador requiere decisión explícita; esta propuesta no la activa.
+
+## Actualización v0.2 — propuesta de admisión, no instalada
+
+La recolección para L4 ya pasó una lectura real vía conector GitHub (20
+respuestas), procesada incrementalmente por el mismo colector y una
+reconstrucción contrafactual; ver [VALIDATION.md](VALIDATION.md).
+El lector CLI todavía requiere una prueba con sesión `gh` autorizada; no
+asumir que el entorno de todos los agentes dispone de ella. La extensión a
+nuevas investigaciones exige un contrato de custodia nativo de cada proyecto,
+no copiar el perfil L4 literalmente. Recomendar empezar en modo sombra,
+sobre historial o investigación nueva de bajo riesgo, sin bloquear la labor
+científica ni habilitar escrituras. Medir falsos bloqueos, discrepancias,
+latencia, llamadas, intervenciones y cumplimiento real. Antes de adoptar:
+pruebas reservadas por otro evaluador, ruta predespacho de ausencia verificable
+y política de fallos/recuperación. El Diseñador no se modifica hasta aprobación
+explícita del titular; no fusionar este PR sin aprobación.
