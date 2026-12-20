@@ -81,3 +81,24 @@ latencia, llamadas, intervenciones y cumplimiento real. Antes de adoptar:
 pruebas reservadas por otro evaluador, ruta predespacho de ausencia verificable
 y política de fallos/recuperación. El Diseñador no se modifica hasta aprobación
 explícita del titular; no fusionar este PR sin aprobación.
+
+## Actualización v0.3 — separación de controles
+
+Se validó la procedencia de las cuatro campañas L1–L4 aun con avance de main;
+custodia completa en L2/L4; bloqueo correcto de L3 por checkpoint no terminal.
+Se reconstruyó el predespacho L3 contra su admisión/base y fixture archivados:
+REVIEW_BEFORE_DISPATCH, sin autorización. Ver [informe](VALIDATION_V03.md).
+
+Para una futura investigación, el Diseñador debería decidir sólo si el riesgo
+justifica estos controles. Especificar la fuente de admisión, identidad de
+request, árbol y alcance de historial, job/criterio de éxito, y custodia nativa.
+Separar procedencia, conciliación terminal y evaluación científica. No copiar
+perfiles de L1–L4 a un proyecto con otro contrato. En modo sombra, los bloqueos
+del verificador son diagnósticos de integridad, no una orden para reabrir
+trabajo cerrado ni detener actividades no afectadas.
+
+Siguiente umbral: pruebas reservadas por otro evaluador y una investigación
+nueva de bajo riesgo o fixture aislado con el contrato que su Diseñador
+realmente usaría; prueba de CLI autorizado, idempotencia/exclusión mutua y
+medición de coste y falsos bloqueos. Incorporación explícita pendiente del
+titular, sin editar el Diseñador ni fusionar este PR.

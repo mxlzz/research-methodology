@@ -117,3 +117,36 @@ revalidación antes de cualquier escritura. Ningún resultado habilita despacho.
 
 Ver [validación v0.2](VALIDATION.md), incluida la distinción entre una prueba
 real mediante conector GitHub y la ruta CLI aún no ensayada con credenciales.
+
+## v0.3 — procedencia y custodia por etapas
+
+`collect_request.py` aplica el contrato nativo de admisión a L1–L4. No requiere
+que el HEAD privado siga en el commit de despacho: recupera el árbol completo
+en la revisión actual, el historial visible de la ruta, verifica la incorporación
+única de la solicitud directamente sobre su base, la ascendencia de la admisión
+canónica, blobs de fuente, run/job/pasos y relectura de refs. Antes de despacho,
+exige gate pendiente, HEAD privado igual a base, ausencia en árbol e historial
+visible, blobs fijados y fixture exitoso con job verify exitoso y campaña omitida.
+
+    python collect_request.py --canonical mxlzz/research-methodology --private OWNER/PRIVATE-REPO --profile L3
+
+Para L2–L4, `collect_longitudinal.py` añade la custodia nativa de dos
+asignaciones y recuenta llamadas. Mantiene identidad del run/job entre etapas,
+verifica checkpoints, cobertura, estado, evidencia registrada y refs.
+
+    python collect_longitudinal.py --canonical mxlzz/research-methodology --private OWNER/PRIVATE-REPO --profile L2
+
+El modo de procedencia devuelve BLOCK si existe una campaña terminada y no se
+ha validado custodia. No interpreta ese BLOCK como pedido de reabrir una
+investigación archivada. En el modo compuesto, L3 conserva bloqueo por terminal
+faltante, aunque el expediente documenta su cierre limitado. L1 tiene múltiples
+bloques y aún requiere un adaptador nativo; no se generaliza por analogía.
+
+La ausencia se circunscribe a la historia visible de main: ramas ajenas,
+historia borrada/reescrita, retención de Actions o lanzadores externos pueden
+escapar al alcance. La revisión predespacho **no habilita ejecutar**. No
+reemplaza una reserva atómica de identidad, un escritor único o revalidación
+justo antes de escribir. No hay permisos técnicos de bloqueo de herramientas.
+`--replay` nunca significa lectura fresca; `--counterfactual` etiqueta
+explícitamente la reconstrucción histórica del predespacho.
+Ver [validación v0.3](VALIDATION_V03.md) y propuesta al Diseñador.
