@@ -744,3 +744,7 @@
 
 ## L4-RESULT-LONGITUDINAL-LIMITED-CLOSURE-2026-12-19
 - [Resultado L4](evidence/L4/reference-investigation-result-02.md): solicitud única y run terminal 49562931638 conciliados; checkpoints íntegros, C00 16 llamadas/entrega válida (6/6 endpoints, igual a baseline), C01 80/no entrega; 663693 tokens, USD0.20803950 estimados. No exposición larga común ni par evaluable, sin promoción. Cierre limitado de extensión; ninguna nueva ejecución ni cambio de labs/diseñador.
+
+
+## V3-ROADMAP-BASELINE-2026-12-20
+- Titular aprueba plan 3.0 y requiere conclusión, entregable, metodologías si se alcanzan. [Enmienda](decisions/amendments/V3-cognitive-adaptive-2026-12-20.md): inventario de controles documentales, fases cognitivas/adaptativas/colectivas/confirmación, H01 candidata prioritaria, reutilización histórica cualificada y contrato de cierre. Referencia 2.0 intacta y ninguna inferencia ni reserva nueva; siguiente decisión: admisión agrupada H01 o cierre de inviabilidad, no repetir R/L ni tocar proyectos activos.

@@ -475,3 +475,6 @@
 - 2026-12-15 (L4-REFERENCE-INVESTIGATION-ADMISSION-2026-12-15): admitir último contraste longitudinal con referencia funcional compartida, contrato visible y custodia explícita; no alterar criterio durante ejecución. [Evidencia](../evidence/L4/reference-investigation-preparation-01.md).
 
 - 2026-12-19 (L4-RESULT-LONGITUDINAL-LIMITED-CLOSURE-2026-12-19): conciliar ejecución existente del 15/12, cerrar L4 y extensión longitudinal inconclusas sin promoción, liberar reserva y preservar referencia libre provisional. No nuevas campañas por crédito residual ni transferencia. [Evidencia](../evidence/L4/reference-investigation-result-02.md).
+
+
+- 2026-12-20 (V3-ROADMAP-BASELINE-2026-12-20): aprobación de trayectoria V0–V4 y cierre con conclusión científica y método utilizable, incluso mínimo o limitado. Conservar todos los resultados, usar controles históricos sólo para cribado compatible, confirmar novedades con control fresco si procede; H01 primero y fases posteriores selectivas; no ampliar gasto ni transferir. [Enmienda](amendments/V3-cognitive-adaptive-2026-12-20.md).

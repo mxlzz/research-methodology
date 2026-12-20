@@ -1,3 +1,19 @@
+# Plan operativo 3.0 — aprobado 20/12/2026
+
+[Enmienda vigente, hipótesis, inventario de controles y contrato de cierre](decisions/amendments/V3-cognitive-adaptive-2026-12-20.md). El alcance anterior R0–R4 y L1–L4 queda cerrado y se conserva abajo como historial; no implica reejecución. [STATE.json](STATE.json) único estado dinámico.
+
+| Fase | Resultado de decisión |
+|---|---|
+| V0 | Referencia 2.0 y mapa de comparabilidad histórico; comprobar posibilidad de cribado H01 sin repetir controles por defecto. |
+| V1 | Contrastar mecanismos cognitivos H01–H06 selectivamente, empezando por H01; conservar/condicionar/descartar o declarar no evaluado; no forzar nueve campañas. |
+| V2 | Activación contextual y elección de método H07–H08 sólo si accionables y con valor incremental. |
+| V3 | H09 organización colectiva sólo si discrimina respecto de recurso equivalente. |
+| V4 | Confirmación inédita de candidata si existe y es viable; conclusión final y referencia utilizable obligatorias aun con cierre negativo/limitado. |
+
+Agrupar trabajo compatible, congelar criterios antes de inferencia, aislamiento y recursos; evitar repetición de líneas cerradas. El requisito de cierre es presentar al titular la respuesta científica y metodología(s) resultantes, con límites y grado de evidencia, no una lista de tareas. Ver [contrato de cierre](decisions/amendments/V3-cognitive-adaptive-2026-12-20.md#contrato-de-cierre-obligatorio).
+
+---
+
 # Plan operativo R0–R4 — aprobado 14/12/2026
 Sustituye trayectoria M0–M5, cerrada en alcance exploratorio, preservada [íntegramente](https://github.com/mxlzz/research-methodology/blob/924ccdd6630bc68ff73d9f185b425d3d4abbdaaf/PLAN.md). [Objetivo](OBJECTIVE.md), [diseño](EXPERIMENTAL-DESIGN.md); STATE.json único estado dinámico. Plan por resultados, no microtareas. No iniciar ciclos nuevos por inercia.
 | Bloque | Resultado y puerta |

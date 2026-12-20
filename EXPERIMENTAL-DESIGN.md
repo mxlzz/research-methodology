@@ -1,3 +1,9 @@
+# Diseño experimental vigente 3.0 — 20/12/2026
+
+[Enmienda aprobada](decisions/amendments/V3-cognitive-adaptive-2026-12-20.md): nuevo contraste selectivo de mecanismos, reutilización histórica condicionada, pruebas concurrentes confirmatorias cuando viables, criterios de promoción y entregable final. Prevalece sobre decisiones de R0–R4 cerradas sin modificar el objetivo ni integridad del diseño anterior. Los casos, prompts definitivos y reservas por campaña se congelan en la admisión previa, no por esta aprobación.
+
+---
+
 # Diseño experimental 2.0 — aprobado 14/12/2026
 Aprobación del titular: «Apruebo el rediseño», posterior a la propuesta de objetivos, factorial de dirección/planificación, desarrollo acumulativo y plan R0–R4. Cambia estrategia y alcance experimental; no autorización de gasto adicional, modificación del diseñador, intervención en labs ni reanudación de ASR. Los detalles de ejecución son provisionales hasta admisión R0; no hay campaña ejecutada por esta aprobación.
 

@@ -1,7 +1,7 @@
 {
   "schema_version": 3,
   "project": "research-methodology",
-  "status": "longitudinal_extension_closed_limited_no_promotion",
+  "status": "v3_approved_admission_pending",
   "design_approval": {
     "date": "2026-12-14",
     "confirmed": true,
@@ -9,19 +9,19 @@
     "scope": "Diseño 2.0 y preparación R0–R4 condicionada; no gasto adicional ni cambios de proyectos activos",
     "evidence": "decisions/amendments/R-redesign-2026-12-14.md"
   },
-  "phase": "L4",
+  "phase": "V0",
   "gate": {
-    "id": "L4",
-    "status": "closed_inconclusive_no_promotion",
-    "criterion": "Contraste conciliado; criterios de promoción y exposición larga común no satisfechos."
+    "id": "V0",
+    "status": "inventory_complete_admission_pending",
+    "criterion": "Inventario documental registrado; antes de inferencia verificar contrato histórico, ruta de ejecución, exposición, recursos y prerregistro H01 o documentar inviabilidad."
   },
   "current_task": {
-    "id": "L4",
-    "status": "completed_limited",
-    "title": "Conciliación y cierre limitado de la extensión longitudinal",
-    "evidence": "evidence/L4/reference-investigation-result-02.md"
+    "id": "V0",
+    "status": "partial",
+    "title": "Admisibilidad agrupada de H01 (externalización de hipótesis)",
+    "evidence": "decisions/amendments/V3-cognitive-adaptive-2026-12-20.md"
   },
-  "next_action": "FINALIZADO en alcance experimental aprobado: L4 ya ejecutada y conciliada, cierre limitado sin promoción. No volver a despachar, no abrir campañas por saldo residual; cualquier nueva investigación o transferencia al diseñador/labs requiere alcance autorizado y evidencia. El prototipo operativo de verificación se mantiene separado del tratamiento científico.",
+  "next_action": "Comprobar admisión H01 en entorno existente, priorizando R2 sólo con equivalencia documentada y faltantes íntegros; verificar recursos efectivos, alternativa control concurrente si cambios materiales; congelar diseño y reserva sin ampliar techo, ejecutar únicamente si admitida. Si no viable, resolver otras hipótesis con valor incremental o cierre limitado bajo contrato final. No repetir R/L ni fusionar harness.",
   "completed_tasks": [
     "R0",
     "R1",
@@ -30,9 +30,12 @@
     "L1",
     "L2",
     "L3",
-    "L4"
+    "L4",
+    "V0_baseline_inventory"
   ],
-  "partial_tasks": {},
+  "partial_tasks": {
+    "V0": "Inventario documental completo; admisión H01 pendiente, no campaña ni reserva nueva."
+  },
   "blockers": [],
   "constraints": [
     "Preparación R0 sin gasto nuevo; no campaña antes de admisión",
@@ -72,7 +75,7 @@
     "proposed_campaign_plan": {
       "cap_usd_estimate": 2,
       "actor_tokens_max": 1200000,
-      "status": "L4_closed_reserve_released_no_new_campaign",
+      "status": "historic_L4_closed_v3_no_campaign_reserved",
       "R1": 960000,
       "R1_reserve_usd": 1.64,
       "remaining_conservative_usd_after_reserve": 0.40631775,
@@ -119,15 +122,22 @@
     },
     "active_amendments": [
       "decisions/amendments/R-redesign-2026-12-14.md",
-      "decisions/amendments/L1-longitudinal-reopening-2026-12-15.md"
+      "decisions/amendments/L1-longitudinal-reopening-2026-12-15.md",
+      "decisions/amendments/V3-cognitive-adaptive-2026-12-20.md"
     ],
     "active_evidence": [
+      "decisions/amendments/V3-cognitive-adaptive-2026-12-20.md",
       "evidence/L4/reference-investigation-result-02.md",
       "evidence/L4/reference-investigation-preparation-01.md",
       "evidence/L3/cumulative-program-result-02.md",
       "evidence/L3/cumulative-program-preparation-01.md"
     ],
-    "reference": "research/reference-methodology.md"
+    "reference": "research/reference-methodology.md",
+    "final_deliverable": {
+      "conclusions": "research/final-conclusions.md",
+      "methodology": "research/reference-methodology.md",
+      "status": "required_at_V4_not_yet_delivered"
+    }
   },
   "historical_snapshot": {
     "source_commit": "924ccdd6630bc68ff73d9f185b425d3d4abbdaaf",
@@ -142,11 +152,11 @@
     }
   },
   "last_transaction": {
-    "id": "L4-RESULT-LONGITUDINAL-LIMITED-CLOSURE-2026-12-19",
-    "record": "LOG.md#l4-result-longitudinal-limited-closure-2026-12-19",
-    "evidence": "evidence/L4/reference-investigation-result-02.md",
-    "previous_id": "L4-REFERENCE-INVESTIGATION-ADMISSION-2026-12-15",
-    "verification": "Request y run únicos conciliados; ambos refs terminales y digest SHA256 verificados; C00 16/C01 80 llamadas, 1/2 entrega válida, 663693 tokens, 832158 cost units; no pendiente; cierre inconcluso sin nuevas inferencias."
+    "id": "V3-ROADMAP-BASELINE-2026-12-20",
+    "record": "LOG.md#v3-roadmap-baseline-2026-12-20",
+    "evidence": "decisions/amendments/V3-cognitive-adaptive-2026-12-20.md",
+    "previous_id": "L4-RESULT-LONGITUDINAL-LIMITED-CLOSURE-2026-12-19",
+    "verification": "Baseline documental revisada contra HEAD previo; inventario y plan; cero llamadas nuevas, ninguna reserva ni solicitud de campaña."
   },
   "R1_admission": {
     "admitted": true,
@@ -463,5 +473,13 @@
       "primary": "inconclusive_no_promotion",
       "evidence": "evidence/L4/reference-investigation-result-02.md"
     }
+  },
+  "v3_approval": {
+    "date": "2026-12-20",
+    "confirmed": true,
+    "quote": "excelente, procede. yo quiero que al terminar todo el plan de trabajo, se presente la conclusion a la que se llego, el entregable, y las metodologias, si es que se llego a alguna",
+    "scope": "Trayectoria V0–V4 selectiva; no nuevo techo monetario, fusión del harness, integración a diseñador ni intervención en labs/ASR",
+    "evidence": "decisions/amendments/V3-cognitive-adaptive-2026-12-20.md",
+    "previous_closed_state_commit": "139ac4c8d62af53601e01afda371053d3da05bea"
   }
 }
