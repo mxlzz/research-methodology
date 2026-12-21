@@ -19,9 +19,9 @@
     "id": "V0",
     "status": "partial",
     "title": "Admisibilidad agrupada de H01 (externalización de hipótesis)",
-    "evidence": "decisions/amendments/V3-cognitive-adaptive-2026-12-20.md"
+    "evidence": "evidence/V1/H01-design-01.md"
   },
-  "next_action": "Comprobar admisión H01 en entorno existente, priorizando R2 sólo con equivalencia documentada y faltantes íntegros; verificar recursos efectivos, alternativa control concurrente si cambios materiales; congelar diseño y reserva sin ampliar techo, ejecutar únicamente si admitida. Si no viable, resolver otras hipótesis con valor incremental o cierre limitado bajo contrato final. No repetir R/L ni fusionar harness.",
+  "next_action": "Adaptar copia L4 al diseño H01 prefijado y verificar fixture sin inferencia; comprobar recursos efectivos antes de admisión. Si no viable, resolver hipótesis restantes o cierre limitado.",
   "completed_tasks": [
     "R0",
     "R1",
@@ -34,7 +34,7 @@
     "V0_baseline_inventory"
   ],
   "partial_tasks": {
-    "V0": "Inventario documental completo; admisión H01 pendiente, no campaña ni reserva nueva."
+    "V0": "Diseño H01 prefijado; implementación, fixture y recursos efectivos pendientes; cero reserva nueva."
   },
   "blockers": [],
   "constraints": [
@@ -126,6 +126,7 @@
       "decisions/amendments/V3-cognitive-adaptive-2026-12-20.md"
     ],
     "active_evidence": [
+      "evidence/V1/H01-design-01.md",
       "decisions/amendments/V3-cognitive-adaptive-2026-12-20.md",
       "evidence/L4/reference-investigation-result-02.md",
       "evidence/L4/reference-investigation-preparation-01.md",
@@ -152,11 +153,10 @@
     }
   },
   "last_transaction": {
-    "id": "V3-ROADMAP-BASELINE-2026-12-20",
-    "record": "LOG.md#v3-roadmap-baseline-2026-12-20",
-    "evidence": "decisions/amendments/V3-cognitive-adaptive-2026-12-20.md",
-    "previous_id": "L4-RESULT-LONGITUDINAL-LIMITED-CLOSURE-2026-12-19",
-    "verification": "Baseline documental revisada contra HEAD previo; inventario y plan; cero llamadas nuevas, ninguna reserva ni solicitud de campaña."
+    "id": "V0-H01-DESIGN-2026-12-20",
+    "evidence": "evidence/V1/H01-design-01.md",
+    "previous_id": "V3-ROADMAP-BASELINE-2026-12-20",
+    "verification": "Diseño previo, no admisión, cero inferencia."
   },
   "R1_admission": {
     "admitted": true,
