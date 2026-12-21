@@ -21,7 +21,7 @@
     "title": "Admisibilidad agrupada de H01 (externalización de hipótesis)",
     "evidence": "evidence/V1/H01-design-01.md"
   },
-  "next_action": "Adaptar copia L4 al diseño H01 prefijado y verificar fixture sin inferencia; comprobar recursos efectivos antes de admisión. Si no viable, resolver hipótesis restantes o cierre limitado.",
+  "next_action": "Verificar saldo efectivo Gemini y gratuidad del runner antes de admisión H01; no despachar sin comprobación.",
   "completed_tasks": [
     "R0",
     "R1",
@@ -34,9 +34,11 @@
     "V0_baseline_inventory"
   ],
   "partial_tasks": {
-    "V0": "Diseño H01 prefijado; implementación, fixture y recursos efectivos pendientes; cero reserva nueva."
+    "V0": "Fixture H01 aprobado sin inferencia; recursos efectivos pendientes."
   },
-  "blockers": [],
+  "blockers": [
+    "Saldo efectivo Gemini y disponibilidad de minutos gratuitos no comprobables con herramientas actuales."
+  ],
   "constraints": [
     "Preparación R0 sin gasto nuevo; no campaña antes de admisión",
     "Preservar baseline y evidencia histórica",
@@ -153,10 +155,10 @@
     }
   },
   "last_transaction": {
-    "id": "V0-H01-DESIGN-2026-12-20",
+    "id": "V0-H01-FIXTURE-PASS",
+    "previous_id": "V0-H01-DESIGN-2026-12-20",
     "evidence": "evidence/V1/H01-design-01.md",
-    "previous_id": "V3-ROADMAP-BASELINE-2026-12-20",
-    "verification": "Diseño previo, no admisión, cero inferencia."
+    "verification": "Private run 50699127843 verify 156443676172 success; campaign skipped; H01_FIXTURE_PASS model_calls=0 assignments=4."
   },
   "R1_admission": {
     "admitted": true,
@@ -481,5 +483,17 @@
     "scope": "Trayectoria V0–V4 selectiva; no nuevo techo monetario, fusión del harness, integración a diseñador ni intervención en labs/ASR",
     "evidence": "decisions/amendments/V3-cognitive-adaptive-2026-12-20.md",
     "previous_closed_state_commit": "139ac4c8d62af53601e01afda371053d3da05bea"
+  },
+  "H01_admission": {
+    "admitted": false,
+    "private_source_commit": "9f082fbabd01dce672a5d5d94f64ed527b85d097",
+    "fixture_run_id": 50699127843,
+    "fixture_job_id": 156443676172,
+    "fixture_pass": true,
+    "planned_positions": 4,
+    "max_cost_units": 1280000,
+    "reserve_usd": 0.36,
+    "model_calls": 0,
+    "status": "fixture_pass_resources_unverified"
   }
 }
