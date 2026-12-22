@@ -1,7 +1,7 @@
 {
   "schema_version": 3,
   "project": "research-methodology",
-  "status": "v3_approved_admission_pending",
+  "status": "h01_admitted_pending_dispatch",
   "design_approval": {
     "date": "2026-12-14",
     "confirmed": true,
@@ -9,11 +9,11 @@
     "scope": "Diseño 2.0 y preparación R0–R4 condicionada; no gasto adicional ni cambios de proyectos activos",
     "evidence": "decisions/amendments/R-redesign-2026-12-14.md"
   },
-  "phase": "V0",
+  "phase": "V1",
   "gate": {
-    "id": "V0",
-    "status": "inventory_complete_admission_pending",
-    "criterion": "Inventario documental registrado; antes de inferencia verificar contrato histórico, ruta de ejecución, exposición, recursos y prerregistro H01 o documentar inviabilidad."
+    "id": "V1",
+    "status": "H01_admitted",
+    "criterion": "Fixture passed; user confirmed available credits; no paid runner or topup authorized."
   },
   "current_task": {
     "id": "V0",
@@ -21,7 +21,7 @@
     "title": "Admisibilidad agrupada de H01 (externalización de hipótesis)",
     "evidence": "evidence/V1/H01-design-01.md"
   },
-  "next_action": "Verificar saldo efectivo Gemini y gratuidad del runner antes de admisión H01; no despachar sin comprobación.",
+  "next_action": "Despachar exclusivamente solicitud H01 única y reconciliar ejecución; no repetir.",
   "completed_tasks": [
     "R0",
     "R1",
@@ -36,9 +36,7 @@
   "partial_tasks": {
     "V0": "Fixture H01 aprobado sin inferencia; recursos efectivos pendientes."
   },
-  "blockers": [
-    "Saldo efectivo Gemini y disponibilidad de minutos gratuitos no comprobables con herramientas actuales."
-  ],
+  "blockers": [],
   "constraints": [
     "Preparación R0 sin gasto nuevo; no campaña antes de admisión",
     "Preservar baseline y evidencia histórica",
@@ -65,7 +63,7 @@
         "autonomous_allocation_authorized": true,
         "allocation_authorization_date": "2026-12-13",
         "allocation_authorization_evidence": "evidence/M2/T23-budget-authorization-and-integration-32.md",
-        "new_campaign_reserve_usd": 0,
+        "new_campaign_reserve_usd": 0.36,
         "previous_unknown_cost_reserve_usd": 0.01,
         "latest_campaign_cost_estimated_usd": 0.2080395,
         "latest_campaign_conservative_usd": 0.2080395,
@@ -155,10 +153,10 @@
     }
   },
   "last_transaction": {
-    "id": "V0-H01-FIXTURE-PASS",
-    "previous_id": "V0-H01-DESIGN-2026-12-20",
+    "id": "H01-ADMISSION-2026-12-22",
+    "previous_id": "V0-H01-FIXTURE-PASS",
     "evidence": "evidence/V1/H01-design-01.md",
-    "verification": "Private run 50699127843 verify 156443676172 success; campaign skipped; H01_FIXTURE_PASS model_calls=0 assignments=4."
+    "verification": "Fixture verified; user confirmed resources, no independent billing read."
   },
   "R1_admission": {
     "admitted": true,
@@ -485,7 +483,7 @@
     "previous_closed_state_commit": "139ac4c8d62af53601e01afda371053d3da05bea"
   },
   "H01_admission": {
-    "admitted": false,
+    "admitted": true,
     "private_source_commit": "9f082fbabd01dce672a5d5d94f64ed527b85d097",
     "fixture_run_id": 50699127843,
     "fixture_job_id": 156443676172,
@@ -494,6 +492,24 @@
     "max_cost_units": 1280000,
     "reserve_usd": 0.36,
     "model_calls": 0,
-    "status": "fixture_pass_resources_unverified"
+    "status": "admitted_pending_dispatch",
+    "source_blobs": {
+      ".github/workflows/h01-investigation.yml": "84b32dbb4ed0cb933c19dd950e8b0ab865cdd1e3",
+      "technical-fixtures/c4-v1/transport.py": "cf6922d3d8efef5f68916a6d2776910d06be8d60",
+      "technical-fixtures/h01-v1/bank.json": "0cb54781aff9bb7aa2c3399988861b5a43b548de",
+      "technical-fixtures/h01-v1/baseline.py": "6fbce1dff9d436d2eb8380aced3cd7c1d42f4ff3",
+      "technical-fixtures/h01-v1/custody_l4.py": "3fd91ec8b9623869c6b26db9e210f7968baab8c1",
+      "technical-fixtures/h01-v1/driver.py": "22efe0cd57994fa8271eb8bf8e364313c6da48a3",
+      "technical-fixtures/h01-v1/protocol.json": "8e7a628718199008c68bafdc3bee34773979c1f9",
+      "technical-fixtures/long-v1/cases.py": "86e3cd42c1765071becd6d2a278dd13eb8a81bf9",
+      "technical-fixtures/long-v1/reference.py": "acb35c9fb11ff1e06db96fb460d9c2bbcfc0bf40",
+      "technical-fixtures/long-v1/world_limiter.py": "fdbc1c56b90ca35b71925c1b4dfe24198845b7f5",
+      "technical-fixtures/long-v2/sandbox.py": "1509fc23b7486b7b8c7b6db300a690fc554ef0a5",
+      "technical-fixtures/r1-v1/Dockerfile": "1ec9bfada19d4d8292c25a32760825530135145f"
+    },
+    "preregistered": true,
+    "scope": "H01_v1_4_assignments",
+    "request_path": ".rm-requests/h01-campaign-01.json",
+    "resource_confirmation": "2026-12-22 user: Las dos tienen crédito. No necesitas ninguna captura de pantalla. Procede. Account balance not independently inspected."
   }
 }
