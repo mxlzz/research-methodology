@@ -748,3 +748,6 @@
 
 ## V3-ROADMAP-BASELINE-2026-12-20
 - Titular aprueba plan 3.0 y requiere conclusión, entregable, metodologías si se alcanzan. [Enmienda](decisions/amendments/V3-cognitive-adaptive-2026-12-20.md): inventario de controles documentales, fases cognitivas/adaptativas/colectivas/confirmación, H01 candidata prioritaria, reutilización histórica cualificada y contrato de cierre. Referencia 2.0 intacta y ninguna inferencia ni reserva nueva; siguiente decisión: admisión agrupada H01 o cierre de inviabilidad, no repetir R/L ni tocar proyectos activos.
+
+## H01-CLOSE-H06-PREFLIGHT-2026-12-25
+- Cuatro checkpoints íntegros, revisión K provisional y negativa H01; H06 fuente privada preparada y fixture sin modelo en curso, reserva aún no constituida. [Cierre](evidence/V1/H01-review-01.md) · [Diseño](evidence/V1/H06-design-01.md).

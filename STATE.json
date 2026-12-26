@@ -1,7 +1,7 @@
 {
   "schema_version": 3,
   "project": "research-methodology",
-  "status": "H01_objective_review_pending",
+  "status": "H06_fixture_pending",
   "design_approval": {
     "date": "2026-12-14",
     "confirmed": true,
@@ -12,16 +12,16 @@
   "phase": "V1",
   "gate": {
     "id": "V1",
-    "status": "H01_admitted",
-    "criterion": "Fixture passed; user confirmed available credits; no paid runner or topup authorized."
+    "status": "H06_preflight",
+    "criterion": "H01 closed; H06 prospective two positions historical control, fixture required."
   },
   "current_task": {
-    "id": "V1",
-    "status": "partial",
-    "title": "H01 evaluación de proceso y cierre",
-    "evidence": "evidence/V1/H01-result-01.md"
+    "id": "V1-H06",
+    "status": "preflight",
+    "title": "H06 cribado valor informativo",
+    "evidence": "evidence/V1/H06-design-01.md"
   },
-  "next_action": "Revisar trazas H01 y K, cerrar decisión sin promoción; evaluar hipótesis restantes con recursos reconciliados.",
+  "next_action": "Verificar fixture H06 y fuentes, admitir si pasa y despachar solicitud única, conservar controles históricos completos.",
   "completed_tasks": [
     "R0",
     "R1",
@@ -31,7 +31,8 @@
     "L2",
     "L3",
     "L4",
-    "V0_baseline_inventory"
+    "V0_baseline_inventory",
+    "V1_H01"
   ],
   "partial_tasks": {
     "V0": "Fixture H01 aprobado sin inferencia; recursos efectivos pendientes."
@@ -126,6 +127,8 @@
       "decisions/amendments/V3-cognitive-adaptive-2026-12-20.md"
     ],
     "active_evidence": [
+      "evidence/V1/H01-review-01.md",
+      "evidence/V1/H06-design-01.md",
       "evidence/V1/H01-result-01.md",
       "evidence/V1/H01-design-01.md",
       "decisions/amendments/V3-cognitive-adaptive-2026-12-20.md",
@@ -154,10 +157,10 @@
     }
   },
   "last_transaction": {
-    "id": "H01-OBJECTIVE-2026-12-22",
-    "previous_id": "H01-ADMISSION-2026-12-22",
-    "evidence": "evidence/V1/H01-result-01.md",
-    "verification": "Logs job success, 4 final, 24 valid; no independent replay."
+    "id": "H01-CLOSE-H06-PREFLIGHT-2026-12-25",
+    "previous_id": "H01-OBJECTIVE-2026-12-22",
+    "evidence": "evidence/V1/H01-review-01.md",
+    "verification": "4 terminal payload digests and sequences verified; no new model calls; H06 source prepared."
   },
   "R1_admission": {
     "admitted": true,
@@ -493,7 +496,7 @@
     "max_cost_units": 1280000,
     "reserve_usd": 0.36,
     "model_calls": 0,
-    "status": "executed_objective_no_promotion_review_pending",
+    "status": "executed_closed_no_promotion",
     "source_blobs": {
       ".github/workflows/h01-investigation.yml": "84b32dbb4ed0cb933c19dd950e8b0ab865cdd1e3",
       "technical-fixtures/c4-v1/transport.py": "cf6922d3d8efef5f68916a6d2776910d06be8d60",
@@ -524,7 +527,35 @@
       "tokens": 383452,
       "cost_units": 538862,
       "estimated_usd": 0.1347155,
-      "evidence": "evidence/V1/H01-result-01.md"
+      "evidence": "evidence/V1/H01-result-01.md",
+      "review": "evidence/V1/H01-review-01.md"
     }
+  },
+  "H06_admission": {
+    "admitted": false,
+    "preregistered": true,
+    "private_source_commit": "a90feb327b111bc9c8b977684f5d27c9a9ffca8c",
+    "source_blobs": {
+      ".github/workflows/h06-investigation.yml": "af8c3b21433e3e44f525e658a1dd85c1be4222b1",
+      "technical-fixtures/c4-v1/transport.py": "cf6922d3d8efef5f68916a6d2776910d06be8d60",
+      "technical-fixtures/h06-v1/bank.json": "09551be6cca6998599a0c3831f05e33eef758194",
+      "technical-fixtures/h06-v1/baseline.py": "6fbce1dff9d436d2eb8380aced3cd7c1d42f4ff3",
+      "technical-fixtures/h06-v1/custody_l4.py": "3fd91ec8b9623869c6b26db9e210f7968baab8c1",
+      "technical-fixtures/h06-v1/driver.py": "765abe92620032f5bf5cd72ef6bd71b123a1d70f",
+      "technical-fixtures/h06-v1/protocol.json": "94a9b3eb47a4247b2094217dd62364a850ef6cf6",
+      "technical-fixtures/long-v1/cases.py": "86e3cd42c1765071becd6d2a278dd13eb8a81bf9",
+      "technical-fixtures/long-v1/reference.py": "acb35c9fb11ff1e06db96fb460d9c2bbcfc0bf40",
+      "technical-fixtures/long-v1/world_limiter.py": "fdbc1c56b90ca35b71925c1b4dfe24198845b7f5",
+      "technical-fixtures/long-v2/sandbox.py": "1509fc23b7486b7b8c7b6db300a690fc554ef0a5",
+      "technical-fixtures/r1-v1/Dockerfile": "1ec9bfada19d4d8292c25a32760825530135145f"
+    },
+    "fixture_run_id": 51874209116,
+    "planned_positions": 2,
+    "max_cost_units": 640000,
+    "reserve_usd": 0.18,
+    "scope": "H06_v1_2_assignments",
+    "request_path": ".rm-requests/h06-campaign-01.json",
+    "status": "fixture_pending",
+    "controls": "evidence/V1/H01-result-01.md"
   }
 }
