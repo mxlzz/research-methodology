@@ -480,3 +480,5 @@
 - 2026-12-20 (V3-ROADMAP-BASELINE-2026-12-20): aprobación de trayectoria V0–V4 y cierre con conclusión científica y método utilizable, incluso mínimo o limitado. Conservar todos los resultados, usar controles históricos sólo para cribado compatible, confirmar novedades con control fresco si procede; H01 primero y fases posteriores selectivas; no ampliar gasto ni transferir. [Enmienda](amendments/V3-cognitive-adaptive-2026-12-20.md).
 
 - 2026-12-25: H01 cerrada sin promoción (guarda calidad y sin señal K/costo); H06 seleccionado para cribado histórico compatible, no admisión hasta fixture. [Cierre](../evidence/V1/H01-review-01.md) · [Diseño](../evidence/V1/H06-design-01.md).
+
+- 2026-12-25: H06 admitida para cribado, fixture PASS y recursos dentro de mandato; solicitud única, no replay. [Contrato](../evidence/V1/H06-design-01.md).

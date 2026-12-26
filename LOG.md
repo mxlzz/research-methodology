@@ -751,3 +751,6 @@
 
 ## H01-CLOSE-H06-PREFLIGHT-2026-12-25
 - Cuatro checkpoints íntegros, revisión K provisional y negativa H01; H06 fuente privada preparada y fixture sin modelo en curso, reserva aún no constituida. [Cierre](evidence/V1/H01-review-01.md) · [Diseño](evidence/V1/H06-design-01.md).
+
+## H06-ADMISSION-2026-12-25
+- Fixture 51874209116 PASS; 0 inferencias; 2 posiciones, USD .16 tope y .18 reserva; solicitud única autorizada.

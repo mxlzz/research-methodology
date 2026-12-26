@@ -1,7 +1,7 @@
 {
   "schema_version": 3,
   "project": "research-methodology",
-  "status": "H06_fixture_pending",
+  "status": "H06_admitted_request_pending",
   "design_approval": {
     "date": "2026-12-14",
     "confirmed": true,
@@ -12,16 +12,16 @@
   "phase": "V1",
   "gate": {
     "id": "V1",
-    "status": "H06_preflight",
-    "criterion": "H01 closed; H06 prospective two positions historical control, fixture required."
+    "status": "H06_admitted",
+    "criterion": "Fixture PASS, exact sources verified, 2 positions, historical controls exploratory; existing resource confirmation and within authorized conservative margin."
   },
   "current_task": {
     "id": "V1-H06",
-    "status": "preflight",
+    "status": "admitted",
     "title": "H06 cribado valor informativo",
     "evidence": "evidence/V1/H06-design-01.md"
   },
-  "next_action": "Verificar fixture H06 y fuentes, admitir si pasa y despachar solicitud única, conservar controles históricos completos.",
+  "next_action": "Reconciliar solicitud única H06 y ejecutar/recuperar resultados; no repetir si run existe.",
   "completed_tasks": [
     "R0",
     "R1",
@@ -64,11 +64,11 @@
         "autonomous_allocation_authorized": true,
         "allocation_authorization_date": "2026-12-13",
         "allocation_authorization_evidence": "evidence/M2/T23-budget-authorization-and-integration-32.md",
-        "new_campaign_reserve_usd": 0,
+        "new_campaign_reserve_usd": 0.18,
         "previous_unknown_cost_reserve_usd": 0.01,
         "latest_campaign_cost_estimated_usd": 0.1347155,
         "latest_campaign_conservative_usd": 0.1347155,
-        "available_conservative_estimate_usd": 0.27160225
+        "available_conservative_estimate_usd": 0.09160225
       },
       "estimated_known_total_usd": 1.54551525,
       "rule": "Techo USD5 acumulado, asignación autónoma; saldo nominal y conservador estimados, no factura. Sin recarga/runner pago. Reconciliar uso y reservas antes de campaña; no solicitar permiso rutinario dentro del techo."
@@ -157,10 +157,10 @@
     }
   },
   "last_transaction": {
-    "id": "H01-CLOSE-H06-PREFLIGHT-2026-12-25",
-    "previous_id": "H01-OBJECTIVE-2026-12-22",
-    "evidence": "evidence/V1/H01-review-01.md",
-    "verification": "4 terminal payload digests and sequences verified; no new model calls; H06 source prepared."
+    "id": "H06-ADMISSION-2026-12-25",
+    "previous_id": "H01-CLOSE-H06-PREFLIGHT-2026-12-25",
+    "evidence": "evidence/V1/H06-design-01.md",
+    "verification": "Fixture 51874209116/160378262492 PASS zero model calls, all 12 source blobs match, private request absent."
   },
   "R1_admission": {
     "admitted": true,
@@ -532,7 +532,7 @@
     }
   },
   "H06_admission": {
-    "admitted": false,
+    "admitted": true,
     "preregistered": true,
     "private_source_commit": "a90feb327b111bc9c8b977684f5d27c9a9ffca8c",
     "source_blobs": {
@@ -555,7 +555,10 @@
     "reserve_usd": 0.18,
     "scope": "H06_v1_2_assignments",
     "request_path": ".rm-requests/h06-campaign-01.json",
-    "status": "fixture_pending",
-    "controls": "evidence/V1/H01-result-01.md"
+    "status": "admitted_request_pending",
+    "controls": "evidence/V1/H01-result-01.md",
+    "fixture_pass": true,
+    "fixture_job_id": 160378262492,
+    "resource_confirmation": "Owner prior confirmation of Gemini and Actions resources (H01 state); current request expressly authorizes next viable campaign within existing budget; no independent billing access, standard runner same as H01, no top-up or paid runner."
   }
 }
